@@ -1,0 +1,138 @@
+{
+  "section": "nexus9-diag",
+  "title": "Nexus 9000：診断識別名・検索資源",
+  "records": [
+    {
+      "id": "entry-0822",
+      "evidence": "official",
+      "name": "TAH",
+      "classification": "ELAM CLI識別名",
+      "deployment": "EX",
+      "description": "TAHOE系列",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref303\">[303]</a>",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0823",
+      "evidence": "official",
+      "name": "ROC",
+      "classification": "ELAM CLI識別名",
+      "deployment": "FX / FXP / FX2 / FX3 / C",
+      "description": "ROCKY系列の診断名前空間。CもROCを使用",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref303\">[303]</a>",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0824",
+      "evidence": "official",
+      "name": "APP",
+      "classification": "ELAM CLI識別名",
+      "deployment": "GX",
+      "description": "GXのELAM識別名。正式展開・物理コードとの同一性未確認",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref303\">[303]</a>",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-0825",
+      "evidence": "official",
+      "name": "CHO",
+      "classification": "ELAM CLI識別名",
+      "deployment": "GX2",
+      "description": "GX2のELAM識別名。正式展開・A/Bの区別未確認",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref303\">[303]</a>",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-0826",
+      "evidence": "official",
+      "name": "TAHUSD",
+      "classification": "NX-OSプロセス",
+      "deployment": "Cloud Scale",
+      "description": "ASICのバッファ・キュー関連ログ。名称から特定の物理ASICとは断定しない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref302\">[302]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-0827",
+      "evidence": "official",
+      "name": "LC-iEthLink / FM-iEthLink",
+      "classification": "内部リンク識別",
+      "deployment": "9500",
+      "description": "LCとFMの物理リンク対応をCLIで確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref305\">[305]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0828",
+      "evidence": "official",
+      "name": "FFT",
+      "classification": "共有転送テーブル",
+      "deployment": "9500 Cloud Scale",
+      "description": "LCとFMで経路・MAC・マルチキャスト資源を分担可能。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref281\">[281]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0829",
+      "evidence": "official",
+      "name": "IDP / EDP",
+      "classification": "論理パイプライン",
+      "deployment": "Cloud Scale",
+      "description": "入力・出力データパスコントローラ。IFC/OFCとは別の処理段階。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref281\">[281]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0830",
+      "evidence": "official",
+      "name": "LOU",
+      "classification": "論理比較資源",
+      "deployment": "Cloud Scale",
+      "description": "TCP/UDPポートの大小・範囲比較を格納。各sliceに15ラベル、うち既定CoPP用4。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref18\">[18]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0831",
+      "evidence": "official",
+      "name": "L4op",
+      "classification": "ACLハードウェア資源",
+      "deployment": "Cloud Scale",
+      "description": "LOUと組み合わせてL4条件を表現。等値展開との資源トレードオフ。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref18\">[18]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0832",
+      "evidence": "official",
+      "name": "ACE Expansion Threshold",
+      "classification": "ACL資源管理",
+      "deployment": "Cloud Scale",
+      "description": "既定5以下の等値展開ならL4opを割り当てない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref18\">[18]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    }
+  ]
+}

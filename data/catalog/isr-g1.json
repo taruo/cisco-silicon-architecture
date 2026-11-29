@@ -1,0 +1,90 @@
+{
+  "section": "isr-g1",
+  "title": "ISR G1：1800 / 2800 / 3800",
+  "records": [
+    {
+      "id": "entry-0581",
+      "evidence": "official",
+      "name": "FIO",
+      "classification": "CiscoカスタムI/O ASIC",
+      "deployment": "2800",
+      "description": "Ciscoの製品資料に明記。内部I/Oの集約・スイッチング。物理刻印や正式展開名は未特定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref236\">[236]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-0582",
+      "evidence": "official",
+      "name": "MIPS CPU",
+      "classification": "制御・転送CPU系列",
+      "deployment": "2800",
+      "description": "CPUベースのルーティング。個別モデルのCPU型番は資料から未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref236\">[236]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-0583",
+      "evidence": "official",
+      "name": "IPsec hardware crypto",
+      "classification": "暗号アクセラレータ",
+      "deployment": "2800",
+      "description": "内蔵暗号処理。FIOと同一チップであるとは断定できない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref236\">[236]</a>",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-0584",
+      "evidence": "official",
+      "name": "DDR SDRAM / ECC",
+      "classification": "メモリ",
+      "deployment": "2800",
+      "description": "ECC付きDDRメモリバス。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref236\">[236]</a>",
+      "index_category": "function",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0585",
+      "evidence": "official",
+      "name": "HWIC",
+      "classification": "拡張モジュール規格",
+      "deployment": "G1 / G2",
+      "description": "高速WANインターフェースカード。物理ASIC名ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref238\">[238]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0586",
+      "evidence": "official",
+      "name": "NM / NME",
+      "classification": "ネットワークモジュール規格",
+      "deployment": "G1 / G2",
+      "description": "機種別のネットワークモジュール。G2は対応アダプタ経由の場合あり。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref235\">[235]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0587",
+      "evidence": "pending",
+      "name": "FIO派生コード",
+      "classification": "未同定",
+      "deployment": "1800 / 3800",
+      "description": "2800の記述から他機種への共通採用や型番を推定しない。",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref236\">[236]</a>",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": true
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "section": "fwsm",
+  "title": "Firewall Services Module",
+  "records": [
+    {
+      "id": "entry-0140",
+      "evidence": "pending",
+      "name": "KPLUS",
+      "classification": "候補：開発環境識別",
+      "deployment": "候補：WS-SVC-FWM-1",
+      "description": "候補：kplus-buildという文字列",
+      "citations": "出典未特定・未確認（検索用候補）",
+      "index_category": "other",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-0141",
+      "evidence": "other",
+      "name": "RAINIER",
+      "classification": "IBM PowerNP NP4GS3",
+      "deployment": "FWSM",
+      "description": "実機ログでNP4GS3が3個認識される。Rainierとの同義関係は特許で確認。",
+      "citations": "実機・二次資料：実機ログ＋特許＋技術解説 <a href=\"#ref36\">[36]</a> <a href=\"#ref37\">[37]</a> <a href=\"#ref15\">[15]</a> ",
+      "index_category": "other",
+      "index_group": "security",
+      "caveat": false
+    }
+  ]
+}

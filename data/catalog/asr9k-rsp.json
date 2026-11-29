@@ -1,0 +1,126 @@
+{
+  "section": "asr9k-rsp",
+  "title": "ASR 9000：RSP・RP・SFCファブリック構成",
+  "records": [
+    {
+      "id": "entry-0401",
+      "evidence": "official",
+      "name": "RSP440",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "9006 / 9010",
+      "description": "単一RSP 220Gbps/slot、二重440Gbps/slot。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref175\">[175]</a> <a class=\"ref\" href=\"#ref178\">[178]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0402",
+      "evidence": "official",
+      "name": "RSP880",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "9006 / 9010 / 9904",
+      "description": "単一440Gbps、二重880Gbps/slot（対象シャーシ）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref176\">[176]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0403",
+      "evidence": "official",
+      "name": "RSP5",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "9006 / 9010 / 9904 / 9906 / 9910",
+      "description": "最大7ファブリック制御。スロット帯域はシャーシ依存。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref177\">[177]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0404",
+      "evidence": "official",
+      "name": "RSP5-X",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "ASR 9000",
+      "description": "Xeon D-1573N採用。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0405",
+      "evidence": "official",
+      "name": "RP3",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "ASR 9900",
+      "description": "Xeon Silver 4109T採用。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0406",
+      "evidence": "official",
+      "name": "RP3-X",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "ASR 9900",
+      "description": "Xeon D-1573N採用。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0407",
+      "evidence": "official",
+      "name": "RP-F",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "9902 / 9903",
+      "description": "Xeon D-1533N採用。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0408",
+      "evidence": "official",
+      "name": "A99-SFC2",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "9912 / 9922",
+      "description": "最大7枚の専用Fabric Card。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref174\">[174]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0409",
+      "evidence": "official",
+      "name": "A99-SFC-S",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "9910",
+      "description": "最大5枚の専用Fabric Card＋RSP内蔵Fabric。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref174\">[174]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0410",
+      "evidence": "official",
+      "name": "A99-SFC-T",
+      "classification": "製品PID / 制御・Fabric基板",
+      "deployment": "9906",
+      "description": "最大5枚の専用Fabric Card＋RSP内蔵Fabric。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref174\">[174]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "section": "uea",
+  "title": "UEA：ASR 900 / ASR 920・CYLON / ARAD",
+  "records": [
+    {
+      "id": "entry-0244",
+      "evidence": "official",
+      "name": "UEA",
+      "classification": "プラットフォーム",
+      "deployment": "ASR900 / 920",
+      "description": "ROMMONの識別名。Unified Ethernet Accessという展開は未確定。",
+      "citations": "公式資料 <a href=\"#ref135\">[135]</a> <a href=\"#ref136\">[136]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-0245",
+      "evidence": "official",
+      "name": "NILE 0 / 1",
+      "classification": "転送ASIC",
+      "deployment": "ASR903 RSP1",
+      "description": "公式MIBの温度センサーで2個の識別名を確認。",
+      "citations": "公式資料 <a href=\"#ref133\">[133]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0246",
+      "evidence": "other",
+      "name": "CYLON",
+      "classification": "転送ASIC",
+      "deployment": "ASR920 / RSP2",
+      "description": "64Gbps全二重、12MB共有バッファは二次資料値。",
+      "citations": "実機・二次資料 <a href=\"#ref134\">[134]</a> <a href=\"#ref138\">[138]</a> <a href=\"#ref139\">[139]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0247",
+      "evidence": "official",
+      "name": "ARAD",
+      "classification": "Broadcom / Dune系列",
+      "deployment": "ASR900 RSP3",
+      "description": "公式ROMMONにARAD-0温度表示。正確なBCM型番未特定。",
+      "citations": "公式資料 <a href=\"#ref136\">[136]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-0248",
+      "evidence": "other",
+      "name": "XC7K160T-1FFG676I",
+      "classification": "Xilinx Kintex-7 FPGA",
+      "deployment": "ASR920",
+      "description": "BFD等のオフロード関連とされる。",
+      "citations": "実機・二次資料 <a href=\"#ref134\">[134]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0249",
+      "evidence": "other",
+      "name": "PEX8609",
+      "classification": "PLX PCIeスイッチ",
+      "deployment": "RSP3",
+      "description": "PCI ID 10B5:8609に基づく同定。",
+      "citations": "実機・二次資料 <a href=\"#ref136\">[136]</a>",
+      "index_category": "other",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0250",
+      "evidence": "other",
+      "name": "1957:0824",
+      "classification": "Freescale PCIデバイスID",
+      "deployment": "RSP3",
+      "description": "PCIe Root Complex識別。",
+      "citations": "実機・二次資料 <a href=\"#ref136\">[136]</a>",
+      "index_category": "other",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0251",
+      "evidence": "other",
+      "name": "1137:005E / 005F",
+      "classification": "Cisco PCIデバイスID",
+      "deployment": "ASR920 / RSP3",
+      "description": "FPGA関連識別。",
+      "citations": "実機・二次資料 <a href=\"#ref134\">[134]</a> <a href=\"#ref136\">[136]</a>",
+      "index_category": "other",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0252",
+      "evidence": "other",
+      "name": "HANDOFF / HoFPGA",
+      "classification": "周辺FPGA",
+      "deployment": "ASR920",
+      "description": "ファームウェア／検出ログに出現。",
+      "citations": "実機・二次資料 <a href=\"#ref139\">[139]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0253",
+      "evidence": "official",
+      "name": "RSP1A/B-55",
+      "classification": "RSP製品型番",
+      "deployment": "ASR900",
+      "description": "55Gbps級。",
+      "citations": "公式資料 <a href=\"#ref137\">[137]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0254",
+      "evidence": "official",
+      "name": "RSP2A-64 / 128",
+      "classification": "RSP製品型番",
+      "deployment": "ASR900",
+      "description": "64/128Gbps級。",
+      "citations": "公式資料 <a href=\"#ref137\">[137]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0255",
+      "evidence": "official",
+      "name": "RSP3C-200 / 400",
+      "classification": "RSP製品型番",
+      "deployment": "ASR900",
+      "description": "200/400Gbps級。",
+      "citations": "公式資料 <a href=\"#ref137\">[137]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    }
+  ]
+}

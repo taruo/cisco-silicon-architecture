@@ -1,0 +1,126 @@
+{
+  "section": "cat9k-diagnostics",
+  "title": "Catalyst 9000：内部診断識別名・ASIC機能ブロック",
+  "records": [
+    {
+      "id": "entry-1065",
+      "evidence": "official",
+      "name": "DopplerD Misc Cntrl Reg",
+      "classification": "FPGAレジスタ名",
+      "deployment": "Catalyst 9500",
+      "description": "公式show platform hardware fpgaの9500例で0x38。Doppler Dの物理SKU対応は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref342\">[342]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1066",
+      "evidence": "official",
+      "name": "Doppler Misc Reg",
+      "classification": "FPGAレジスタ名",
+      "deployment": "Catalyst 9300",
+      "description": "公式show platform hardware fpgaの例に出現。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref342\">[342]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1067",
+      "evidence": "official",
+      "name": "1588 Sync Pulse Reg",
+      "classification": "FPGAレジスタ名",
+      "deployment": "Catalyst 9500",
+      "description": "0x44の同期パルス制御レジスタ。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref342\">[342]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1068",
+      "evidence": "official",
+      "name": "Mainboard Misc Cntrl Reg",
+      "classification": "FPGAレジスタ名",
+      "deployment": "Catalyst 9500",
+      "description": "0x48の主基板制御レジスタ。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref342\">[342]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1069",
+      "evidence": "official",
+      "name": "Doppler Frame Descriptor",
+      "classification": "診断構造体",
+      "deployment": "Catalyst 9000",
+      "description": "TACの制御プレーン解析でdestGpn等を含むフレーム記述子を表示。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref343\">[343]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1070",
+      "evidence": "official",
+      "name": "NIF",
+      "classification": "Network Interface",
+      "deployment": "UADP mini",
+      "description": "PHY側から入力、256B単位に分割しMACsecへ。PTP・EEE関連。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "other",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1071",
+      "evidence": "official",
+      "name": "IFC",
+      "classification": "Ingress Forwarding Controller",
+      "deployment": "UADP mini",
+      "description": "フレーム検索を行いPBCに転送情報を渡す。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "other",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1072",
+      "evidence": "official",
+      "name": "PBC",
+      "classification": "Packet Buffer Controller",
+      "deployment": "UADP mini",
+      "description": "パケット保持と64B descriptorを使った出力/QoS判断。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "other",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1073",
+      "evidence": "official",
+      "name": "FPE",
+      "classification": "Flexible Parser",
+      "deployment": "Catalyst 9300",
+      "description": "TLA診断カウンタの機能ブロック。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref344\">[344]</a>",
+      "index_category": "other",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1074",
+      "evidence": "official",
+      "name": "EQC",
+      "classification": "Egress Queue Controller",
+      "deployment": "Catalyst 9300",
+      "description": "TLA診断カウンタの機能ブロック。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref344\">[344]</a>",
+      "index_category": "other",
+      "index_group": "tech-uadp",
+      "caveat": false
+    }
+  ]
+}

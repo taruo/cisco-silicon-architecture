@@ -1,0 +1,90 @@
+{
+  "section": "3750",
+  "title": "Catalyst 3750 / 2960",
+  "records": [
+    {
+      "id": "entry-0001",
+      "evidence": "other",
+      "name": "LOTR",
+      "classification": "製品・ソフトウェア系列",
+      "deployment": "初期HULC系",
+      "description": "初期HULCプラットフォームの名称として説明される。3750全SKUへの適用は未確定。",
+      "citations": "実機・二次資料：非公式記事 <a href=\"#ref56\">[56]</a> <div class=\"related\">同名項目：<a href=\"#entry-0009\">HULC：共通プラットフォームとSTRIDER</a></div>",
+      "index_category": "diagnostic",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-0002",
+      "evidence": "other",
+      "name": "YETI",
+      "classification": "CPU識別",
+      "deployment": "Cisco EtherSwitchモジュール",
+      "description": "PowerPC 405/Yeti、125 MHzの起動ログ。物理CPUの独立設計範囲は不明。",
+      "citations": "実機・二次資料：実機ログ <a href=\"#ref27\">[27]</a> ",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-0003",
+      "evidence": "other",
+      "name": "YETI-2",
+      "classification": "CPU・08-0718-01",
+      "deployment": "WS-C2960-24TC-S / 48TT-L等",
+      "description": "部品記録に98P1561 GE14、IOSにPowerPC405。外付けDDR SDRAM。クロック・キャッシュ・プロセス未特定。",
+      "citations": "実機・二次資料：実機基板調査 <a href=\"#ref28\">[28]</a> <a href=\"#ref29\">[29]</a> ",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-0004",
+      "evidence": "pending",
+      "name": "SASQUATCH-I",
+      "classification": "転送ASIC派生候補",
+      "deployment": "初期3750G候補",
+      "description": "Sasquatch系列自体は確認。Iという派生名・対応機種は未確定。",
+      "citations": "部分確認／未確定：系列のみ確認 <a href=\"#ref57\">[57]</a> <div class=\"related\">同名項目：<a href=\"#entry-0012\">HULC：共通プラットフォームとSTRIDER</a> / <a href=\"#entry-0029\">Catalyst 3K：機種別ASIC・CPU・スタック構成</a></div>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-0005",
+      "evidence": "other",
+      "name": "SASQUATCH-CR",
+      "classification": "転送ASIC派生",
+      "deployment": "2960-24TC（候補）",
+      "description": "24 FE＋2 GE構成との関連が示唆される",
+      "citations": "Cisco Community <a class=\"ref\" href=\"#ref8\">[8]</a>・推定<div class=\"related\">同名項目：<a href=\"#entry-0013\">HULC：共通プラットフォームとSTRIDER</a></div>",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-0006",
+      "evidence": "other",
+      "name": "SASQUATCH 4G",
+      "classification": "転送ASIC派生",
+      "deployment": "未特定",
+      "description": "QoS変換ツール資料に名称がある。4Gの意味と機種対応は未確定。",
+      "citations": "実機・二次資料：外部コピー <a href=\"#ref58\">[58]</a> ",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-0007",
+      "evidence": "other",
+      "name": "SASQUATCH 8G",
+      "classification": "転送ASIC派生",
+      "deployment": "未特定",
+      "description": "QoS変換ツール資料に名称がある。部品番号・刻印の対応は未確認。",
+      "citations": "実機・二次資料：外部コピー <a href=\"#ref58\">[58]</a> ",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": true
+    }
+  ]
+}

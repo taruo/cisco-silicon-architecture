@@ -1,0 +1,150 @@
+{
+  "section": "cat9k-stub-path",
+  "title": "Catalyst 9400：Stub ASIC・内部リンク・キュー制御",
+  "records": [
+    {
+      "id": "entry-1087",
+      "evidence": "official",
+      "name": "SLI",
+      "classification": "System Link Interface",
+      "deployment": "C9400 Stub ASIC",
+      "description": "ラインカードからSupervisorへのデータリンク。例では8ポート単位で8Gbpsを共有。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1088",
+      "evidence": "official",
+      "name": "OCI",
+      "classification": "Out-of-band Control Interface",
+      "deployment": "C9400",
+      "description": "ラインカードとSupervisor間の帯域外制御チャネル。フロー制御情報を通知。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1089",
+      "evidence": "official",
+      "name": "Stub ASIC 0",
+      "classification": "単一コアのラインカードASIC",
+      "deployment": "C9400 診断例",
+      "description": "Gig1/0/13はASIC0 port12 MAC23。物理コードは未特定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-1090",
+      "evidence": "official",
+      "name": "SLI MAC 9 / 1",
+      "classification": "SLI MAC番号",
+      "deployment": "C9400 診断例",
+      "description": "Gig1/0/13の例でアクティブ側MAC9・別Supervisor側MAC1。構成依存。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1091",
+      "evidence": "official",
+      "name": "OCI MAC 10 / 11",
+      "classification": "制御MAC番号",
+      "deployment": "C9400 診断例",
+      "description": "ラインカード側のOCI 2チャネル、各Network Port Range 0–47。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1092",
+      "evidence": "official",
+      "name": "fp_portmap.xml",
+      "classification": "Supervisor側マッピング",
+      "deployment": "C9400",
+      "description": "前面ポートをSupervisor ASIC・core・MACへ対応付ける。Gig1/0/13はASIC1 core0 port12 MAC0。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1093",
+      "evidence": "official",
+      "name": "lcportmap.xml",
+      "classification": "ラインカード側マッピング",
+      "deployment": "C9400",
+      "description": "前面ポートとローカルStub ASICの対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1094",
+      "evidence": "official",
+      "name": "IQS",
+      "classification": "キュー機能",
+      "deployment": "C9400 Stub / Supervisor",
+      "description": "入力側からSLI／スタックインターフェース方向のキュー処理。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "function",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1095",
+      "evidence": "official",
+      "name": "AQM",
+      "classification": "キュー機能",
+      "deployment": "C9400 Stub / Supervisor",
+      "description": "診断例では送信8キュー。フロー制御による輻輳ドロップがSupervisorで計上される場合がある。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "function",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1096",
+      "evidence": "official",
+      "name": "IsmF / IqmC",
+      "classification": "フロー制御状態",
+      "deployment": "C9400 Stub",
+      "description": "ラインカードのflowcontrol statusに出現する状態識別子。略称の展開は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-1097",
+      "evidence": "official",
+      "name": "LD / CD / RD",
+      "classification": "複製ビットマップ",
+      "deployment": "C9400 Supervisor",
+      "description": "同じコア・同一ASIC内別コア・別ASICの宛先を識別。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1098",
+      "evidence": "official",
+      "name": "CMAN / IOMD",
+      "classification": "診断系",
+      "deployment": "C9400",
+      "description": "Supervisor側（cman fp）とラインカード側（iomd）で各データパスを表示。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "index_category": "diagnostic",
+      "index_group": "campus",
+      "caveat": false
+    }
+  ]
+}

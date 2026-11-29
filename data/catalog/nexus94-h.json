@@ -1,0 +1,126 @@
+{
+  "section": "nexus94-h",
+  "title": "Nexus 9400・9300-H：集中型転送とHBM",
+  "records": [
+    {
+      "id": "entry-0873",
+      "evidence": "official",
+      "name": "N9K-C9408",
+      "classification": "集中型モジュラー筐体",
+      "deployment": "9400",
+      "description": "8 LEMスロット、最大25.6T。9500の分散LCとは異なる。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref306\">[306]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0874",
+      "evidence": "official",
+      "name": "N9K-C9400-SW-GX2A",
+      "classification": "集中転送カード",
+      "deployment": "9408",
+      "description": "25.6Tスイッチカード。LS25600GX2Aを採用。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref306\">[306]</a> <a class=\"ref\" href=\"#ref18\">[18]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0875",
+      "evidence": "official",
+      "name": "N9K-C9400-SUP-A",
+      "classification": "Supervisor",
+      "deployment": "9408",
+      "description": "転送カードから独立した交換可能な管理カード。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref306\">[306]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0876",
+      "evidence": "official",
+      "name": "N9K-X9400-8D",
+      "classification": "LEM",
+      "deployment": "9408",
+      "description": "8×400G。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref306\">[306]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0877",
+      "evidence": "official",
+      "name": "N9K-X9400-16W",
+      "classification": "LEM",
+      "deployment": "9408",
+      "description": "16×200G。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref306\">[306]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0878",
+      "evidence": "official",
+      "name": "N9K-X9400-22L",
+      "classification": "LEM",
+      "deployment": "9408",
+      "description": "22×10/25/50G。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref306\">[306]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0879",
+      "evidence": "official",
+      "name": "HBM deep buffer",
+      "classification": "外部パケットメモリ",
+      "deployment": "LS12800 H2R",
+      "description": "8GB、4 slicesに各最大2GB。オンチップ80MBとは別のバッファ。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref307\">[307]</a>",
+      "index_category": "function",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0880",
+      "evidence": "official",
+      "name": "Novel",
+      "classification": "HBM管理単位",
+      "deployment": "H2R",
+      "description": "256KB単位で蓄積・取り出しを管理。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref307\">[307]</a>",
+      "index_category": "other",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0881",
+      "evidence": "official",
+      "name": "Static threshold",
+      "classification": "HBMキュー制御",
+      "deployment": "H2R",
+      "description": "外部HBMは静的閾値、オンチップメモリは動的alpha対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref307\">[307]</a>",
+      "index_category": "function",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0882",
+      "evidence": "official",
+      "name": "N9332D-H2R",
+      "classification": "固定型スイッチ",
+      "deployment": "9300-H",
+      "description": "32×400G、12.8T、80MBオンチップ＋8GB HBM。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref307\">[307]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    }
+  ]
+}

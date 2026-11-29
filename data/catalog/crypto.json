@@ -1,0 +1,138 @@
+{
+  "section": "crypto",
+  "title": "MACsec・暗号ASIC / IP",
+  "records": [
+    {
+      "id": "entry-0411",
+      "evidence": "official",
+      "name": "RUMI",
+      "classification": "Marvell LinkCrypt MAC/PHY・暗号実装",
+      "deployment": "Catalyst 3560-X / 3750-X",
+      "description": "AES1G / GCM1G。独立ダイかIPか未確定",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref95\">[95]</a> <a class=\"ref\" href=\"#ref89\">[89]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-crypto",
+      "caveat": true
+    },
+    {
+      "id": "entry-0412",
+      "evidence": "official",
+      "name": "ALKINDI",
+      "classification": "Cisco MACsec Gen 1",
+      "deployment": "Catalyst / Nexus",
+      "description": "1G AES-GCM/GMAC、Rev.4、2010年認証",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref90\">[90]</a> <a class=\"ref\" href=\"#ref86\">[86]</a><div class=\"related\">同名項目：<a href=\"#entry-0136\">Catalyst 6500 / 7600</a></div>",
+      "index_category": "other",
+      "index_group": "tech-crypto",
+      "caveat": false
+    },
+    {
+      "id": "entry-0413",
+      "evidence": "official",
+      "name": "GANITA",
+      "classification": "Cisco MACsec Gen 2",
+      "deployment": "Catalyst / Nexus",
+      "description": "10G AES-GCM/GMAC、2010年認証",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref91\">[91]</a> <a class=\"ref\" href=\"#ref86\">[86]</a><div class=\"related\">同名項目：<a href=\"#entry-0137\">Catalyst 6500 / 7600</a></div>",
+      "index_category": "other",
+      "index_group": "tech-crypto",
+      "caveat": false
+    },
+    {
+      "id": "entry-0414",
+      "evidence": "official",
+      "name": "RADIAN",
+      "classification": "Broadcom MACsec ASIC",
+      "deployment": "Catalyst 4500 / 6500",
+      "description": "10G/40G関連。BCM SKU未特定",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref92\">[92]</a> <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref86\">[86]</a><div class=\"related\">同名項目：<a href=\"#entry-0138\">Catalyst 6500 / 7600</a></div>",
+      "index_category": "silicon",
+      "index_group": "tech-crypto",
+      "caveat": true
+    },
+    {
+      "id": "entry-0415",
+      "evidence": "official",
+      "name": "XGSTUB",
+      "classification": "Cisco暗号実装",
+      "deployment": "Catalyst 4500",
+      "description": "MACsec関連",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref93\">[93]</a> <a class=\"ref\" href=\"#ref87\">[87]</a>",
+      "index_category": "other",
+      "index_group": "tech-crypto",
+      "caveat": false
+    },
+    {
+      "id": "entry-0416",
+      "evidence": "official",
+      "name": "GARUDA",
+      "classification": "Cisco ASIC / 08-0877-02",
+      "deployment": "Nexus 7000系列",
+      "description": "IEEE 802.1AE、AES-GCM/GMAC。基板割当は別途確認 M224XP-23Lのdev-port-mapではMAC_0として2インスタンス。認証部品番号との物理刻印一致は未検証。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref94\">[94]</a> <a class=\"ref\" href=\"#ref334\">[334]</a> <a href=\"#silicon-cross-family\">横断比較</a>",
+      "index_category": "silicon",
+      "index_group": "tech-crypto",
+      "caveat": false
+    },
+    {
+      "id": "entry-0417",
+      "evidence": "official",
+      "name": "MSC",
+      "classification": "内蔵MACsecブロック",
+      "deployment": "Cisco独自ASIC / UADP関連",
+      "description": "GCM/GMAC/XPN。世代と物理ダイの厳密な対応は要確認",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref97\">[97]</a>",
+      "index_category": "function",
+      "index_group": "tech-crypto",
+      "caveat": false
+    },
+    {
+      "id": "entry-0418",
+      "evidence": "official",
+      "name": "SEC",
+      "classification": "内蔵セキュリティブロック",
+      "deployment": "Cisco独自ASIC / UADP関連",
+      "description": "AES、DRBG、HMAC等",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref98\">[98]</a>",
+      "index_category": "function",
+      "index_group": "tech-crypto",
+      "caveat": false
+    },
+    {
+      "id": "entry-0419",
+      "evidence": "pending",
+      "name": "STARDUST",
+      "classification": "認証動作環境識別",
+      "deployment": "SEC",
+      "description": "2.28.10。ASICのコード名か検証環境名か未確定",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref98\">[98]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-crypto",
+      "caveat": true
+    },
+    {
+      "id": "entry-0420",
+      "evidence": "official",
+      "name": "CRYPEN",
+      "classification": "ASIC内蔵暗号IP",
+      "deployment": "Cisco独自ASIC",
+      "description": "Cisco独自ASIC内蔵のIPsec暗号実装。搭載ASICや製品は未特定。",
+      "citations": "公式・一次資料 <a href=\"#ref189\">[189]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-crypto",
+      "caveat": true
+    },
+    {
+      "id": "entry-0421",
+      "evidence": "official",
+      "name": "A100 / K100 / K150",
+      "classification": "Silicon One ASIC",
+      "deployment": "Silicon One",
+      "description": "AES-GCM / XPNの認証実装",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref99\">[99]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-crypto",
+      "caveat": false
+    }
+  ]
+}

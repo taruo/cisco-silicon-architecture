@@ -1,0 +1,78 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "section",
+    "title",
+    "records"
+  ],
+  "properties": {
+    "section": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "evidence",
+          "name",
+          "classification",
+          "deployment",
+          "description",
+          "citations",
+          "index_category",
+          "index_group",
+          "caveat"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^entry-[0-9]+$"
+          },
+          "evidence": {
+            "enum": [
+              "official",
+              "other",
+              "pending"
+            ]
+          },
+          "name": {
+            "type": "string"
+          },
+          "classification": {
+            "type": "string"
+          },
+          "deployment": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          },
+          "citations": {
+            "type": "string"
+          },
+          "index_category": {
+            "enum": [
+              "silicon",
+              "board",
+              "function",
+              "diagnostic",
+              "other"
+            ]
+          },
+          "index_group": {
+            "type": "string"
+          },
+          "caveat": {
+            "type": "boolean"
+          }
+        }
+      }
+    }
+  }
+}

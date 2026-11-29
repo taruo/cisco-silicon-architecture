@@ -1,0 +1,102 @@
+{
+  "section": "isr-c8k",
+  "title": "Catalyst 8300 / 8200：x86データプレーン",
+  "records": [
+    {
+      "id": "entry-0658",
+      "evidence": "official",
+      "name": "x86 SoC",
+      "classification": "統合CPUアーキテクチャ",
+      "deployment": "C8300 / C8200",
+      "description": "中央集約型の転送処理。C8300は8または12コア。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0659",
+      "evidence": "official",
+      "name": "DPDK",
+      "classification": "高速パケットI/Oソフトウェア",
+      "deployment": "C8300 / C8200",
+      "description": "ユーザー空間で高速I/Oを処理するフレームワーク。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
+      "index_category": "diagnostic",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0660",
+      "evidence": "official",
+      "name": "Intel QAT",
+      "classification": "暗号アクセラレータ",
+      "deployment": "C8300 / C8200",
+      "description": "IPsec等の暗号処理を加速。物理ASICの独立搭載を意味しない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0661",
+      "evidence": "official",
+      "name": "PPE（x86）",
+      "classification": "転送処理コア",
+      "deployment": "C8300 / C8200",
+      "description": "8コア系はサービス重視で2、転送重視で5コアをPPEに割り当てる。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0662",
+      "evidence": "official",
+      "name": "IOSd",
+      "classification": "制御プレーンプロセス",
+      "deployment": "C8300 / C8200",
+      "description": "制御宛パケットのpunt先。物理コアとプロセスの区別が必要。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
+      "index_category": "function",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0663",
+      "evidence": "official",
+      "name": "Services plane",
+      "classification": "サービス用CPU資源",
+      "deployment": "C8300 / C8200",
+      "description": "コンテナなどにCPUを割当。転送重視モードで配分変更。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref257\">[257]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0664",
+      "evidence": "official",
+      "name": "PIM",
+      "classification": "プラガブルインターフェース",
+      "deployment": "C8300",
+      "description": "専用モジュールスロット。ASIC名ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
+      "index_category": "function",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0665",
+      "evidence": "official",
+      "name": "FIB lookup",
+      "classification": "論理転送処理",
+      "deployment": "C8300 / C8200",
+      "description": "入力機能→FIB検索→出力機能の順。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": false
+    }
+  ]
+}

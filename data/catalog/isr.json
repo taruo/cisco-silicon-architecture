@@ -1,0 +1,102 @@
+{
+  "section": "isr",
+  "title": "ISR 4000 / Catalyst 8300：CPU型番",
+  "records": [
+    {
+      "id": "entry-0477",
+      "evidence": "official",
+      "name": "Atom C2558",
+      "classification": "Intel CPU",
+      "deployment": "ISR4321",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0478",
+      "evidence": "official",
+      "name": "Atom C2718",
+      "classification": "Intel CPU",
+      "deployment": "ISR4331",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0479",
+      "evidence": "official",
+      "name": "Xeon E3-1105C",
+      "classification": "Intel CPU",
+      "deployment": "ISR4431",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0480",
+      "evidence": "official",
+      "name": "Xeon E3-1105C v2",
+      "classification": "Intel CPU",
+      "deployment": "ISR4451-X",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0481",
+      "evidence": "official",
+      "name": "Xeon D-1563N",
+      "classification": "Intel CPU",
+      "deployment": "C8300-1N1S-6T",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a><div class=\"related\">同名項目：<a href=\"#entry-0197\">Wireless LAN Controller</a> / <a href=\"#entry-0224\">Catalyst 8500 / 8500L</a></div>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0482",
+      "evidence": "official",
+      "name": "Xeon D-1573N",
+      "classification": "Intel CPU",
+      "deployment": "C8300-1N1S-4T2X",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a><div class=\"related\">同名項目：<a href=\"#entry-0355\">ASR 9000：CPU・外部PHY</a></div>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0483",
+      "evidence": "official",
+      "name": "Xeon D-2148NT",
+      "classification": "Intel CPU",
+      "deployment": "C8300-2N2S-6T",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0484",
+      "evidence": "official",
+      "name": "Xeon D-2168NT",
+      "classification": "Intel CPU",
+      "deployment": "C8300-2N2S-4T2X",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    }
+  ]
+}

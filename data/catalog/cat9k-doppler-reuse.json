@@ -1,0 +1,102 @@
+{
+  "section": "cat9k-doppler-reuse",
+  "title": "DOPPLER：StackWise・ルータ用EtherSwitchへの展開",
+  "records": [
+    {
+      "id": "entry-1137",
+      "evidence": "official",
+      "name": "C-SM-16P4M2X",
+      "classification": "UADP 2.0 mini準拠スイッチモジュール",
+      "deployment": "Catalyst 8300",
+      "description": "16×1G、4×mGig、2×10G外部アップリンク。ホスト接続は2×10G。FAQの旧表記C-SM-16G4M2Xと区別。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref361\">[361]</a> <a class=\"ref\" href=\"#ref362\">[362]</a>",
+      "index_category": "board",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1138",
+      "evidence": "official",
+      "name": "C-SM-40P8M2X",
+      "classification": "UADP 2.0 mini準拠スイッチモジュール",
+      "deployment": "Catalyst 8300",
+      "description": "40×1G、8×mGig、2×10G外部アップリンク。ホスト接続は2×10G。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref361\">[361]</a> <a class=\"ref\" href=\"#ref362\">[362]</a>",
+      "index_category": "board",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1139",
+      "evidence": "pending",
+      "name": "SM-X-16G4M2X",
+      "classification": "EtherSwitchモジュール",
+      "deployment": "ISR 4000",
+      "description": "16×1G、4×mGig、2×10G。製品資料はUADP 1.0と記すが、8300 FAQはDoppler UADP 2.0と記す。世代の厳密な対応は未確定。",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref361\">[361]</a> <a class=\"ref\" href=\"#ref363\">[363]</a>",
+      "index_category": "board",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1140",
+      "evidence": "pending",
+      "name": "SM-X-40G8M2X",
+      "classification": "EtherSwitchモジュール",
+      "deployment": "ISR 4000",
+      "description": "40×1G、8×mGig、2×10G。世代表記に資料間不一致。",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref361\">[361]</a> <a class=\"ref\" href=\"#ref363\">[363]</a>",
+      "index_category": "board",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1141",
+      "evidence": "official",
+      "name": "StackWise-1T ring rate",
+      "classification": "スタック帯域の資料不一致",
+      "deployment": "C9300X",
+      "description": "白書本文80G/リング、表4では90G/リング。6リング合計540Gの記載は表4と整合する。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref345\">[345]</a>",
+      "index_category": "other",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1142",
+      "evidence": "official",
+      "name": "SRP / Spatial Reuse Protocol",
+      "classification": "リング上の帯域再利用",
+      "deployment": "9300 / 9300L / 9300LM / 9300X",
+      "description": "同じリング内で複数転送を再利用。物理帯域と最大集約ユニキャスト帯域を区別。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref345\">[345]</a>",
+      "index_category": "other",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1143",
+      "evidence": "official",
+      "name": "C9300LM-24U/48U/48T-4Y",
+      "classification": "固定アップリンクSKU",
+      "deployment": "Catalyst 9300LM",
+      "description": "UADP 2.0×1、固定4×25G。StackWise-320、CC評価CPU Xeon D-1624N。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref182\">[182]</a> <a class=\"ref\" href=\"#ref345\">[345]</a>",
+      "index_category": "board",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1144",
+      "evidence": "official",
+      "name": "C9300X-48TX",
+      "classification": "固定ポートSKU",
+      "deployment": "Catalyst 9300X",
+      "description": "CC評価対象でXeon D-1624N。製品系列の転送ASICはUADP 2.0sec。搭載数は今回未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref182\">[182]</a>",
+      "index_category": "board",
+      "index_group": "tech-uadp",
+      "caveat": true
+    }
+  ]
+}

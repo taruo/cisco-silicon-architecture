@@ -1,0 +1,114 @@
+{
+  "section": "8500",
+  "title": "Catalyst 8500 / 8500L",
+  "records": [
+    {
+      "id": "entry-0218",
+      "evidence": "pending",
+      "name": "1RM",
+      "classification": "候補：内部機種識別",
+      "deployment": "候補：C8500-12X",
+      "description": "候補：QFP 3.0 ×1",
+      "citations": "出典未特定・未確認（検索用候補）",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-0219",
+      "evidence": "pending",
+      "name": "1GD",
+      "classification": "候補：内部機種識別",
+      "deployment": "候補：C8500-12X4QC",
+      "description": "候補：QFP 3.0 ×1",
+      "citations": "出典未特定・未確認（検索用候補）",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-0220",
+      "evidence": "pending",
+      "name": "ACE",
+      "classification": "機種識別候補",
+      "deployment": "C8500-20X6C",
+      "description": "QFP 3.0×4、896 PPE、3584スレッドは公式確認。ACEとの対応は未確認。",
+      "citations": "部分確認／未確定：構成のみ確認 <a href=\"#ref54\">[54]</a> ",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-0221",
+      "evidence": "official",
+      "name": "FUGAZI",
+      "classification": "ソフトウェアucode識別",
+      "deployment": "C8500L",
+      "description": "CSCwe81991にqfp-ucode-fugazi。物理QFPを持たないソフトウェアデータプレーン。",
+      "citations": "公式資料：公式リリースノート <a href=\"#ref55\">[55]</a> <a href=\"#ref6\">[6]</a> ",
+      "index_category": "diagnostic",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0222",
+      "evidence": "other",
+      "name": "QFP 3.0",
+      "classification": "製品・世代名称",
+      "deployment": "C8500系",
+      "description": "ハードウェアによるルーティング・サービス処理、メッシュ接続",
+      "citations": "資料 <a class=\"ref\" href=\"#ref7\">[7]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0223",
+      "evidence": "pending",
+      "name": "08-1083-02",
+      "classification": "候補：Cisco部品番号候補",
+      "deployment": "候補：QFP 3.0",
+      "description": "候補：刻印 964142 ES と報告",
+      "citations": "出典未特定・未確認（検索用候補）",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-0224",
+      "evidence": "official",
+      "name": "Xeon D-1563N",
+      "classification": "Intel CPU / Broadwell-DE",
+      "deployment": "C8500-12X / 12X4QC",
+      "description": "制御プレーン",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a><div class=\"related\">同名項目：<a href=\"#entry-0197\">Wireless LAN Controller</a> / <a href=\"#entry-0481\">ISR 4000 / Catalyst 8300：制御CPU</a></div>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0225",
+      "evidence": "official",
+      "name": "BCM82757",
+      "classification": "Broadcom PHY",
+      "deployment": "C8500-12X / 12X4QC",
+      "description": "外部PHY / MACsec関連",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": false
+    },
+    {
+      "id": "entry-0226",
+      "evidence": "official",
+      "name": "CoMIRA / Questa Sim 10.7",
+      "classification": "暗号IP検証環境",
+      "deployment": "C8500-12X4QC",
+      "description": "物理ASIC名ではない。RTL搭載先未特定",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
+      "index_category": "other",
+      "index_group": "enterprise",
+      "caveat": true
+    }
+  ]
+}

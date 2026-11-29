@@ -1,0 +1,126 @@
+{
+  "section": "nexus-fex",
+  "title": "Nexus 2000：FEX ASIC",
+  "records": [
+    {
+      "id": "entry-0666",
+      "evidence": "official",
+      "name": "REDWOOD",
+      "classification": "FEX ASIC / rw",
+      "deployment": "N2K-C2148T-1GE",
+      "description": "6個のホスト側ASICに8ポートずつ接続。診断図にはアップリンク側ASIC 6も表示。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0667",
+      "evidence": "official",
+      "name": "PORTOLA",
+      "classification": "FEX ASIC / prt",
+      "deployment": "N2K-C2224TP-1GE",
+      "description": "24ホストポートのFEX。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0668",
+      "evidence": "official",
+      "name": "WOODSIDE",
+      "classification": "FEX ASIC / woo",
+      "deployment": "N2K-C2248TP-1GE",
+      "description": "48ホストポートのFEX。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0669",
+      "evidence": "official",
+      "name": "PRINCETON",
+      "classification": "FEX ASIC / pri",
+      "deployment": "N2K-C2232PP-10GE",
+      "description": "32ポート10G FEX。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0670",
+      "evidence": "official",
+      "name": "WOODSIDE",
+      "classification": "FEX ASIC / woo",
+      "deployment": "N2K-C2232TM-10GE / TM-E",
+      "description": "銅線10G FEXの診断識別名。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0671",
+      "evidence": "official",
+      "name": "WOODSIDE",
+      "classification": "FEX ASIC / woo",
+      "deployment": "N2K-C2248TP-E-1GE / B22",
+      "description": "派生FEXで共通識別名。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0672",
+      "evidence": "official",
+      "name": "BELMONT / WOODSIDE",
+      "classification": "FEX ASIC / woo",
+      "deployment": "N2K-C2248PQ-10GE",
+      "description": "公式表の併記。物理ASIC数・リビジョン対応は未確定。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-0673",
+      "evidence": "official",
+      "name": "TIBURON",
+      "classification": "FEX ASIC / tib",
+      "deployment": "N2K-C2348UPQ-10GE",
+      "description": "FEXのASIC名・診断略称。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0674",
+      "evidence": "official",
+      "name": "HI / HIF",
+      "classification": "ホスト側インターフェース",
+      "deployment": "Nexus 2000",
+      "description": "外部ポート番号と内部HI番号が一致しない機種がある。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "function",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-0675",
+      "evidence": "official",
+      "name": "RMON",
+      "classification": "ASICインスタンス診断名",
+      "deployment": "2148T",
+      "description": "ホスト側ASIC番号の識別に使用。",
+      "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a>",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": false
+    }
+  ]
+}

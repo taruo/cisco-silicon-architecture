@@ -1,0 +1,90 @@
+{
+  "section": "asr9k-cpu",
+  "title": "ASR 9000：CPU・外部PHY",
+  "records": [
+    {
+      "id": "entry-0354",
+      "evidence": "official",
+      "name": "Xeon Silver 4109T",
+      "classification": "Intel CPU / Skylake",
+      "deployment": "RSP5 / RP3",
+      "description": "8C/16T、2.0 GHz、70 W",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0355",
+      "evidence": "official",
+      "name": "Xeon D-1573N",
+      "classification": "Intel CPU / Broadwell-DE",
+      "deployment": "RSP5-X / RP3-X",
+      "description": "8C/16T、2.7 GHz、54 W",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a><div class=\"related\">同名項目：<a href=\"#entry-0482\">ISR 4000 / Catalyst 8300：制御CPU</a></div>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0356",
+      "evidence": "official",
+      "name": "Xeon D-1533N",
+      "classification": "Intel CPU / Broadwell-DE",
+      "deployment": "RP-F",
+      "description": "6C/12T、2.1 GHz、45 W",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0357",
+      "evidence": "pending",
+      "name": "Jasper Forest",
+      "classification": "Xeon系列",
+      "deployment": "RSP440",
+      "description": "4コア2.27 GHz級。正確なSKU未特定",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref76\">[76]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-0358",
+      "evidence": "pending",
+      "name": "Ivy Bridge-EP",
+      "classification": "Xeon系列候補",
+      "deployment": "RSP880",
+      "description": "8コア1.9 GHz級。正確なSKU未特定",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref76\">[76]</a>",
+      "index_category": "other",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-0359",
+      "evidence": "official",
+      "name": "PM6110 / META-DX1",
+      "classification": "Microchip MAC/PHY",
+      "deployment": "4HG/8HG/20HG-FLEX、10X400GE-X、A99-4T、9903固定基板、8HG-PEC",
+      "description": "MACsec、PTP、Retimer、Gearbox、FlexE",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-0360",
+      "evidence": "official",
+      "name": "PM6108 / META-DX1",
+      "classification": "Microchip MAC/PHY",
+      "deployment": "9902固定基板、A9903-20HG-PEC",
+      "description": "MACsec、PTP、Retimer、Gearbox",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref75\">[75]</a>",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": false
+    }
+  ]
+}

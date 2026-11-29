@@ -1,0 +1,126 @@
+{
+  "section": "cat9k-silicon-id",
+  "title": "Catalyst 9000：DOPPLER・FPGA識別値とチップ同定",
+  "records": [
+    {
+      "id": "entry-1113",
+      "evidence": "official",
+      "name": "Board ID 0x6053",
+      "classification": "FPGA基板識別レジスタ",
+      "deployment": "9300 CLI例",
+      "description": "レジスタ0x00。具体的なSKU、基板リビジョンとの対応は資料中で未特定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1114",
+      "evidence": "official",
+      "name": "FPGA Version 0x0206",
+      "classification": "FPGA版数",
+      "deployment": "9300 CLI例",
+      "description": "レジスタ0x04。上記Board IDの例に対応。ASICのシリコン版数ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1115",
+      "evidence": "official",
+      "name": "FPGA Version 0x0110",
+      "classification": "FPGA版数",
+      "deployment": "9500 CLI例",
+      "description": "レジスタ0x00。9300の同番地とは意味が異なる。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1116",
+      "evidence": "official",
+      "name": "Doppler Misc 0x311",
+      "classification": "FPGAレジスタ値",
+      "deployment": "9300 CLI例",
+      "description": "0x34に表示された例示値。PCI Device IDや物理型番ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1117",
+      "evidence": "official",
+      "name": "DopplerD Misc 0xff",
+      "classification": "FPGAレジスタ値",
+      "deployment": "9500 CLI例",
+      "description": "0x38の制御レジスタの例示値。DOPPLER Dの物理SKU対応は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1118",
+      "evidence": "official",
+      "name": "DPP / DopplerE Point to Point",
+      "classification": "診断機能ブロック",
+      "deployment": "Catalyst 9K共通CLI",
+      "description": "ASIC間接続関連の名称。全機種への実装を意味しない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref344\">[344]</a> <a class=\"ref\" href=\"#ref359\">[359]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1119",
+      "evidence": "official",
+      "name": "DopplerD / DopplerG",
+      "classification": "ASICファミリの名称",
+      "deployment": "Cisco特許 US20170054655",
+      "description": "特許に両ファミリが明記される。出願内容からSKUや世代の対応は確定できない。 原出願US20150215237A1（2014-01-25出願、2015-07-30公開）にも両名称が記載される。量産時期・SKU対応は別証拠が必要。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref360\">[360]</a> <a class=\"ref\" href=\"#ref365\">[365]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-uadp",
+      "caveat": false
+    },
+    {
+      "id": "entry-1120",
+      "evidence": "pending",
+      "name": "PCI Vendor ID / Device ID",
+      "classification": "未特定の識別値",
+      "deployment": "DOPPLER系列",
+      "description": "公開資料でDOPPLER固有のPCI VID:DIDと派生名の対応を取得できていない。MMIOアドレスや0x448を代用しない。",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref350\">[350]</a> <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1121",
+      "evidence": "official",
+      "name": "SBC Enable",
+      "classification": "FPGA制御レジスタ",
+      "deployment": "9300 CLI例",
+      "description": "0x10、例示値0x0f。名称の展開やビット割当は未特定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-1122",
+      "evidence": "official",
+      "name": "FRU Power Cntrl",
+      "classification": "FPGA制御レジスタ",
+      "deployment": "9500 CLI例",
+      "description": "0x40、例示値0x112。FRU電源制御の観測点。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref358\">[358]</a>",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": false
+    }
+  ]
+}

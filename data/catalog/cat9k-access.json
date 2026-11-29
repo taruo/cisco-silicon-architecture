@@ -1,0 +1,162 @@
+{
+  "section": "cat9k-access",
+  "title": "Catalyst 9200 / 9200CX：SoC・ポート割当・スタック",
+  "records": [
+    {
+      "id": "entry-0998",
+      "evidence": "official",
+      "name": "UADP 2.0 mini",
+      "classification": "転送SoC",
+      "deployment": "C9200 / C9200L",
+      "description": "28nm、1コア100G、291Mpps、6MBバッファ。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-0999",
+      "evidence": "official",
+      "name": "ARM CPU complex",
+      "classification": "組込CPU",
+      "deployment": "C9200 / C9200L",
+      "description": "4コア1.4GHz、DDR3 4GB、フラッシュ4GB。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1000",
+      "evidence": "official",
+      "name": "C9200CX CPU complex",
+      "classification": "組込CPU",
+      "deployment": "C9200CX",
+      "description": "白書では4コアARM 最大500MHz、DDR3 4GB、フラッシュ8GB。認証資料のZU3EGとの実装関係は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref340\">[340]</a>",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-1001",
+      "evidence": "official",
+      "name": "C9200-24T / 24P",
+      "classification": "単一ASIC構成",
+      "deployment": "C9200 / C9200L 24ポート1G",
+      "description": "全24ポートとアップリンクがASIC0/Core0。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1002",
+      "evidence": "official",
+      "name": "C9200-48T / 48P",
+      "classification": "単一ASIC構成",
+      "deployment": "C9200 / C9200L 48ポート1G",
+      "description": "全48ポートとアップリンクがASIC0/Core0。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1003",
+      "evidence": "official",
+      "name": "C9200-24PXG / C9200L-24PXG",
+      "classification": "2 ASIC構成",
+      "deployment": "24ポートmGig",
+      "description": "1–18はASIC1、19–24はASIC0。アップリンクは分散。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1004",
+      "evidence": "official",
+      "name": "C9200L-48PXG-4X",
+      "classification": "2 ASIC構成",
+      "deployment": "48ポートmGig",
+      "description": "1–40はASIC1、41–48はASIC0。4×10G uplinkを各ASICへ2本ずつ。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1005",
+      "evidence": "official",
+      "name": "C9200-48PXG / C9200L-48PXG-2Y",
+      "classification": "2 ASIC構成",
+      "deployment": "48ポートmGig",
+      "description": "1–42はASIC1、43–48はASIC0。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1006",
+      "evidence": "official",
+      "name": "C9200CX-12T/12P-2X2G / 12P-2XGH",
+      "classification": "単一ASIC構成",
+      "deployment": "12ポートcompact",
+      "description": "全12ポートとアップリンクはASIC0/Core0。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref340\">[340]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1007",
+      "evidence": "official",
+      "name": "C9200CX-8P-2X2G / 8P-2XGH",
+      "classification": "単一ASIC構成",
+      "deployment": "8ポートcompact",
+      "description": "全8ポートとアップリンクはASIC0/Core0。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref340\">[340]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1008",
+      "evidence": "official",
+      "name": "Internal stack interface",
+      "classification": "ASIC間接続",
+      "deployment": "C9200 2 ASIC",
+      "description": "40Gのリング2本、合計80G片方向相当、160G双方向合算。スタックIF自体にはバッファなし。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "function",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1009",
+      "evidence": "official",
+      "name": "StackWise-160 / 80",
+      "classification": "外部スタック",
+      "deployment": "C9200 / C9200L",
+      "description": "最大8台。外部スタック公称帯域と内部ASIC間リンクは別の測定対象。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "other",
+      "index_group": "campus",
+      "caveat": false
+    },
+    {
+      "id": "entry-1010",
+      "evidence": "official",
+      "name": "NetFlow block",
+      "classification": "ASIC内機能",
+      "deployment": "UADP mini",
+      "description": "専用16K IPv4 / 8K IPv6。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref183\">[183]</a>",
+      "index_category": "function",
+      "index_group": "campus",
+      "caveat": false
+    }
+  ]
+}

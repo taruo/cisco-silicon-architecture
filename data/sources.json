@@ -1,0 +1,1478 @@
+[
+  {
+    "id": "ref1",
+    "html": "<a href=\"https://www.alcatron.net/Cisco%20Live%202015%20Melbourne/Cisco%20Live%20Content/Enterprise%20Networks/BRKARC-3467%20Cisco%20Enterprise%20Silicon%20%E2%80%93Delivering%20Innovation%20for%20Advanced%20Routing%20and%20Switching.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKARC-3467（2015、外部ミラー）</a> — K1/K2/K5/K10の世代区分"
+  },
+  {
+    "id": "ref2",
+    "html": "<a href=\"https://community.cisco.com/legacyfs/online/legacy/7/6/2/10267-RST-4500_final.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco RST-4500（2005）</a> — PPE/FFEアーキテクチャ"
+  },
+  {
+    "id": "ref3",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/116648-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ELAM Overview</a> — Sup720のSuperman、Sup2TのEureka"
+  },
+  {
+    "id": "ref4",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/116644-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 6500 Sup2T ELAM Procedure</a> — Eureka/Lamiraの役割"
+  },
+  {
+    "id": "ref5",
+    "html": "<a href=\"https://www.cisco.com/c/dam/global/ko_kr/solutions/data-center-virtualization/DC_solution_book_web_200218.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco DC Solution Book（韓国語）</a> — Nexus ASICコード対照表。型番表記は要照合"
+  },
+  {
+    "id": "ref6",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/cloud_edge/c8500/software-configuration-guide/c8500-software-config-guide/overview-of-c8500/overview-c8500.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 8500 / 8500L configuration guide</a> — QFP 3.0とソフトウェアデータプレーン"
+  },
+  {
+    "id": "ref7",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8500-series-edge-platforms/white-paper-c11-2395855.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 8500 Architecture White Paper</a> — QFP 3.0、メッシュ構成、仮想単一NPU"
+  },
+  {
+    "id": "ref8",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/mls-qos-on-3560-and-3750-srr-queue-bandwidth-limit/m-p/1862741/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: ASIC mappings / SRR queue</a> — 2960-24TCのSasquatch-CR候補。投稿者による推定を含む。"
+  },
+  {
+    "id": "ref9",
+    "html": "<a href=\"https://community.cisco.com/t5/tkb-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%83%86%E3%82%AF%E3%83%8E%E3%83%AD%E3%82%B8%E3%83%BC%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88/%E3%83%87%E3%82%B9%E3%82%AF%E3%83%88%E3%83%83%E3%83%97%E3%82%B9%E3%82%A4%E3%83%83%E3%83%81%E8%A3%BD%E5%93%81%E3%81%A7port%E3%81%8C%E3%81%A9%E3%81%AEport-asic%E3%81%AB%E5%B1%9E%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%81%8B%E3%82%92%E7%A2%BA%E8%AA%8D%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/ta-p/3114191\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: Port ASIC対応の確認</a> — show platform pm if-numbersの読み方。"
+  },
+  {
+    "id": "ref10",
+    "html": "<a href=\"https://meraki-go.xgslb-v3.cisco.com/c/ja_jp/support/docs/switches/catalyst-9300-series-switches/222078-troubleshoot-silent-reloads-on-catalyst.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9300/3850/3650 Silent Reloads</a> — Doppler診断ツール、ASIC version、スタックレジスタ。"
+  },
+  {
+    "id": "ref11",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9500-series-switches/nb-06-cat9500-architecture-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9500 Architecture</a> — UADP 2.0 XL/3.0、プロセス、転送容量、バッファ。"
+  },
+  {
+    "id": "ref12",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9600-series-switches/nb-06-cat9600-architecture-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9600 Architecture</a> — Sup-1のUADP 3.0×3、x86 CPU。"
+  },
+  {
+    "id": "ref13",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9000/white-paper-c11-742388.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9000 QoS and Queuing</a> — 9300のASIC/コア単位バッファ、9400の集中型転送。"
+  },
+  {
+    "id": "ref14",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/15-1/XE_330SG/system/messages/sem_15_1/emsg1.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 4500 System Message Guide 15.1(1)SG</a> — K5IPSLA、K5NETFLOWLITEのFPGA名と機能。"
+  },
+  {
+    "id": "ref15",
+    "html": "<a href=\"https://community.cisco.com/t5/security-knowledge-base/fwsm-network-processors-np-roles-and-functionality/ta-p/3127300\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: FWSM network processors roles</a> — NP1/NP2、NP3、Control Pointの役割。"
+  },
+  {
+    "id": "ref16",
+    "html": "<a href=\"https://docs.manage.security.cisco.com/cdfmc/c_off-load_large_flows.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Secure Firewall Large flow offloads</a> — 4100/9300のNICハードウェアオフロード。CRUZ名称自体は未裏付け。"
+  },
+  {
+    "id": "ref17",
+    "html": "<a href=\"https://www.slideshare.net/slideshow/cisco-care-and-feeding-of-smart-licensing/267128538\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKDCN-3020（SlideShare掲載）</a> — スライド8のASICとプラットフォーム対応。タイトルと実際の資料内容が異なる外部ミラー。"
+  },
+  {
+    "id": "ref18",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/acl-tcam-in-cisco-cloud-scale-asics-for-nexus-9000-series-switches-white-paper.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Classification TCAM with CloudScale ASICs</a> — Table 1/2：ASIC型番、帯域、プロセス、ダイ、スライス、バッファ。"
+  },
+  {
+    "id": "ref19",
+    "html": "<a href=\"https://spg.xgslb-v3.cisco.com/c/en/us/support/docs/wireless/catalyst-9800-series-wireless-controllers/213949-wireless-debugging-and-log-collection-on.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Troubleshoot Catalyst 9800 WLC</a> — QFP、ソフトウェアCPP、Dopplerのデータプレーン区分。"
+  },
+  {
+    "id": "ref20",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/wireless/controller/technotes/8-8/b_cisco_catalyst_9800_wireless_controller_series_dg.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9800-40/-80 Deployment Guide</a> — 40/80 GbpsクラスのWLC。"
+  },
+  {
+    "id": "ref21",
+    "html": "<a href=\"https://null.53bits.co.uk/page/asr1000-hardware-overview\" rel=\"noopener noreferrer\" target=\"_blank\">53bits: ASR1000 Hardware Overview</a> — POPEYE、SPINACH、YODAのコード名とコア数。非公式二次資料。"
+  },
+  {
+    "id": "ref22",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr1000/install/guide/asr1routers/asr-1000-series-hig/asr-hig-esp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: ASR1000 Embedded Services Processors installation guide</a> — ESP200の複数QFP構成。世代表記には混在あり。"
+  },
+  {
+    "id": "ref23",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/q-and-a-c67-452124.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: ASR1000 FAQ</a> — 1001-HX/1002-HXの60/100 Gbps上限。"
+  },
+  {
+    "id": "ref24",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-1000-series-aggregation-services-routers/110531-asr-packet-drop.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: ASR1000 packet drops</a> — QFPの運用診断。"
+  },
+  {
+    "id": "ref25",
+    "html": "<a href=\"https://team-development.cisco.com/c/en/us/support/docs/switches/catalyst-9500-series-switches/218111-verify-span-and-erspan-on-catalyst-9000.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Verify SPAN and ERSPAN on Catalyst 9000</a> — FEDポート対応とDopplerレジスタの確認。"
+  },
+  {
+    "id": "ref26",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8500-series-edge-platforms/datasheet-c78-744089.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 8500 data sheet</a> — モデル別仕様とインターフェース構成。"
+  },
+  {
+    "id": "ref27",
+    "html": "<a href=\"https://community.cisco.com/t5/other-network-architecture-subjects/3825-hardware/td-p/572474\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: 3825 Hardware</a> — EtherSwitchモジュールの起動ログ：PowerPC 405/Yeti、125 MHz。3750全機種の証明ではない。"
+  },
+  {
+    "id": "ref28",
+    "html": "<a href=\"https://threaddump.info/notes/hardware/cisco2960-24-tcs/\" rel=\"noopener noreferrer\" target=\"_blank\">Thread Dump: WS-C2960-24TC-S board study</a> — Components / Overview：Yeti-2、08-0718-01、98P1561 GE14。実機基板調査・非公式。"
+  },
+  {
+    "id": "ref29",
+    "html": "<a href=\"https://threaddump.info/notes/hardware/cisco2960/\" rel=\"noopener noreferrer\" target=\"_blank\">Thread Dump: WS-C2960-48TT-L board study</a> — 基板調査、PowerPC405、Yeti-2。"
+  },
+  {
+    "id": "ref30",
+    "html": "<a href=\"https://www.ciscolive.com/c/dam/r/ciscolive/emea/docs/2024/pdf/BRKIOT-2104.pdf#page=14\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKIOT-2104 (2024), slide 15</a> — IE9300とC9200XでDoppler Gを共用。ページ画像確認済。"
+  },
+  {
+    "id": "ref31",
+    "html": "<a href=\"https://developer.cisco.com/docs/modeling-labs/2-5/cat-9000v/\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco DevNet: CAT 9000v</a> — Doppler D dataplane の仮想実装。特定の物理SKUとの対応は示さない。"
+  },
+  {
+    "id": "ref32",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-4500-series-switches/220700-troubleshoot-hardware-issues-on-catalyst.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Troubleshoot Hardware Issues on Catalyst 4500/4000</a> — show version / show module の例：WS-C4507R、WS-X4515、Dagobah rev63、Swamp rev24。"
+  },
+  {
+    "id": "ref33",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-20180328-bfd.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco security advisory cisco-sa-20180328-bfd</a> — Supervisor 6L-EをK5と明記。"
+  },
+  {
+    "id": "ref34",
+    "html": "<a href=\"https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/4461-docs-network-infrastructure/5342/1/120712-CSC_Webcast_High_CPU_6500.pdf#page=15\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Troubleshooting Tools to Analyze High CPU, Sup720 Architecture, slide 15</a> — Sup720基板構成図。Superman、Tycho、Hyperion、Pinnacle、Mistralの役割。ページ画像確認済。"
+  },
+  {
+    "id": "ref35",
+    "html": "<a href=\"https://null.53bits.co.uk/index.php?page=7600-forwarding-asics\" rel=\"noopener noreferrer\" target=\"_blank\">53bits: 6500/7600 Forwarding Hardware</a> — EARL7.5のSupertycho統合およびKuma lookup bus。非公式技術資料。"
+  },
+  {
+    "id": "ref36",
+    "html": "<a href=\"https://community.cisco.com/t5/%E3%83%95%E3%82%A1%E3%82%A4%E3%82%A2%E3%82%A6%E3%82%A9%E3%83%BC%E3%83%AB/fwsm%E3%81%A7%E3%81%AEshow-console-output%E3%82%B3%E3%83%9E%E3%83%B3%E3%83%89%E4%BD%BF%E7%94%A8%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/m-p/2954110\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: FWSM show console-output</a> — FWSM 4.1(11)0：IBM NP4GS3をdev 4,5,6で認識。実機ログ。"
+  },
+  {
+    "id": "ref37",
+    "html": "<a href=\"https://patents.google.com/patent/EP1774434B1/en\" rel=\"noopener noreferrer\" target=\"_blank\">European patent EP1774434B1: Architecture of a network processor</a> — IBM NP4GS3のRainierという名称を明示。FWSM搭載の証明は[36]。"
+  },
+  {
+    "id": "ref38",
+    "html": "<a href=\"https://community.cisco.com/t5/network-security/asa-5512-x-gives-error-when-upgrading-to-the-new-software/td-p/2903529\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: ASA 5512-X upgrade</a> — Saleen / Spyker / Kenton の機種対応を説明。コミュニティ回答。"
+  },
+  {
+    "id": "ref39",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/security/asa/asa94/release/notes/asarn94.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASA 9.4(x) release notes</a> — CSCus14568、CSCus49405、CSCuu75675：Spyker、Saleen、Kenton。"
+  },
+  {
+    "id": "ref40",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/security/asa/asa-command-reference/T-Z/cmdref4/ios.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASA-SM IOS command reference</a> — show module例：WS-SVC-ASA-SM1のBase PID欄にTRIFECTA。"
+  },
+  {
+    "id": "ref41",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/security/firepower/fxos/fxos231/release/notes/fxos231_rn.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Firepower FXOS 2.3(1) release notes</a> — CSCvn23221：Cruz ASIC。"
+  },
+  {
+    "id": "ref42",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/security/firepower/fxos/fxos261/release/notes/fxos261_rn.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Firepower FXOS 2.6(1) release notes</a> — CSCvo58998：Cruz adapterとオフロードパケット。"
+  },
+  {
+    "id": "ref43",
+    "html": "<a href=\"https://spg.xgslb-v3.cisco.com/c/en/us/td/docs/security/firepower/fxos/fxos222/release/notes/fxos222_rn.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco FXOS 2.2(2) release notes</a> — アダプタのcruzbootイメージファイル例。"
+  },
+  {
+    "id": "ref44",
+    "html": "<a href=\"https://community.cisco.com/t5/tkb-%E3%82%BB%E3%82%AD%E3%83%A5%E3%83%AA%E3%83%86%E3%82%A3-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88/ftd-asa-lina-engine-syslog-%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95/ta-p/3164435\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: FTD ASA(LINA) engine syslog</a> — LINAとASAエンジンの同義関係。"
+  },
+  {
+    "id": "ref45",
+    "html": "<a href=\"https://www.cisco.com/c/es_mx/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/225833-configure-switched-port-analyzer-on-aci.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Configure SPAN on ACI</a> — FX3 (Sundown) 表記。"
+  },
+  {
+    "id": "ref46",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/wireless/controller/3500/3504/install-guide/b-wlc-ig-3504/b-wlc-ig-3504_chapter_010.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco 3504 Wireless Controller installation guide</a> — POSTログのWLC-Kukri、core_mask=0xf、num_cores=4。"
+  },
+  {
+    "id": "ref47",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/9800-L/installation-guide/b-wlc-ig-9800-L/Power-Up-and-Initial-Configuration.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 9800-L hardware installation guide</a> — KATARのMSR設定値。"
+  },
+  {
+    "id": "ref48",
+    "html": "<a href=\"https://community.cisco.com/t5/wireless/c9800-l-f-upgrade-fails-route-processor-type-qwlc-not-valid/m-p/4552840/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: C9800-L-F upgrade</a> — show versionのKATARおよびRP type qwlc。"
+  },
+  {
+    "id": "ref49",
+    "html": "<a href=\"https://community.cisco.com/t5/networking-blogs/introducing-the-most-powerful-compact-service-router-asr1001-hx/ba-p/3659069\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: Introducing ASR1001-HX</a> — Yoda 1基、62 PPE、4スレッド/PPE、60Gbps級。Ciscoブログ。"
+  },
+  {
+    "id": "ref50",
+    "html": "<a href=\"https://snr.systems/site/data-files/Cisco/Datasheets/ASR1000/Vebinar/BRKARC-3603.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKARC-3603 (2017), slides 18, 25</a> — ASR1001-HX/1002-HXのYoda 1/2基とインターコネクトの構成図。ページ画像確認済。"
+  },
+  {
+    "id": "ref51",
+    "html": "<a href=\"https://community.cisco.com/t5/xr-os-and-platforms/asr-1001-x-crash-and-reload/td-p/2818176\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: ASR1001-X crash</a> — CPPDRV割り込みログにLuke(0)。"
+  },
+  {
+    "id": "ref52",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/routers/asr1000/install/guide/1001HX_1002HX/b_ASR1001HX-1002HX_HIG/b_ASR1001HX-1002HX_HIG_chapter_0101.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR1001-HX/1002-HX hardware guide</a> — Yoda温度センサー表示。"
+  },
+  {
+    "id": "ref53",
+    "html": "<a href=\"https://spg.xgslb-v3.cisco.com/c/en/us/support/docs/routers/xe-sd-wan-routers/214980-how-to-recover-the-password-on-xe-sdwan.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Recover the Password on XE-SDWAN</a> — ASR1001-HX ROMMONログにAstro enabled。役割や物理型番は特定しない。"
+  },
+  {
+    "id": "ref54",
+    "html": "<a href=\"https://blogs.cisco.com/networking/cisco-introduces-100g-service-edge-to-the-catalyst-8500-family\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Blog: 100G Service Edge to Catalyst 8500</a> — C8500-20X6C：QFP 4基、896 PPE、3584スレッド。"
+  },
+  {
+    "id": "ref55",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/sdwan/release/notes/xe-17-9/sd-wan-rel-notes-xe-17-9.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco IOS XE SD-WAN 17.9 release notes</a> — CSCwe81991：C8500Lのqfp-ucode-fugazi。ソフトウェア識別を確認。"
+  },
+  {
+    "id": "ref56",
+    "html": "<a href=\"https://askbow.com/2017/10/17/hulc-led-process-consumes-much-cpu-2960-platforms\" rel=\"noopener noreferrer\" target=\"_blank\">Askbow: HULC LED process on 2960</a> — LOTRとSasquatchの説明を掲載する非公式技術記事。"
+  },
+  {
+    "id": "ref57",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/mqc-to-mls-qos-conversion-tool/td-p/1554416\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: MQC to MLS QoS conversion tool</a> — Sasquatch系2960〜3750-XのQoS。"
+  },
+  {
+    "id": "ref58",
+    "html": "<a href=\"https://ru.scribd.com/document/475974210/mls-mqc-qos-converter-v1\" rel=\"noopener noreferrer\" target=\"_blank\">MLS MQC QoS converter (external copy)</a> — Sasquatch/CR、4G、8Gの名称。機種対応や数字の意味は未確定。"
+  },
+  {
+    "id": "ref59",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/how-to-do-a-elam-capture-on-catalyst-and-nexus-switches/m-p/1415339\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: ELAM capture</a> — Superman / TychoをELAMのASIC引数として指定。"
+  },
+  {
+    "id": "ref60",
+    "html": "<a href=\"https://developer.cisco.com/docs/nexus-dashboard/latest/entitylisttopologynodedto/\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco DevNet Nexus Dashboard EntityListTopologyNodeDto</a> — ASIC列挙値にDONNER, MILLER, SUGARBOWL, HOMEWOOD, HEAVENLY, WOLFRIDGE, SUNDOWN。"
+  },
+  {
+    "id": "ref61",
+    "html": "<a href=\"https://www.ciscolive.com/c/dam/r/ciscolive/global-event/docs/2022/pdf/BRKARC-2000.pdf#page=31\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKARC-2000 (2022), p.31</a> — ASR 9000 line-card silicon evolution; 日本語資料にも同様の世代表を掲載"
+  },
+  {
+    "id": "ref62",
+    "html": "<a href=\"https://www.cisco.com/c/dam/m/ja_jp/training-events/events-webinars/sp-technology-webinars/202201/0119-cisco-sp-technology-webinar-2.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco SP Router Portfolio Update (2022)</a> — 5世代のNPU、FIA、Crossbarと性能"
+  },
+  {
+    "id": "ref63",
+    "html": "<a href=\"https://community.cisco.com/t5/service-providers-knowledge-base/asr9000-xr-understanding-the-fabric-and-troubleshooting-commands/ta-p/3147083\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: Understanding the Fabric</a> — ファブリックの構成・診断"
+  },
+  {
+    "id": "ref64",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/117718-technote-asr9000-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR 9900 Fabric Architecture</a> — ファブリック構成"
+  },
+  {
+    "id": "ref65",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/220131-troubleshoot-punt-fabric-data-path-failu.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Troubleshoot Punt Fabric Data Path Failure</a> — Tomahawk・Lightspeedのパントパス"
+  },
+  {
+    "id": "ref66",
+    "html": "<a href=\"https://www.sec.gov/Archives/edgar/data/892534/000117891315001115/zk1516485.htm\" rel=\"noopener noreferrer\" target=\"_blank\">EZchip Form 20-F (2014年度)</a> — Marvell・Cisco向けカスタムNPUの契約"
+  },
+  {
+    "id": "ref67",
+    "html": "<a href=\"https://www.sec.gov/Archives/edgar/data/892534/000117891311001006/exhibit_4-8.htm\" rel=\"noopener noreferrer\" target=\"_blank\">EZchip NP4-C 開発契約</a> — SEC提出契約書"
+  },
+  {
+    "id": "ref68",
+    "html": "<a href=\"https://www.sec.gov/Archives/edgar/data/892534/000117891313000838/exhibit_4-15.htm\" rel=\"noopener noreferrer\" target=\"_blank\">EZchip NP5-C 開発契約</a> — SEC提出契約書"
+  },
+  {
+    "id": "ref69",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/116726-qanda-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Understand ASR 9000 Series Line Card Types</a> — 世代とラインカード型番"
+  },
+  {
+    "id": "ref70",
+    "html": "<a href=\"https://community.cisco.com/t5/xr-os-and-platforms/valhalla-ryan-jetfire/td-p/1944170\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: Valhalla, Ryan, Jetfire…</a> — 初期ラインカードの識別名"
+  },
+  {
+    "id": "ref71",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/24xx/general/release/notes/b-release-notes-asr9000-r24221.html\" rel=\"noopener noreferrer\" target=\"_blank\">IOS XR 24.2.21 Release Notes</a> — show fpd package の機種別一覧"
+  },
+  {
+    "id": "ref72",
+    "html": "<a href=\"https://www.cisco.com/c/dam/en/us/td/docs/routers/asr9000/software/asr9k_r6-1/general/release/notes/b-release-notes-asr9k-614.html\" rel=\"noopener noreferrer\" target=\"_blank\">IOS XR 6.1.4 Release Notes</a> — 旧世代FPDの識別名"
+  },
+  {
+    "id": "ref73",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/24xx/system-setup/configuration/guide/b-system-setup-cg-asr9000-24xx/m_upgrading_fpd_on_cisco_ios_xr_software.html\" rel=\"noopener noreferrer\" target=\"_blank\">IOS XR FPD Upgrade Guide</a> — ファームウェアとハードウェアの対応"
+  },
+  {
+    "id": "ref74",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/field-notices/743/fn74306.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Field Notice FN74306</a> — Akido・TAMFW更新依存関係"
+  },
+  {
+    "id": "ref75",
+    "html": "<a href=\"https://www.niap-ccevs.org/api/file/get_public_file/?file_id=33042\" rel=\"noopener noreferrer\" target=\"_blank\">NIAP: ASR 9000 Security Target, pp.11–13</a> — CPU・MACsec用PHYの型番"
+  },
+  {
+    "id": "ref76",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/iosxr/asr9000/hardware-install/overview-reference/b-asr9k-overview-reference-guide/b-asr9k-overview-reference-guide_chapter_01.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR 9000 Overview and Physical Description</a> — CMP、同期回路、RSP/RP構成"
+  },
+  {
+    "id": "ref77",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/213255-asr-9000-ethernet-line-cards-tr-and-se.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: TR and SE Comparison</a> — QoS・FIBなどのリソース差"
+  },
+  {
+    "id": "ref78",
+    "html": "<a href=\"https://community.cisco.com/t5/xr-os-and-platforms/boot-up-errors-with-a9k-rsp-4g/m-p/2568000\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: Boot-up errors with A9K-RSP</a> — STARKADとZARLINKの診断ログ"
+  },
+  {
+    "id": "ref79",
+    "html": "<a href=\"https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/st_vid11464-st.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Catalyst 9200CX/9300X/9300LM/9500X ST (VID11464)</a> — CPU、MACsec PHY"
+  },
+  {
+    "id": "ref80",
+    "html": "<a href=\"https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/st_vid11463-st.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Catalyst 9300/9400/9500/9600 ST (VID11463)</a> — CPU型番"
+  },
+  {
+    "id": "ref81",
+    "html": "<a href=\"https://www.commoncriteriaportal.org/files/epfiles/st_vid11090-st.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Firepower 2100 ASA 9.12 ST (VID11090)</a> — CPU・OCTEON III"
+  },
+  {
+    "id": "ref82",
+    "html": "<a href=\"https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/st_vid11516-st.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Firepower 4100/9300 FTD 7.4 ST (VID11516)</a> — CPU、NITROX、Supervisor"
+  },
+  {
+    "id": "ref83",
+    "html": "<a href=\"https://device.report/m/e3335d99a9b785999ef454c52fa9a992a39517dfb131fd4929672b7b8a5fdd29\" rel=\"noopener noreferrer\" target=\"_blank\">ASR1000/ISR4000/Catalyst 8300・8500 IOS XE ST (VID11208)</a> — CPUと外部暗号処理環境"
+  },
+  {
+    "id": "ref84",
+    "html": "<a href=\"https://www.cisco.com/c/dam/en_us/solutions/industries/government/security_certification/pdfs/eucc-3110-2025-12-2500098-01-security-target.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Nexus 9000 EUCC Security Target</a> — 機種別CPU"
+  },
+  {
+    "id": "ref85",
+    "html": "<a href=\"https://www.commoncriteriaportal.org/nfs/ccpfiles/files/epfiles/st_vid11456-st.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Catalyst 9800 Wireless Controllers ST (VID11456)</a> — WLCとAPのSoC"
+  },
+  {
+    "id": "ref86",
+    "html": "<a href=\"https://csrc.nist.gov/csrc/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp2002.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">NIST FIPS 140-2 #2002 Catalyst 6500</a> — MACsec ASICと評価対象基板"
+  },
+  {
+    "id": "ref87",
+    "html": "<a href=\"https://csrc.nist.gov/csrc/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp2116.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">NIST FIPS 140-2 #2116 Catalyst 4500</a> — XGSTUB/RADIAN"
+  },
+  {
+    "id": "ref88",
+    "html": "<a href=\"https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp2979.pdf#page=22\" rel=\"noopener noreferrer\" target=\"_blank\">NIST FIPS 140-2 #2979 ASA, Table 7</a> — 機種別暗号プロセッサ"
+  },
+  {
+    "id": "ref89",
+    "html": "<a href=\"https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/1657\" rel=\"noopener noreferrer\" target=\"_blank\">NIST FIPS #1657</a> — 3560-X/3750-X認証"
+  },
+  {
+    "id": "ref90",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=1426&amp;source=AES\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP AES #1426</a> — ALKINDI"
+  },
+  {
+    "id": "ref91",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=1427&amp;source=AES\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP AES #1427</a> — GANITA"
+  },
+  {
+    "id": "ref92",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=1589&amp;source=AES\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP AES #1589</a> — RADIAN"
+  },
+  {
+    "id": "ref93",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=2057&amp;source=AES\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP AES #2057</a> — XGSTUB"
+  },
+  {
+    "id": "ref94",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=2736&amp;source=AES\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP AES #2736</a> — GARUDA"
+  },
+  {
+    "id": "ref95",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=1024&amp;source=AES\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP AES #1024</a> — RUMI AES"
+  },
+  {
+    "id": "ref96",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=11&amp;source=CCM\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP CCM #11</a> — AMAC"
+  },
+  {
+    "id": "ref97",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?product=6360\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP MSC MACsec</a> — ASIC内蔵MACsecブロック"
+  },
+  {
+    "id": "ref98",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?validation=32405\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP C1673</a> — SEC、Stardust"
+  },
+  {
+    "id": "ref99",
+    "html": "<a href=\"https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=21567\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP A9014</a> — Silicon One暗号実装"
+  },
+  {
+    "id": "ref100",
+    "html": "<a href=\"https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/2421\" rel=\"noopener noreferrer\" target=\"_blank\">NIST FIPS #2421</a> — Aironet無線チップ認証"
+  },
+  {
+    "id": "ref101",
+    "html": "<a href=\"https://csrc.nist.gov/projects/cryptographic-module-validation-program/certificate/2745\" rel=\"noopener noreferrer\" target=\"_blank\">NIST FIPS #2745</a> — Aironet無線チップ認証"
+  },
+  {
+    "id": "ref102",
+    "html": "<a href=\"https://deviwiki.com/wiki/Cisco_AIR-CAP3502E-A-K9\" rel=\"noopener noreferrer\" target=\"_blank\">DeviWiki AIR-CAP3502E-A-K9</a> — 部品調査、Raven"
+  },
+  {
+    "id": "ref103",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?validation=8\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP Aironet 3800 88F6920</a> — Marvell SoC"
+  },
+  {
+    "id": "ref104",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?validation=13551\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP Aironet 3800 88W8964C</a> — 無線チップ"
+  },
+  {
+    "id": "ref105",
+    "html": "<a href=\"https://community.cisco.com/t5/wireless/air-ap3802e-d-k9-capwap-process-not-ready-yet-try-after-few/td-p/3378247/page/2\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: AIR-AP3802E boot</a> — BARBADOS-3K"
+  },
+  {
+    "id": "ref106",
+    "html": "<a href=\"https://community.cisco.com/t5/wireless/cisco-air-ap-2802i-e-k9-showing-select-board-by-starting/td-p/4138135\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: AIR-AP2802I board selection</a> — 2802でもBarbados-3K表示が見られる"
+  },
+  {
+    "id": "ref107",
+    "html": "<a href=\"https://community.cisco.com/t5/wireless/cisco-1562i-becoming-a-wlc-even-after-a-factory-reset/m-p/4471238\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: 1562i boot</a> — Milos"
+  },
+  {
+    "id": "ref108",
+    "html": "<a href=\"https://community.cisco.com/t5/wireless/access-point-not-join-wlc/td-p/4729082\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: AP1852I boot capture</a> — stile_lm_ft_corsica"
+  },
+  {
+    "id": "ref109",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/wireless/5500-series-wireless-controllers/112139-cleanair-uwn-guide-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco CleanAir Design Guide</a> — SAgE、干渉解析"
+  },
+  {
+    "id": "ref110",
+    "html": "<a href=\"https://patents.google.com/patent/US7254191B2/en\" rel=\"noopener noreferrer\" target=\"_blank\">Cognio patent US7254191B2</a> — SAgE内部機能ブロック。製品実装を保証しない"
+  },
+  {
+    "id": "ref111",
+    "html": "<a href=\"https://fccid.io/LDKVCVER1937/Test-Report/Test-Report-Chillwave-Radiated-4692706\" rel=\"noopener noreferrer\" target=\"_blank\">FCC 9120 Chillwave test report</a> — 補助無線名"
+  },
+  {
+    "id": "ref112",
+    "html": "<a href=\"https://fccid.io/LDKAX5122118/Test-Report/Cisco-17873175-2-4-GHz-Chillwave-Report-4444279\" rel=\"noopener noreferrer\" target=\"_blank\">FCC 9130 Chillwave test report</a> — 補助無線名"
+  },
+  {
+    "id": "ref113",
+    "html": "<a href=\"https://www.cisco.com/c/dam/m/cs_cz/training-events/webinars/2020-02-18-TecClub-WLAN-min.pdf#page=19\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Tech Club WLAN (2020), p.19</a> — C9120/C9130基板写真"
+  },
+  {
+    "id": "ref114",
+    "html": "<a href=\"https://fccid.io/LDKBRB4K1779\" rel=\"noopener noreferrer\" target=\"_blank\">FCC ID LDKBRB4K1779</a> — Aironet 4800の認証識別子"
+  },
+  {
+    "id": "ref115",
+    "html": "<a href=\"https://watchmysys.com/blog/2024/04/breaking-secure-boot-on-the-meraki-z3-and-meraki-go-gx20/\" rel=\"noopener noreferrer\" target=\"_blank\">WatchMySys: Meraki bootloader analysis (2024)</a> — 基板名と機種の対応"
+  },
+  {
+    "id": "ref116",
+    "html": "<a href=\"https://kernel.googlesource.com/pub/scm/linux/kernel/git/stable/stable-queue/%2B/refs/tags/v6.17.12/releases/5.15.61/arm-dts-bcm5301x-add-dt-for-meraki-mr26.patch\" rel=\"noopener noreferrer\" target=\"_blank\">Linux stable: MR26 device-tree patch</a> — VENOMと部品一覧"
+  },
+  {
+    "id": "ref117",
+    "html": "<a href=\"https://code.googlesource.com/linux/torvalds/linux/+/3c8f504b3a486e4e984ac8dc619eba3afa24cec4/arch/arm/boot/dts/bcm53016-meraki-mr32.dts\" rel=\"noopener noreferrer\" target=\"_blank\">Linux MR32 DTS</a> — ESPRESSO基板"
+  },
+  {
+    "id": "ref118",
+    "html": "<a href=\"https://wifinetnews.com/archives/2004/03/\" rel=\"noopener noreferrer\" target=\"_blank\">Wi-Fi Networking News, March 2004</a> — AirespaceのAtherosコードライセンスとSplit MAC"
+  },
+  {
+    "id": "ref119",
+    "html": "<a href=\"https://www.sec.gov/Archives/edgar/data/1140486/000119312505047921/d10k.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Atheros 2004 Form 10-K</a> — Airespaceを採用顧客として記載"
+  },
+  {
+    "id": "ref120",
+    "html": "<a href=\"https://www.cisco.com/c/dam/global/sv_se/assets/partners_resellers/partnerupdates/assets/Partner_Update_Switching_2010_03_31.pdf#page=53\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Partner Update Switching (2010), pp.52–57</a> — S88G構成・統合・リソース・MIC"
+  },
+  {
+    "id": "ref121",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3560/software/release/15-0_1_se/configuration/guide/scg3560/swtrbl.html\" rel=\"noopener noreferrer\" target=\"_blank\">Catalyst 3560 troubleshooting</a> — HFTM / HQATMの機能"
+  },
+  {
+    "id": "ref122",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/ciam/nwmodules/nwmodules/fg/002/miragenm.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco EtherSwitch サービス モジュール機能ガイド</a> — MIRAGEファームウェアパス"
+  },
+  {
+    "id": "ref123",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/found-error-in-hqatm-tcam-space-and-not-able-to-recover-the/td-p/1821156\" rel=\"noopener noreferrer\" target=\"_blank\">Catalyst 3560G 実機ログ</a> — src-hulc/src-sasq/hulc_tcam.c"
+  },
+  {
+    "id": "ref124",
+    "html": "<a href=\"https://www.zauba.com/import-strider-hs-code.html\" rel=\"noopener noreferrer\" target=\"_blank\">Strider 貿易記録</a> — STRIDER88GSCR 28nm、搭載先未特定"
+  },
+  {
+    "id": "ref125",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/nat-issues-on-me3600x-24fs-m/td-p/2820928\" rel=\"noopener noreferrer\" target=\"_blank\">ME3600X-24FS-M 実機ログ</a> — WHALES boot loader、PowerPC8572"
+  },
+  {
+    "id": "ref126",
+    "html": "<a href=\"https://community.cisco.com/t5/routing-and-sd-wan/how-to-activate-me3800-evaluation-license/td-p/1932027\" rel=\"noopener noreferrer\" target=\"_blank\">ME3800X 実機ログ</a> — WHALES boot loader"
+  },
+  {
+    "id": "ref127",
+    "html": "<a href=\"https://null.53bits.co.uk/page/me3600-me3800\" rel=\"noopener noreferrer\" target=\"_blank\">53bits: ME3600/ME3800 Hardware &amp; Software</a> — NILE、バッファ、外部メモリ"
+  },
+  {
+    "id": "ref128",
+    "html": "<a href=\"https://null.53bits.co.uk/page/me3600-3800-buffer-oversubscription\" rel=\"noopener noreferrer\" target=\"_blank\">53bits: ME3600X/ME3800X Buffer Oversubscription</a> — NILEごとのポート・バッファ配置"
+  },
+  {
+    "id": "ref129",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/products/collateral/switches/me-3600x-series-ethernet-access-switches/data_sheet_c78-601946.html\" rel=\"noopener noreferrer\" target=\"_blank\">ME3600X データシート</a> — 転送機能・装置仕様"
+  },
+  {
+    "id": "ref130",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/products/collateral/switches/me-3800x-series-carrier-ethernet-switch-routers/data_sheet_c78-601950.html\" rel=\"noopener noreferrer\" target=\"_blank\">ME3800X データシート</a> — キャリアEthernet ASIC、H-QoS、MPLS"
+  },
+  {
+    "id": "ref131",
+    "html": "<a href=\"https://www.slideshare.net/slideshow/cisco-me3800x3600x/20024687\" rel=\"noopener noreferrer\" target=\"_blank\">ME3800X/3600X 技術資料（外部転載）</a> — 基板構成図、NILE、周辺部品"
+  },
+  {
+    "id": "ref132",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/policy-map-quot-speed-limiting-quot-on-3600-me-switch/m-p/3062881/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">ME3600X-24CX 実機ログ</a> — Blowhole・Handoff・PSoCバージョン"
+  },
+  {
+    "id": "ref133",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/wireless/asr_900/mib/guide/asr903mib/asr903appa.html\" rel=\"noopener noreferrer\" target=\"_blank\">ASR903 MIB Specifications Guide</a> — RSP1のNile 0/1温度センサー"
+  },
+  {
+    "id": "ref134",
+    "html": "<a href=\"https://null.53bits.co.uk/page/asr920-overview\" rel=\"noopener noreferrer\" target=\"_blank\">53bits: ASR920 Overview</a> — CYLON、12MBバッファ、周辺FPGA"
+  },
+  {
+    "id": "ref135",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr920/configuration/guide/sysmgmt/17-1-1/b-sysimgmgmt-xe-17-1-1-asr920/b-sysimgmgmt-xe-17-1-1-asr920_chapter_01.html\" rel=\"noopener noreferrer\" target=\"_blank\">ASR920 IOS XE Image Management</a> — UEA ROMMON識別"
+  },
+  {
+    "id": "ref136",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr903/upgrade/guide/b-upgrade-3x-16x-asr900/m-upgrade-rommon-rsp-asr900.html\" rel=\"noopener noreferrer\" target=\"_blank\">ASR900 ROMMON upgrade</a> — RSP3 ARAD-0温度、PCI識別"
+  },
+  {
+    "id": "ref137",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-903-series-aggregation-services-routers/datasheet-c78-738339.html\" rel=\"noopener noreferrer\" target=\"_blank\">ASR900 RSP Data Sheet</a> — RSP1/2/3型番・帯域"
+  },
+  {
+    "id": "ref138",
+    "html": "<a href=\"https://community.cisco.com/t5/routing-and-sd-wan/asr-920-not-booting/td-p/5081794\" rel=\"noopener noreferrer\" target=\"_blank\">ASR920 実機起動ログ</a> — CYLONとUEA"
+  },
+  {
+    "id": "ref139",
+    "html": "<a href=\"https://www.findbugzero.com/operational-defect-database/vendors/cisco/defects/CSCwe27336\" rel=\"noopener noreferrer\" target=\"_blank\">CSCwe27336 不具合情報転載</a> — UEA_MGR、CYLON ASIC、HANDOFF FPGA"
+  },
+  {
+    "id": "ref140",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/system_management/command/reference/b-system-managment-cr-asr9000/hardware-redundancy-and-node-administration-commands.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco IOS XR System Management Command Reference</a> — Lightspeed iTCAM分割、MAP-T設定例"
+  },
+  {
+    "id": "ref141",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/ios/vswitch/command/reference/vs_book/vs_02.pdf#page=1\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco IOS Virtual Switch Command Reference — show asic-version, VS-54–55</a> — ASIC識別名・機能定義・CLI例"
+  },
+  {
+    "id": "ref142",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/sw/lanswt-core/cat6500swt/cr/001/crbook/r1.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Sup32 PISA コマンドリファレンス — show asic-version</a> — LYRA、POLARIS、R2D2、TITAN、VELA等"
+  },
+  {
+    "id": "ref143",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/107258-C6K-PFC-DFC-CFC.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco PFC/DFC/CFC FAQ</a> — EARL7とPFC3/DFC3の関係"
+  },
+  {
+    "id": "ref144",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/catalyst-6500-supervisor-engine-32/product_data_sheet0900aecd801c5cab.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Supervisor Engine 32 Data Sheet</a> — Sup1A、Sup2、Sup32、Sup720比較"
+  },
+  {
+    "id": "ref145",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/white-paper-c11-737405.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 6500/6800 Supervisor 6T Architecture White Paper</a> — FIRE、PFC4-E、ファブリック、パケットウォーク"
+  },
+  {
+    "id": "ref146",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/csa/cisco-sa-20140326-RSP72010GE.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco 7600 RSP720-10GE advisory — ASIC inventory</a> — KAILASH FPGAとRSP720のASIC一覧"
+  },
+  {
+    "id": "ref147",
+    "html": "<a href=\"https://null.53bits.co.uk/page/6500-7600-qos-on-lan-cards-ws-x69xx-sup2t\" rel=\"noopener noreferrer\" target=\"_blank\">53bits: 6500/7600 QoS on LAN Cards (WS-X69xx &amp; SUP2T)</a> — 実機PID・ASIC個数・リビジョン"
+  },
+  {
+    "id": "ref148",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/cisco-ws-x6748-port-asic-mapping/td-p/1439748\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — WS-X6748 Port-ASIC mapping</a> — ROHINI、JANUS、SSAの実装"
+  },
+  {
+    "id": "ref149",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/broadcast-storm-control-and-ws-x6704-10ge-linecard/m-p/2555207\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — WS-X6704-10GE linecard</a> — ASIC一覧の実機例"
+  },
+  {
+    "id": "ref150",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/sw/lanswt-core/cat6500swt/smg/001/errbook-book/eacrnym.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Sup32 PISA System Message Guide — Acronyms</a> — EARLの正式名称、Constellation WAN"
+  },
+  {
+    "id": "ref151",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/sw/lanswt-core/cat6500swt/smg/001/errbook-book/emsg.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Sup32 PISA System Message Guide — recovery</a> — Constellation bus、MEDUSA、Hyperion"
+  },
+  {
+    "id": "ref152",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst6500/ios/15-2SY/release_notes/15_2_release_notes.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco IOS 15.2(1)SY Release Notes</a> — Ringer、Estelle等のカード識別名"
+  },
+  {
+    "id": "ref153",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/catalyst-6500-series-supervisor-engine-2t/data_sheet_c78-648214.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Sup2T Data Sheet</a> — PFC4の機能と仕様"
+  },
+  {
+    "id": "ref154",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6000-series-switches/12035-96.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Determine Supervisor module type</a> — Supervisor構成、PIDとPFC/MSFCの対応"
+  },
+  {
+    "id": "ref155",
+    "html": "<a href=\"https://commoncriteriaportal.org/files/epfiles/st_vid10687-st.pdf#page=12\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 2K/3K Security Target VID10687, pp.12–13</a> — PowerPC表記、認証対象機種"
+  },
+  {
+    "id": "ref156",
+    "html": "<a href=\"https://www.commoncriteriaportal.org/files/epfiles/st_vid10940-st.pdf#page=14\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 3650/3850 Security Target VID10940, Tables 5/8</a> — CN6230、対象SKU"
+  },
+  {
+    "id": "ref157",
+    "html": "<a href=\"https://csrc.nist.gov/csrc/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp2341.pdf#page=5\" rel=\"noopener noreferrer\" target=\"_blank\">NIST FIPS #2341, pp.5,12</a> — NGWC、NG3K、Doppler、認証アルゴリズム"
+  },
+  {
+    "id": "ref158",
+    "html": "<a href=\"https://community.cisco.com/sites/default/files/attachments/discussion/converged-access-white-paper-wired-wireless-system-architecture-design-operation-v-1-0_0.pdf#page=117\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Converged Access Architecture (2013), pp.116–119</a> — 3850基板、ASIC内部、パケット処理"
+  },
+  {
+    "id": "ref159",
+    "html": "<a href=\"https://www.cisco.com/c/dam/en/us/products/collateral/switches/nb-06-cat9k-ebook-cte-en.pdf#page=67\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 9000 eBook, pp.64–65</a> — UADP 1.0/1.1比較"
+  },
+  {
+    "id": "ref160",
+    "html": "<a href=\"https://manualzz.com/doc/23070272/cisco-catalyst-3650--3850-switching-architecture-troubles...\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKCRS-3146（外部転載）</a> — CPU Complex、3K世代比較、StackWise、PDS"
+  },
+  {
+    "id": "ref161",
+    "html": "<a href=\"https://www.youtube.com/watch?v=gv3l9sBM-98\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 3750G 基板分解記録</a> — Yeti、Sasquatch-I、MAX3780CCQ。非公式"
+  },
+  {
+    "id": "ref162",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3560-x-series-switches/data_sheet_c78-584733.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 3750-X/3560-X Datasheet</a> — StackWise Plus、サービスモジュール"
+  },
+  {
+    "id": "ref163",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3750-series-switches/product_data_sheet0900aecd80371991.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 3750 Series Datasheet</a> — StackWise、製品世代"
+  },
+  {
+    "id": "ref164",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3650-series-switches/datasheet-c78-729449.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 3650 Datasheet</a> — StackWise-160、SKU"
+  },
+  {
+    "id": "ref165",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3850-series-switches/datasheet_c78-720918.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 3850 Datasheet</a> — StackWise-480、SKU"
+  },
+  {
+    "id": "ref166",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3850/software/release/16-5/configuration_guide/sys_mgmt/b_165_sys_mgmt_3850_cg/configuring_online_diagnostics.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco 3850 Online Diagnostics</a> — Doppler、MBIST、スタックループバック"
+  },
+  {
+    "id": "ref167",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst3750x_3560x/software/release/15-0_2_se/release/notes/OL25302.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco 3750-X/3560-X Release Notes</a> — C3KX-SM-10G、POST"
+  },
+  {
+    "id": "ref168",
+    "html": "<a href=\"https://manualzz.com/doc/23544377/cisco-catalyst-3750-x-and-3560-x-series-switches-faq\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 3750-X/3560-X FAQ（外部転載）</a> — EとXのポートASIC、Fabricの共通性"
+  },
+  {
+    "id": "ref169",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/routers/asr9000/software/asr9k-r6-5/general/release/notes/b-release-notes-asr9k-651.html\" rel=\"noopener noreferrer\" target=\"_blank\">IOS XR 6.5.1 リリースノート</a> — FPD package：MPA、RSP5"
+  },
+  {
+    "id": "ref170",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr9000/software/asr9k-r7-10/general/release/notes/b-release-notes-asr9000-r7102.html\" rel=\"noopener noreferrer\" target=\"_blank\">IOS XR 7.10.2 Release Notes</a> — FPD package：Tomahawk、Lightspeed、Lightspeed Plus"
+  },
+  {
+    "id": "ref171",
+    "html": "<a href=\"#ref140\">参照資料140と同一文書</a> — FPD表示例（同文書内の別項目）。"
+  },
+  {
+    "id": "ref172",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-730521.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR 9000 VSM Data Sheet</a> — CPUコア、メモリ、バックプレーン仕様"
+  },
+  {
+    "id": "ref173",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/data_sheet_c78-663164.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR 9000 ISM Data Sheet</a> — アプリケーションCPUとIOS XR CPU"
+  },
+  {
+    "id": "ref174",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-733762.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR 9900 SFC2 / SFC-S / SFC-T Data Sheet</a> — ファブリックプレーン構成"
+  },
+  {
+    "id": "ref175",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/products/collateral/routers/asr-9000-series-aggregation-services-routers/data_sheet_c78-674143.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco RSP440 Data Sheet</a> — 単一・二重RSPの帯域"
+  },
+  {
+    "id": "ref176",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-733763.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco RSP880 Data Sheet</a> — ファブリック容量"
+  },
+  {
+    "id": "ref177",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-741128.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco RSP5 Data Sheet</a> — シャーシ別スロット帯域、DRAM、VOQ"
+  },
+  {
+    "id": "ref178",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/iosxr/asr9000/hardware-install/overview-reference/b-asr9k-overview-reference-guide/b-asr9k-overview-reference-guide_chapter_010.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR 9000 Functional Description</a> — RSP・RP・ファブリック構成"
+  },
+  {
+    "id": "ref179",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-744035.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ASR 9903 Data Sheet</a> — PECと最大容量"
+  },
+  {
+    "id": "ref180",
+    "html": "<a href=\"https://community.cisco.com/t5/tkb-%E3%82%B5%E3%83%BC%E3%83%93%E3%82%B9%E3%83%97%E3%83%AD%E3%83%90%E3%82%A4%E3%83%80-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88/asr9k-typhoon-lc-%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%95%E3%82%A7%E3%83%BC%E3%82%B9%E3%81%A8-np-fia-%E3%81%AE%E3%83%9E%E3%83%83%E3%83%94%E3%83%B3%E3%82%B0%E7%A2%BA%E8%AA%8D%E6%96%B9%E6%B3%95/ta-p/3135567\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community：Typhoon LCのNP/FIAマッピング</a> — インターフェースとNP・FIAの対応確認"
+  },
+  {
+    "id": "ref181",
+    "html": "<a href=\"https://www.scribd.com/document/754478095/TECSPG-3204\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live TECSPG-3204 (2023、外部転載)</a> — Lightspeed Plusの内部仕様・機能（転載資料）"
+  },
+  {
+    "id": "ref182",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9300-series-switches/nb-06-cat9300-architecture-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 9300 Architecture White Paper</a> — UADP 2.0 / XL / secの帯域、バッファ、ASIC個数、暗号エンジン。"
+  },
+  {
+    "id": "ref183",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9200-series-switches/nb-06-cat9200-architecture-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 9200 Architecture White Paper</a> — UADP 2.0 miniとCPU統合。"
+  },
+  {
+    "id": "ref184",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9000/nb-06-cat9k-ebook-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 9000 Switching Family eBook</a> — UADP各派生、Silicon One、Table 3 / 9のリソース比較。"
+  },
+  {
+    "id": "ref185",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-4500-series-switches/200082-Getting-Started-with-SUP8E-4500-Wireless.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Sup8-E Wireless Deployment</a> — UADP搭載と有線・無線統合。"
+  },
+  {
+    "id": "ref186",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/wireless/controller/3500/3504/install-guide/b-wlc-ig-3504/overview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco 3504 Installation Guide — Overview</a> — CN7240-AAP、8コア、1.5 GHz。"
+  },
+  {
+    "id": "ref187",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/wireless/spectrum/expert/4-1/users/guide/se41/seoverview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Spectrum Expert Users Guide — Overview</a> — SAgE 1 / SAgE 2の対応ソフトウェア世代。"
+  },
+  {
+    "id": "ref188",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/wireless/access_point/cw916x/cw9166/install-guide/b-hig-cw9166i/overview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco CW9166I Hardware Installation Guide</a> — CleanAir Pro用の独立した3バンドスキャン無線。"
+  },
+  {
+    "id": "ref189",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?product=5432\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP — CRYPEN IPsec</a> — Cisco独自ASIC内蔵のIPsec実装。個別搭載ASICは記載なし。"
+  },
+  {
+    "id": "ref190",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/116646-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Nexus 7000 F1 ELAM</a> — Orion L2 FE、16 FE/module。"
+  },
+  {
+    "id": "ref191",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/116647-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Nexus 7000 F2 ELAM</a> — Clipper L2 FEとASICインスタンスの指定。"
+  },
+  {
+    "id": "ref192",
+    "html": "<a href=\"https://www.cisco.com/ja_jp/support/docs/switches/nexus-7000-series-switches/221571-nexus-7000-f3-module-elam-procedure.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Nexus 7000 F3 ELAM</a> — Flanker L2 FE。"
+  },
+  {
+    "id": "ref193",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7700-10-slot-switch/200672-Nexus-7000-M3-Module-ELAM-Procedure.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Nexus 7000 M3 ELAM</a> — F4 L2 FE。"
+  },
+  {
+    "id": "ref194",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/116645-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Nexus 7000 M-Series ELAM</a> — Eureka L2 FE。"
+  },
+  {
+    "id": "ref195",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-6000-series-switches/118902-technote-nexus-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Nexus 6000 ELAM Overview</a> — BigsurのELAM ASIC識別名。"
+  },
+  {
+    "id": "ref196",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/data_sheet_c78-643759.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ES Plus / ES+XT Data Sheet</a> — ASICとネットワークプロセッサを併用したキャリア向けLC。"
+  },
+  {
+    "id": "ref197",
+    "html": "<a href=\"https://data.nag.wiki/Cisco/Datasheets/4500E_architecture%202.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKARC-3445 (2014)</a> — pp.27–37：集中転送、ラインカードとSupervisorの構成。"
+  },
+  {
+    "id": "ref198",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/sw/lanswt-access/cat4500swt/cg/009/confg-gd/pwr-envr.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — 環境モニタリングおよび電源管理</a> — show environment のXgstub、XPP、VFE2、NFE。"
+  },
+  {
+    "id": "ref199",
+    "html": "<a href=\"https://community.cisco.com/t5/%E4%BA%A4%E6%8D%A2%E8%AE%A8%E8%AE%BA%E5%8C%BA/%E8%AF%B7%E6%95%99%E5%85%B3%E4%BA%8Ews-c4507-e%E7%9A%84%E9%97%AE%E9%A2%98-vfe-xpp/m-p/4854360/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — VFE / XPP on Sup7-E</a> — 実機温度ログと回答者による略称説明。"
+  },
+  {
+    "id": "ref200",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-4500-series-switches/nb-09-cat-4500e-sup-engine-ds-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Supervisor 9-E Data Sheet</a> — UADPと無線統合、製品仕様。"
+  },
+  {
+    "id": "ref201",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/catalyst-4500-series-line-cards/product_data_sheet0900aecd802109ea.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 4500 Line Cards Data Sheet</a> — 集中型転送とラインカード仕様。"
+  },
+  {
+    "id": "ref202",
+    "html": "<a href=\"https://nvd.nist.gov/vuln/detail/cve-2018-0155\" rel=\"noopener noreferrer\" target=\"_blank\">NVD — CVE-2018-0155</a> — 6L-EのK10表記。Cisco本文のK5と不一致。"
+  },
+  {
+    "id": "ref203",
+    "html": "<a href=\"https://device.report/m/5ed9110f99f89471a5fe9a41e1ecf2e34b73c3b14a2cf63e6c5f1b278abb1156\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Doc 45640 — Astro/Lemans/NiceR</a> — Cisco原典の転載。Background Theory：Stub ASICの名称、速度、PID。"
+  },
+  {
+    "id": "ref204",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/switches/lan/catalyst4500/release/note/OL_24829.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ROMMON release notes — Sup7-E / Sup7L-E / 4500-X</a> — CPLD Moka、Jawa、Snowtrooper、MPC8572。"
+  },
+  {
+    "id": "ref205",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-4500-series-switches/200082-Getting-Started-with-SUP8E-4500-Wireless.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Sup8-E wireless initial installation</a> — Jawa、RadTrooper、Conanのリビジョン。"
+  },
+  {
+    "id": "ref206",
+    "html": "<a href=\"https://community.cisco.com/t5/routing-and-sd-wan/issue-with-sup-in-4500/td-p/1960131\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — Issue with SUP in 4500</a> — CPLD Jawa、BCM5482S、FPGA関連イメージの起動ログ。"
+  },
+  {
+    "id": "ref207",
+    "html": "<a href=\"https://community.cisco.com/t5/%E8%B7%AF%E7%94%B1%E5%92%8C%E4%BA%A4%E6%8D%A2%E8%AE%BA%E5%9D%9B/%E6%B1%82%E5%8A%A9-cisco4503%E5%AF%86%E7%A0%81%E6%81%A2%E5%A4%8D%E4%B8%AD%E7%9A%84%E9%9A%BE%E9%A2%98/m-p/4371310\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — Sup6L-E ROMMON log</a> — CPLD Nexu、FPGA Darkside。"
+  },
+  {
+    "id": "ref208",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/how-to-know-if-my-ios-is-trial/m-p/1871914/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — How to know if my IOS is trial?</a> — Sup6L-E、MPC8548、Nexu、Fortooine。"
+  },
+  {
+    "id": "ref209",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/cisco-catalyst-4500-l3-4948e-ios-upgrade/td-p/4699149\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — 4948E IOS upgrade</a> — Hobgoblin、Fortooine。"
+  },
+  {
+    "id": "ref210",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/issues-when-upgrading-dual-sup-4510r-e-switch-with-sup8e-sso/m-p/3225740\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — Sup8-E upgrade / SSO</a> — ConanおよびRadtrooperのイメージ。"
+  },
+  {
+    "id": "ref211",
+    "html": "<a href=\"https://community.cisco.com/t5/networking-knowledge-base/c4500x-stuck-in-rommon-mode-when-power-off-a-few-minute/ta-p/5142710\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — 4500-X ROMMON</a> — RadTrooper 064、MPC8572、4500X-16。"
+  },
+  {
+    "id": "ref212",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/support/docs/switches/catalyst-4000-series-switches/24061-149.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Recover Catalyst 4500/4000 from ROMMON</a> — Swamp FPGA / Dagobah FPGA。"
+  },
+  {
+    "id": "ref213",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/support/docs/switches/catalyst-4000-series-switches/21229-pswdrec-cat4000-supiii-21229.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Recover passwords on Catalyst 4500/4900</a> — Sup IIIのROMMON例。"
+  },
+  {
+    "id": "ref214",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/15-1/XE_330SG/system/messages/sem_15_1/emsg1.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — System Message Guide 15.1(1)SG</a> — SWITCHINGENGINEMAN：IPP、VFEの内部ブロック。"
+  },
+  {
+    "id": "ref215",
+    "html": "<a href=\"https://wiki.nesevo.com/wiki/Catalyst_4x00_Entry_Level_Layer_3_Supervisors\" rel=\"noopener noreferrer\" target=\"_blank\">NesevoWiki — Catalyst 4x00 Entry Level Layer 3 Supervisors</a> — K2/K3/K4/K5の二次資料。型番・世代対応に矛盾あり。"
+  },
+  {
+    "id": "ref216",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/fec-pagp-switch-port-up-no-etherchnl-config/td-p/4135870\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — FEC port configuration</a> — Sup8-E P5040 2.2 GHz。"
+  },
+  {
+    "id": "ref217",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/sw/lanswt-access/cat4500swt/cg/009/confg-gd/supcfg.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 4500 initial configuration</a> — Darkside / Jawa / Tatooine / Forerunner。"
+  },
+  {
+    "id": "ref218",
+    "html": "<a href=\"https://community.cisco.com/t5/switching/4500x-vss-secondary-unit-crash/m-p/2747203/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — 4500X VSS secondary crash</a> — 4500X-32、RadTrooper 064/065イメージ。"
+  },
+  {
+    "id": "ref219",
+    "html": "<a href=\"https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6011-events-networking/874/2/CSC%20Open%20Class_9th_ASR1K_20150325.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — ASR1000 System &amp; Solution Architecture (2015)</a> — スライド17–23：ESP40/100、SIP40、MARMOT、ESI。公開ホストの資料。"
+  },
+  {
+    "id": "ref220",
+    "html": "<a href=\"https://community.cisco.com/legacyfs/online/aprill22_russian_webcast_inside_ios-xe_software_architecture.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — IOS XE architecture webinar</a> — スライド12–19：MCP、SCOOBY、MARMOT、CPP10/10+、YODA、LUKE。"
+  },
+  {
+    "id": "ref221",
+    "html": "<a href=\"https://csrc.nist.gov/csrc/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp2090.pdf#page=21\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CMVP #2090 — ASR1000 Security Policy</a> — 印刷ページ18、Table 10：ESPごとのCavium暗号チップ。"
+  },
+  {
+    "id": "ref222",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-1000-series-aggregation-services-routers/110531-asr-packet-drop.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot Packet Drops on ASR 1000</a> — Fig. 2–4、Table 1：QFP機能群、SIP・RP・ESPの構成。"
+  },
+  {
+    "id": "ref223",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/data_sheet_c78-441072.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 Route Processor Data Sheet</a> — RP1/2/3のCPUクロック、コア数、メモリ、冗長構成。"
+  },
+  {
+    "id": "ref224",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/asr-1000-series-embedded-services-ds.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 ESP Data Sheet</a> — 固定型ESPのライセンス帯域、互換性。"
+  },
+  {
+    "id": "ref225",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr1000/install/guide/modular_linecard/asr1_mlc_hig/mlc_asr1_overview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 MIP hardware installation guide</a> — MIP100とEPAの構成。"
+  },
+  {
+    "id": "ref226",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/application-networking-services/wide-area-application-services-waas-software/data-sheet-c78-729778.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 Ethernet Line Cards Data Sheet</a> — MIP100、固定Ethernet LCとEPA。"
+  },
+  {
+    "id": "ref227",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr1000/release/notes/asr1k_rn_rel_notes/asr1k_caveats_39s.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco IOS XE 3.9S Caveats</a> — CSCuh76529：Astroの電圧条件。"
+  },
+  {
+    "id": "ref228",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/sdwan/release/notes/xe-17-3/sd-wan-rel-notes-xe-17-3.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco IOS XE 17.3 SD-WAN Release Notes</a> — CSCvt97642：MIP100のSCOOBY serial bridge。"
+  },
+  {
+    "id": "ref229",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/products/collateral/routers/asr-1002-router/brochure_c02-450721.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 enterprise WAN brochure</a> — 初代QFPの40 PPE・160スレッド。"
+  },
+  {
+    "id": "ref230",
+    "html": "<a href=\"https://community.cisco.com/t5/networking-blogs/introducing-the-most-powerful-compact-service-router-asr1001-hx/ba-p/3659069\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1001-HX architecture blog</a> — YODA 62 PPE、248スレッド。"
+  },
+  {
+    "id": "ref231",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr1000/rommon/asr1000-rommon-upg-guide.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 ROMMON Upgrade Guide</a> — CPLD/FPGAの機種別バージョン表。"
+  },
+  {
+    "id": "ref232",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/q-and-a-c67-452124.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 series FAQ</a> — ESPの機能・製品構成。"
+  },
+  {
+    "id": "ref233",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/content-networking/adaptive-session-redundancy-asr/117858-technote-asr-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — IOS XE Datapath Packet Trace</a> — SPA/Marmot server、QFP診断。"
+  },
+  {
+    "id": "ref234",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/guide-c07-731639.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 Ordering Guide</a> — RP3とESP100-X/200-Xの組合せ。"
+  },
+  {
+    "id": "ref235",
+    "html": "<a href=\"https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6011-docs-networking/5243/1/%E3%80%90CSC%E5%85%AC%E5%BC%80%E8%AF%BE%E3%80%91%E8%AE%B2%E5%BA%A7%E6%96%87%E6%A1%A3_ISRG2%E6%9E%B6%E6%9E%84%E4%BB%8B%E7%BB%8D%E5%92%8C%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98%E6%95%85%E9%9A%9C%E5%88%86%E6%9E%90.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR G2 architecture / Xformers hardware</a> — スライド16–27：共通基板、Tripod、DXN系列、MGF。"
+  },
+  {
+    "id": "ref236",
+    "html": "<a href=\"https://www.cisco.com/web/CN/newsletter/pdf/chapter_1_f.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ルータ製品カタログ（中国語）</a> — 冒頭の2800シリーズ説明：FIO ASIC、MIPS、暗号回路。"
+  },
+  {
+    "id": "ref237",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/access/1900/software/configuration/guide/Software_Configuration/switching.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR G2 Multi-Gigabit Fabric</a> — MGFによるモジュール間L2接続。"
+  },
+  {
+    "id": "ref238",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/access/2900/hardware/installation/guide/Hardware_Installation_Guide/Overview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — 2900/3900 Hardware Installation Guide</a> — 機種別スロット、VPN、DSP。"
+  },
+  {
+    "id": "ref239",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/1900-series-integrated-services-routers-isr/ordering_guide_c07_557736.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR G2 Ordering Guide</a> — SPEと機種対応。"
+  },
+  {
+    "id": "ref240",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/1900-series-integrated-services-routers-isr/data_sheet_c78-553913.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Services-Ready Engine</a> — ISM/SMアプリケーションモジュール。"
+  },
+  {
+    "id": "ref241",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/4000-series-integrated-services-routers/217135-performance-license-on-cisco-isr4000.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR 4000 performance license</a> — PPE数、I/Oコア、ライセンス別帯域、Aggregate Shaper。"
+  },
+  {
+    "id": "ref242",
+    "html": "<a href=\"https://spg.xgslb-v3.cisco.com/c/en/us/support/docs/routers/4000-series-integrated-services-routers/210760-Monitor-CPU-Usage-On-ISR4300-Series.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Monitor CPU Usage on ISR4300</a> — QFP機能の物理実装の相違。"
+  },
+  {
+    "id": "ref243",
+    "html": "<a href=\"https://community.cisco.com/t5/tkb-%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%82%AD%E3%83%B3%E3%82%B0-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88/isr4451-x-%E3%81%AE%E3%82%A2%E3%83%BC%E3%82%AD%E3%83%86%E3%82%AF%E3%83%81%E3%83%A3-1/ta-p/3153538\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR4451-X アーキテクチャ #1</a> — Cisco社員によるFFPとG2の対比。"
+  },
+  {
+    "id": "ref244",
+    "html": "<a href=\"https://csrc.nist.gov/CSRC/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp2393.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco / NIST — ISR4431/4451 FIPS Security Policy #2393</a> — 表8：CN6635/CN6645、Marvell 88E1340の暗号実装。"
+  },
+  {
+    "id": "ref245",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/4000-series-integrated-services-routers-isr/data_sheet-c78-732542.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR 4000 Data Sheet</a> — 機種別構成・モジュール・帯域。"
+  },
+  {
+    "id": "ref246",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/access/isr4400/software/configuration/xe-17/isr4400-sw-config-xe-17/overview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR 4000 IOS XE software overview</a> — CPPドライバ等のソフトウェア構成。"
+  },
+  {
+    "id": "ref247",
+    "html": "<a href=\"https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/5951-discussions-small-business-routers/38064/1/Overview%20of%20Cisco%27s%20Branch%20Routing%20Portfolio.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Branch Routing Portfolio 2019</a> — ISR4461の4コア制御・16コアCavium転送構成。"
+  },
+  {
+    "id": "ref248",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/2800-series-integrated-services-routers-isr/product_data_sheet0900aecd8016e845.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — PVDM2 Data Sheet</a> — TI DSP型番、クロック、外部メモリ。"
+  },
+  {
+    "id": "ref249",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/interfaces-modules/voice-modules-interface-cards/data_sheet_c78-553971.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — PVDM3 Data Sheet</a> — PVDM3の対応世代・容量。"
+  },
+  {
+    "id": "ref250",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/4000-series-integrated-services-routers-isr/data_sheet_c78-728307.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — PVDM4/SM-X/NIM-PVDM Data Sheet</a> — PVDM4、SM-X、NIMと4461の制約。"
+  },
+  {
+    "id": "ref251",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/unified-communications/tdm-gateways/223040-troubleshoot-dsp-pvdm-issue-on-voice.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — DSP troubleshooting</a> — DSPの識別と装着場所、状態確認。"
+  },
+  {
+    "id": "ref252",
+    "html": "<a href=\"https://community.cisco.com/t5/ip-telephony-and-phones/voice-gateway-isr4451-x-dsp-issue-calls-are-failing/m-p/3343103/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — ISR4451-X DSP logs</a> — 実機SP2700/DM8147、スロット別出力。"
+  },
+  {
+    "id": "ref253",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/support/docs/routers/3900-series-integrated-services-routers/119139-technote-isr-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Diagnostic Signatures on ISR</a> — SP2600、5510等の診断識別。"
+  },
+  {
+    "id": "ref254",
+    "html": "<a href=\"https://www.prnewswire.com/news-releases/lsi-introduces-new-high-performance-starpro-media-and-baseband-processors-for-wireless-applications-84045202.html\" rel=\"noopener noreferrer\" target=\"_blank\">LSI — StarPro SP2700 introduction</a> — SP2704/SP2716、SP2600との世代関係。"
+  },
+  {
+    "id": "ref255",
+    "html": "<a href=\"https://www.youtube.com/watch?v=ODZZhMrbg5o\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco 1941 teardown — 実機部品調査</a> — 98DX-LKJ1などの刻印報告。"
+  },
+  {
+    "id": "ref256",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8200-series-edge-platforms/catalyst-8300-8200-series-edge-platforms-architecture-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 8300/8200 architecture white paper</a> — x86、DPDK、QAT、コア配分、転送パス。"
+  },
+  {
+    "id": "ref257",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8300-series-edge-platforms/datasheet-c78-744088.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 8300 Data Sheet</a> — 機種別コア配分、インターフェース。"
+  },
+  {
+    "id": "ref258",
+    "html": "<a href=\"https://csrc.nist.gov/csrc/media/projects/cryptographic-module-validation-program/documents/security-policies/140sp2145.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco / NIST — ISR G2 FIPS #2145</a> — ISM-VPNの独立Octeon処理。"
+  },
+  {
+    "id": "ref259",
+    "html": "<a href=\"https://github.com/YangModels/yang/blob/main/vendor/cisco/xe/1761/Cisco-IOS-XE-voice-oper.yang\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — IOS XE voice operational YANG</a> — DSPタイプ列挙。"
+  },
+  {
+    "id": "ref260",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/access/1900/software/configuration/guide/Software_Configuration/oveview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR G2 Hardware and Software Overview</a> — 各モデルの構成。"
+  },
+  {
+    "id": "ref261",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/support/docs/routers/4000-series-integrated-services-routers/118792-config-isr-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ISR4000 digital voice configuration</a> — PVDM4/T1/E1 NIM、PVDM2/3非対応。"
+  },
+  {
+    "id": "ref262",
+    "html": "<a href=\"https://www.cisco.com/en/us/support/docs/switches/nexus-2000-series-fabric-extenders/200265-Troubleshooting-Fabric-Extender-FEX-Pe.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — FEX Performance Troubleshooting</a> — ASIC名・略称、2148Tのポートマッピング。"
+  },
+  {
+    "id": "ref263",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-5000-series-switches/data_sheet_c78-618603.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 5500 data sheet</a> — UPCとUCFの構成。"
+  },
+  {
+    "id": "ref264",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-5548p-switch/white_paper_c11-622479.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 5548P Architecture</a> — UPC、UCF、専用12Gファブリック接続。"
+  },
+  {
+    "id": "ref265",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus5000/sw/operations/interfaces/602_n1_1/N5K_Interfaces_Ops_Guide/n5k_qsfp-_portsoperations.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 5000/6000 interfaces operations guide</a> — 6004のUPC、SF、LEM、ポート構成。"
+  },
+  {
+    "id": "ref266",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-6000-series-switches/200401-Nexus-5600-6000-Understanding-and-Troub.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 5600/6000 input discards</a> — BIGSURのUPC名、バッファ分割・診断。"
+  },
+  {
+    "id": "ref267",
+    "html": "<a href=\"https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/5551-discusiones-routing-and-switching/7121/1/vPC.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — vPC hardware/software support (2017)</a> — CARMEL、BIGSUR、STARLIFTER、各FEの名称。Cisco Community掲載資料。"
+  },
+  {
+    "id": "ref268",
+    "html": "<a href=\"https://www.networkworld.com/article/663951/lan-wan-cisco-looks-to-one-up-arista-juniper-with-nexus-3548.html\" rel=\"noopener noreferrer\" target=\"_blank\">Network World — Nexus 3548</a> — MONTICELLOの開発コード（二次資料）。"
+  },
+  {
+    "id": "ref269",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/products/collateral/switches/nexus-3548-switch/data_sheet_c78-707001_1.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 3548/3524 data sheet</a> — Algo Boost、低遅延・マルチキャストNAT。"
+  },
+  {
+    "id": "ref270",
+    "html": "<a href=\"https://community.cisco.com/t5/tkb-%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88/nexus-9000-nexus-3000-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA%E3%81%AE-asic-%E5%90%8D%E3%81%A8%E8%A9%B2%E5%BD%93%E3%81%99%E3%82%8B%E3%83%97%E3%83%AD%E3%83%80%E3%82%AF%E3%83%88/ta-p/3165023\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — Nexus 9000 / 3000 ASIC mapping</a> — NFE/NFE2、ALE/ASE/LSEと対応機種。"
+  },
+  {
+    "id": "ref271",
+    "html": "<a href=\"https://team-development.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/210592-Nexus-9000-Packet-Tracer-tool-explained.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9000 Packet Tracer</a> — NORTH STAR、T2、ALE、NFEの診断名。"
+  },
+  {
+    "id": "ref272",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/aci/apic/sw/5-x/verified-scalability/cisco-aci-verified-scalability-guide-501.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ACI verified scalability 5.0</a> — LSE/LSE2とALE世代の機種分類。"
+  },
+  {
+    "id": "ref273",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/Data_Sheet_C78-437762.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 data sheet</a> — パッシブミッドプレーン、クロスバー、7004。"
+  },
+  {
+    "id": "ref274",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/data_sheet_c78-728187.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7700 data sheet</a> — 6ファブリック、1.32T/slot、7702。"
+  },
+  {
+    "id": "ref275",
+    "html": "<a href=\"https://community.cisco.com/t5/tkb-%E3%83%87%E3%83%BC%E3%82%BF%E3%82%BB%E3%83%B3%E3%82%BF%E3%83%BC-%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88/nexus-7000-%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA-vdc-%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%82%BF%E3%82%A4%E3%83%97%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/ta-p/4042548\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community — Nexus 7000 VDC module types</a> — M/FのSoC・VDC・F4/Fab3。"
+  },
+  {
+    "id": "ref276",
+    "html": "<a href=\"https://data.nag.wiki/Cisco/Datasheets/Nexus%207000%20architecture.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKARC-3470 (2013; mirror)</a> — M1/M2・F2のパケットウォーク、Fab1/Fab2。"
+  },
+  {
+    "id": "ref277",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/data_sheet_c78-695859.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 M2 2-port 100G data sheet</a> — 2 FE、120 Mpps IPv4/60 Mpps IPv6。"
+  },
+  {
+    "id": "ref278",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/cisco-nexus-9300-h-series-switches.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9300-H white paper (2026-10-27)</a> — H2/H2R/H1、ASIC型番・機種対応、バッファ、TCAM。"
+  },
+  {
+    "id": "ref279",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/acl-tcam-in-cisco-cloud-scale-asics-for-nexus-9000-series-switches-white-paper.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Cloud Scale classification TCAM white paper</a> — ダイ・チップレット・スライス、分類TCAM。"
+  },
+  {
+    "id": "ref280",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/flexible-fwd-nexus-9000-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Flexible forwarding table</a> — 転送用TCAMとflex tile。"
+  },
+  {
+    "id": "ref281",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-737199.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9500 Cloud Scale line cards and fabric modules</a> — iETH、LC/FM検索分担、egress shared buffer。"
+  },
+  {
+    "id": "ref282",
+    "html": "<a href=\"https://meraki-go.xgslb-v3.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-738488.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Intelligent Buffer Management</a> — AFD/ETRAP/DPP。"
+  },
+  {
+    "id": "ref283",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/nexus-9800-series-switches-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9800 white paper</a> — Q200、HBM、400G。"
+  },
+  {
+    "id": "ref284",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/nexus9800-series-switches-ds.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — N9800 data sheet</a> — 800G/400GカードPID。"
+  },
+  {
+    "id": "ref285",
+    "html": "<a href=\"https://team-development.cisco.com/c/en/us/products/collateral/networking/cloud-networking-switches/nexus-9000-switches/nexus-9000-ai-networking-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9000 AI networking white paper</a> — G200、51.2T、9364E-SG2。"
+  },
+  {
+    "id": "ref286",
+    "html": "<a href=\"https://blogs.cisco.com/datacenter/networking-for-the-agentic-era-cisco-unveils-new-innovations-in-scale-and-simplicity\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Blogs — Nexus One</a> — P200、N9364E-SP2R、N9836E-SP2R。"
+  },
+  {
+    "id": "ref287",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/networking/ios-nx-os-software/nx-os/fabric-experience-so.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus One solution overview</a> — P200、E100、N9100 Spectrum-X。"
+  },
+  {
+    "id": "ref288",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus7000/sw/vdc/config/cisco_nexus7000_vdc_config_guide_8x/managing-vdc.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 VDC 8.x — Managing VDCs</a> — ASIC数・ポートグループ・VDC境界。"
+  },
+  {
+    "id": "ref289",
+    "html": "<a href=\"https://www.cisco.com/site/us/en/products/networking/cloud-networking-switches/nexus-7000-series-switches/models-comparison/index.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 models comparison</a> — Supervisor CPU・M/Fカード帯域・pps。"
+  },
+  {
+    "id": "ref290",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/data_sheet_c78-710881.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 second-generation supervisor data sheet</a> — Sup2 / Sup2Eの仕様。"
+  },
+  {
+    "id": "ref291",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/Data_Sheet_C78-437758.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 Supervisor data sheet</a> — Sup1の制御・管理機能。"
+  },
+  {
+    "id": "ref292",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus7000/sw/epld/cisco_nexus7000_epld_rn_8x.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 FPGA/EPLD release notes 8.x</a> — 更新対象名称と機種対応。"
+  },
+  {
+    "id": "ref293",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus7000/sw/fundamentals/command/reference/fnd_cmd/fnd_commands.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 Fundamentals Command Reference</a> — EPLD更新対象・FE Bridge・Linksec。"
+  },
+  {
+    "id": "ref294",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/hw/nexus7000/installation/guide/b_n7706_hardware_install_guide/b_n7706_hardware_install_guide_chapter_0101.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7706 Managing the Switch</a> — F4・Sup3E・Fabric3の実装例。"
+  },
+  {
+    "id": "ref295",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-5000-series-switches/116247-problemsolution-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 5010/5020 NOHMS diagnostic error</a> — GATOS・ALTOS・FI同期異常。"
+  },
+  {
+    "id": "ref296",
+    "html": "<a href=\"https://test-supplychain.cisco.com/c/en/us/support/docs/servers-unified-computing/unified-computing-system/118362-technote-flexpod-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — FlexPod Common Performance Problems</a> — CARMEL・BIGSUR診断。"
+  },
+  {
+    "id": "ref297",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/105x/programmability/cisco-nexus-9000-series-nx-os-programmability-guide-105x/m-n9k-barefoot-shell-101x.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — NX-OS Programmability — Barefoot Shell</a> — Tofino採用機種。"
+  },
+  {
+    "id": "ref298",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-3000-series-switches/datasheet-c78-740836.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 34180YC and 3464C data sheet</a> — 公称帯域・パイプラインプログラマビリティ。"
+  },
+  {
+    "id": "ref299",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/nexus3400s/sw/93x/programmability/guide/cisco-nexus-3400-s-series-nx-os-programmability-guide-release-93x/m-n3400-s-innovium-shell-922.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 3400-S — Innovium Shell</a> — Teralynx・マザーボード実装・診断シェル。"
+  },
+  {
+    "id": "ref300",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-3000-series-switches/datasheet-c78-741562.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 3408-S data sheet</a> — 12.8T ASIC・LEM。"
+  },
+  {
+    "id": "ref301",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-3548-switch/data_sheet_c78-707001.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 3548-X / XL data sheet</a> — Algo Boost、Warp mode、Warp SPAN。"
+  },
+  {
+    "id": "ref302",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/217340-understand-the-tahusd-buffer-threshold-e.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9000 TAHUSD Buffer Syslog</a> — 9336C-FX2の物理ASIC・slice。"
+  },
+  {
+    "id": "ref303",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/cloud-systems-management/application-policy-infrastructure-controller-apic/217995-troubleshoot-aci-intra-fabric-forwarding.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ACI Intra-Fabric Forwarding Tools</a> — ELAM識別名の系列対応。"
+  },
+  {
+    "id": "ref304",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/106x/epld/nxos-n9k-epld-1064M.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9000 FPGA/EPLD 10.6(4)M</a> — 機種別更新対象とバージョン。"
+  },
+  {
+    "id": "ref305",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/216239-nexus-9000-cloud-scale-asic-crc-identifi.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Identify and Trace Cloud Scale ASIC CRC</a> — LC/FM内部リンクとCRC診断。"
+  },
+  {
+    "id": "ref306",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/nexus9400-series-switches-ds.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9400 Series Data Sheet</a> — 集中型構成とLEM。"
+  },
+  {
+    "id": "ref307",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/cisco-nexus-9300-h-series-switches.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9300-H Series White Paper</a> — H2R/H2/H1、HBM管理。"
+  },
+  {
+    "id": "ref308",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/106x/configuration/high-availability/cisco-nexus-9000-series-nx-os-high-availability-and-redundancy-guide-106x/m-system-level-ha.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — NX-OS 10.6 System-Level HA</a> — FMとLCの互換条件。"
+  },
+  {
+    "id": "ref309",
+    "html": "<a href=\"https://people.ucsc.edu/~warner/Bufs/BRKDCN-3734.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live 2018 — BRKDCN-3734: Cisco Nexus 3000 Switch Architecture</a> — スライド12–19、22–32、57、63–68、75–81。Cisco資料の大学ミラー。"
+  },
+  {
+    "id": "ref310",
+    "html": "<a href=\"https://parswebserver.com/wp-content/uploads/2025/04/cisco_nexus_3000.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live 2018 — BRKDCN-3734（別ミラー）</a> — スライド18、57、80の基板図も画像確認。"
+  },
+  {
+    "id": "ref311",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/datasheet-c78-741336.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9500 Classic Line Cards and Fabric Modules</a> — Classic/Sの製品・帯域・バッファ・FM互換表。"
+  },
+  {
+    "id": "ref312",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/datasheet-c78-738321.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9500 R-Series Line Cards and Fabric Modules</a> — R/R2の製品仕様、バッファ、CPU、FM数。"
+  },
+  {
+    "id": "ref313",
+    "html": "<a href=\"https://people.ucsc.edu/~warner/Bufs/white-paper-c11-738392.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9500 R-Series White Paper (2017)</a> — 大学ミラー。p.5–6のバッファ、VOQ、セル、検索資源。"
+  },
+  {
+    "id": "ref314",
+    "html": "<a href=\"https://isp-tech.ru/data/cisco/n9k-c9500/cisco-n9k-architecture-BRKDCT-3640-v2.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live 2017 — BRKDCT-3640: Nexus 9000 architecture</a> — スライド177、179以降。Classic/S/R系列とJerichoポート構成。"
+  },
+  {
+    "id": "ref315",
+    "html": "<a href=\"https://www.ciscopress.com/articles/article.asp?p=2762085&amp;seqNum=2\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Press — Introduction to Nexus Data Center Infrastructure and Architecture</a> — Classic FMのNFE搭載数。"
+  },
+  {
+    "id": "ref316",
+    "html": "<a href=\"https://www.broadcom.com/products/ethernet-connectivity/switching/stratadnx/bcm88670\" rel=\"noopener noreferrer\" target=\"_blank\">Broadcom — Jericho / BCM88670</a> — メーカーの製品系列名・型番。"
+  },
+  {
+    "id": "ref317",
+    "html": "<a href=\"https://www.broadcom.com/products/ethernet-connectivity/switching/stratadnx/bcm88680\" rel=\"noopener noreferrer\" target=\"_blank\">Broadcom — Jericho+ / BCM88680</a> — メーカー型番。"
+  },
+  {
+    "id": "ref318",
+    "html": "<a href=\"https://www.broadcom.com/products/ethernet-connectivity/switching/stratadnx/bcm88690\" rel=\"noopener noreferrer\" target=\"_blank\">Broadcom — Jericho2 / BCM88690</a> — メーカー型番。Nexus R2採用の直接証拠ではない。"
+  },
+  {
+    "id": "ref319",
+    "html": "<a href=\"https://www.broadcom.com/products/ethernet-connectivity/switching/stratadnx/bcm88790\" rel=\"noopener noreferrer\" target=\"_blank\">Broadcom — Ramon / BCM88790</a> — メーカー型番。Nexus FM-R2採用は未確認。"
+  },
+  {
+    "id": "ref320",
+    "html": "<a href=\"https://www.cisco.com/c/dam/m/ru_ua/training-events/2018/cisco-forum-kyiv/pdf/5-3_nexus_innovation_2018.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus Innovation 2018</a> — 3048TP、3100-V/Z、3200、3600の商用シリコン。"
+  },
+  {
+    "id": "ref321",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-3000-series-switches/datasheet-c78-740345.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 3636C-R Switch Data Sheet</a> — ポート、CPU、メモリ、バッファの仕様。"
+  },
+  {
+    "id": "ref322",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/104x/release-notes/cisco-nexus-9000-nxos-release-notes-1048.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — NX-OS 10.4(8)M release notes</a> — R/R2 Fabric Module互換表。"
+  },
+  {
+    "id": "ref323",
+    "html": "<a href=\"https://www.findbugzero.com/operational-defect-database/vendors/cisco/defects/CSCtf19467\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco障害記録 CSCtf19467（転載）</a> — M系dev-port-map。ヘッダのnum_instとポート表の不一致に注意。"
+  },
+  {
+    "id": "ref324",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/118903-technote-nx7k-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 F1-Module Input Discards</a> — OctopusとF1 SoCの仲裁・credit差。"
+  },
+  {
+    "id": "ref325",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/200300-Troubleshoot-Hardware-Forwarding-Issues.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — F3 Hardware Forwarding Issues</a> — N7K-F312FQ-25のFlankerドライバ、Sacramento、EDC。"
+  },
+  {
+    "id": "ref326",
+    "html": "<a href=\"https://www.alcatron.net/Cisco%20Live%202014%20Melbourne/Cisco%20Live%20Content/Data%20Centre/BRKARC-3470%20%20Cisco%20Nexus%207000%20Switch%20Architecture.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live 2014 — BRKARC-3470（ミラー）</a> — スライド31–38、FEと3段クロスバー。"
+  },
+  {
+    "id": "ref327",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/data_sheet_c78-605482.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — M1 32-Port 10GE XL</a> — ポートバッファと80Gファブリック。"
+  },
+  {
+    "id": "ref328",
+    "html": "<a href=\"https://team-development.cisco.com/c/en/us/support/docs/interfaces-modules/nexus-7000-m1-series-32-port-10gb-ethernet-module/116262-problemsolution-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — M1 32-port dedicated mode</a> — 8ポート専用／32ポート共有モード。"
+  },
+  {
+    "id": "ref329",
+    "html": "<a href=\"https://meraki-go.xgslb-v3.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/data_sheet_c78-720322.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — F2e Fiber Module</a> — SoC構成と720Mpps/480Gbps。"
+  },
+  {
+    "id": "ref330",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-7000-series-switches/data_sheet_c78-605622.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — F1 32-Port 10GE</a> — F1ポートと転送機能。"
+  },
+  {
+    "id": "ref331",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/104x/release-notes/cisco-nexus-9000-nxos-release-notes-1044.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — NX-OS 10.4(4)M</a> — CSCwm05521 BearValley。"
+  },
+  {
+    "id": "ref332",
+    "html": "<a href=\"https://www.findbugzero.com/operational-defect-database/vendors/cisco/defects/CSCwm05521\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco障害記録 CSCwm05521（転載）</a> — BearValleyをEthernet PHYと記述。"
+  },
+  {
+    "id": "ref333",
+    "html": "<a href=\"https://github.com/datacenter/aci-tac-scripts/blob/main/CRC%20Checker/README.md\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco TAC ACI CRC Checker</a> — BV PHYのHOST側とASIC側のCRC解析。"
+  },
+  {
+    "id": "ref334",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-9000-series-switches/218096-troubleshoot-nexus-cheat-sheet-for-begin.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot Nexus Cheat Sheet for Beginners</a> — N7K-M224XP-23Lのdev-port-mapと24ポートの対応。"
+  },
+  {
+    "id": "ref335",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/7000-series-routers/116458-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 Fabric CRC Errors Troubleshoot</a> — 7018 M1/Fab1のOCTOPUS・Santa Cruz、CRC検出段。"
+  },
+  {
+    "id": "ref336",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/118959-troubleshoot-hw-arch-nexus7000-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot Common Hardware and Architecture Issues in Nexus 7000</a> — M224XPのSKT–SAC間CHICO SerDes同期障害。"
+  },
+  {
+    "id": "ref337",
+    "html": "<a href=\"https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6011-events-networking/518/1/CSC%20Open%20Class_13th-ASR-9000.pdf#page=31\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Open Class ASR9000 (2015), p.31</a> — 初期3世代のNPU・FIA・クロスバーのプロセスと帯域。公開テキスト抽出で確認。"
+  },
+  {
+    "id": "ref338",
+    "html": "<a href=\"https://null.53bits.co.uk/page/7600-forwarding-asics\" rel=\"noopener noreferrer\" target=\"_blank\">53bits — 6500/7600 Forwarding Hardware</a> — 機種別CLI記録とMetropolis/R2D2/SSAの役割。二次資料。"
+  },
+  {
+    "id": "ref339",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/hw/nexus7000/installation/guide/n7k_hig_book/n7k_managing_sys_hw.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 Hardware Installation and Reference Guide</a> — Fabric 1/2混在条件と機種別対応。"
+  },
+  {
+    "id": "ref340",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9200-series-switches/catalyst-9200cx-architecture-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 9200CX Architecture</a> — 図4–5：ASIC、CPU、ポート割当。"
+  },
+  {
+    "id": "ref341",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9400-series-switches/nb-06-cat9400-architecture-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 9400 Architecture</a> — 図17–22・27–40：Supervisor、Stub ASIC、カード。"
+  },
+  {
+    "id": "ref342",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-18/command_reference/b_1718_9300_cr/system_management_commands.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — IOS XE 17.18 System Management Commands</a> — show platform hardware fpga の9300・9500例。"
+  },
+  {
+    "id": "ref343",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-9300-switch/221841-troubleshoot-control-plane-operations-on.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot Control Plane Operations on Catalyst 9000</a> — Doppler Frame Descriptorの診断例。"
+  },
+  {
+    "id": "ref344",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/switches/lan/catalyst9300/software/release/17-5/command_reference/b_175_9300_cr/interface_and_hardware_commands.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — IOS XE 17.5 Interface and Hardware Commands</a> — TLAハードウェアカウンタの機能ブロック。"
+  },
+  {
+    "id": "ref345",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9300-series-switches/white-paper-c11-741468.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 9300 StackWise System Architecture</a> — リング構成とスタック動作。"
+  },
+  {
+    "id": "ref346",
+    "html": "<a href=\"https://www.ciscolive.com/c/dam/r/ciscolive/global-event/docs/2024/pdf/BRKARC-2092.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKARC-2092 (2024)</a> — スライド10・26・29。Dopplerパッケージ刻印の抽出情報、トランジスタ数、世代別仕様。ページ画像取得は容量制限で失敗。"
+  },
+  {
+    "id": "ref347",
+    "html": "<a href=\"https://blogs.cisco.com/perspectives/ciscochampion-radio-s4ep20-the-network-intuitive\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Blogs — The Network Intuitive (2017)</a> — 3850のDopplerとUADP 2.0の開発経緯。"
+  },
+  {
+    "id": "ref348",
+    "html": "<a href=\"https://www.ciscolive.com/c/dam/r/ciscolive/global-event/docs/2023/pdf/BRKIOT-2104.pdf#page=16\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKIOT-2104 (2023), slide 16</a> — 産業用IEとCatalystのシリコン共用。ページ画像確認済み。"
+  },
+  {
+    "id": "ref349",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/ip/layer-two-tunnel-protocol-l2tp/217923-validate-layer-2-hardware-on-catalyst-94.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Validate Layer 2 Hardware on Catalyst 9000 Series Switches</a> — Stub ASIC・SLI・OCI、ポートマップ・転送リソース・フロー制御。"
+  },
+  {
+    "id": "ref350",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-9300-series-switches/222078-troubleshoot-silent-reloads-on-catalyst.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot Silent Reloads on Catalyst 9300/3850/3650s</a> — Doppler shell、ASIC version、スタックレジスタ。既存[10]の英語原文。"
+  },
+  {
+    "id": "ref351",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-9300-series-switches/222785-understand-object-manager-on-catalyst-90.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Understand Object Manager on Catalyst 9000 Switches</a> — FEDとDoppler／Silicon Oneの対応。"
+  },
+  {
+    "id": "ref352",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?validation=25099\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP — UDAP / AES 2879</a> — UADP 1.0に対応する認証実装名の原文表記。"
+  },
+  {
+    "id": "ref353",
+    "html": "<a href=\"https://csrc.nist.gov/projects/Cryptographic-Algorithm-Validation-Program/details?number=4769&amp;source=AES\" rel=\"noopener noreferrer\" target=\"_blank\">NIST CAVP — UADP MSC / AES 4769</a> — 2017年のMACsec関連アルゴリズム認証。"
+  },
+  {
+    "id": "ref354",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/cisco_ie9300/software/17-15/release-note/17-15-1-rn-ie93xx-ess9300.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — IE9300 / ESS9300 IOS XE 17.15 Release Notes</a> — 対象機種の製品区分。ASICの物理型番を示すものではない。"
+  },
+  {
+    "id": "ref355",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9200/software/release/16-9/release_notes/ol-16-9-9200.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 9200 IOS XE 16.9 release notes, CSCvs94235</a> — DopplerGと9200の対応を示す障害記録。"
+  },
+  {
+    "id": "ref356",
+    "html": "<a href=\"https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=14429\" rel=\"noopener noreferrer\" target=\"_blank\">NIST — 400G MACsec Engine on Marvell Alaska C PHYs</a> — X7121M C0の認証実装。"
+  },
+  {
+    "id": "ref357",
+    "html": "<a href=\"https://csrc.nist.gov/projects/cryptographic-algorithm-validation-program/details?product=18346\" rel=\"noopener noreferrer\" target=\"_blank\">NIST — Marvell Alaska C PHYs MACsec Engine</a> — 88X7121Mなどの物理部品番号を列挙。"
+  },
+  {
+    "id": "ref358",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9300/software/release/17-9/command_reference/b_179_9300_cr/system_management_commands.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 9300 IOS XE 17.9 System Management Commands</a> — FPGAレジスタの9300、9500例。"
+  },
+  {
+    "id": "ref359",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9500/software/release/17-15/command_reference/b_1715_9500_cr/interface_and_hardware_commands.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 9500 IOS XE 17.15 Interface and Hardware Commands</a> — DPPの展開名およびTLA診断。"
+  },
+  {
+    "id": "ref360",
+    "html": "<a href=\"https://patents.google.com/patent/US20170054655\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco patent application US20170054655 — Flexible deterministic binary scheduler</a> — DopplerD/DopplerG ASICファミリに言及。特定SKUとの直接対応は示さない。"
+  },
+  {
+    "id": "ref361",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8300-series-edge-platforms/cat-8300-series-edge-qa.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 8300 Edge Platforms FAQ</a> — DopplerベースのEtherSwitchモジュール。"
+  },
+  {
+    "id": "ref362",
+    "html": "<a href=\"https://meraki-go.xgslb-v3.cisco.com/c/en/us/products/collateral/routers/catalyst-8300-series-edge-platforms/catalyst-8000-sm-switch-module-ds.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 8000 SM-Based Switching Modules Data Sheet</a> — UADP 2.0 mini、ホストルータ接続、製品PID。"
+  },
+  {
+    "id": "ref363",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/4000-series-integrated-services-routers-isr/nb-06-sm-x-bas-switc-ds-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — SM-X Based Layer 2 Switching Module Data Sheet</a> — ISR用モジュール。UADP世代表記に矛盾あり。"
+  },
+  {
+    "id": "ref364",
+    "html": "<a href=\"https://community.cisco.com/t5/networking-blogs/introduction-a-new-high-port-density-campus-c9600x-lc-56yl4c/ba-p/4972060\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — C9600X-LC-56YL4C introduction</a> — CDR5M 2.0搭載数。"
+  },
+  {
+    "id": "ref365",
+    "html": "<a href=\"https://patents.google.com/patent/US20150215237A1/en\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — US20150215237A1: Flexible deterministic binary scheduler</a> — 2014-01-25原出願、2015-07-30公開。DopplerD/Gの名称と予約スロット設計。"
+  },
+  {
+    "id": "ref366",
+    "html": "<a href=\"https://patents.google.com/patent/US20230077101A1/en\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — US20230077101A1 / US11824753B2: Network node-to-node connectivity verification</a> — Fig. 2D/2E、内部データパス・制御プレーンとのテストパケット経路。特許実施例。"
+  },
+  {
+    "id": "ref367",
+    "html": "<a href=\"https://petergjones.substack.com/p/doppler-magic-decoder\" rel=\"noopener noreferrer\" target=\"_blank\">Peter Jones — Doppler Magic Decoder (2025-06-17)</a> — 開発関係者の識別表・写真記事。本文で試作・未出荷品を含むと明記。表・写真の内容は未確認。"
+  },
+  {
+    "id": "ref368",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-9500-series-switches/217703-understand-hardware-resources-on-catalys.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Understand Hardware Resources on Catalyst 9000 Switches</a> — UADP 2.0/3.0のEM・LPM・TCAMの差と実機出力。"
+  },
+  {
+    "id": "ref369",
+    "html": "<a href=\"https://patents.google.com/patent/US20250231609A1/en\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — US20250231609A1: Systems and Methods for Power Management in Network Devices</a> — 2024-01-16原出願。Doppler UADPとSilicon Oneを対象例として列挙。"
+  }
+]
