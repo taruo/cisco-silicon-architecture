@@ -92,11 +92,23 @@
       "name": "C3KX-SM-10G",
       "classification": "サービスモジュールPID",
       "deployment": "3560-X / 3750-X",
-      "description": "2×10GE SFP+、アップリンク側Flexible NetFlow、MACsec。ASIC固有名は未特定。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref162\">[162]</a> <a class=\"ref\" href=\"#ref167\">[167]</a>",
+      "description": "2×10GE SFP+、アップリンク側Flexible NetFlow、MACsec。ASIC固有名は未特定。 WALL-E（WallE）は当該サービスモジュールの別名としてCisco技術資料の外部転載に明記。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref162\">[162]</a> <a class=\"ref\" href=\"#ref167\">[167]</a> <a class=\"ref\" href=\"#ref406\">[406]</a> <a class=\"ref\" href=\"#ref167\">[167]</a>",
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2076",
+      "name": "WALL-E / WallE",
+      "classification": "サービスモジュール開発識別",
+      "deployment": "C3KX-SM-10G / 3560-X / 3750-X",
+      "description": "Cisco資料の外部転載にC3KX-SM-10G aka WallE Modules。公式リリースノートにもWall-E interfacesやwalle module。モジュール名であって内部ASICコードや筐体プロジェクト名ではない。",
+      "citations": "実機・技術資料（Cisco資料外部転載）／公式リリースノート <a class=\"ref\" href=\"#ref406\">[406]</a> <a class=\"ref\" href=\"#ref167\">[167]</a> <a class=\"ref\" href=\"#ref408\">[408]</a>",
+      "evidence": "other",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": false
     },
     {
       "id": "entry-0036",
