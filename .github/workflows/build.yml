@@ -1,0 +1,30 @@
+name: Validate and build reference
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Validate source and checked-in reference
+        run: python3 scripts/validate.py
+      - name: Build offline HTML
+        run: python3 scripts/build.py
+      - name: Validate generated reference
+        run: |
+          python3 scripts/validate.py
+          python3 scripts/build.py --check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cisco-silicon-reference
+          path: docs/index.html
