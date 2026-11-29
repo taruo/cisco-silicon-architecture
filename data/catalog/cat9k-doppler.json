@@ -29,14 +29,14 @@
     {
       "id": "entry-1077",
       "evidence": "official",
-      "name": "DOPPLER / UADP 1.0",
-      "classification": "開発系列",
+      "name": "DOPPLER（UADP 1.0）",
+      "classification": "内部ASICコード／公開世代の対応",
       "deployment": "3850",
-      "description": "2017年の公式開発者インタビューに初代DopplerとUADP 2.0の開発経緯。",
+      "description": "2017年の公式開発者インタビューに3850のDopplerチップとUADP 2.0の開発経緯。UADPは公開ASIC系列であり、DOPPLERはチップの内部識別名。全世代のコード対応は未確定。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref347\">[347]</a> <a class=\"ref\" href=\"#ref157\">[157]</a>",
-      "index_category": "other",
+      "index_category": "silicon",
       "index_group": "tech-uadp",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-1078",

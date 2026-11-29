@@ -58,6 +58,7 @@
           },
           "index_category": {
             "enum": [
+              "architecture",
               "silicon",
               "board",
               "function",

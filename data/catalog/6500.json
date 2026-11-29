@@ -22,7 +22,7 @@
       "deployment": "Sup720 / PFC3 / DFC3 / Sup32",
       "description": "PFC3/DFC3の共通転送アーキテクチャ。A/B/BXLで機能・スケールが異なる。",
       "citations": "公式・一次資料 <a href=\"#ref143\">[143]</a> <a href=\"#ref144\">[144]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": false
     },
@@ -106,7 +106,7 @@
       "deployment": "Sup2T / PFC4 / DFC4 / Sup6T",
       "description": "EUREKAとLAMIRAによる検索、Sup6TでL2/L3を統合したPFC4-Eへ発展。",
       "citations": "公式・一次資料 <a href=\"#ref4\">[4]</a> <a href=\"#ref145\">[145]</a> <a href=\"#ref153\">[153]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": false
     },
@@ -166,7 +166,7 @@
       "deployment": "Catalyst 6000/6500",
       "description": "Enhanced Address Recognition Logic。個々のダイではなく機能・世代を指す。",
       "citations": "公式・一次資料 <a href=\"#ref150\">[150]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": false
     },
