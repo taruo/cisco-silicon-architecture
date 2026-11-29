@@ -22,3 +22,5 @@
 - Distinguish common hardware architecture (e.g. HULC), product development project/release (LOTR, MIRAGE), module codename (WALL-E), silicon codename and software release train (AMUR). A source-tree path or CLI hostname supports an identifier but not universal hardware membership or physical-die identity. Distinguish NG3K platform from the NGWC program.
 
 - Keep shared software build targets and UnifiedPlatformList separate from individual product/platform identity. A package's supported-platform list is not a PID mapping. Distinguish configurable hostname/description examples from explicitly identified platforms, and preserve uncertain containment (PIXAR vs INCREDIBLES, EDISON vs ARCHIMEDES).
+
+- Treat OSS-disclosure configuration tables (mem_table.txt) as primary evidence for CHAS/ALIAS/RPBOARDTYPE and configured memory, not proof of commercial shipment, physical ASIC identity, or universal product support. Mark extracted-text-only sources and screenshot failures; distinguish historical design plans from shipped hardware.

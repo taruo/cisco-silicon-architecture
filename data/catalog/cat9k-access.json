@@ -157,6 +157,42 @@
       "index_category": "function",
       "index_group": "campus",
       "caveat": false
+    },
+    {
+      "id": "entry-2087",
+      "name": "QUAKE",
+      "classification": "共通ビルド対象／製品プラットフォーム系列",
+      "deployment": "C9200 / C9200L",
+      "description": "実機のCAT9K_LITEパッケージにRouteProcessor quake、SupportedBoards quake、UnifiedPlatformList quake1/quake2。公式障害一覧にもQuake PSU。UADP miniのASICコードDOPPLER Gとは別。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref431\">[431]</a> <a class=\"ref\" href=\"#ref432\">[432]</a> <a class=\"ref\" href=\"#ref433\">[433]</a> <a class=\"ref\" href=\"#ref435\">[435]</a>",
+      "evidence": "other",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2088",
+      "name": "QUAKE1",
+      "classification": "プラットフォーム・メモリ構成識別",
+      "deployment": "C9200L候補",
+      "description": "mem_table.txtのRPBOARDTYPE NGWC-QUAKE1、2GB構成、IOSd割当675MB。C9200Lの公称2GBに整合。個別PIDの直接対応は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref430\">[430]</a> <a class=\"ref\" href=\"#ref434\">[434]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2089",
+      "name": "QUAKE2",
+      "classification": "プラットフォーム・メモリ構成識別",
+      "deployment": "C9200候補（CXへの適用未確定）",
+      "description": "mem_table.txtのNGWC-QUAKE2、4GB構成、IOSd割当800MB。C9200/CXの公称4GBと整合。個別PIDの直接対応は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref430\">[430]</a> <a class=\"ref\" href=\"#ref434\">[434]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }
