@@ -14,3 +14,5 @@
 - Never merge identical URLs or silicon names solely on string equality. Preserve stable IDs and document the scope of individual claims.
 - Run python3 -m unittest discover -s scripts -p 'test_*.py', python3 scripts/build.py --check (after regenerating), and python3 scripts/audit.py --output research-audit.json. The audit is an inventory, not a fact check.
 - Follow research/ROADMAP.md for technical research priorities; preserve existing evidence and explicitly distinguish unknown from inapplicable.
+
+- reference_label and evidence_scope preserve the existing bibliographic label and claimed scope; they do not assert independent verification. Record exact page/slide/section in locator when known. Distinguish publication_date from updated_at; do not promote a community discussion or independent article to official evidence solely because it is hosted by Cisco or cites Cisco.

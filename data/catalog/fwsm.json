@@ -4,13 +4,13 @@
   "records": [
     {
       "id": "entry-0140",
-      "evidence": "pending",
+      "evidence": "official",
       "name": "KPLUS",
-      "classification": "候補：開発環境識別",
-      "deployment": "候補：WS-SVC-FWM-1",
-      "description": "候補：kplus-buildという文字列",
-      "citations": "出典未特定・未確認（検索用候補）",
-      "index_category": "other",
+      "classification": "ビルドホスト識別文字列",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "Cisco公式ガイドのメンテナンスイメージ2.1(2)のshow version例にkplus-build-lx.cisco.com（2004年11月18日ビルド）を確認。KPLUSの正式な製品・ASICコード名としての意味は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref386\">[386]</a>",
+      "index_category": "diagnostic",
       "index_group": "security",
       "caveat": true
     },

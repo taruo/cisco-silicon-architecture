@@ -9,7 +9,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKARC-3467（2015、外部ミラー）",
+    "evidence_scope": "K1/K2/K5/K10の世代区分",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref2",
@@ -21,31 +25,43 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco RST-4500（2005）",
+    "evidence_scope": "PPE/FFEアーキテクチャ",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref3",
     "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/116648-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco ELAM Overview</a> — Sup720のSuperman、Sup2TのEureka",
     "url": "https://www.cisco.com/c/en/us/support/docs/switches/nexus-7000-series-switches/116648-technote-product-00.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "support_document",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco ELAM Overview",
+    "evidence_scope": "Sup720のSuperman、Sup2TのEureka",
+    "locator": "ELAM Overview",
+    "updated_at": "2016-09-27"
   },
   {
     "id": "ref4",
     "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/116644-technote-product-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 6500 Sup2T ELAM Procedure</a> — Eureka/Lamiraの役割",
     "url": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6500-series-switches/116644-technote-product-00.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "support_document",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco Catalyst 6500 Sup2T ELAM Procedure",
+    "evidence_scope": "Eureka/Lamiraの役割",
+    "locator": "Supervisor Engine 2T ELAM procedure",
+    "updated_at": "2013-10-21"
   },
   {
     "id": "ref5",
@@ -57,43 +73,59 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco DC Solution Book（韓国語）",
+    "evidence_scope": "Nexus ASICコード対照表。型番表記は要照合",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref6",
     "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/cloud_edge/c8500/software-configuration-guide/c8500-software-config-guide/overview-of-c8500/overview-c8500.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 8500 / 8500L configuration guide</a> — QFP 3.0とソフトウェアデータプレーン",
     "url": "https://www.cisco.com/c/en/us/td/docs/routers/cloud_edge/c8500/software-configuration-guide/c8500-software-config-guide/overview-of-c8500/overview-c8500.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "configuration_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco Catalyst 8500 / 8500L configuration guide",
+    "evidence_scope": "QFP 3.0とソフトウェアデータプレーン",
+    "locator": "Overview",
+    "updated_at": null
   },
   {
     "id": "ref7",
     "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8500-series-edge-platforms/white-paper-c11-2395855.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 8500 Architecture White Paper</a> — QFP 3.0、メッシュ構成、仮想単一NPU",
     "url": "https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8500-series-edge-platforms/white-paper-c11-2395855.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco Catalyst 8500 Architecture White Paper",
+    "evidence_scope": "QFP 3.0、メッシュ構成、仮想単一NPU",
+    "locator": null,
+    "updated_at": "2021-04-26"
   },
   {
     "id": "ref8",
     "html": "<a href=\"https://community.cisco.com/t5/switching/mls-qos-on-3560-and-3750-srr-queue-bandwidth-limit/m-p/1862741/highlight/true\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: ASIC mappings / SRR queue</a> — 2960-24TCのSasquatch-CR候補。投稿者による推定を含む。",
     "url": "https://community.cisco.com/t5/switching/mls-qos-on-3560-and-3750-srr-queue-bandwidth-limit/m-p/1862741/highlight/true",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco Community",
+    "document_type": "community_thread",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco Community: ASIC mappings / SRR queue",
+    "evidence_scope": "2960-24TCのSasquatch-CR候補。投稿者による推定を含む。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref9",
@@ -105,7 +137,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: Port ASIC対応の確認",
+    "evidence_scope": "show platform pm if-numbersの読み方。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref10",
@@ -117,79 +153,107 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Catalyst 9300/3850/3650 Silent Reloads",
+    "evidence_scope": "Doppler診断ツール、ASIC version、スタックレジスタ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref11",
     "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9500-series-switches/nb-06-cat9500-architecture-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9500 Architecture</a> — UADP 2.0 XL/3.0、プロセス、転送容量、バッファ。",
     "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9500-series-switches/nb-06-cat9500-architecture-cte-en.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: Catalyst 9500 Architecture",
+    "evidence_scope": "UADP 2.0 XL/3.0、プロセス、転送容量、バッファ。",
+    "locator": null,
+    "updated_at": "2025-12-19"
   },
   {
     "id": "ref12",
     "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9600-series-switches/nb-06-cat9600-architecture-cte-en.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9600 Architecture</a> — Sup-1のUADP 3.0×3、x86 CPU。",
     "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9600-series-switches/nb-06-cat9600-architecture-cte-en.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: Catalyst 9600 Architecture",
+    "evidence_scope": "Sup-1のUADP 3.0×3、x86 CPU。",
+    "locator": null,
+    "updated_at": "2024-07-12"
   },
   {
     "id": "ref13",
     "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9000/white-paper-c11-742388.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 9000 QoS and Queuing</a> — 9300のASIC/コア単位バッファ、9400の集中型転送。",
     "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9000/white-paper-c11-742388.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: Catalyst 9000 QoS and Queuing",
+    "evidence_scope": "9300のASIC/コア単位バッファ、9400の集中型転送。",
+    "locator": null,
+    "updated_at": "2020-09-13"
   },
   {
     "id": "ref14",
     "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/15-1/XE_330SG/system/messages/sem_15_1/emsg1.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Catalyst 4500 System Message Guide 15.1(1)SG</a> — K5IPSLA、K5NETFLOWLITEのFPGA名と機能。",
     "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/15-1/XE_330SG/system/messages/sem_15_1/emsg1.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "system_message_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: Catalyst 4500 System Message Guide 15.1(1)SG",
+    "evidence_scope": "K5IPSLA、K5NETFLOWLITEのFPGA名と機能。",
+    "locator": "Messages and Recovery Procedures",
+    "updated_at": "2012-04-19"
   },
   {
     "id": "ref15",
     "html": "<a href=\"https://community.cisco.com/t5/security-knowledge-base/fwsm-network-processors-np-roles-and-functionality/ta-p/3127300\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Community: FWSM network processors roles</a> — NP1/NP2、NP3、Control Pointの役割。",
     "url": "https://community.cisco.com/t5/security-knowledge-base/fwsm-network-processors-np-roles-and-functionality/ta-p/3127300",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
-    "publication_date": null,
+    "publisher": "Rama Darbha (Cisco Community)",
+    "document_type": "community_article",
+    "publication_date": "2010-08-23",
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco Community: FWSM network processors roles",
+    "evidence_scope": "NP1/NP2、NP3、Control Pointの役割。",
+    "locator": "NP1/NP2, NP3, Control Point; comments 2010-08-24",
+    "updated_at": "2019-03-08"
   },
   {
     "id": "ref16",
     "html": "<a href=\"https://docs.manage.security.cisco.com/cdfmc/c_off-load_large_flows.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Secure Firewall Large flow offloads</a> — 4100/9300のNICハードウェアオフロード。CRUZ名称自体は未裏付け。",
     "url": "https://docs.manage.security.cisco.com/cdfmc/c_off-load_large_flows.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "configuration_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: Secure Firewall Large flow offloads",
+    "evidence_scope": "4100/9300のNICハードウェアオフロード。CRUZ名称自体は未裏付け。",
+    "locator": "Large flow offloads",
+    "updated_at": null
   },
   {
     "id": "ref17",
@@ -201,19 +265,27 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKDCN-3020（SlideShare掲載）",
+    "evidence_scope": "スライド8のASICとプラットフォーム対応。タイトルと実際の資料内容が異なる外部ミラー。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref18",
     "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/acl-tcam-in-cisco-cloud-scale-asics-for-nexus-9000-series-switches-white-paper.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Classification TCAM with CloudScale ASICs</a> — Table 1/2：ASIC型番、帯域、プロセス、ダイ、スライス、バッファ。",
     "url": "https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/acl-tcam-in-cisco-cloud-scale-asics-for-nexus-9000-series-switches-white-paper.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: Classification TCAM with CloudScale ASICs",
+    "evidence_scope": "Table 1/2：ASIC型番、帯域、プロセス、ダイ、スライス、バッファ。",
+    "locator": "Tables 1–2",
+    "updated_at": "2023-08-25"
   },
   {
     "id": "ref19",
@@ -225,7 +297,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Troubleshoot Catalyst 9800 WLC",
+    "evidence_scope": "QFP、ソフトウェアCPP、Dopplerのデータプレーン区分。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref20",
@@ -237,55 +313,75 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Catalyst 9800-40/-80 Deployment Guide",
+    "evidence_scope": "40/80 GbpsクラスのWLC。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref21",
     "html": "<a href=\"https://null.53bits.co.uk/page/asr1000-hardware-overview\" rel=\"noopener noreferrer\" target=\"_blank\">53bits: ASR1000 Hardware Overview</a> — POPEYE、SPINACH、YODAのコード名とコア数。非公式二次資料。",
     "url": "https://null.53bits.co.uk/page/asr1000-hardware-overview",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "53bits",
+    "document_type": "independent_technical_article",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "53bits: ASR1000 Hardware Overview",
+    "evidence_scope": "POPEYE、SPINACH、YODAのコード名とコア数。非公式二次資料。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref22",
     "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/routers/asr1000/install/guide/asr1routers/asr-1000-series-hig/asr-hig-esp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: ASR1000 Embedded Services Processors installation guide</a> — ESP200の複数QFP構成。世代表記には混在あり。",
     "url": "https://www.cisco.com/c/en/us/td/docs/routers/asr1000/install/guide/asr1routers/asr-1000-series-hig/asr-hig-esp.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "hardware_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: ASR1000 Embedded Services Processors installation guide",
+    "evidence_scope": "ESP200の複数QFP構成。世代表記には混在あり。",
+    "locator": "Cisco ASR 1000 Series Routers Embedded Services Processors",
+    "updated_at": null
   },
   {
     "id": "ref23",
     "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/q-and-a-c67-452124.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: ASR1000 FAQ</a> — 1001-HX/1002-HXの60/100 Gbps上限。",
     "url": "https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/q-and-a-c67-452124.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "faq",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: ASR1000 FAQ",
+    "evidence_scope": "1001-HX/1002-HXの60/100 Gbps上限。",
+    "locator": null,
+    "updated_at": "2020-04-30"
   },
   {
     "id": "ref24",
     "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-1000-series-aggregation-services-routers/110531-asr-packet-drop.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: ASR1000 packet drops</a> — QFPの運用診断。",
     "url": "https://www.cisco.com/c/en/us/support/docs/routers/asr-1000-series-aggregation-services-routers/110531-asr-packet-drop.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "support_document",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: ASR1000 packet drops",
+    "evidence_scope": "QFPの運用診断。",
+    "locator": "Packet Flow; High Utilization of QFP",
+    "updated_at": "2024-11-07"
   },
   {
     "id": "ref25",
@@ -297,7 +393,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Verify SPAN and ERSPAN on Catalyst 9000",
+    "evidence_scope": "FEDポート対応とDopplerレジスタの確認。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref26",
@@ -309,7 +409,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Catalyst 8500 data sheet",
+    "evidence_scope": "モデル別仕様とインターフェース構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref27",
@@ -321,7 +425,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: 3825 Hardware",
+    "evidence_scope": "EtherSwitchモジュールの起動ログ：PowerPC 405/Yeti、125 MHz。3750全機種の証明ではない。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref28",
@@ -333,7 +441,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Thread Dump: WS-C2960-24TC-S board study",
+    "evidence_scope": "Components / Overview：Yeti-2、08-0718-01、98P1561 GE14。実機基板調査・非公式。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref29",
@@ -345,7 +457,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Thread Dump: WS-C2960-48TT-L board study",
+    "evidence_scope": "基板調査、PowerPC405、Yeti-2。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref30",
@@ -357,7 +473,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKIOT-2104 (2024), slide 15",
+    "evidence_scope": "IE9300とC9200XでDoppler Gを共用。ページ画像確認済。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref31",
@@ -369,7 +489,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco DevNet: CAT 9000v",
+    "evidence_scope": "Doppler D dataplane の仮想実装。特定の物理SKUとの対応は示さない。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref32",
@@ -381,7 +505,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Troubleshoot Hardware Issues on Catalyst 4500/4000",
+    "evidence_scope": "show version / show module の例：WS-C4507R、WS-X4515、Dagobah rev63、Swamp rev24。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref33",
@@ -393,7 +521,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco security advisory cisco-sa-20180328-bfd",
+    "evidence_scope": "Supervisor 6L-EをK5と明記。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref34",
@@ -405,7 +537,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Troubleshooting Tools to Analyze High CPU, Sup720 Architecture, slide 15",
+    "evidence_scope": "Sup720基板構成図。Superman、Tycho、Hyperion、Pinnacle、Mistralの役割。ページ画像確認済。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref35",
@@ -417,7 +553,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "53bits: 6500/7600 Forwarding Hardware",
+    "evidence_scope": "EARL7.5のSupertycho統合およびKuma lookup bus。非公式技術資料。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref36",
@@ -429,7 +569,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: FWSM show console-output",
+    "evidence_scope": "FWSM 4.1(11)0：IBM NP4GS3をdev 4,5,6で認識。実機ログ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref37",
@@ -441,7 +585,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "European patent EP1774434B1: Architecture of a network processor",
+    "evidence_scope": "IBM NP4GS3のRainierという名称を明示。FWSM搭載の証明は[36]。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref38",
@@ -453,7 +601,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: ASA 5512-X upgrade",
+    "evidence_scope": "Saleen / Spyker / Kenton の機種対応を説明。コミュニティ回答。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref39",
@@ -465,7 +617,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASA 9.4(x) release notes",
+    "evidence_scope": "CSCus14568、CSCus49405、CSCuu75675：Spyker、Saleen、Kenton。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref40",
@@ -477,7 +633,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASA-SM IOS command reference",
+    "evidence_scope": "show module例：WS-SVC-ASA-SM1のBase PID欄にTRIFECTA。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref41",
@@ -489,7 +649,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Firepower FXOS 2.3(1) release notes",
+    "evidence_scope": "CSCvn23221：Cruz ASIC。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref42",
@@ -501,7 +665,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Firepower FXOS 2.6(1) release notes",
+    "evidence_scope": "CSCvo58998：Cruz adapterとオフロードパケット。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref43",
@@ -513,7 +681,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco FXOS 2.2(2) release notes",
+    "evidence_scope": "アダプタのcruzbootイメージファイル例。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref44",
@@ -525,7 +697,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: FTD ASA(LINA) engine syslog",
+    "evidence_scope": "LINAとASAエンジンの同義関係。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref45",
@@ -537,7 +713,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Configure SPAN on ACI",
+    "evidence_scope": "FX3 (Sundown) 表記。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref46",
@@ -549,7 +729,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco 3504 Wireless Controller installation guide",
+    "evidence_scope": "POSTログのWLC-Kukri、core_mask=0xf、num_cores=4。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref47",
@@ -561,7 +745,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 9800-L hardware installation guide",
+    "evidence_scope": "KATARのMSR設定値。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref48",
@@ -573,7 +761,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: C9800-L-F upgrade",
+    "evidence_scope": "show versionのKATARおよびRP type qwlc。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref49",
@@ -585,7 +777,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: Introducing ASR1001-HX",
+    "evidence_scope": "Yoda 1基、62 PPE、4スレッド/PPE、60Gbps級。Ciscoブログ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref50",
@@ -597,7 +793,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKARC-3603 (2017), slides 18, 25",
+    "evidence_scope": "ASR1001-HX/1002-HXのYoda 1/2基とインターコネクトの構成図。ページ画像確認済。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref51",
@@ -609,7 +809,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: ASR1001-X crash",
+    "evidence_scope": "CPPDRV割り込みログにLuke(0)。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref52",
@@ -621,7 +825,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR1001-HX/1002-HX hardware guide",
+    "evidence_scope": "Yoda温度センサー表示。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref53",
@@ -633,7 +841,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Recover the Password on XE-SDWAN",
+    "evidence_scope": "ASR1001-HX ROMMONログにAstro enabled。役割や物理型番は特定しない。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref54",
@@ -645,7 +857,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Blog: 100G Service Edge to Catalyst 8500",
+    "evidence_scope": "C8500-20X6C：QFP 4基、896 PPE、3584スレッド。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref55",
@@ -657,7 +873,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco IOS XE SD-WAN 17.9 release notes",
+    "evidence_scope": "CSCwe81991：C8500Lのqfp-ucode-fugazi。ソフトウェア識別を確認。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref56",
@@ -669,7 +889,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Askbow: HULC LED process on 2960",
+    "evidence_scope": "LOTRとSasquatchの説明を掲載する非公式技術記事。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref57",
@@ -681,7 +905,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: MQC to MLS QoS conversion tool",
+    "evidence_scope": "Sasquatch系2960〜3750-XのQoS。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref58",
@@ -693,7 +921,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "MLS MQC QoS converter (external copy)",
+    "evidence_scope": "Sasquatch/CR、4G、8Gの名称。機種対応や数字の意味は未確定。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref59",
@@ -705,7 +937,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: ELAM capture",
+    "evidence_scope": "Superman / TychoをELAMのASIC引数として指定。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref60",
@@ -717,7 +953,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco DevNet Nexus Dashboard EntityListTopologyNodeDto",
+    "evidence_scope": "ASIC列挙値にDONNER, MILLER, SUGARBOWL, HOMEWOOD, HEAVENLY, WOLFRIDGE, SUNDOWN。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref61",
@@ -729,7 +969,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKARC-2000 (2022), p.31",
+    "evidence_scope": "ASR 9000 line-card silicon evolution; 日本語資料にも同様の世代表を掲載",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref62",
@@ -741,7 +985,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco SP Router Portfolio Update (2022)",
+    "evidence_scope": "5世代のNPU、FIA、Crossbarと性能",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref63",
@@ -753,7 +1001,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: Understanding the Fabric",
+    "evidence_scope": "ファブリックの構成・診断",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref64",
@@ -765,19 +1017,27 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR 9900 Fabric Architecture",
+    "evidence_scope": "ファブリック構成",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref65",
     "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/220131-troubleshoot-punt-fabric-data-path-failu.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco: Troubleshoot Punt Fabric Data Path Failure</a> — Tomahawk・Lightspeedのパントパス",
     "url": "https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/220131-troubleshoot-punt-fabric-data-path-failu.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "support_document",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco: Troubleshoot Punt Fabric Data Path Failure",
+    "evidence_scope": "Tomahawk・Lightspeedのパントパス",
+    "locator": "不具合一覧 CSCwb64255",
+    "updated_at": "2023-01-09"
   },
   {
     "id": "ref66",
@@ -789,7 +1049,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "EZchip Form 20-F (2014年度)",
+    "evidence_scope": "Marvell・Cisco向けカスタムNPUの契約",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref67",
@@ -801,7 +1065,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "EZchip NP4-C 開発契約",
+    "evidence_scope": "SEC提出契約書",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref68",
@@ -813,7 +1081,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "EZchip NP5-C 開発契約",
+    "evidence_scope": "SEC提出契約書",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref69",
@@ -825,7 +1097,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: Understand ASR 9000 Series Line Card Types",
+    "evidence_scope": "世代とラインカード型番",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref70",
@@ -837,7 +1113,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: Valhalla, Ryan, Jetfire…",
+    "evidence_scope": "初期ラインカードの識別名",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref71",
@@ -849,7 +1129,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "IOS XR 24.2.21 Release Notes",
+    "evidence_scope": "show fpd package の機種別一覧",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref72",
@@ -861,7 +1145,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "IOS XR 6.1.4 Release Notes",
+    "evidence_scope": "旧世代FPDの識別名",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref73",
@@ -873,7 +1161,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "IOS XR FPD Upgrade Guide",
+    "evidence_scope": "ファームウェアとハードウェアの対応",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref74",
@@ -885,7 +1177,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Field Notice FN74306",
+    "evidence_scope": "Akido・TAMFW更新依存関係",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref75",
@@ -897,7 +1193,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIAP: ASR 9000 Security Target, pp.11–13",
+    "evidence_scope": "CPU・MACsec用PHYの型番",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref76",
@@ -909,7 +1209,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR 9000 Overview and Physical Description",
+    "evidence_scope": "CMP、同期回路、RSP/RP構成",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref77",
@@ -921,7 +1225,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco: TR and SE Comparison",
+    "evidence_scope": "QoS・FIBなどのリソース差",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref78",
@@ -933,7 +1241,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: Boot-up errors with A9K-RSP",
+    "evidence_scope": "STARKADとZARLINKの診断ログ",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref79",
@@ -945,7 +1257,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Catalyst 9200CX/9300X/9300LM/9500X ST (VID11464)",
+    "evidence_scope": "CPU、MACsec PHY",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref80",
@@ -957,7 +1273,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Catalyst 9300/9400/9500/9600 ST (VID11463)",
+    "evidence_scope": "CPU型番",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref81",
@@ -969,7 +1289,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Firepower 2100 ASA 9.12 ST (VID11090)",
+    "evidence_scope": "CPU・OCTEON III",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref82",
@@ -981,7 +1305,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Firepower 4100/9300 FTD 7.4 ST (VID11516)",
+    "evidence_scope": "CPU、NITROX、Supervisor",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref83",
@@ -993,7 +1321,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ASR1000/ISR4000/Catalyst 8300・8500 IOS XE ST (VID11208)",
+    "evidence_scope": "CPUと外部暗号処理環境",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref84",
@@ -1005,7 +1337,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Nexus 9000 EUCC Security Target",
+    "evidence_scope": "機種別CPU",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref85",
@@ -1017,7 +1353,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Catalyst 9800 Wireless Controllers ST (VID11456)",
+    "evidence_scope": "WLCとAPのSoC",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref86",
@@ -1029,7 +1369,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST FIPS 140-2 #2002 Catalyst 6500",
+    "evidence_scope": "MACsec ASICと評価対象基板",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref87",
@@ -1041,7 +1385,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST FIPS 140-2 #2116 Catalyst 4500",
+    "evidence_scope": "XGSTUB/RADIAN",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref88",
@@ -1053,7 +1401,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST FIPS 140-2 #2979 ASA, Table 7",
+    "evidence_scope": "機種別暗号プロセッサ",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref89",
@@ -1065,7 +1417,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST FIPS #1657",
+    "evidence_scope": "3560-X/3750-X認証",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref90",
@@ -1077,7 +1433,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP AES #1426",
+    "evidence_scope": "ALKINDI",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref91",
@@ -1089,7 +1449,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP AES #1427",
+    "evidence_scope": "GANITA",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref92",
@@ -1101,7 +1465,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP AES #1589",
+    "evidence_scope": "RADIAN",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref93",
@@ -1113,7 +1481,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP AES #2057",
+    "evidence_scope": "XGSTUB",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref94",
@@ -1125,7 +1497,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP AES #2736",
+    "evidence_scope": "GARUDA",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref95",
@@ -1137,7 +1513,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP AES #1024",
+    "evidence_scope": "RUMI AES",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref96",
@@ -1149,7 +1529,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP CCM #11",
+    "evidence_scope": "AMAC",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref97",
@@ -1161,7 +1545,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP MSC MACsec",
+    "evidence_scope": "ASIC内蔵MACsecブロック",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref98",
@@ -1173,7 +1561,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP C1673",
+    "evidence_scope": "SEC、Stardust",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref99",
@@ -1185,7 +1577,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP A9014",
+    "evidence_scope": "Silicon One暗号実装",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref100",
@@ -1197,7 +1593,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST FIPS #2421",
+    "evidence_scope": "Aironet無線チップ認証",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref101",
@@ -1209,7 +1609,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST FIPS #2745",
+    "evidence_scope": "Aironet無線チップ認証",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref102",
@@ -1221,7 +1625,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "DeviWiki AIR-CAP3502E-A-K9",
+    "evidence_scope": "部品調査、Raven",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref103",
@@ -1233,7 +1641,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP Aironet 3800 88F6920",
+    "evidence_scope": "Marvell SoC",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref104",
@@ -1245,7 +1657,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP Aironet 3800 88W8964C",
+    "evidence_scope": "無線チップ",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref105",
@@ -1257,7 +1673,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: AIR-AP3802E boot",
+    "evidence_scope": "BARBADOS-3K",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref106",
@@ -1269,7 +1689,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: AIR-AP2802I board selection",
+    "evidence_scope": "2802でもBarbados-3K表示が見られる",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref107",
@@ -1281,7 +1705,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: 1562i boot",
+    "evidence_scope": "Milos",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref108",
@@ -1293,7 +1721,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community: AP1852I boot capture",
+    "evidence_scope": "stile_lm_ft_corsica",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref109",
@@ -1305,7 +1737,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco CleanAir Design Guide",
+    "evidence_scope": "SAgE、干渉解析",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref110",
@@ -1317,7 +1753,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cognio patent US7254191B2",
+    "evidence_scope": "SAgE内部機能ブロック。製品実装を保証しない",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref111",
@@ -1329,7 +1769,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "FCC 9120 Chillwave test report",
+    "evidence_scope": "補助無線名",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref112",
@@ -1341,7 +1785,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "FCC 9130 Chillwave test report",
+    "evidence_scope": "補助無線名",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref113",
@@ -1353,7 +1801,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Tech Club WLAN (2020), p.19",
+    "evidence_scope": "C9120/C9130基板写真",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref114",
@@ -1365,7 +1817,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "FCC ID LDKBRB4K1779",
+    "evidence_scope": "Aironet 4800の認証識別子",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref115",
@@ -1377,7 +1833,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "WatchMySys: Meraki bootloader analysis (2024)",
+    "evidence_scope": "基板名と機種の対応",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref116",
@@ -1389,7 +1849,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Linux stable: MR26 device-tree patch",
+    "evidence_scope": "VENOMと部品一覧",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref117",
@@ -1401,7 +1865,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Linux MR32 DTS",
+    "evidence_scope": "ESPRESSO基板",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref118",
@@ -1413,7 +1881,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Wi-Fi Networking News, March 2004",
+    "evidence_scope": "AirespaceのAtherosコードライセンスとSplit MAC",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref119",
@@ -1425,7 +1897,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Atheros 2004 Form 10-K",
+    "evidence_scope": "Airespaceを採用顧客として記載",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref120",
@@ -1437,7 +1913,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Partner Update Switching (2010), pp.52–57",
+    "evidence_scope": "S88G構成・統合・リソース・MIC",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref121",
@@ -1449,7 +1929,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Catalyst 3560 troubleshooting",
+    "evidence_scope": "HFTM / HQATMの機能",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref122",
@@ -1461,7 +1945,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco EtherSwitch サービス モジュール機能ガイド",
+    "evidence_scope": "MIRAGEファームウェアパス",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref123",
@@ -1473,7 +1961,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Catalyst 3560G 実機ログ",
+    "evidence_scope": "src-hulc/src-sasq/hulc_tcam.c",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref124",
@@ -1485,7 +1977,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Strider 貿易記録",
+    "evidence_scope": "STRIDER88GSCR 28nm、搭載先未特定",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref125",
@@ -1497,7 +1993,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ME3600X-24FS-M 実機ログ",
+    "evidence_scope": "WHALES boot loader、PowerPC8572",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref126",
@@ -1509,7 +2009,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ME3800X 実機ログ",
+    "evidence_scope": "WHALES boot loader",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref127",
@@ -1521,7 +2025,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "53bits: ME3600/ME3800 Hardware & Software",
+    "evidence_scope": "NILE、バッファ、外部メモリ",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref128",
@@ -1533,7 +2041,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "53bits: ME3600X/ME3800X Buffer Oversubscription",
+    "evidence_scope": "NILEごとのポート・バッファ配置",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref129",
@@ -1545,7 +2057,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ME3600X データシート",
+    "evidence_scope": "転送機能・装置仕様",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref130",
@@ -1557,7 +2073,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ME3800X データシート",
+    "evidence_scope": "キャリアEthernet ASIC、H-QoS、MPLS",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref131",
@@ -1569,7 +2089,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ME3800X/3600X 技術資料（外部転載）",
+    "evidence_scope": "基板構成図、NILE、周辺部品",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref132",
@@ -1581,7 +2105,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ME3600X-24CX 実機ログ",
+    "evidence_scope": "Blowhole・Handoff・PSoCバージョン",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref133",
@@ -1593,7 +2121,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ASR903 MIB Specifications Guide",
+    "evidence_scope": "RSP1のNile 0/1温度センサー",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref134",
@@ -1605,7 +2137,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "53bits: ASR920 Overview",
+    "evidence_scope": "CYLON、12MBバッファ、周辺FPGA",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref135",
@@ -1617,7 +2153,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ASR920 IOS XE Image Management",
+    "evidence_scope": "UEA ROMMON識別",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref136",
@@ -1629,7 +2169,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ASR900 ROMMON upgrade",
+    "evidence_scope": "RSP3 ARAD-0温度、PCI識別",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref137",
@@ -1641,7 +2185,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ASR900 RSP Data Sheet",
+    "evidence_scope": "RSP1/2/3型番・帯域",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref138",
@@ -1653,7 +2201,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "ASR920 実機起動ログ",
+    "evidence_scope": "CYLONとUEA",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref139",
@@ -1665,7 +2217,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "CSCwe27336 不具合情報転載",
+    "evidence_scope": "UEA_MGR、CYLON ASIC、HANDOFF FPGA",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref140",
@@ -1677,7 +2233,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco IOS XR System Management Command Reference",
+    "evidence_scope": "Lightspeed iTCAM分割、MAP-T設定例",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref141",
@@ -1689,7 +2249,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco IOS Virtual Switch Command Reference — show asic-version, VS-54–55",
+    "evidence_scope": "ASIC識別名・機能定義・CLI例",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref142",
@@ -1701,7 +2265,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Sup32 PISA コマンドリファレンス — show asic-version",
+    "evidence_scope": "LYRA、POLARIS、R2D2、TITAN、VELA等",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref143",
@@ -1713,7 +2281,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco PFC/DFC/CFC FAQ",
+    "evidence_scope": "EARL7とPFC3/DFC3の関係",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref144",
@@ -1725,7 +2297,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Supervisor Engine 32 Data Sheet",
+    "evidence_scope": "Sup1A、Sup2、Sup32、Sup720比較",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref145",
@@ -1737,7 +2313,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 6500/6800 Supervisor 6T Architecture White Paper",
+    "evidence_scope": "FIRE、PFC4-E、ファブリック、パケットウォーク",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref146",
@@ -1749,7 +2329,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco 7600 RSP720-10GE advisory — ASIC inventory",
+    "evidence_scope": "KAILASH FPGAとRSP720のASIC一覧",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref147",
@@ -1761,7 +2345,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "53bits: 6500/7600 QoS on LAN Cards (WS-X69xx & SUP2T)",
+    "evidence_scope": "実機PID・ASIC個数・リビジョン",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref148",
@@ -1773,7 +2361,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — WS-X6748 Port-ASIC mapping",
+    "evidence_scope": "ROHINI、JANUS、SSAの実装",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref149",
@@ -1785,7 +2377,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — WS-X6704-10GE linecard",
+    "evidence_scope": "ASIC一覧の実機例",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref150",
@@ -1797,7 +2393,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Sup32 PISA System Message Guide — Acronyms",
+    "evidence_scope": "EARLの正式名称、Constellation WAN",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref151",
@@ -1809,7 +2409,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Sup32 PISA System Message Guide — recovery",
+    "evidence_scope": "Constellation bus、MEDUSA、Hyperion",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref152",
@@ -1821,7 +2425,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco IOS 15.2(1)SY Release Notes",
+    "evidence_scope": "Ringer、Estelle等のカード識別名",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref153",
@@ -1833,7 +2441,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Sup2T Data Sheet",
+    "evidence_scope": "PFC4の機能と仕様",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref154",
@@ -1845,7 +2457,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Determine Supervisor module type",
+    "evidence_scope": "Supervisor構成、PIDとPFC/MSFCの対応",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref155",
@@ -1857,7 +2473,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 2K/3K Security Target VID10687, pp.12–13",
+    "evidence_scope": "PowerPC表記、認証対象機種",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref156",
@@ -1869,7 +2489,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 3650/3850 Security Target VID10940, Tables 5/8",
+    "evidence_scope": "CN6230、対象SKU",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref157",
@@ -1881,7 +2505,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST FIPS #2341, pp.5,12",
+    "evidence_scope": "NGWC、NG3K、Doppler、認証アルゴリズム",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref158",
@@ -1893,7 +2521,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Converged Access Architecture (2013), pp.116–119",
+    "evidence_scope": "3850基板、ASIC内部、パケット処理",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref159",
@@ -1905,7 +2537,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 9000 eBook, pp.64–65",
+    "evidence_scope": "UADP 1.0/1.1比較",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref160",
@@ -1917,7 +2553,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKCRS-3146（外部転載）",
+    "evidence_scope": "CPU Complex、3K世代比較、StackWise、PDS",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref161",
@@ -1929,7 +2569,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 3750G 基板分解記録",
+    "evidence_scope": "Yeti、Sasquatch-I、MAX3780CCQ。非公式",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref162",
@@ -1941,7 +2585,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 3750-X/3560-X Datasheet",
+    "evidence_scope": "StackWise Plus、サービスモジュール",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref163",
@@ -1953,7 +2601,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 3750 Series Datasheet",
+    "evidence_scope": "StackWise、製品世代",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref164",
@@ -1965,7 +2617,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 3650 Datasheet",
+    "evidence_scope": "StackWise-160、SKU",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref165",
@@ -1977,7 +2633,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 3850 Datasheet",
+    "evidence_scope": "StackWise-480、SKU",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref166",
@@ -1989,7 +2649,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco 3850 Online Diagnostics",
+    "evidence_scope": "Doppler、MBIST、スタックループバック",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref167",
@@ -2001,7 +2665,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco 3750-X/3560-X Release Notes",
+    "evidence_scope": "C3KX-SM-10G、POST",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref168",
@@ -2013,7 +2681,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 3750-X/3560-X FAQ（外部転載）",
+    "evidence_scope": "EとXのポートASIC、Fabricの共通性",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref169",
@@ -2025,7 +2697,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "IOS XR 6.5.1 リリースノート",
+    "evidence_scope": "FPD package：MPA、RSP5",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref170",
@@ -2037,7 +2713,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "IOS XR 7.10.2 Release Notes",
+    "evidence_scope": "FPD package：Tomahawk、Lightspeed、Lightspeed Plus",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref171",
@@ -2049,7 +2729,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "参照資料140と同一文書",
+    "evidence_scope": "FPD表示例（同文書内の別項目）。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref172",
@@ -2061,7 +2745,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR 9000 VSM Data Sheet",
+    "evidence_scope": "CPUコア、メモリ、バックプレーン仕様",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref173",
@@ -2073,7 +2761,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR 9000 ISM Data Sheet",
+    "evidence_scope": "アプリケーションCPUとIOS XR CPU",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref174",
@@ -2085,7 +2777,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR 9900 SFC2 / SFC-S / SFC-T Data Sheet",
+    "evidence_scope": "ファブリックプレーン構成",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref175",
@@ -2097,7 +2793,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco RSP440 Data Sheet",
+    "evidence_scope": "単一・二重RSPの帯域",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref176",
@@ -2109,7 +2809,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco RSP880 Data Sheet",
+    "evidence_scope": "ファブリック容量",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref177",
@@ -2121,7 +2825,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco RSP5 Data Sheet",
+    "evidence_scope": "シャーシ別スロット帯域、DRAM、VOQ",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref178",
@@ -2133,7 +2841,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR 9000 Functional Description",
+    "evidence_scope": "RSP・RP・ファブリック構成",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref179",
@@ -2145,7 +2857,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ASR 9903 Data Sheet",
+    "evidence_scope": "PECと最大容量",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref180",
@@ -2157,7 +2873,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community：Typhoon LCのNP/FIAマッピング",
+    "evidence_scope": "インターフェースとNP・FIAの対応確認",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref181",
@@ -2169,7 +2889,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live TECSPG-3204 (2023、外部転載)",
+    "evidence_scope": "Lightspeed Plusの内部仕様・機能（転載資料）",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref182",
@@ -2181,7 +2905,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 9300 Architecture White Paper",
+    "evidence_scope": "UADP 2.0 / XL / secの帯域、バッファ、ASIC個数、暗号エンジン。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref183",
@@ -2193,7 +2921,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 9200 Architecture White Paper",
+    "evidence_scope": "UADP 2.0 miniとCPU統合。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref184",
@@ -2205,7 +2937,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Catalyst 9000 Switching Family eBook",
+    "evidence_scope": "UADP各派生、Silicon One、Table 3 / 9のリソース比較。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref185",
@@ -2217,7 +2953,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Sup8-E Wireless Deployment",
+    "evidence_scope": "UADP搭載と有線・無線統合。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref186",
@@ -2229,7 +2969,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco 3504 Installation Guide — Overview",
+    "evidence_scope": "CN7240-AAP、8コア、1.5 GHz。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref187",
@@ -2241,7 +2985,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Spectrum Expert Users Guide — Overview",
+    "evidence_scope": "SAgE 1 / SAgE 2の対応ソフトウェア世代。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref188",
@@ -2253,7 +3001,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco CW9166I Hardware Installation Guide",
+    "evidence_scope": "CleanAir Pro用の独立した3バンドスキャン無線。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref189",
@@ -2265,7 +3017,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP — CRYPEN IPsec",
+    "evidence_scope": "Cisco独自ASIC内蔵のIPsec実装。個別搭載ASICは記載なし。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref190",
@@ -2277,7 +3033,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Nexus 7000 F1 ELAM",
+    "evidence_scope": "Orion L2 FE、16 FE/module。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref191",
@@ -2289,7 +3049,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Nexus 7000 F2 ELAM",
+    "evidence_scope": "Clipper L2 FEとASICインスタンスの指定。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref192",
@@ -2301,7 +3065,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Nexus 7000 F3 ELAM",
+    "evidence_scope": "Flanker L2 FE。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref193",
@@ -2313,7 +3081,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Nexus 7000 M3 ELAM",
+    "evidence_scope": "F4 L2 FE。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref194",
@@ -2325,7 +3097,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Nexus 7000 M-Series ELAM",
+    "evidence_scope": "Eureka L2 FE。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref195",
@@ -2337,7 +3113,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Nexus 6000 ELAM Overview",
+    "evidence_scope": "BigsurのELAM ASIC識別名。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref196",
@@ -2349,7 +3129,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ES Plus / ES+XT Data Sheet",
+    "evidence_scope": "ASICとネットワークプロセッサを併用したキャリア向けLC。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref197",
@@ -2361,7 +3145,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKARC-3445 (2014)",
+    "evidence_scope": "pp.27–37：集中転送、ラインカードとSupervisorの構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref198",
@@ -2373,7 +3161,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — 環境モニタリングおよび電源管理",
+    "evidence_scope": "show environment のXgstub、XPP、VFE2、NFE。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref199",
@@ -2385,7 +3177,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — VFE / XPP on Sup7-E",
+    "evidence_scope": "実機温度ログと回答者による略称説明。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref200",
@@ -2397,7 +3193,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Supervisor 9-E Data Sheet",
+    "evidence_scope": "UADPと無線統合、製品仕様。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref201",
@@ -2409,7 +3209,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 4500 Line Cards Data Sheet",
+    "evidence_scope": "集中型転送とラインカード仕様。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref202",
@@ -2421,7 +3225,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NVD — CVE-2018-0155",
+    "evidence_scope": "6L-EのK10表記。Cisco本文のK5と不一致。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref203",
@@ -2433,7 +3241,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Doc 45640 — Astro/Lemans/NiceR",
+    "evidence_scope": "Cisco原典の転載。Background Theory：Stub ASICの名称、速度、PID。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref204",
@@ -2445,7 +3257,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco ROMMON release notes — Sup7-E / Sup7L-E / 4500-X",
+    "evidence_scope": "CPLD Moka、Jawa、Snowtrooper、MPC8572。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref205",
@@ -2457,7 +3273,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Sup8-E wireless initial installation",
+    "evidence_scope": "Jawa、RadTrooper、Conanのリビジョン。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref206",
@@ -2469,7 +3289,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — Issue with SUP in 4500",
+    "evidence_scope": "CPLD Jawa、BCM5482S、FPGA関連イメージの起動ログ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref207",
@@ -2481,7 +3305,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — Sup6L-E ROMMON log",
+    "evidence_scope": "CPLD Nexu、FPGA Darkside。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref208",
@@ -2493,7 +3321,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — How to know if my IOS is trial?",
+    "evidence_scope": "Sup6L-E、MPC8548、Nexu、Fortooine。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref209",
@@ -2505,7 +3337,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — 4948E IOS upgrade",
+    "evidence_scope": "Hobgoblin、Fortooine。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref210",
@@ -2517,7 +3353,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — Sup8-E upgrade / SSO",
+    "evidence_scope": "ConanおよびRadtrooperのイメージ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref211",
@@ -2529,7 +3369,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — 4500-X ROMMON",
+    "evidence_scope": "RadTrooper 064、MPC8572、4500X-16。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref212",
@@ -2541,7 +3385,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Recover Catalyst 4500/4000 from ROMMON",
+    "evidence_scope": "Swamp FPGA / Dagobah FPGA。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref213",
@@ -2553,19 +3401,27 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Recover passwords on Catalyst 4500/4900",
+    "evidence_scope": "Sup IIIのROMMON例。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref214",
     "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/15-1/XE_330SG/system/messages/sem_15_1/emsg1.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — System Message Guide 15.1(1)SG</a> — SWITCHINGENGINEMAN：IPP、VFEの内部ブロック。",
     "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst4500/15-1/XE_330SG/system/messages/sem_15_1/emsg1.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "system_message_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco — System Message Guide 15.1(1)SG",
+    "evidence_scope": "SWITCHINGENGINEMAN：IPP、VFEの内部ブロック。",
+    "locator": null,
+    "updated_at": "2012-04-19"
   },
   {
     "id": "ref215",
@@ -2577,7 +3433,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NesevoWiki — Catalyst 4x00 Entry Level Layer 3 Supervisors",
+    "evidence_scope": "K2/K3/K4/K5の二次資料。型番・世代対応に矛盾あり。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref216",
@@ -2589,7 +3449,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — FEC port configuration",
+    "evidence_scope": "Sup8-E P5040 2.2 GHz。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref217",
@@ -2601,7 +3465,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 4500 initial configuration",
+    "evidence_scope": "Darkside / Jawa / Tatooine / Forerunner。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref218",
@@ -2613,7 +3481,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — 4500X VSS secondary crash",
+    "evidence_scope": "4500X-32、RadTrooper 064/065イメージ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref219",
@@ -2625,7 +3497,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — ASR1000 System & Solution Architecture (2015)",
+    "evidence_scope": "スライド17–23：ESP40/100、SIP40、MARMOT、ESI。公開ホストの資料。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref220",
@@ -2637,7 +3513,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — IOS XE architecture webinar",
+    "evidence_scope": "スライド12–19：MCP、SCOOBY、MARMOT、CPP10/10+、YODA、LUKE。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref221",
@@ -2649,19 +3529,27 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CMVP #2090 — ASR1000 Security Policy",
+    "evidence_scope": "印刷ページ18、Table 10：ESPごとのCavium暗号チップ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref222",
     "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-1000-series-aggregation-services-routers/110531-asr-packet-drop.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot Packet Drops on ASR 1000</a> — Fig. 2–4、Table 1：QFP機能群、SIP・RP・ESPの構成。",
     "url": "https://www.cisco.com/c/en/us/support/docs/routers/asr-1000-series-aggregation-services-routers/110531-asr-packet-drop.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "support_document",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Troubleshoot Packet Drops on ASR 1000",
+    "evidence_scope": "Fig. 2–4、Table 1：QFP機能群、SIP・RP・ESPの構成。",
+    "locator": null,
+    "updated_at": "2024-11-07"
   },
   {
     "id": "ref223",
@@ -2673,7 +3561,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1000 Route Processor Data Sheet",
+    "evidence_scope": "RP1/2/3のCPUクロック、コア数、メモリ、冗長構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref224",
@@ -2685,7 +3577,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1000 ESP Data Sheet",
+    "evidence_scope": "固定型ESPのライセンス帯域、互換性。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref225",
@@ -2697,7 +3593,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1000 MIP hardware installation guide",
+    "evidence_scope": "MIP100とEPAの構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref226",
@@ -2709,7 +3609,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1000 Ethernet Line Cards Data Sheet",
+    "evidence_scope": "MIP100、固定Ethernet LCとEPA。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref227",
@@ -2721,7 +3625,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco IOS XE 3.9S Caveats",
+    "evidence_scope": "CSCuh76529：Astroの電圧条件。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref228",
@@ -2733,7 +3641,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco IOS XE 17.3 SD-WAN Release Notes",
+    "evidence_scope": "CSCvt97642：MIP100のSCOOBY serial bridge。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref229",
@@ -2745,7 +3657,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1000 enterprise WAN brochure",
+    "evidence_scope": "初代QFPの40 PPE・160スレッド。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref230",
@@ -2757,7 +3673,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1001-HX architecture blog",
+    "evidence_scope": "YODA 62 PPE、248スレッド。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref231",
@@ -2769,19 +3689,27 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1000 ROMMON Upgrade Guide",
+    "evidence_scope": "CPLD/FPGAの機種別バージョン表。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref232",
     "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/q-and-a-c67-452124.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR1000 series FAQ</a> — ESPの機能・製品構成。",
     "url": "https://www.cisco.com/c/en/us/products/collateral/routers/asr-1000-series-aggregation-services-routers/q-and-a-c67-452124.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "faq",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco — ASR1000 series FAQ",
+    "evidence_scope": "ESPの機能・製品構成。",
+    "locator": null,
+    "updated_at": "2020-04-30"
   },
   {
     "id": "ref233",
@@ -2793,7 +3721,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — IOS XE Datapath Packet Trace",
+    "evidence_scope": "SPA/Marmot server、QFP診断。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref234",
@@ -2805,7 +3737,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ASR1000 Ordering Guide",
+    "evidence_scope": "RP3とESP100-X/200-Xの組合せ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref235",
@@ -2817,7 +3753,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR G2 architecture / Xformers hardware",
+    "evidence_scope": "スライド16–27：共通基板、Tripod、DXN系列、MGF。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref236",
@@ -2829,7 +3769,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ルータ製品カタログ（中国語）",
+    "evidence_scope": "冒頭の2800シリーズ説明：FIO ASIC、MIPS、暗号回路。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref237",
@@ -2841,7 +3785,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR G2 Multi-Gigabit Fabric",
+    "evidence_scope": "MGFによるモジュール間L2接続。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref238",
@@ -2853,7 +3801,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — 2900/3900 Hardware Installation Guide",
+    "evidence_scope": "機種別スロット、VPN、DSP。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref239",
@@ -2865,7 +3817,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR G2 Ordering Guide",
+    "evidence_scope": "SPEと機種対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref240",
@@ -2877,7 +3833,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Services-Ready Engine",
+    "evidence_scope": "ISM/SMアプリケーションモジュール。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref241",
@@ -2889,7 +3849,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR 4000 performance license",
+    "evidence_scope": "PPE数、I/Oコア、ライセンス別帯域、Aggregate Shaper。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref242",
@@ -2901,7 +3865,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Monitor CPU Usage on ISR4300",
+    "evidence_scope": "QFP機能の物理実装の相違。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref243",
@@ -2913,7 +3881,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR4451-X アーキテクチャ #1",
+    "evidence_scope": "Cisco社員によるFFPとG2の対比。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref244",
@@ -2925,7 +3897,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco / NIST — ISR4431/4451 FIPS Security Policy #2393",
+    "evidence_scope": "表8：CN6635/CN6645、Marvell 88E1340の暗号実装。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref245",
@@ -2937,7 +3913,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR 4000 Data Sheet",
+    "evidence_scope": "機種別構成・モジュール・帯域。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref246",
@@ -2949,7 +3929,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR 4000 IOS XE software overview",
+    "evidence_scope": "CPPドライバ等のソフトウェア構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref247",
@@ -2961,7 +3945,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Branch Routing Portfolio 2019",
+    "evidence_scope": "ISR4461の4コア制御・16コアCavium転送構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref248",
@@ -2973,7 +3961,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — PVDM2 Data Sheet",
+    "evidence_scope": "TI DSP型番、クロック、外部メモリ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref249",
@@ -2985,7 +3977,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — PVDM3 Data Sheet",
+    "evidence_scope": "PVDM3の対応世代・容量。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref250",
@@ -2997,7 +3993,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — PVDM4/SM-X/NIM-PVDM Data Sheet",
+    "evidence_scope": "PVDM4、SM-X、NIMと4461の制約。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref251",
@@ -3009,7 +4009,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — DSP troubleshooting",
+    "evidence_scope": "DSPの識別と装着場所、状態確認。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref252",
@@ -3021,7 +4025,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — ISR4451-X DSP logs",
+    "evidence_scope": "実機SP2700/DM8147、スロット別出力。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref253",
@@ -3033,7 +4041,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Diagnostic Signatures on ISR",
+    "evidence_scope": "SP2600、5510等の診断識別。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref254",
@@ -3045,7 +4057,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "LSI — StarPro SP2700 introduction",
+    "evidence_scope": "SP2704/SP2716、SP2600との世代関係。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref255",
@@ -3057,7 +4073,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco 1941 teardown — 実機部品調査",
+    "evidence_scope": "98DX-LKJ1などの刻印報告。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref256",
@@ -3069,7 +4089,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 8300/8200 architecture white paper",
+    "evidence_scope": "x86、DPDK、QAT、コア配分、転送パス。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref257",
@@ -3081,7 +4105,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 8300 Data Sheet",
+    "evidence_scope": "機種別コア配分、インターフェース。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref258",
@@ -3093,7 +4121,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco / NIST — ISR G2 FIPS #2145",
+    "evidence_scope": "ISM-VPNの独立Octeon処理。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref259",
@@ -3105,7 +4137,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — IOS XE voice operational YANG",
+    "evidence_scope": "DSPタイプ列挙。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref260",
@@ -3117,7 +4153,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR G2 Hardware and Software Overview",
+    "evidence_scope": "各モデルの構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref261",
@@ -3129,7 +4169,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ISR4000 digital voice configuration",
+    "evidence_scope": "PVDM4/T1/E1 NIM、PVDM2/3非対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref262",
@@ -3141,7 +4185,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — FEX Performance Troubleshooting",
+    "evidence_scope": "ASIC名・略称、2148Tのポートマッピング。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref263",
@@ -3153,7 +4201,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 5500 data sheet",
+    "evidence_scope": "UPCとUCFの構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref264",
@@ -3165,7 +4217,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 5548P Architecture",
+    "evidence_scope": "UPC、UCF、専用12Gファブリック接続。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref265",
@@ -3177,7 +4233,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 5000/6000 interfaces operations guide",
+    "evidence_scope": "6004のUPC、SF、LEM、ポート構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref266",
@@ -3189,7 +4249,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 5600/6000 input discards",
+    "evidence_scope": "BIGSURのUPC名、バッファ分割・診断。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref267",
@@ -3201,7 +4265,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — vPC hardware/software support (2017)",
+    "evidence_scope": "CARMEL、BIGSUR、STARLIFTER、各FEの名称。Cisco Community掲載資料。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref268",
@@ -3213,7 +4281,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Network World — Nexus 3548",
+    "evidence_scope": "MONTICELLOの開発コード（二次資料）。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref269",
@@ -3225,7 +4297,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 3548/3524 data sheet",
+    "evidence_scope": "Algo Boost、低遅延・マルチキャストNAT。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref270",
@@ -3237,7 +4313,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — Nexus 9000 / 3000 ASIC mapping",
+    "evidence_scope": "NFE/NFE2、ALE/ASE/LSEと対応機種。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref271",
@@ -3249,7 +4329,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9000 Packet Tracer",
+    "evidence_scope": "NORTH STAR、T2、ALE、NFEの診断名。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref272",
@@ -3261,7 +4345,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ACI verified scalability 5.0",
+    "evidence_scope": "LSE/LSE2とALE世代の機種分類。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref273",
@@ -3273,7 +4361,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 data sheet",
+    "evidence_scope": "パッシブミッドプレーン、クロスバー、7004。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref274",
@@ -3285,7 +4377,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7700 data sheet",
+    "evidence_scope": "6ファブリック、1.32T/slot、7702。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref275",
@@ -3297,7 +4393,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Community — Nexus 7000 VDC module types",
+    "evidence_scope": "M/FのSoC・VDC・F4/Fab3。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref276",
@@ -3309,7 +4409,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKARC-3470 (2013; mirror)",
+    "evidence_scope": "M1/M2・F2のパケットウォーク、Fab1/Fab2。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref277",
@@ -3321,7 +4425,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 M2 2-port 100G data sheet",
+    "evidence_scope": "2 FE、120 Mpps IPv4/60 Mpps IPv6。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref278",
@@ -3333,19 +4441,27 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9300-H white paper (2026-10-27)",
+    "evidence_scope": "H2/H2R/H1、ASIC型番・機種対応、バッファ、TCAM。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref279",
     "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/acl-tcam-in-cisco-cloud-scale-asics-for-nexus-9000-series-switches-white-paper.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Cloud Scale classification TCAM white paper</a> — ダイ・チップレット・スライス、分類TCAM。",
     "url": "https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/acl-tcam-in-cisco-cloud-scale-asics-for-nexus-9000-series-switches-white-paper.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked"
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Cloud Scale classification TCAM white paper",
+    "evidence_scope": "ダイ・チップレット・スライス、分類TCAM。",
+    "locator": null,
+    "updated_at": "2023-08-25"
   },
   {
     "id": "ref280",
@@ -3357,7 +4473,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Flexible forwarding table",
+    "evidence_scope": "転送用TCAMとflex tile。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref281",
@@ -3369,7 +4489,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9500 Cloud Scale line cards and fabric modules",
+    "evidence_scope": "iETH、LC/FM検索分担、egress shared buffer。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref282",
@@ -3381,7 +4505,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Intelligent Buffer Management",
+    "evidence_scope": "AFD/ETRAP/DPP。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref283",
@@ -3393,7 +4521,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9800 white paper",
+    "evidence_scope": "Q200、HBM、400G。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref284",
@@ -3405,7 +4537,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — N9800 data sheet",
+    "evidence_scope": "800G/400GカードPID。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref285",
@@ -3417,7 +4553,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9000 AI networking white paper",
+    "evidence_scope": "G200、51.2T、9364E-SG2。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref286",
@@ -3429,7 +4569,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Blogs — Nexus One",
+    "evidence_scope": "P200、N9364E-SP2R、N9836E-SP2R。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref287",
@@ -3441,7 +4585,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus One solution overview",
+    "evidence_scope": "P200、E100、N9100 Spectrum-X。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref288",
@@ -3453,7 +4601,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 VDC 8.x — Managing VDCs",
+    "evidence_scope": "ASIC数・ポートグループ・VDC境界。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref289",
@@ -3465,7 +4617,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 models comparison",
+    "evidence_scope": "Supervisor CPU・M/Fカード帯域・pps。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref290",
@@ -3477,7 +4633,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 second-generation supervisor data sheet",
+    "evidence_scope": "Sup2 / Sup2Eの仕様。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref291",
@@ -3489,7 +4649,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 Supervisor data sheet",
+    "evidence_scope": "Sup1の制御・管理機能。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref292",
@@ -3501,7 +4665,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 FPGA/EPLD release notes 8.x",
+    "evidence_scope": "更新対象名称と機種対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref293",
@@ -3513,7 +4681,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 Fundamentals Command Reference",
+    "evidence_scope": "EPLD更新対象・FE Bridge・Linksec。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref294",
@@ -3525,7 +4697,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7706 Managing the Switch",
+    "evidence_scope": "F4・Sup3E・Fabric3の実装例。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref295",
@@ -3537,7 +4713,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 5010/5020 NOHMS diagnostic error",
+    "evidence_scope": "GATOS・ALTOS・FI同期異常。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref296",
@@ -3549,7 +4729,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — FlexPod Common Performance Problems",
+    "evidence_scope": "CARMEL・BIGSUR診断。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref297",
@@ -3561,7 +4745,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — NX-OS Programmability — Barefoot Shell",
+    "evidence_scope": "Tofino採用機種。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref298",
@@ -3573,7 +4761,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 34180YC and 3464C data sheet",
+    "evidence_scope": "公称帯域・パイプラインプログラマビリティ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref299",
@@ -3585,7 +4777,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 3400-S — Innovium Shell",
+    "evidence_scope": "Teralynx・マザーボード実装・診断シェル。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref300",
@@ -3597,7 +4793,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 3408-S data sheet",
+    "evidence_scope": "12.8T ASIC・LEM。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref301",
@@ -3609,7 +4809,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 3548-X / XL data sheet",
+    "evidence_scope": "Algo Boost、Warp mode、Warp SPAN。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref302",
@@ -3621,7 +4825,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9000 TAHUSD Buffer Syslog",
+    "evidence_scope": "9336C-FX2の物理ASIC・slice。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref303",
@@ -3633,7 +4841,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — ACI Intra-Fabric Forwarding Tools",
+    "evidence_scope": "ELAM識別名の系列対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref304",
@@ -3645,7 +4857,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9000 FPGA/EPLD 10.6(4)M",
+    "evidence_scope": "機種別更新対象とバージョン。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref305",
@@ -3657,7 +4873,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Identify and Trace Cloud Scale ASIC CRC",
+    "evidence_scope": "LC/FM内部リンクとCRC診断。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref306",
@@ -3669,7 +4889,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9400 Series Data Sheet",
+    "evidence_scope": "集中型構成とLEM。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref307",
@@ -3681,7 +4905,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9300-H Series White Paper",
+    "evidence_scope": "H2R/H2/H1、HBM管理。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref308",
@@ -3693,7 +4921,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — NX-OS 10.6 System-Level HA",
+    "evidence_scope": "FMとLCの互換条件。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref309",
@@ -3705,7 +4937,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live 2018 — BRKDCN-3734: Cisco Nexus 3000 Switch Architecture",
+    "evidence_scope": "スライド12–19、22–32、57、63–68、75–81。Cisco資料の大学ミラー。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref310",
@@ -3717,7 +4953,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live 2018 — BRKDCN-3734（別ミラー）",
+    "evidence_scope": "スライド18、57、80の基板図も画像確認。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref311",
@@ -3729,7 +4969,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9500 Classic Line Cards and Fabric Modules",
+    "evidence_scope": "Classic/Sの製品・帯域・バッファ・FM互換表。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref312",
@@ -3741,7 +4985,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9500 R-Series Line Cards and Fabric Modules",
+    "evidence_scope": "R/R2の製品仕様、バッファ、CPU、FM数。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref313",
@@ -3753,7 +5001,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 9500 R-Series White Paper (2017)",
+    "evidence_scope": "大学ミラー。p.5–6のバッファ、VOQ、セル、検索資源。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref314",
@@ -3765,7 +5017,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live 2017 — BRKDCT-3640: Nexus 9000 architecture",
+    "evidence_scope": "スライド177、179以降。Classic/S/R系列とJerichoポート構成。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref315",
@@ -3777,7 +5033,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Press — Introduction to Nexus Data Center Infrastructure and Architecture",
+    "evidence_scope": "Classic FMのNFE搭載数。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref316",
@@ -3789,7 +5049,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Broadcom — Jericho / BCM88670",
+    "evidence_scope": "メーカーの製品系列名・型番。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref317",
@@ -3801,7 +5065,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Broadcom — Jericho+ / BCM88680",
+    "evidence_scope": "メーカー型番。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref318",
@@ -3813,7 +5081,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Broadcom — Jericho2 / BCM88690",
+    "evidence_scope": "メーカー型番。Nexus R2採用の直接証拠ではない。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref319",
@@ -3825,7 +5097,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Broadcom — Ramon / BCM88790",
+    "evidence_scope": "メーカー型番。Nexus FM-R2採用は未確認。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref320",
@@ -3837,7 +5113,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus Innovation 2018",
+    "evidence_scope": "3048TP、3100-V/Z、3200、3600の商用シリコン。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref321",
@@ -3849,7 +5129,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 3636C-R Switch Data Sheet",
+    "evidence_scope": "ポート、CPU、メモリ、バッファの仕様。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref322",
@@ -3861,7 +5145,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — NX-OS 10.4(8)M release notes",
+    "evidence_scope": "R/R2 Fabric Module互換表。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref323",
@@ -3873,7 +5161,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco障害記録 CSCtf19467（転載）",
+    "evidence_scope": "M系dev-port-map。ヘッダのnum_instとポート表の不一致に注意。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref324",
@@ -3885,7 +5177,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 F1-Module Input Discards",
+    "evidence_scope": "OctopusとF1 SoCの仲裁・credit差。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref325",
@@ -3897,7 +5193,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — F3 Hardware Forwarding Issues",
+    "evidence_scope": "N7K-F312FQ-25のFlankerドライバ、Sacramento、EDC。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref326",
@@ -3909,7 +5209,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live 2014 — BRKARC-3470（ミラー）",
+    "evidence_scope": "スライド31–38、FEと3段クロスバー。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref327",
@@ -3921,7 +5225,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — M1 32-Port 10GE XL",
+    "evidence_scope": "ポートバッファと80Gファブリック。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref328",
@@ -3933,7 +5241,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — M1 32-port dedicated mode",
+    "evidence_scope": "8ポート専用／32ポート共有モード。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref329",
@@ -3945,7 +5257,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — F2e Fiber Module",
+    "evidence_scope": "SoC構成と720Mpps/480Gbps。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref330",
@@ -3957,7 +5273,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — F1 32-Port 10GE",
+    "evidence_scope": "F1ポートと転送機能。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref331",
@@ -3969,7 +5289,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — NX-OS 10.4(4)M",
+    "evidence_scope": "CSCwm05521 BearValley。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref332",
@@ -3981,7 +5305,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco障害記録 CSCwm05521（転載）",
+    "evidence_scope": "BearValleyをEthernet PHYと記述。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref333",
@@ -3993,7 +5321,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco TAC ACI CRC Checker",
+    "evidence_scope": "BV PHYのHOST側とASIC側のCRC解析。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref334",
@@ -4005,7 +5337,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Troubleshoot Nexus Cheat Sheet for Beginners",
+    "evidence_scope": "N7K-M224XP-23Lのdev-port-mapと24ポートの対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref335",
@@ -4017,7 +5353,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 Fabric CRC Errors Troubleshoot",
+    "evidence_scope": "7018 M1/Fab1のOCTOPUS・Santa Cruz、CRC検出段。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref336",
@@ -4029,7 +5369,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Troubleshoot Common Hardware and Architecture Issues in Nexus 7000",
+    "evidence_scope": "M224XPのSKT–SAC間CHICO SerDes同期障害。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref337",
@@ -4041,7 +5385,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Open Class ASR9000 (2015), p.31",
+    "evidence_scope": "初期3世代のNPU・FIA・クロスバーのプロセスと帯域。公開テキスト抽出で確認。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref338",
@@ -4053,7 +5401,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "53bits — 6500/7600 Forwarding Hardware",
+    "evidence_scope": "機種別CLI記録とMetropolis/R2D2/SSAの役割。二次資料。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref339",
@@ -4065,7 +5417,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Nexus 7000 Hardware Installation and Reference Guide",
+    "evidence_scope": "Fabric 1/2混在条件と機種別対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref340",
@@ -4077,7 +5433,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 9200CX Architecture",
+    "evidence_scope": "図4–5：ASIC、CPU、ポート割当。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref341",
@@ -4089,7 +5449,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 9400 Architecture",
+    "evidence_scope": "図17–22・27–40：Supervisor、Stub ASIC、カード。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref342",
@@ -4101,7 +5465,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — IOS XE 17.18 System Management Commands",
+    "evidence_scope": "show platform hardware fpga の9300・9500例。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref343",
@@ -4113,7 +5481,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Troubleshoot Control Plane Operations on Catalyst 9000",
+    "evidence_scope": "Doppler Frame Descriptorの診断例。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref344",
@@ -4125,7 +5497,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — IOS XE 17.5 Interface and Hardware Commands",
+    "evidence_scope": "TLAハードウェアカウンタの機能ブロック。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref345",
@@ -4137,7 +5513,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 9300 StackWise System Architecture",
+    "evidence_scope": "リング構成とスタック動作。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref346",
@@ -4149,7 +5529,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKARC-2092 (2024)",
+    "evidence_scope": "スライド10・26・29。Dopplerパッケージ刻印の抽出情報、トランジスタ数、世代別仕様。ページ画像取得は容量制限で失敗。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref347",
@@ -4161,7 +5545,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Blogs — The Network Intuitive (2017)",
+    "evidence_scope": "3850のDopplerとUADP 2.0の開発経緯。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref348",
@@ -4173,7 +5561,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco Live BRKIOT-2104 (2023), slide 16",
+    "evidence_scope": "産業用IEとCatalystのシリコン共用。ページ画像確認済み。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref349",
@@ -4185,7 +5577,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Validate Layer 2 Hardware on Catalyst 9000 Series Switches",
+    "evidence_scope": "Stub ASIC・SLI・OCI、ポートマップ・転送リソース・フロー制御。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref350",
@@ -4197,7 +5593,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Troubleshoot Silent Reloads on Catalyst 9300/3850/3650s",
+    "evidence_scope": "Doppler shell、ASIC version、スタックレジスタ。既存[10]の英語原文。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref351",
@@ -4209,7 +5609,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Understand Object Manager on Catalyst 9000 Switches",
+    "evidence_scope": "FEDとDoppler／Silicon Oneの対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref352",
@@ -4221,7 +5625,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP — UDAP / AES 2879",
+    "evidence_scope": "UADP 1.0に対応する認証実装名の原文表記。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref353",
@@ -4233,7 +5641,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST CAVP — UADP MSC / AES 4769",
+    "evidence_scope": "2017年のMACsec関連アルゴリズム認証。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref354",
@@ -4245,7 +5657,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — IE9300 / ESS9300 IOS XE 17.15 Release Notes",
+    "evidence_scope": "対象機種の製品区分。ASICの物理型番を示すものではない。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref355",
@@ -4257,7 +5673,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 9200 IOS XE 16.9 release notes, CSCvs94235",
+    "evidence_scope": "DopplerGと9200の対応を示す障害記録。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref356",
@@ -4269,7 +5689,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST — 400G MACsec Engine on Marvell Alaska C PHYs",
+    "evidence_scope": "X7121M C0の認証実装。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref357",
@@ -4281,7 +5705,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "NIST — Marvell Alaska C PHYs MACsec Engine",
+    "evidence_scope": "88X7121Mなどの物理部品番号を列挙。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref358",
@@ -4293,7 +5721,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 9300 IOS XE 17.9 System Management Commands",
+    "evidence_scope": "FPGAレジスタの9300、9500例。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref359",
@@ -4305,7 +5737,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 9500 IOS XE 17.15 Interface and Hardware Commands",
+    "evidence_scope": "DPPの展開名およびTLA診断。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref360",
@@ -4317,7 +5753,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco patent application US20170054655 — Flexible deterministic binary scheduler",
+    "evidence_scope": "DopplerD/DopplerG ASICファミリに言及。特定SKUとの直接対応は示さない。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref361",
@@ -4329,7 +5769,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 8300 Edge Platforms FAQ",
+    "evidence_scope": "DopplerベースのEtherSwitchモジュール。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref362",
@@ -4341,7 +5785,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Catalyst 8000 SM-Based Switching Modules Data Sheet",
+    "evidence_scope": "UADP 2.0 mini、ホストルータ接続、製品PID。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref363",
@@ -4353,7 +5801,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — SM-X Based Layer 2 Switching Module Data Sheet",
+    "evidence_scope": "ISR用モジュール。UADP世代表記に矛盾あり。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref364",
@@ -4365,7 +5817,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — C9600X-LC-56YL4C introduction",
+    "evidence_scope": "CDR5M 2.0搭載数。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref365",
@@ -4377,7 +5833,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — US20150215237A1: Flexible deterministic binary scheduler",
+    "evidence_scope": "2014-01-25原出願、2015-07-30公開。DopplerD/Gの名称と予約スロット設計。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref366",
@@ -4389,7 +5849,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — US20230077101A1 / US11824753B2: Network node-to-node connectivity verification",
+    "evidence_scope": "Fig. 2D/2E、内部データパス・制御プレーンとのテストパケット経路。特許実施例。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref367",
@@ -4401,7 +5865,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Peter Jones — Doppler Magic Decoder (2025-06-17)",
+    "evidence_scope": "開発関係者の識別表・写真記事。本文で試作・未出荷品を含むと明記。表・写真の内容は未確認。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref368",
@@ -4413,7 +5881,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — Understand Hardware Resources on Catalyst 9000 Switches",
+    "evidence_scope": "UADP 2.0/3.0のEM・LPM・TCAMの差と実機出力。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref369",
@@ -4425,7 +5897,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": null,
-    "access_status": "not_checked"
+    "access_status": "not_checked",
+    "reference_label": "Cisco — US20250231609A1: Systems and Methods for Power Management in Network Devices",
+    "evidence_scope": "2024-01-16原出願。Doppler UADPとSilicon Oneを対象例として列挙。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref370",
@@ -4437,7 +5913,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco 12000：ラインカード設計",
+    "evidence_scope": "Engine 0–4+、Salsa、PSA、RBM/TBM、PLU/TLUメモリ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref371",
@@ -4449,7 +5929,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco 12000：パケットスイッチング",
+    "evidence_scope": "図1–3、dCEF、Engine 0/1/2、FIM・FIAとセル転送。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref372",
@@ -4461,7 +5945,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco IOS 12.4T：L2VPN Interworking",
+    "evidence_scope": "Engine 3/5のSPAおよびL2TPv3対応。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref373",
@@ -4473,7 +5961,11 @@
     "publication_date": "2004-06-09",
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco / IBM：SPP共同開発（2004-06-09）",
+    "evidence_scope": "SPPの演算器、ダイ寸法、トランジスタ、共同開発。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref374",
@@ -4485,7 +5977,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco CRS 4-slot：Switch Fabric",
+    "evidence_scope": "QQ123、S1/S2/S3、4プレーン、セル転送。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref375",
@@ -4497,7 +5993,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco CRS Forwarding Processor Cards",
+    "evidence_scope": "FPカードの世代、シャーシ・ファブリック互換性、PLIM。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref376",
@@ -4509,7 +6009,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco CRS Label Switch Processors",
+    "evidence_scope": "Flow Array、CRS-1/3/Xの世代差。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref377",
@@ -4521,7 +6025,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco NCS 5500/5700 Fixed Platforms Architecture",
+    "evidence_scope": "表1/3/5、図7/9、Qumran-MX、Jericho+、FE3600、外部メモリ。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref378",
@@ -4533,7 +6041,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco NCS 5500/5700 Modular Platform Architecture",
+    "evidence_scope": "RP、SFE、図19–20、表16–19、セル・SerDes、記載矛盾。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref379",
@@ -4545,7 +6057,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco 8000 シリーズ ルータ データシート",
+    "evidence_scope": "RoC、Q100/Q200、8100/8200、P100ラインカード。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref380",
@@ -4557,7 +6073,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco Silicon One Product Family White Paper",
+    "evidence_scope": "図2–3、役割とシリコン系列の比較。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref381",
@@ -4569,7 +6089,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco 8800 Series Modular Routers Data Sheet",
+    "evidence_scope": "Q200・P100/P200ラインカード容量。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref382",
@@ -4581,7 +6105,11 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco 8800 ハードウェア設置ガイド：概要",
+    "evidence_scope": "表12、Q100/Q200/F100ファブリックカード、混在不可。",
+    "locator": null,
+    "updated_at": null
   },
   {
     "id": "ref383",
@@ -4593,6 +6121,58 @@
     "publication_date": null,
     "archive_url": null,
     "verified_at": "2026-11-29",
-    "access_status": "accessible"
+    "access_status": "accessible",
+    "reference_label": "Cisco 8800 Q200-based Line Cards",
+    "evidence_scope": "図1–3、ラインカードPID・MACsec・容量。",
+    "locator": null,
+    "updated_at": null
+  },
+  {
+    "id": "ref384",
+    "html": "<a href=\"https://null.53bits.co.uk/page/asr9000-series-hardware-overview\" rel=\"noopener noreferrer\" target=\"_blank\">53bits — ASR9000 Series Hardware Overview</a> — シャーシ・ラインカードのコード名対応（独立技術記事）。",
+    "url": "https://null.53bits.co.uk/page/asr9000-series-hardware-overview",
+    "alias_of": null,
+    "publisher": "53bits",
+    "document_type": "independent_technical_article",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "53bits — ASR9000 Series Hardware Overview",
+    "evidence_scope": "シャーシ・ラインカードのコード名対応（独立技術記事）。",
+    "locator": "Chassis Types; 12x100G Tomahawk Line Card Overview",
+    "updated_at": null
+  },
+  {
+    "id": "ref385",
+    "html": "<a href=\"https://doczz.net/doc/5450989/asr-9000-ios-xr---cloudfront.net\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Live BRKSPG-2904 (2013、外部転載)</a> — ASR 9001 Ironman、ASR 9922 Megatronの表記。",
+    "url": "https://doczz.net/doc/5450989/asr-9000-ios-xr---cloudfront.net",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "conference_slides_external_mirror",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco Live BRKSPG-2904 (2013、外部転載)",
+    "evidence_scope": "ASR 9001 Ironman、ASR 9922 Megatronの表記。",
+    "locator": "slide 4: ASR 9K Chassis Overview",
+    "updated_at": null
+  },
+  {
+    "id": "ref386",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/td/docs/ciam/servsmodules/servsmodules/mcg/006/8123-01/8123-01-22.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco FWSM 3.1(1) コンフィギュレーションガイド：ソフトウェア、ライセンス、および設定の管理</a> — メンテナンスイメージのshow version例。",
+    "url": "https://www.cisco.com/c/ja_jp/td/docs/ciam/servsmodules/servsmodules/mcg/006/8123-01/8123-01-22.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "configuration_guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-11-29",
+    "access_status": "accessible",
+    "reference_label": "Cisco FWSM 3.1(1) コンフィギュレーションガイド：ソフトウェア、ライセンス、および設定の管理",
+    "evidence_scope": "メンテナンスイメージのshow version例。",
+    "locator": "メンテナンス パーティションへのログイン、ステップ5",
+    "updated_at": null
   }
 ]

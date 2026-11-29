@@ -13,7 +13,11 @@
       "publication_date",
       "archive_url",
       "verified_at",
-      "access_status"
+      "access_status",
+      "reference_label",
+      "evidence_scope",
+      "locator",
+      "updated_at"
     ],
     "properties": {
       "id": {
@@ -72,6 +76,24 @@
           "redirected",
           "unavailable",
           "restricted"
+        ]
+      },
+      "reference_label": {
+        "type": "string"
+      },
+      "evidence_scope": {
+        "type": "string"
+      },
+      "locator": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "updated_at": {
+        "type": [
+          "string",
+          "null"
         ]
       }
     },

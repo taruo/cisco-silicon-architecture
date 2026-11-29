@@ -31,6 +31,7 @@ def report():
             "caveats":sum(r["caveat"] for r in data),
             "without_direct_source":sum(not references(r["citations"]) for r in data),
             "sections":by_section,"source_access_status":dict(Counter(s["access_status"] for s in sources)),
+            "source_metadata_coverage":{k:sum(bool(s.get(k)) for s in sources) for k in ("reference_label","evidence_scope","publisher","document_type","publication_date","updated_at","locator","verified_at","archive_url")},
             "duplicate_source_urls":{k:v for k,v in sorted(urls.items()) if len(v)>1},
             "source_aliases":{s["id"]:s["alias_of"] for s in sources if s["alias_of"]},
             "not_directly_cited_by_catalog_records":[s["id"] for s in sources if not used[s["id"]]],
