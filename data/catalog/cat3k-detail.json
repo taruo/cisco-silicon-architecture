@@ -337,6 +337,42 @@
       "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": false
+    },
+    {
+      "id": "entry-2080",
+      "name": "EDISON",
+      "classification": "IOS XE共通ビルド対象／プラットフォーム識別",
+      "deployment": "Catalyst 3650 / 3850",
+      "description": "両機種のCAT3K_CAA packages.confにstage-edison、mips64。16.3.5の障害一覧はEdisonをNyquistと区別。3850個別ハードウェア名としても有力だが、3650にもビルド識別があるため一対一対応としない。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref416\">[416]</a> <a class=\"ref\" href=\"#ref417\">[417]</a> <a class=\"ref\" href=\"#ref418\">[418]</a>",
+      "evidence": "other",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2081",
+      "name": "ARCHIMEDES",
+      "classification": "製品プラットフォーム識別",
+      "deployment": "Catalyst C3650-48PS",
+      "description": "Cisco社員公開の16.3.5 Beta障害一覧CSCvd65435でARCHIMEDESとC3650-48PSを直接対応。全3650 SKUへの適用は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref418\">[418]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2082",
+      "name": "NOVA",
+      "classification": "IOS XEパッケージ環境識別",
+      "deployment": "Catalyst 3650 / CAT3K_CAA",
+      "description": "16.9.5の実機packages.confコメント This is for NOVA。OS・パッケージ環境識別であり、独立ASICや全NG3Kの正式ハードウェア名とはしない。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref416\">[416]</a>",
+      "evidence": "other",
+      "index_category": "diagnostic",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

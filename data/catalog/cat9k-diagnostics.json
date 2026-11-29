@@ -121,6 +121,42 @@
       "index_category": "other",
       "index_group": "tech-uadp",
       "caveat": false
+    },
+    {
+      "id": "entry-2084",
+      "name": "PASSPORT",
+      "classification": "共通IOS XE対応プラットフォーム識別",
+      "deployment": "CAT9K 16.11.01",
+      "description": "Cisco文書216231のUnifiedPlatformListに存在。個別PID、ASIC、物理基板との対応は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref420\">[420]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-2085",
+      "name": "STARFLEET",
+      "classification": "共通IOS XE対応プラットフォーム識別",
+      "deployment": "CAT9K 16.11.01",
+      "description": "Cisco文書216231のUnifiedPlatformListに存在。個別PID、ASIC、物理基板との対応は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref420\">[420]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
+    },
+    {
+      "id": "entry-2086",
+      "name": "BIGBANG",
+      "classification": "共通IOS XE対応プラットフォーム識別",
+      "deployment": "CAT9K 17.09.04a",
+      "description": "2023年10月ビルドのC9300-24P実機packages.confに追加の識別名。パッケージの対応一覧でありC9300自身や特定C9500/C9600への割当は証明しない。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref421\">[421]</a> <a class=\"ref\" href=\"#ref420\">[420]</a>",
+      "evidence": "other",
+      "index_category": "diagnostic",
+      "index_group": "tech-uadp",
+      "caveat": true
     }
   ]
 }

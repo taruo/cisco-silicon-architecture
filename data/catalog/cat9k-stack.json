@@ -229,6 +229,18 @@
       "index_category": "function",
       "index_group": "campus",
       "caveat": false
+    },
+    {
+      "id": "entry-2083",
+      "name": "NYQUIST / Nyquist-Copper",
+      "classification": "製品・ライセンス系列識別",
+      "deployment": "Catalyst C9300-24UX-A",
+      "description": "2020年Ciscoスマートライセンス資料の例にNyquist-CopperとC9300-24UX-A、Family Nyquist。2017年の障害一覧にもNyquist、2019年のCAT9K共通パッケージにも記載。説明欄は任意設定の可能性があり全C9300 SKUの開発コードとは断定しない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref419\">[419]</a> <a class=\"ref\" href=\"#ref418\">[418]</a> <a class=\"ref\" href=\"#ref420\">[420]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }
