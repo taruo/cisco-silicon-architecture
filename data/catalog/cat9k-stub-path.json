@@ -8,8 +8,8 @@
       "name": "SLI",
       "classification": "System Link Interface",
       "deployment": "C9400 Stub ASIC",
-      "description": "ラインカードからSupervisorへのデータリンク。例では8ポート単位で8Gbpsを共有。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "description": "ラインカードとSupervisorのデータリンク。公式白書はSwitch Link Interface、TAC資料にはSystem Link Interface表記もある。初代10G、SUP-2系は10/30G。TAC例では8ポート単位で8Gbpsを共有する。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref349\">[349]</a> <a class=\"ref\" href=\"#ref341\">[341]</a>",
       "index_category": "other",
       "index_group": "campus",
       "caveat": false
@@ -145,6 +145,30 @@
       "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": false
+    },
+    {
+      "id": "entry-2113",
+      "name": "FED Lite D / G",
+      "classification": "ASIC依存ソフトウェアライブラリ（計画）",
+      "deployment": "MACALLAN",
+      "description": "D/Gそれぞれのインターフェース処理ライブラリ。IOMDがL1管理を担当する構成案。出荷診断でもFED/IOMDの名称を確認できるがライブラリの実装詳細は未確認。",
+      "citations": "実機・二次資料（2013年設計案） <a class=\"ref\" href=\"#ref438\">[438]</a> <a class=\"ref\" href=\"#ref349\">[349]</a>",
+      "evidence": "other",
+      "index_category": "diagnostic",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2114",
+      "name": "Silent Roll",
+      "classification": "ソフトウェア更新機構（計画）",
+      "deployment": "MACALLAN",
+      "description": "モジュール依存ファームウェア・ドライバ更新をeMMCに保持する設計案。市販機で同名機構が実装されたかは未確認。",
+      "citations": "実機・二次資料（2013年設計案） <a class=\"ref\" href=\"#ref438\">[438]</a>",
+      "evidence": "other",
+      "index_category": "diagnostic",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

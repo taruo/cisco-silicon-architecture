@@ -68,8 +68,8 @@
       "name": "DPP / DopplerE Point to Point",
       "classification": "診断機能ブロック",
       "deployment": "Catalyst 9K共通CLI",
-      "description": "ASIC間接続関連の名称。全機種への実装を意味しない。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref344\">[344]</a> <a class=\"ref\" href=\"#ref359\">[359]</a>",
+      "description": "ASIC間接続関連の名称。全機種への実装を意味しない。 出荷SUP-2/2XLはDPP接続と公式白書に記載されるが、DOPPLER Eの物理採用と同義ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref344\">[344]</a> <a class=\"ref\" href=\"#ref359\">[359]</a> <a class=\"ref\" href=\"#ref341\">[341]</a>",
       "index_category": "diagnostic",
       "index_group": "tech-uadp",
       "caveat": false
@@ -80,8 +80,8 @@
       "name": "DopplerD / DopplerG",
       "classification": "ASICファミリの名称",
       "deployment": "Cisco特許 US20170054655",
-      "description": "特許に両ファミリが明記される。出願内容からSKUや世代の対応は確定できない。 原出願US20150215237A1（2014-01-25出願、2015-07-30公開）にも両名称が記載される。量産時期・SKU対応は別証拠が必要。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref360\">[360]</a> <a class=\"ref\" href=\"#ref365\">[365]</a>",
+      "description": "特許に両ファミリが明記される。出願内容からSKUや世代の対応は確定できない。 原出願US20150215237A1（2014-01-25出願、2015-07-30公開）にも両名称が記載される。量産時期・SKU対応は別証拠が必要。 2013年外部転載設計案にはDをPASSPORT、GをBELL等Stubに割当。出荷SKUへの直接対応は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref360\">[360]</a> <a class=\"ref\" href=\"#ref365\">[365]</a> <a class=\"ref\" href=\"#ref438\">[438]</a>",
       "index_category": "silicon",
       "index_group": "tech-uadp",
       "caveat": false

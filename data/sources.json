@@ -7006,5 +7006,21 @@
     "evidence_scope": "開発段階の設計案におけるPassport/Doppler D、Imperial/Doppler E、Doppler GのStub。Cisco原本の公開・出荷製品との対応は未確認。",
     "locator": "System Architecture / Supervisor / Line Card Architecture Example",
     "updated_at": null
+  },
+  {
+    "id": "ref439",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/16-9/configuration_guide/sys_mgmt/b_169_sys_mgmt_9400_cg/performing_setup_configuration.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 9400 IOS XE 16.9.x, Performing Device Setup Configuration</a> — 2017年ビルドの起動例にARDBEG PCIデバイスとCPLDレジスタ。",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/16-9/configuration_guide/sys_mgmt/b_169_sys_mgmt_9400_cg/performing_setup_configuration.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "configuration_guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-11-30",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Catalyst 9400 IOS XE 16.9.x, Performing Device Setup Configuration",
+    "evidence_scope": "ARDBEG、CPLD、PCI認識、起動ログ",
+    "locator": "Performing Device Setup Configuration / 起動例",
+    "updated_at": "2018-07-18"
   }
 ]
