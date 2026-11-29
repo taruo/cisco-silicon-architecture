@@ -169,6 +169,42 @@
       "index_category": "silicon",
       "index_group": "wireless",
       "caveat": false
+    },
+    {
+      "id": "entry-2130",
+      "name": "CN5230C-SCP",
+      "classification": "Cavium OCTEON SoC",
+      "deployment": "AIR-CT2504-K9",
+      "description": "公式起動例pass 2.0、4コア、750MHz、DDR330MHz（660MT/s）、DRAM 1024MB、Flash32MB。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref390\">[390]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "wireless",
+      "caveat": false
+    },
+    {
+      "id": "entry-2131",
+      "name": "CN5645-NSP",
+      "classification": "Cavium OCTEON SoC",
+      "deployment": "AIR-CT5508-K9",
+      "description": "実機起動例pass 2.1、有効10コア、600MHz、DDR330MHz、DRAM 1024MB、Flash32MB、FPGA rev1.7。全基板Rev共通とは限らない。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref451\">[451]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "wireless",
+      "caveat": true
+    },
+    {
+      "id": "entry-2132",
+      "name": "NIC_XLE_10G",
+      "classification": "OCTEONブート基板識別",
+      "deployment": "Cisco WLC 8500",
+      "description": "公式起動例でnic_xle_10g、u-boot-octeon_nic_xle_10g_pciboot.bin、2048MB DRAM、1 DP。物理ASIC型番ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref452\">[452]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }

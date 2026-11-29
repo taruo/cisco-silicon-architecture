@@ -829,6 +829,18 @@
       "index_category": "other",
       "index_group": "enterprise",
       "caveat": true
+    },
+    {
+      "id": "entry-2133",
+      "name": "JASPER FOREST",
+      "classification": "Intel制御CPU系列",
+      "deployment": "ASR1000-ESP100",
+      "description": "Cisco Connect資料のESP100基板図でU11AとJasper Forestの表記。FECP管理CPUは1.73GHz dual-core、16GB。外部転載の抽出情報であり画像取得タイムアウト、具体的SKU未確定。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref453\">[453]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }

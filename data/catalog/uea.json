@@ -145,6 +145,54 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": false
+    },
+    {
+      "id": "entry-2134",
+      "name": "RUDY",
+      "classification": "製品プラットフォーム識別",
+      "deployment": "ASR903 / RSP1",
+      "description": "Prime Networkの対応表でASR903(Rudy)を明記。UEAの正式適用範囲は未確定。Catalyst 9400のソフトウェア継承参照元。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref440\">[440]</a> <a class=\"ref\" href=\"#ref441\">[441]</a> <a class=\"ref\" href=\"#ref438\">[438]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2135",
+      "name": "PEGASUS",
+      "classification": "製品プラットフォーム識別",
+      "deployment": "ASR920",
+      "description": "Prime Network 4.1 DP1601にASR920 (Pegasus*)と記載。個別PID/転送ASICは未確定。同資料の*はsupported, not tested。FN70362のROMMON変更にもPegasus。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref454\">[454]</a> <a class=\"ref\" href=\"#ref455\">[455]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2136",
+      "name": "CRETE",
+      "classification": "製品プラットフォーム識別",
+      "deployment": "ASR920",
+      "description": "Prime Network 4.1 DP1601にASR920 (crete,striker)と記載。個別PID/転送ASICは未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref454\">[454]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2137",
+      "name": "STRIKER",
+      "classification": "製品プラットフォーム識別",
+      "deployment": "ASR920",
+      "description": "Prime Network 4.1 DP1601にASR920 (crete,striker)と記載。個別PID/転送ASICは未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref454\">[454]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }
