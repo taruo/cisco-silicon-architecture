@@ -29,3 +29,21 @@ Cisco FPGA/ROMMON手順の例: CW9800H2 processor/revision 1WKPH, CW9800M 1WSP; 
 
 ## 統合残件
 WLC章の既存IDを照合、出典ID付与・カタログ統合・必要に応じ図更新。build/validate/unittest/build --check/auditを実行後、生成HTMLと監査台帳を更新する。今回の実行環境ではgithub.comのDNS解決が失敗し、リポジトリのローカル取得と全テスト実行ができなかったため、生成物には未反映。
+
+## 追加調査：CW9800M/Lと転送実装の境界
+確認日 2026-11-30。
+- Cisco TAC資料「Troubleshoot Catalyst 9800 Wireless LAN Controllers」Data Plane節：C9800-40/-80はhardware QFP complex、C9800-L/-CLはsoftware CPP、9800-SWはCatalyst 9k Doppler。ここで列挙されるのは旧機種でありCW9800へ自動的に外挿しない。qfp CLIはsoftware CPPにも存在し、物理QFPの証明ではない。
+- CW9800M HIG Overview Table 1：Ice Lake D 12C/2GHz、DDR4 64GB、bootflash 32GB、SSD 480GB、TCAM 80Mb、50Gbps、3000 AP/32000 clients、EPA bay0 4x1/10GE、bay1 2x25GE。H1/H2とTCAM容量一致だが同一NPUダイの証拠ではない。新世代の物理NPU型番は未確認。
+- Cisco configuration best practices Table 1：WNCd数 C9800-40/CW9800M=5、C9800-80/CW9800H1/H2=8、旧C9800-L=1。WNCdは制御プレーンのプロセス数でありNPUコア数ではない。
+- CW9800L data sheet Table 1：Ice Lake-D LCC 8C/2GHz、10Gbps、500 AP/10000 clients、2x1/10G SFP+、最大90W (USB 4.5W込み)。Intel LCCはD-1700系列に対応するがSKU未確定。HIG OverviewではWireless ControllerとCampus Gatewayが同一ハードウェアでソフトウェア・設定が異なると明記。32GB pSLC eMMC、オプション32GBメモリ。HIGのdata port表は1x1/10G、data sheetは2x1/10Gで資料差がある。
+- CW9800L-MCG 26.1.1 OSS開示 p.30 §1.554：DPDK 24.11.2を列挙。ソフトウェア収録の証拠であって、実際の転送パス・PMD・PCI ID・WLC personaでの使用の証明ではない。PDF画像取得404、抽出テキストのみ。
+- IOS XE 26.1.x release notes Software images：CW9800H1/H2共通CW9800H-wlc-universalk9、M/Lは各専用image prefix。共通imageは物理NPUの同一性を証明しない。
+出典（2026-11-30確認）:
+13. https://www.cisco.com/c/en/us/support/docs/wireless/catalyst-9800-series-wireless-controllers/213949-wireless-debugging-and-log-collection-on.html
+14. https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/9800-m/installation-guide/b-wlc-ig-9800-m/overview.html
+15. https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/technical-reference/c9800-best-practices.html
+16. https://www.cisco.com/c/en/us/products/collateral/networking/wireless/wireless-lan-controllers/cw9800l-wireless-controller-ds.html
+17. https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/cw9800-l/installation-guide/b-wlc-ig-cw9800l/overview.html
+18. https://www.intel.com/content/www/us/en/products/platforms/details/ice-lake-d.html
+19. https://www.cisco.com/c/dam/en_us/about/doing_business/open_source/docs/CW9800L-MCG-2611-1772171949.pdf
+20. https://www.cisco.com/c/en/us/td/docs/wireless/controller/9800/26-1/release-notes/rn-26-1-x-9800.html
