@@ -25,6 +25,30 @@
       "index_category": "other",
       "index_group": "security",
       "caveat": false
+    },
+    {
+      "id": "entry-2147",
+      "name": "Pentium-class processors",
+      "classification": "制御CPU",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "公式メンテナンスイメージ2.1(2)のshow versionに2 CPU、1004MB利用可能メモリ、123MB CF、Phoenix BIOS。正確なCPU型番・役割分担は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref386\">[386]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2148",
+      "name": "Daughter Card processors",
+      "classification": "子基板プロセッサ構成",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "同じ公式ログに3 CPU、各32MB。既存RAINIER/NP4GS3の3基報告と整合するが、このログ自体はCPU型番を示さない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref386\">[386]</a> <a class=\"ref\" href=\"#ref36\">[36]</a> <a class=\"ref\" href=\"#ref37\">[37]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "security",
+      "caveat": true
     }
   ]
 }

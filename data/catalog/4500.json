@@ -769,6 +769,30 @@
       "index_category": "function",
       "index_group": "campus",
       "caveat": false
+    },
+    {
+      "id": "entry-2138",
+      "name": "MOBAT",
+      "classification": "CPLD識別",
+      "deployment": "WS-C4500X-16 / 32",
+      "description": "ROMMONのCPLD Mobat Rev。既存ref211の4500X-16例では2.0x549a.0x59a4。32ポート機の公開ログにも同名。CPLDの物理型番、ビットストリームは未確認。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref211\">[211]</a> <a class=\"ref\" href=\"#ref458\">[458]</a> <a class=\"ref\" href=\"#ref459\">[459]</a>",
+      "evidence": "other",
+      "index_category": "diagnostic",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2139",
+      "name": "PREDATOR",
+      "classification": "製品・プラットフォーム識別",
+      "deployment": "Catalyst 4500-X",
+      "description": "公式3.5.xEのCSCug86547にPredatorとK10を併記。製品プラットフォーム側の識別候補で、K10 ASICの別名とは断定しない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref457\">[457]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

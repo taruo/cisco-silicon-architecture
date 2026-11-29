@@ -84,6 +84,61 @@ EXPECTED = [
     "entry-2137",
     "uea",
     "STRIKER"
+  ],
+  [
+    "entry-2138",
+    "4500",
+    "MOBAT"
+  ],
+  [
+    "entry-2139",
+    "4500",
+    "PREDATOR"
+  ],
+  [
+    "entry-2140",
+    "6500",
+    "EARL1"
+  ],
+  [
+    "entry-2141",
+    "6500",
+    "EARL2"
+  ],
+  [
+    "entry-2142",
+    "6500",
+    "EARL3"
+  ],
+  [
+    "entry-2143",
+    "6500",
+    "EARL4"
+  ],
+  [
+    "entry-2144",
+    "wlc",
+    "YODA / QFP complex"
+  ],
+  [
+    "entry-2145",
+    "wlc",
+    "UCS C220 M4 / C240 M4"
+  ],
+  [
+    "entry-2146",
+    "wlc",
+    "AIR-CT6870-NIC-K9"
+  ],
+  [
+    "entry-2147",
+    "fwsm",
+    "Pentium-class processors"
+  ],
+  [
+    "entry-2148",
+    "fwsm",
+    "Daughter Card processors"
   ]
 ]
 
