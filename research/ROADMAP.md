@@ -25,7 +25,7 @@
 | 高 | FWSM / ASA / Firepower | NPU、CPU、暗号、内部バス、パケット経路 |
 | 高 | Aironet / WLC / Meraki | 実装部品と基板・機種の対応、出典の補強 |
 | 高 | 初期Catalyst / HULC | SASQUATCH、YETI、STRIDER、機種別実装 |
-| 高 | CRS / GSR / NCS / Cisco 8000 | SP向けシリコン・ファブリックの世代史 |
+| 高 | CRS / GSR / NCS / Cisco 8000 | 基礎章収録済み。物理チップ型番、CRS-X、Engine 3–5、NCS 5700 SKU、Silicon Oneの詳細を継続 |
 | 中 | Catalyst 4500 / 6500 | パッケージ、部品番号、基板と転送経路 |
 | 中 | ASR 9000 | FPD名と物理部品、NPUとファブリック |
 | 中 | Silicon One / Nexus / Catalyst 9000 | 同名識別子の再利用、SKUと物理ダイの関係 |
