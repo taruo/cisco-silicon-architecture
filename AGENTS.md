@@ -9,3 +9,8 @@
 - Raw HTML fields are limited to trusted reference markup. Do not insert remote scripts or active content from sources.
 - When adding sections or figures, update layout/navigation/figure index/coverage as needed. Run python3 scripts/build.py and python3 scripts/validate.py before committing.
 - Do not change repository visibility, license or Pages settings without owner direction.
+
+- For source records, retain id and html; keep the structured URL or alias_of synchronized with the reference markup. Set unknown metadata to null and access_status to not_checked until actually checked. Do not infer publisher or authority from a domain alone. Record verification date only after checking the source.
+- Never merge identical URLs or silicon names solely on string equality. Preserve stable IDs and document the scope of individual claims.
+- Run python3 -m unittest discover -s scripts -p 'test_*.py', python3 scripts/build.py --check (after regenerating), and python3 scripts/audit.py --output research-audit.json. The audit is an inventory, not a fact check.
+- Follow research/ROADMAP.md for technical research priorities; preserve existing evidence and explicitly distinguish unknown from inapplicable.

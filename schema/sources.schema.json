@@ -1,0 +1,80 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "html",
+      "url",
+      "alias_of",
+      "publisher",
+      "document_type",
+      "publication_date",
+      "archive_url",
+      "verified_at",
+      "access_status"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "pattern": "^ref[0-9]+$"
+      },
+      "html": {
+        "type": "string"
+      },
+      "url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "alias_of": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "publisher": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "document_type": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "publication_date": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "archive_url": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "verified_at": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "access_status": {
+        "enum": [
+          "not_checked",
+          "accessible",
+          "redirected",
+          "unavailable",
+          "restricted"
+        ]
+      }
+    },
+    "additionalProperties": false
+  }
+}

@@ -11,6 +11,18 @@ def row(r):
 def build():
     layout=read("research/layout.html")
     groups=dict(re.findall(r'<option value="([^"]+)">([^<]+)</option>',re.search(r'<select id="groupfilter">([\s\S]*?)</select>',layout)[1]))
+    # Count figures by the actual containing catalog section, not cached HTML totals.
+    figure_counts={}
+    for m in re.finditer(r'<section\b[^>]*id="([^"]+)"[^>]*>([\s\S]*?)</section>',layout):
+        markers=re.findall(r"<!--CATALOG:([\w-]+)-->",m[2])
+        if markers:
+            assert markers==[m[1]], ("catalog placement",m[1],markers)
+            figure_counts[m[1]]=len(re.findall(r"<!--FIGURE:([\w-]+)-->",m[2]))
+    # Update figure-index group totals without changing the labels or ordering.
+    def figure_group(m):
+        n=len(re.findall(r'href="#fig-[\w-]+"',m[3]))
+        return m[1]+str(n)+m[2]+m[3]+m[4]
+    layout=re.sub(r'(<details><summary>[^<]*（)\d+(図）</summary><div class="figureindex">)([\s\S]*?)(</div></details>)',figure_group,layout)
     catalogs={}
     entries=[]
     def catalog(m):
@@ -46,8 +58,8 @@ def build():
     def coverage(m):
         if m[2] not in catalogs: return m[0]
         rs=catalogs[m[2]]["records"]; c=collections.Counter(r["evidence"] for r in rs)
-        return m[1]+"".join("<td>"+str(v)+"</td>" for v in (len(rs),c["official"],c["other"],c["pending"]))+m[3]
-    layout=re.sub(r'(<tr><td><a href="#([^"]+)">[^<]*</a></td>)(?:<td>\d+</td>){4}(<td>\d+</td></tr>)',coverage,layout)
+        return m[1]+"".join("<td>"+str(v)+"</td>" for v in (len(rs),c["official"],c["other"],c["pending"],figure_counts[m[2]]))+"</tr>"
+    layout=re.sub(r'(<tr><td><a href="#([^"]+)">[^<]*</a></td>)(?:<td>\d+</td>){5}</tr>',coverage,layout)
     assert not re.search(r"<!--(?:CATALOG:|FIGURE:|SOURCES|INDEX)",layout)
     return layout
 if __name__=="__main__":
