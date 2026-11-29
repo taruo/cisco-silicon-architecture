@@ -4,15 +4,15 @@
   "records": [
     {
       "id": "entry-0074",
-      "evidence": "pending",
+      "evidence": "other",
       "name": "GALAXY",
-      "classification": "候補：筐体コード",
-      "deployment": "候補：4500系",
-      "description": "候補：GALAXY 3＝4507、GALAXY 4＝4510",
-      "citations": "出典未特定・未確認（検索用候補）",
-      "index_category": "other",
+      "classification": "筐体プロジェクトコード",
+      "deployment": "Catalyst 4500 / 4507 / 4510",
+      "description": "Cisco Press書籍の第3章は4500系列をGalaxyプロジェクト由来とし、4507をGalaxy 3、4510をGalaxy 4と説明。ASIC名ではない。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref387\">[387]</a>",
+      "index_category": "board",
       "index_group": "campus",
-      "caveat": true
+      "caveat": false
     },
     {
       "id": "entry-0075",

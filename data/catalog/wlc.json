@@ -52,15 +52,15 @@
     },
     {
       "id": "entry-0191",
-      "evidence": "pending",
+      "evidence": "official",
       "name": "WLCNG",
-      "classification": "候補：ブートローダー名",
-      "deployment": "候補：AireOS",
-      "description": "候補：起動識別",
-      "citations": "出典未特定・未確認（検索用候補）",
-      "index_category": "other",
+      "classification": "ブートローダー識別",
+      "deployment": "AIR-CT2504-K9 / AIR-CT5508-K9",
+      "description": "2504公式起動例はWLCNG v1.0.15（2010-11-23ビルド）。5508設置ガイドにはv0.14.0（2008-12-22ビルド）の記載がある。ASIC名ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref390\">[390]</a> <a class=\"ref\" href=\"#ref391\">[391]</a>",
+      "index_category": "diagnostic",
       "index_group": "wireless",
-      "caveat": true
+      "caveat": false
     },
     {
       "id": "entry-0192",
