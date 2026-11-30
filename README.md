@@ -18,6 +18,7 @@ Cisco製品のASIC・CPU・内部開発コード・基板・転送アーキテ�
 - schema/ — データ形式。
 - scripts/ — Python 3標準ライブラリによる元HTML生成・検証と、Node.js標準ライブラリによる分割生成（split-site.cjs）。
 - AGENTS.md — 調査・編集ルール。
+- [research/TASKS.md](research/TASKS.md) — 残作業・進捗・次回着手の正本。作業ごとに更新。
 - docs/index.html — ポータル。docs/full.html — 全章一括版。docs/ 以下の分割ページ・CSS・サイトマップ・旧アンカー転送も生成物。
 
 ## 更新方法
