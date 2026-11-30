@@ -45,3 +45,30 @@
 - entry-2351 BELLAGIO2：OL-24426-01 p.2-73（PDF p.123）原画像でArbiter/MBISTを確認。MDS 116400はActive SupervisorのGrant arbiter。N7K個別SKU未確定。
 - entry-2352 NAXOS：公式221187でFPGAとMTS SAP 536→181を確認。5.1のASIC表記は検索抽出、現URL転送。F2との関連はCommunity記載。6500 entry-0123との物理同一性未確定。
 - R01は名称と機能の正式収録済み、N7K個別PID・物理刻印の調査は残るため未完チェックを維持する。
+
+## R02/R04/R05/R11/R12 追加検証（2026-11-30）
+
+### R02 CAFE2 / EARL9 / RAPTOR
+- Cisco著作表記のある2004年 LAN ATTT講演転載「Cisco Switching Basics」slide 58相当の Supervisor比較表で Cafe2 が Switching-Engines の列に現れる。Sup1/Sup1A/PFCとの厳密な列対応は原画像未確認につき確定しない。https://www.scribd.com/presentation/174226897/Cisco-Switching-Basics
+- 2018-03-10 の解体報告に Cafe2 09K4130 と記載。6500由来と報告されるが個別基板PID・刻印原画像・機能ブロックは未確認。https://goldrefiningforum.com/threads/cisco-sintered-beo-ceramic-bga-switch-processors.26733/
+- EARL9/RAPTOR、DOPPLER-CR/CS (R04) は追加の完全一致検索でもCiscoの対象機種と関連付けられる根拠を確認できず。未確定を維持し、検索不発を不存在の根拠としない。
+
+### R05 MADMAX / 3850
+- Cisco Connect 2013 Catalyst 3850講演 slide 21–24、30。slide 22 (PDF p.22) 原画像確認：UADP内のStack Interface、40Gbps×6リング（東西各3）=240Gbps、spatial reuseを加味した480Gbps、256-byte単位のHW segmentation/reassembly。3750Xと類似のdestination strippingとされるが、3750系とのスタック互換性はない。旧MADMAXダイや内部IPの流用は裏付けなし。
+- https://www.cisco.com/c/dam/global/cs_cz/assets/ciscoconnect/2013/pdf/T-NET2-KonvergencePevnaBezdratova_produkty-Radek_Boch.pdf
+- 3650はUADPとStackWise-160、オプションのスタックモジュールを公式データシートで確認。MADMAX実装を断定しない。https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-3650-series-switches/data_sheet-c78-729449.html
+- 収録候補: cat3k-detail/uadp。entry-0031の旧世代記述を保持し、機能継承と物理実装を別の主張にする。
+
+### R11 Catalyst 9500 CPU
+- Cisco Catalyst 9500 Series Architecture White Paper、X86 CPU complex節、Fig.16：C9500/C9500 High Performanceは4-core 2.4GHz Intel Xeon-D、C9500X-28C8Dは8-core 2.4GHz Intel Xeon-D NS。DRAMはそれぞれ16GB/32GB DDR4-2400。https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-9500-series-switches/nb-06-cat9500-architecture-cte-en.html
+- 2022 Cisco webinar「Catalyst 9500X / Port Density」表（抽出テキスト確認）には9500X-28C8D/60L4Dが8C BDW-NS 2.7GHz、9500-48Y4Cが4C BDW-NS 2.4GHzとある。周波数表記差は保持。https://www.cisco.com/c/dam/global/uk_ua/assets/pdfs/cisco-catalyst9000-webinar.pdf
+- Intelの個別製品型番・S-spec、周波数差の理由は未確認。SKUを推定で埋めない。収録候補: cat9k-core。
+
+### R12 Sup720
+- Cisco 2003年版 Catalyst 6500 Series Supervisor Engine 720 datasheet p.12「Switch Fabric Module Architecture」、原画像確認。18チャネル×(20Gbps ingress +20Gbps egress)=720Gbps（片方向合計360Gbps）。2チャネル搭載スロットは片方向40Gbps、双方向合算80Gbps。旧6513はslot 1–8各1ch、9–13各2ch。6503/6506/6509各2ch。CEF256/dCEF256 8–16Gbps、Classic 32Gbps共有バス、内部3倍速設計。冗長Supervisorは容量を加算しない。
+- https://community.cisco.com/kxiwq67737/attachments/kxiwq67737/6016-discussions-lan-switching-routing/140909/1/67540-WS-SUP720_ds.pdf
+- 公式現行データシートに最大400 Mpps IPv4/200 Mpps IPv6。https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/product_data_sheet09186a0080159856.html
+- Mixed Media GE datasheetの転送・fabric接続比較表ではClassic 15 Mpps/system、中央CEF最大30 Mpps/system、dCEF720 DFC3搭載時最大48 Mpps/slot。https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/product_data_sheet0900aecd801459a7.html
+- 収録候補: 6500章。Fabric容量と外部ポート帯域、packet rateは区別する。
+
+上記は追加証拠の保存。カタログ・生成HTMLへの正式反映とビルド検証は未実施のためチェックボックスは未完のままとする。
