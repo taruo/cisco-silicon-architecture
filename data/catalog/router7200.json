@@ -1,0 +1,150 @@
+{
+  "section": "router7200",
+  "title": "Cisco 7200 / 7304：NPE・NSE・PCI",
+  "records": [
+    {
+      "id": "entry-2220",
+      "name": "NPE",
+      "classification": "集中CPU転送モジュール",
+      "deployment": "Cisco 7200 / VXR",
+      "description": "CPUがCEF等の転送判断。PAからPCI経由でパケットメモリにアクセス。NSE-1はPXFを持つ例外。",
+      "citations": "<a class=\"ref\" href=\"#ref529\">[529]</a> <a class=\"ref\" href=\"#ref530\">[530]</a> <a class=\"ref\" href=\"#ref544\">[544]</a>",
+      "evidence": "official",
+      "index_category": "architecture",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2221",
+      "name": "R4700",
+      "classification": "CPU",
+      "deployment": "NPE-100 / NPE-150",
+      "description": "150MHz。NPE-150はパケットSRAM 1MB。NPE名はCPUクロックと必ずしも同じではない。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2222",
+      "name": "RM5270",
+      "classification": "CPU",
+      "deployment": "NPE-175",
+      "description": "200MHz。コード・データ・パケットをSDRAMに格納。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2223",
+      "name": "R5000",
+      "classification": "CPU系列",
+      "deployment": "NPE-200",
+      "description": "7200 VXRガイドでは200MHz R5000、4MB packet SRAM。個別CPU末尾は未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2224",
+      "name": "RM5271",
+      "classification": "CPU",
+      "deployment": "NPE-225",
+      "description": "262MHz。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2225",
+      "name": "RM7000",
+      "classification": "CPU",
+      "deployment": "NPE-300 / NPE-400 / NSE-1",
+      "description": "300とNSE-1は262MHz、400は350MHz。NPE-300は独立した2 SDRAM array、400は1 array。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2226",
+      "name": "BCM1250",
+      "classification": "CPU / SoC",
+      "deployment": "NPE-G1",
+      "description": "700MHz、3 GE、最大1Mpps CEF。2独立SDRAM array。製品の実効性能は機能・パケット長依存。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a> <a class=\"ref\" href=\"#ref531\">[531]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2227",
+      "name": "MPC7448",
+      "classification": "CPU",
+      "deployment": "NPE-G2",
+      "description": "Freescale 7448、1.67GHz、1 DDR SDRAM array。CPU U30。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2228",
+      "name": "mb0 / mb1 / mb2",
+      "classification": "PCIバス",
+      "deployment": "Cisco 7200 VXR",
+      "description": "PAはmb1/mb2。G1/G2はI/O controller用mb0を独立化し、Jacket Card装着時に追加PA用。バス帯域と転送率は別。",
+      "citations": "<a class=\"ref\" href=\"#ref529\">[529]</a> <a class=\"ref\" href=\"#ref531\">[531]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2229",
+      "name": "NSE-1",
+      "classification": "PXF搭載モジュール",
+      "deployment": "Cisco 7200 VXR",
+      "description": "RM7000 262MHzとPXF。ハードウェアCEF per-packet load balancingに対応。Toasterの個別rev・個数未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a> <a class=\"ref\" href=\"#ref544\">[544]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2230",
+      "name": "NSE-100 / NSE-150",
+      "classification": "PXF搭載モジュール",
+      "deployment": "Cisco 7304",
+      "description": "NSE-100は350MHz RM7000、NSE-150は800MHz級CPU、PXF対応機能は高速化。NPE-G100はPXF非搭載。",
+      "citations": "<a class=\"ref\" href=\"#ref545\">[545]</a> <a class=\"ref\" href=\"#ref546\">[546]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2231",
+      "name": "NPE-G100",
+      "classification": "CPU転送モジュール",
+      "deployment": "Cisco 7304",
+      "description": "PXF非搭載。NSE-100/150との機能・性能差は公式比較表参照。",
+      "citations": "<a class=\"ref\" href=\"#ref545\">[545]</a> <a class=\"ref\" href=\"#ref546\">[546]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    }
+  ]
+}

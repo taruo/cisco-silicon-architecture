@@ -1,0 +1,138 @@
+{
+  "section": "router7500",
+  "title": "Cisco 7000 / 7500：RSP・VIP・CyBus",
+  "records": [
+    {
+      "id": "entry-2232",
+      "name": "CxBus / CyBus",
+      "classification": "共有データバス系列",
+      "deployment": "Cisco 7000 / 7500",
+      "description": "7000のCxBusは533Mbps、7500のCyBusは1.067Gbps/本、最大2本約2.1Gbps。単一リンク・筐体合計を区別。",
+      "citations": "<a class=\"ref\" href=\"#ref532\">[532]</a> <a class=\"ref\" href=\"#ref534\">[534]</a> <a class=\"ref\" href=\"#ref535\">[535]</a>",
+      "evidence": "official",
+      "index_category": "architecture",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2233",
+      "name": "RSP7000 / RSP7000CI",
+      "classification": "制御・転送モジュール",
+      "deployment": "Cisco 7000",
+      "description": "RSP化した7000のR4600・QA/MEMD controller・CxBus構成。1999年講演の構成例。",
+      "citations": "<a class=\"ref\" href=\"#ref534\">[534]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2234",
+      "name": "VIP / dCEF",
+      "classification": "分散転送モジュール",
+      "deployment": "Cisco 7500",
+      "description": "RSP配布の経路情報からVIPがローカル転送判断。共有MEMD/CyBus経由のデータ転送と判断箇所を区別。",
+      "citations": "<a class=\"ref\" href=\"#ref532\">[532]</a> <a class=\"ref\" href=\"#ref535\">[535]</a>",
+      "evidence": "official",
+      "index_category": "architecture",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2235",
+      "name": "MEMD",
+      "classification": "共有パケットメモリ",
+      "deployment": "Cisco 7500",
+      "description": "RSP側共有メモリとインターフェースプロセッサの連携。RSP16では制御ASICとデータASICを区別。",
+      "citations": "<a class=\"ref\" href=\"#ref533\">[533]</a> <a class=\"ref\" href=\"#ref535\">[535]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2236",
+      "name": "QA",
+      "classification": "Queues and Accumulators ASIC",
+      "deployment": "RSP16",
+      "description": "基板U39。バッファ管理・キュー/カウンタ資源。物理部品番号未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref533\">[533]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2237",
+      "name": "MC",
+      "classification": "MEMD Control ASIC",
+      "deployment": "RSP16",
+      "description": "基板U51。MEMD制御。",
+      "citations": "<a class=\"ref\" href=\"#ref533\">[533]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2238",
+      "name": "MEMD Data ASIC",
+      "classification": "メモリデータASIC",
+      "deployment": "RSP16",
+      "description": "基板U44/U45に2基。物理型番未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref533\">[533]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2239",
+      "name": "dBus FPGA",
+      "classification": "診断バスFPGA",
+      "deployment": "RSP16",
+      "description": "U38。データプレーンのCyBusとは別。",
+      "citations": "<a class=\"ref\" href=\"#ref533\">[533]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2240",
+      "name": "R7000A",
+      "classification": "CPU",
+      "deployment": "RSP16",
+      "description": "400MHz、256KB L2 cache、U58。",
+      "citations": "<a class=\"ref\" href=\"#ref533\">[533]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2241",
+      "name": "VIP6-80",
+      "classification": "分散転送モジュール",
+      "deployment": "Cisco 7500 / RSP7000",
+      "description": "2002年発表、400MHz CPU（検索抽出）。CPU末尾・内部ASICは未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref547\">[547]</a> <a class=\"ref\" href=\"#ref548\">[548]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2242",
+      "name": "VIP2 / VIP4",
+      "classification": "分散転送モジュール",
+      "deployment": "Cisco 7500",
+      "description": "RSP16対応。世代別CPU型番、PCI/ASICの個別配置は要追加調査。",
+      "citations": "<a class=\"ref\" href=\"#ref533\">[533]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    }
+  ]
+}
