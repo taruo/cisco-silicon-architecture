@@ -8568,11 +8568,11 @@
     "document_type": "trade_press",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "EE Times: How Cisco beat chip world to net (2000)",
     "evidence_scope": "設計者取材によるToaster試作・Toaster 2 VLIW",
-    "locator": "Toaster 2",
+    "locator": "Toaster and Toaster 2 design history",
     "updated_at": null
   },
   {
@@ -8584,11 +8584,11 @@
     "document_type": "technote",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco 10000 ESR PRE1 Parity Error Fault Tree Analysis（ミラー）",
     "evidence_scope": "FPカードの3 ASIC、XCM SDRAM",
-    "locator": "Forwarding Processor / XCM errors",
+    "locator": "PRE1 Fast Packet ECC Fault Tree Analysis",
     "updated_at": null
   },
   {
@@ -8600,11 +8600,11 @@
     "document_type": "technote",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco 10000 ESR PRE2 Parity Error Fault Tree Analysis（ミラー）",
     "evidence_scope": "FPカードの5 ASIC、EPM/ECM/XCM FCRAM",
-    "locator": "Forwarding Processor / XCM errors",
+    "locator": "PRE2 Fast Packet ECC Fault Tree Analysis",
     "updated_at": null
   },
   {
@@ -8632,11 +8632,11 @@
     "document_type": "configuration_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco 10000 Software Configuration Guide OL-2226-23（ミラー）",
     "evidence_scope": "Cobalt3、Nickel、Vanadium/Barium、Iron Bus、SPI-DP",
-    "locator": "p.17-62 Figures 17-1/17-2（図の抽出テキスト）",
+    "locator": "Chapter 17, p.17-62 (text only)",
     "updated_at": null
   },
   {
@@ -8648,11 +8648,11 @@
     "document_type": "configuration_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco 10000 SIP and SPA Software Configuration Guide OL-13839-02",
     "evidence_scope": "PRE3/4メモリとスロット帯域",
-    "locator": "Table 3-1 p.3-2（表は抽出テキスト）",
+    "locator": "pp.3-2–3-5, Table 3-1; Bandwidth Oversubscription",
     "updated_at": null
   },
   {
@@ -8664,11 +8664,11 @@
     "document_type": "installation_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco PRE5 Hardware Installation Guide",
     "evidence_scope": "uBR10012の60Gbps WAN backhaul",
-    "locator": "PRE5 Overview",
+    "locator": "What is Cisco Performance Routing Engine 5?",
     "updated_at": null
   },
   {
@@ -8680,11 +8680,11 @@
     "document_type": "configuration_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco CMTS Configuration Guide",
     "evidence_scope": "PRE5の5 Toaster、IRAM、Cobalt3",
-    "locator": "Toaster IRAM Parity Improvement",
+    "locator": "Reload PXF in the Standby PRE; Toaster IRAM Parity Improvement",
     "updated_at": null
   },
   {
@@ -10557,6 +10557,38 @@
     "reference_label": "Linux stable MR26 device-tree patch (935327a)",
     "evidence_scope": "MR26の実機部品・3無線系統",
     "locator": "Hardware info",
+    "updated_at": null
+  },
+  {
+    "id": "ref661",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/interfaces_modules/cable/performance_routing_engine/installation/guide/pre5096.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco uBR10012 PRE Module OL-5096-03</a> — PRE1/2/4の世代、処理性能、PRE4の64処理コアと帯域",
+    "url": "https://www.cisco.com/c/en/us/td/docs/interfaces_modules/cable/performance_routing_engine/installation/guide/pre5096.pdf",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "installation_guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco uBR10012 PRE Module OL-5096-03",
+    "evidence_scope": "PRE1/2/4の世代、処理性能、PRE4の64処理コアと帯域",
+    "locator": "pp.3–4, 9–10; PRE4 Module",
+    "updated_at": null
+  },
+  {
+    "id": "ref662",
+    "html": "<a href=\"https://www.cisco.com/c/ja_jp/products/collateral/interfaces-modules/ubr10012-performance-routing-engine-2/product_data_sheet0900aecd80183c53.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco uBR10012 PRE2 datasheet (HTML)</a> — RP/PXF分担、メモリ、4 ASIC・64 microcores",
+    "url": "https://www.cisco.com/c/ja_jp/products/collateral/interfaces-modules/ubr10012-performance-routing-engine-2/product_data_sheet0900aecd80183c53.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "datasheet",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco uBR10012 PRE2 datasheet (HTML)",
+    "evidence_scope": "RP/PXF分担、メモリ、4 ASIC・64 microcores",
+    "locator": "ハードウェア機能、CISCO PXF ハードウェア機能",
     "updated_at": null
   }
 ]
