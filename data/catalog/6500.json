@@ -296,8 +296,8 @@
       "name": "SSO",
       "classification": "クロスバーASIC",
       "deployment": "6500/7600 VSS対応系列",
-      "description": "クロスバースイッチファブリック。正式略語展開未確認。",
-      "citations": "公式・一次資料 <a href=\"#ref141\">[141]</a>",
+      "description": "クロスバースイッチファブリック。正式略語展開未確認。 公式CLIリファレンスVS-54の原画像ではSSO 4をCrossbar switch fabric ASICと定義。SUPER SOLANOという正式展開の裏付けは未発見。冗長化機能Stateful Switchover（SSO）と同名だが別の識別対象。",
+      "citations": "公式・一次資料 <a href=\"#ref141\">[141]</a> <a class=\"ref\" href=\"#ref632\">[632]</a> <a class=\"ref\" href=\"#ref633\">[633]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": true

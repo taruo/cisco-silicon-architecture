@@ -11,7 +11,7 @@
 
 ## 優先度：高
 - [ ] R06 BLACKWATER、ICEWATER、SELENEの調査。SELENEは7600 ES+のCSCtq07626にASIC表記。別資料のFPGA表記との関係は検証が必要。BLACKWATER/ICEWATERは未確定。
-- [ ] R07 RO、XMENのASR9000開発コード調査。BRKSPG-2904 (2013) slide 72でRO=Trident LC、XMEN=Typhoon LCを確認。NPUの別名ではなくLC識別。PDF原画像は容量制限で取得できず抽出表を確認。
+- [x] R07 RO、XMENのASR9000開発コード調査。BRKSPG-2904 (2013) slide 72でRO=Trident LC、XMEN=Typhoon LCを確認。NPUの別名ではなくLC識別。PDF原画像は容量制限で取得できず抽出表を確認。
 - [ ] R08 SASQUATCH派生とMEシリーズの対応調査。entry-0004–0007、0012/0013、0028/0029から派生・PIDを照合。
 - [ ] R09 YETI2と3750Xの対応調査。entry-0003の2960との対応と、3750Xの実機CPU表記・物理SKUを区別。
 - [ ] R10 SUPER SOLANOとSSOの関係調査。未確認。
@@ -85,3 +85,10 @@
 - R07: entry-2353 RO、entry-2354 XMENをLC世代識別コードとして独立収録。BRKSPG-2904 slide 72の比較表とslide 70–71の構成情報（抽出、原画像は容量上限で取得不可）。NPU名と区別。個別基板Revと名称展開は未確定。CI確認まで完了チェック保留。
 - R06: entry-2355 SELENEを独立収録。CSCtq07626はASIC、15.x SY system message guideはFPGA、CSCtc33158は7600-ES+40G3CXL、76-ES+T-4TGのFPD実機ログはID3 v0.18。PDF原画像は転送で取得不可。物理チップ型番と表記差の理由、BLACKWATER/ICEWATERは未確定。
 - R13: entry-0260 SkytrainにPunt Bridge統合を追記。公称60GbpsとTyphoon NPUの45Mppsを混同しない。FIA単体のフレーム長別性能は未確認。
+
+## R08/R09/R10 追加照合（2026-11-30）
+- 前回コミットeb6955fのCI成功（run 46379878959）を確認、R07完了。
+- R08: entry-0007に8G-CR表記を追加。開発ロードマップ転載（ref627）は原画像未確認。ME3400E/2960のCLI資料（ref628/629）はDeviceType=000101BCだけでなく例示レジスタ値全体が同一。独立実測とは扱わない。MEシリーズの派生ASIC実装は未確定。
+- R09: entry-0033/0003を相互補強。3750X-24P-S/12S-Sの実機IOSはPowerPC405と表示（ref630/631）。YETI-2物理型番と同一かは未確定。
+- R10: entry-0118にVS-54原画像のSSO 4定義（ref632）と冗長化の同名機能との区別（ref633）を追加。SUPER SOLANO展開は未確認。
+- R08/R09/R10は部分確認を維持。

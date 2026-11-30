@@ -32,8 +32,8 @@
       "name": "YETI-2",
       "classification": "CPU・08-0718-01",
       "deployment": "WS-C2960-24TC-S / 48TT-L等",
-      "description": "部品記録に98P1561 GE14、IOSにPowerPC405。外付けDDR SDRAM。クロック・キャッシュ・プロセス未特定。",
-      "citations": "実機・二次資料：実機基板調査 <a href=\"#ref28\">[28]</a> <a href=\"#ref29\">[29]</a> ",
+      "description": "部品記録に98P1561 GE14、IOSにPowerPC405。外付けDDR SDRAM。クロック・キャッシュ・プロセス未特定。 3750-XのPowerPC405というIOS表示は別項entry-0033で確認。これだけではYETI-2の物理部品98P1561 GE14の搭載を証明しない。",
+      "citations": "実機・二次資料：実機基板調査 <a href=\"#ref28\">[28]</a> <a href=\"#ref29\">[29]</a>  <a class=\"ref\" href=\"#ref630\">[630]</a> <a class=\"ref\" href=\"#ref631\">[631]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": true
@@ -56,8 +56,8 @@
       "name": "SASQUATCH-CR",
       "classification": "内部転送ASICコード派生（転送ASIC派生）",
       "deployment": "2960-24TC（候補）",
-      "description": "24 FE＋2 GE構成との関連が示唆される",
-      "citations": "Cisco Community <a class=\"ref\" href=\"#ref8\">[8]</a>・推定<div class=\"related\">同名項目：<a href=\"#entry-0013\">HULC：共通プラットフォームとSTRIDER</a></div>",
+      "description": "24 FE＋2 GE構成との関連が示唆される ME3400E公式コマンド例のPortASIC DeviceType=000101BCは2960の公式コマンド例とレジスタ値全体が一致する。共通の例示出力を転載した可能性があり、ME3400EのSASQUATCH-CR搭載の独立証拠にはならない。",
+      "citations": "Cisco Community <a class=\"ref\" href=\"#ref8\">[8]</a>・推定<div class=\"related\">同名項目：<a href=\"#entry-0013\">HULC：共通プラットフォームとSTRIDER</a></div> <a class=\"ref\" href=\"#ref628\">[628]</a> <a class=\"ref\" href=\"#ref629\">[629]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": true
@@ -80,8 +80,8 @@
       "name": "SASQUATCH 8G",
       "classification": "内部転送ASICコード派生（転送ASIC派生）",
       "deployment": "未特定",
-      "description": "QoS変換ツール資料に名称がある。部品番号・刻印の対応は未確認。",
-      "citations": "実機・二次資料：外部コピー <a href=\"#ref58\">[58]</a> ",
+      "description": "QoS変換ツール資料に名称がある。部品番号・刻印の対応は未確認。 Ciscoの開発ロードマップ転載「Silicon: Desktop Switching」ではSasquatch 8G / 8G-CRと併記。8G-CRという派生識別名の存在を支持するが、転載の抽出テキストでは図の配置が失われており各スペック・対象SKUへの割当は未確定。",
+      "citations": "実機・二次資料：外部コピー <a href=\"#ref58\">[58]</a>  <a class=\"ref\" href=\"#ref627\">[627]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": true
