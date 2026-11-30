@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E03-C: Cisco 10000 / uBR10012 の製品章再構成。**
+**E03-D: ME / ASR900/920 の製品章再構成。**
 
-既存のCisco 10000 / uBR10012の記録と図を保持し、PRE/PXF/Toasterの世代、転送経路、メモリ、用途差を比較する。E02-Cはmain統合済み。次はE03-D、E03-E。
+WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応を既存記録・原典に基づき比較する。E03-Cはmain統合済み。次はE03-E。
 
 ## 運用
 
@@ -26,7 +26,7 @@
 | E00 | P1 | DONE | 初回の全体構造棚卸し（全43分割ページ）。技術的全件検証とは別 | [全体監査](EDITORIAL-AUDIT-20261130.md) |
 | E01 | P0 | PARTIAL | 重点名称の編集監査は一巡。全記録の主張・分類・原本照合はE11と連携して継続 | [第3回名称監査](NAME-AUDIT-20261201-P3.md) |
 | E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
-| E03 | P1 | PARTIAL | SP薄い6ページの説明補強。4ページとASR9000主要章に比較追加済み | E03-A〜E |
+| E03 | P1 | PARTIAL | SP薄い6ページの説明補強。5ページとASR9000主要章に比較追加済み | E03-A〜E |
 | E04 | P1 | TODO | 共通技術の独立解説を充実。製品固有仕様は主掲載先に残す | E04-A〜F |
 | E05 | P1 | TODO | 章内の説明順と代表図、診断章の配置を点検 | E05-A〜D |
 | E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
@@ -45,7 +45,7 @@
 | E02-C | P1 | DONE | Aironet / CleanAir / Meraki / Airespaceの3章再構成、図9点・既存ID維持、出典655–660追加、MR26部品数明示。main統合・生成ページ確認済み。 [AP監査](PRODUCT-AUDIT-20261201-AP.md)。物理同定・未実施検証はT02/E08/V01/V02 |
 | E03-A | P1 | DONE | GSR/CRS/NCS/Cisco8000の主要章の既存根拠による比較・転送解説追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。物理同定・全SKUはT04 |
 | E03-B | P1 | DONE | ASR9000主要章のVOQ/fabric/EOBC比較追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。補助章の再構成はE05-C |
-| E03-C | P1 | TODO | Cisco 10000 / uBR10012：PRE/PXF/Toasterの世代・転送・メモリ・用途差。R15での収録を保持 |
+| E03-C | P1 | DONE | Cisco 10000 / uBR10012：PRE/PXF/Toaster世代、転送、メモリ、SIP-600、CMTS、診断を再構成。Nickel 10G同定。既存図・記録ID維持、生成ページ確認済み。 [PXF監査](PRODUCT-AUDIT-20261201-PXF.md) |
 | E03-D | P1 | TODO | ME / ASR900/920：WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応 |
 | E03-E | P1 | TODO | SP入口および6詳細ページの概説・説明順・関連章導線を再点検。E03-C/Dの後、Engine 0〜5比較等の残る説明不足を確認 |
 | E04-A | P1 | TODO | EARL/PFC/DFC：集中・分散検索、検索資源、世代比較 |
@@ -102,3 +102,5 @@
 - 2026-12-01: E02-Cを作業ブランチに保存（89a84c9、b7509e6、f582454）。再生成用workflow 4c1bf0a。生成・検証・公開反映は未確認、次回は同ブランチから再開。
 
 - 2026-12-01: E02-Cの生成コミット確認、PR #1を80feac5でmainへ統合。無線LAN分割ページと出典660件を確認。個別ジョブログ・ブラウザ目視は残件。次回E03-C。
+
+- 2026-12-01: E03-CをPR #2（7c9b467）でmain統合。出典662件、分割ページ確認。個別CIログ・ブラウザ目視は残件。次回E03-D。
