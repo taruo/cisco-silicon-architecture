@@ -100,12 +100,12 @@
     },
     {
       "id": "entry-0467",
-      "evidence": "official",
+      "evidence": "other",
       "name": "VENOM",
       "classification": "基板コード / BCM53015A1",
       "deployment": "MR26",
-      "description": "ARMデュアルコア800 MHz、128 MiB",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref116\">[116]</a>",
+      "description": "MR26実機調査：BCM53015A1KFEBG、Cortex-A9 2コア800 MHz、DDR3 128 MiB。VENOMはボード名。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref116\">[116]</a> <a class=\"ref\" href=\"#ref660\">[660]</a>",
       "index_category": "board",
       "index_group": "wireless",
       "caveat": false
@@ -136,12 +136,12 @@
     },
     {
       "id": "entry-0470",
-      "evidence": "official",
+      "evidence": "other",
       "name": "BCM43431",
       "classification": "Broadcom無線チップ",
       "deployment": "MR26",
-      "description": "クライアント通信用",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref116\">[116]</a>",
+      "description": "MR26実機調査：BCM43431KMLG 2個、各802.11a/b/g/n 3×3:3。",
+      "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref116\">[116]</a> <a class=\"ref\" href=\"#ref660\">[660]</a>",
       "index_category": "silicon",
       "index_group": "wireless",
       "caveat": false
@@ -152,8 +152,8 @@
       "name": "BCM43428",
       "classification": "Broadcom無線チップ",
       "deployment": "MR26 / MR32",
-      "description": "Air Marshal専用監視無線",
-      "citations": "実機記録・技術資料 <a class=\"ref\" href=\"#ref116\">[116]</a> <a class=\"ref\" href=\"#ref117\">[117]</a>",
+      "description": "MR26実機調査ではBCM43428 1個、802.11a/b/g/n 1×1:1のAir Marshal監視無線。MR32も既存資料に記載。",
+      "citations": "実機記録・技術資料 <a class=\"ref\" href=\"#ref116\">[116]</a> <a class=\"ref\" href=\"#ref117\">[117]</a> <a class=\"ref\" href=\"#ref660\">[660]</a>",
       "index_category": "silicon",
       "index_group": "wireless",
       "caveat": false
