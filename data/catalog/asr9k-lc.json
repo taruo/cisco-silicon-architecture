@@ -481,6 +481,30 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": false
+    },
+    {
+      "id": "entry-2353",
+      "name": "RO",
+      "classification": "LC世代識別コード",
+      "deployment": "Trident",
+      "description": "第1世代Trident LCの識別名。NP=Trident、FIA=Octopus、独立Punt Bridge。CPU側TSEC2/3の2×1GbE、Punt Switchは10/16ポート級（8 NP LCはマッピング例外）。NPUの別名ではない。略称の展開・個別基板リビジョンは未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref622\">[622]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2354",
+      "name": "XMEN",
+      "classification": "LC世代識別コード",
+      "deployment": "Typhoon",
+      "description": "第2世代Typhoon LCの識別名。NP=Typhoon、FIA=Skytrain、LC内XBAR=Sacramento。Punt Bridge機能をSkytrainに統合。CPU側DPAA 10GbE、Punt Switchは24×1G＋2×10G（port 24=10G DPAA、port 10=1G DPAA）。NPUの別名ではない。個別基板リビジョンは未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref622\">[622]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }

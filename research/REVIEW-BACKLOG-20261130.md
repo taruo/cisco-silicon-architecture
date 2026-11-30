@@ -18,7 +18,7 @@
 - [ ] R11 Catalyst 9500のCPU型番確認。C9500、9500 High Performance、9500Xを分ける。
 
 ## 優先度：中
-- [ ] R12 Sup720の帯域算出根拠追加。単方向/双方向、crossbar/fabric、バス、slot、実効packet rateを区別。
+- [x] R12 Sup720の帯域算出根拠追加。単方向/双方向、crossbar/fabric、バス、slot、実効packet rateを区別。
 - [ ] R13 Skytrainのフレームサイズ別性能追加。entry-0260/0981の60Gbps、FIA・NPU・M2の対応を区別。
 - [ ] R14 JANUS・PINNACLEの定量情報補足。entry-0122/0099を起点に各LCの配置・帯域を確認。
 - [ ] R15 uBR10012 PRE2の内部接続図追加。entry-2247の10000 ESR PRE2を根拠なく流用しない。
@@ -79,3 +79,9 @@
 - R11: entry-1045–1054/0063にCPU情報を追記。既存ref79のp.14原画像からC9500X両機種のXeon D-1564Nを確認。非Xの型番は未確定。
 - R03/R14: entry-0121/0122に6748/6848のSFP版・銅線版の異なるポートグループ、6724/6824のグループ、6748-SFP実機ASIC数と接続を追記（ref620/621）。元レビュー指定6機種との厳密な対応は未確定。
 - 既存ID・機種欄・索引分類は維持。R12は技術内容の収録済み、最終チェックはCI結果を確認後。その他は残る未確定項目を維持。
+
+## R06/R07/R13 追加収録（2026-11-30）
+- 前回コミット16d54feのCI成功確認（run 46377734450）。R12は完了に変更。
+- R07: entry-2353 RO、entry-2354 XMENをLC世代識別コードとして独立収録。BRKSPG-2904 slide 72の比較表とslide 70–71の構成情報（抽出、原画像は容量上限で取得不可）。NPU名と区別。個別基板Revと名称展開は未確定。CI確認まで完了チェック保留。
+- R06: entry-2355 SELENEを独立収録。CSCtq07626はASIC、15.x SY system message guideはFPGA、CSCtc33158は7600-ES+40G3CXL、76-ES+T-4TGのFPD実機ログはID3 v0.18。PDF原画像は転送で取得不可。物理チップ型番と表記差の理由、BLACKWATER/ICEWATERは未確定。
+- R13: entry-0260 SkytrainにPunt Bridge統合を追記。公称60GbpsとTyphoon NPUの45Mppsを混同しない。FIA単体のフレーム長別性能は未確認。

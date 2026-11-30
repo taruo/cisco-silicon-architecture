@@ -697,6 +697,18 @@
       "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2355",
+      "name": "SELENE",
+      "classification": "XAUI/FIFO関連デバイス・FPD識別名",
+      "deployment": "7600-ES+40G3CXL / 76-ES+T-4TG",
+      "description": "CSCtq07626はASICと記述し、XAUI長・FIFO・Grant等のエラーを検出。CSCtc33158は7600-ES+40G3CXLでのXAUI_LENを記録。15.x SYメッセージガイドはFPGAと記述。76-ES+T-4TG H/W 1.5/1.6の公開実機ログではFPD ID 3、version 0.18。I/O FPGAおよびLinkFPGAとは別のFPD項目。物理型番、ASIC/FPGA表記の差の理由、全SKUへの採用は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref623\">[623]</a> <a class=\"ref\" href=\"#ref624\">[624]</a> <a class=\"ref\" href=\"#ref625\">[625]</a> <a class=\"ref\" href=\"#ref626\">[626]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

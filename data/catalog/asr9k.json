@@ -56,8 +56,8 @@
       "name": "SKYTRAIN / SKT",
       "classification": "FIA",
       "deployment": "Typhoon LC",
-      "description": "65 nm、60 Gbps",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref63\">[63]</a>",
+      "description": "65 nm、60 Gbps Typhoon/XMEN LCのFIAで、Punt Bridge機能を統合。Typhoon NPUとSacramento XBARとは別ASIC。60GbpsはFIAの公称帯域で、NPUの45Mppsやフレームサイズ別実測値ではない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref63\">[63]</a> <a class=\"ref\" href=\"#ref622\">[622]</a>",
       "index_category": "function",
       "index_group": "carrier",
       "caveat": false
