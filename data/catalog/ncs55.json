@@ -220,12 +220,12 @@
     },
     {
       "id": "entry-2053",
-      "evidence": "pending",
+      "evidence": "official",
       "name": "36×100G MACsec LC",
       "classification": "構成記述",
       "deployment": "NCS 5500",
-      "description": "公式本文の6転送ASIC×3 MACsec ASICと後続4転送ASIC記述が矛盾。PID・数量を要照合。",
-      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref378\">[378]</a>",
+      "description": "NC55-36X100G-Sの専用DS Table 2は転送ASIC6基、白書Fig.30前本文も6基×MACsec ASIC3基（各2ポート）と記載。計18 MACsec ASICは本文からの算出値。後続の4 Jericho+記述とTable17は別PID NC55-36X100-A-SEの表を反復しており編集混入の可能性が高い。前面3.6T、fabric5.4TはHIG。個別MACsec ASIC型番未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref378\">[378]</a> <a class=\"ref\" href=\"#ref608\">[608]</a> <a class=\"ref\" href=\"#ref609\">[609]</a>",
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
@@ -241,6 +241,126 @@
       "index_category": "function",
       "index_group": "carrier",
       "caveat": false
+    },
+    {
+      "id": "entry-2340",
+      "name": "NCS-57B1-6D24H-S / 5D24H-SE",
+      "classification": "固定型製品PID",
+      "deployment": "NCS 5700",
+      "description": "Jericho2×1、4.8Tbps、2Bpps、32MB on-chip / 8GB HBM、Intel 8C 2GHz、32GB DRAM。白書Table 9。",
+      "citations": "<a class=\"ref\" href=\"#ref377\">[377]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2341",
+      "name": "NCS-57C1-48Q6D-S",
+      "classification": "固定型製品PID",
+      "deployment": "NCS 5700",
+      "description": "Qumran2c×1、2.4T、1Bpps、16MB on-chip per core / 4GB HBM、6C Hewitt Lake。MACsec line rateはports 0/2/4。Table 10。",
+      "citations": "<a class=\"ref\" href=\"#ref377\">[377]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2342",
+      "name": "NCS-57C3-MOD-S / MOD-SE-S",
+      "classification": "固定型モジュラー製品PID",
+      "deployment": "NCS 5700",
+      "description": "Jericho2c×1、2.4T、1Bpps、16MB/4GB buffer、3 MPA bays (800/800/400G)。SE外部TCAM。Table 11。",
+      "citations": "<a class=\"ref\" href=\"#ref377\">[377]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2343",
+      "name": "NC57-MOD-RP2-E",
+      "classification": "RP PID",
+      "deployment": "NCS-57C3-MOD",
+      "description": "8C 2GHz、32GB DRAM、256GB flash、dual RP。独立FC/SCなし、EOBC/EPCはLC CPU側Ethernet switchへ。Table 12。",
+      "citations": "<a class=\"ref\" href=\"#ref377\">[377]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2344",
+      "name": "NCS-57D2-18DD-S",
+      "classification": "固定型製品PID",
+      "deployment": "NCS 5700",
+      "description": "J2C+×1、7.2T、2.8Bpps、32MB on-chip per core / 8GB HBM、Hewitt Lake 2.5GHz。Table 13。外部TCAMなし。",
+      "citations": "<a class=\"ref\" href=\"#ref377\">[377]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2345",
+      "name": "NC57-24DD",
+      "classification": "ラインカードPID",
+      "deployment": "NCS 5700 modular",
+      "description": "24x400GE、Jericho2系列。白書Fig.21/Table9参照。",
+      "citations": "<a class=\"ref\" href=\"#ref378\">[378]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2346",
+      "name": "NC57-18DD-SE",
+      "classification": "ラインカードPID",
+      "deployment": "NCS 5700 modular",
+      "description": "Jericho2×2 (各4.8T)、前面7.2T、4Bpps、32MB/8GB buffer（表記通り）、5M IPv4。Table10。",
+      "citations": "<a class=\"ref\" href=\"#ref378\">[378]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2347",
+      "name": "NC57-36H6D-S / NC57-36H-SE",
+      "classification": "ラインカードPID",
+      "deployment": "NCS 5700 modular",
+      "description": "4.8T ASIC、2Bpps。Base前面4.8T、SE前面3.6T、5M IPv4。Tables11–12。",
+      "citations": "<a class=\"ref\" href=\"#ref378\">[378]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2348",
+      "name": "NC57-MOD-S",
+      "classification": "ラインカードPID",
+      "deployment": "NCS 5700 modular",
+      "description": "1x4.8T ASIC、2Bpps、Table13表記3MB on-chip/8GB off-chip。MPA×2、全ポートMACsec。本文との帯域・バッファ条件の精査は残る。",
+      "citations": "<a class=\"ref\" href=\"#ref378\">[378]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2349",
+      "name": "NC57-48Q2D-S / NC57-48Q2D-SE-S",
+      "classification": "ラインカードPID",
+      "deployment": "NCS 5700 modular",
+      "description": "Jericho2c×1、2.4T、1Bpps、16MB/4GB buffer、Base 2.32M/SE 5M IPv4 routes。Tables14–15。",
+      "citations": "<a class=\"ref\" href=\"#ref378\">[378]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }
