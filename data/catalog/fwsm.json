@@ -49,6 +49,66 @@
       "index_category": "board",
       "index_group": "security",
       "caveat": true
+    },
+    {
+      "id": "entry-2291",
+      "name": "Pentium III 1000MHz",
+      "classification": "制御CPU識別",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "4.1(7)の実機show versionでPentium III 1000MHzと1GB RAM。公式maintenance imageはPentium-class 2基を表示するが同一実機の2基の個別SKU・用途は未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref587\">[587]</a> <a class=\"ref\" href=\"#ref386\">[386]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2292",
+      "name": "PINNACLE A / B",
+      "classification": "バックプレーン接続識別",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "Cisco Press Fig.4-1/4-3の6x1GbEと6500/7600バス／ファブリック間の識別。既存6500 PINNACLE記録と同名だが物理ダイ同一性は未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref586\">[586]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2293",
+      "name": "MEDUSA",
+      "classification": "周辺デバイス識別",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "Cisco Press Fig.4-1のPINNACLE側local bus付近の名称。図の抽出テキストのみで、機能・物理型番・配線未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref586\">[586]</a>",
+      "evidence": "other",
+      "index_category": "other",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2294",
+      "name": "NP1 / NP2 / NP3",
+      "classification": "ネットワークプロセッサ役割",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "NP1/2は各3x1GbEでswitch側、各1x1GbEでNP3へ。NP3は2x1GbEでCPへ。既存NP4GS3の3基報告と整合する。",
+      "citations": "<a class=\"ref\" href=\"#ref586\">[586]</a> <a class=\"ref\" href=\"#ref36\">[36]</a> <a class=\"ref\" href=\"#ref37\">[37]</a>",
+      "evidence": "other",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2295",
+      "name": "NP Completion Unit",
+      "classification": "パケット順序保持機能",
+      "deployment": "WS-SVC-FWM-1",
+      "description": "NPからの出力を入力順序に整える。外部で生じた順序逆転は修復しない。物理ダイか論理機能かは未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref588\">[588]</a>",
+      "evidence": "other",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
     }
   ]
 }

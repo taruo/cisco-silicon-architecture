@@ -1,0 +1,150 @@
+{
+  "section": "secure-fw-modern",
+  "title": "Secure Firewall 1200 / 3100 / 4200 / 6100：FPGA・暗号オフロード",
+  "records": [
+    {
+      "id": "entry-2306",
+      "name": "ARM network/security SoC",
+      "classification": "CPU・アクセラレータ統合",
+      "deployment": "Secure Firewall 1210CE / 1210CP / 1220CX",
+      "description": "ARMベースSoC・内蔵switchとinline crypto。SoCの物理型番未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref597\">[597]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2307",
+      "name": "Marvell CPT",
+      "classification": "暗号アクセラレータ",
+      "deployment": "Secure Firewall 1200",
+      "description": "公式IPsec guideにCPTオフロード。CPTは暗号機能識別で、物理SoC注文型番ではない。",
+      "citations": "<a class=\"ref\" href=\"#ref595\">[595]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2308",
+      "name": "Flow Offload Engine / Crypto Offload",
+      "classification": "FPGA上の機能",
+      "deployment": "Secure Firewall 3100",
+      "description": "2025 Cisco Live slide13。CPU complex 24/32/48/64（資料のcores表記）、RAM 64/128/256GB。fabric linkは3105–3120 40Gbps、3130–3140 50Gbps。別crypto engine間25/80Gbps。",
+      "citations": "<a class=\"ref\" href=\"#ref592\">[592]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2309",
+      "name": "Flow Offload Engines / Crypto Offload",
+      "classification": "FPGA上の機能",
+      "deployment": "Secure Firewall 4200",
+      "description": "slide9で4215/4225はfabric 100Gbps、4245は2x100Gbps、crypto engine間は50/100/200Gbps。物理ダイ・FPGA型番未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref592\">[592]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2310",
+      "name": "x86 CPU Complex",
+      "classification": "CPUリソース識別",
+      "deployment": "4215 / 4225 / 4245",
+      "description": "slide9では1 CPU(64 cores)、1 CPU(128 cores)、2 CPUs(256 cores)、RAM 256GB/512GB/1TB。物理コア数・CPU SKUはこの図だけで確定しない。",
+      "citations": "<a class=\"ref\" href=\"#ref592\">[592]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2311",
+      "name": "Nitrox V",
+      "classification": "暗号アクセラレータ系列",
+      "deployment": "Secure Firewall 3100 / 4200",
+      "description": "公式10.x guideでFPGAとNitrox VによるDTLS暗号高速化。個別Cavium/Marvell SKU未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref594\">[594]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2312",
+      "name": "AMD Zen 5",
+      "classification": "CPUアーキテクチャ",
+      "deployment": "Secure Firewall 6170",
+      "description": "公式show version例は2 CPUs (512 cores)、2700MHz、785423MB利用可能RAM。2026講演は物理2x128 cores、搭載RAM 2.3TB表記。論理CPU・利用可能メモリ・搭載容量は区別し、差異の理由は未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref593\">[593]</a> <a class=\"ref\" href=\"#ref594\">[594]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2313",
+      "name": "6100 CPU complex / Datapath FPGA",
+      "classification": "CPU/FPGA接続",
+      "deployment": "Secure Firewall 6160 / 6170",
+      "description": "2026講演抽出ではCPU 2x96/2x128 cores、RAM 1.5/2.3TB。CPU↔offload 4xPCIe Gen5 x8、CPU↔crypto 2xPCIe Gen5 x16、fabric↔offload 4x200Gbps、crypto間2x400Gbps。原図取得失敗につき物理配線・個数は留保。",
+      "citations": "<a class=\"ref\" href=\"#ref593\">[593]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2314",
+      "name": "Cisco Asymmetric Crypto Accelerator",
+      "classification": "非対称暗号アクセラレータ識別",
+      "deployment": "Secure Firewall 6170",
+      "description": "公式show version例でhw version 0x00010001が4インスタンス、PKI高速化。物理ASIC数・製品コード未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref594\">[594]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2315",
+      "name": "Cisco Offload Crypto Accelerator",
+      "classification": "暗号オフロード識別",
+      "deployment": "Secure Firewall 6170",
+      "description": "公式show version例でhw version 0x00000001が4インスタンス、IPsec/DTLS用途。論理インスタンスと物理FPGA個数を区別。",
+      "citations": "<a class=\"ref\" href=\"#ref594\">[594]</a> <a class=\"ref\" href=\"#ref595\">[595]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2316",
+      "name": "KC400 / AES-GCM",
+      "classification": "FPGA識別／暗号機能",
+      "deployment": "Secure Firewall 6100",
+      "description": "公式guideでKintex 7 (KC400) FPGA、AES-GCM 128/256。発注型番やdie数は未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref595\">[595]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2317",
+      "name": "CSF-6120 / 6130 / 6160 / 6170",
+      "classification": "製品系列",
+      "deployment": "Secure Firewall 6100",
+      "description": "2026-10-15データシートTable3にASA stateful inspection 350/550/650/750Gbps (1500B UDP)。FTD Table2は6160/6170のみ、NGFW FW+AVC+IPS 550/600Gbps (1024B)。6120/6130の個別CPU・FPGA構成未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref596\">[596]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "security",
+      "caveat": true
+    }
+  ]
+}
