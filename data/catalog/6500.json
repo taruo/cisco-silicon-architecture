@@ -356,11 +356,11 @@
       "name": "NAXOS",
       "classification": "ポートASIC",
       "deployment": "WS-X6716-10G",
-      "description": "2ポートで1基を共有するとの技術資料。",
-      "citations": "実機・二次資料 <a href=\"#ref35\">[35]</a>",
+      "description": "2ポートで1基を共有するとの技術資料。 Nexus 7000にもNAXOS識別名が存在し、公式MTS資料ではFPGA表記。物理ダイの同一性は未確定。",
+      "citations": "実機・二次資料 <a href=\"#ref35\">[35]</a> <a class=\"ref\" href=\"#ref615\">[615]</a> <a href=\"#entry-2352\">Nexus 7000側</a>",
       "index_category": "silicon",
       "index_group": "campus",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-0124",
