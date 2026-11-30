@@ -8,3 +8,5 @@
 - 未完: 全SKU・基板リビジョンの物理同定、CHILLWAVE個別ダイ、診断CLI実機検証、既存図9点の全原典照合、公開ブラウザ目視。T02/E08/V01/V02へ継続。
 
 生成・検証は専用ブランチのActionsで実施する。実行結果確認前は完了扱いにしない。
+
+検証追記: 専用Actionsの生成コミットを確認（build/validate/unittest/audit/build --checkを前段に設定）。PR #1を80feac5でmainへ統合。mainの無線LAN分割ページを再取得し、追加見出し・MR26型番・Campus Gateway・出典660への相対リンクを確認。出典660件。個別ジョブログ・公開ブラウザ目視は未確認。
