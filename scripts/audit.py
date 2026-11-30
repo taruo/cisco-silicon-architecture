@@ -39,12 +39,15 @@ def report():
         cur=src
         while cur in by_id and by_id[cur]["alias_of"]:
             cur=by_id[cur]["alias_of"]; all_used[cur]+=1
+    def resolved_status(src):
+        while by_id[src]["alias_of"]: src=by_id[src]["alias_of"]
+        return by_id[src]["access_status"]
     names=defaultdict(list); deploy=Counter(); review=[]
     for r in data:
         names[plain(r["name"]).casefold()].append(r["id"])
         deploy[plain(r["deployment"])]+=1
         refs=references(r["citations"])
-        statuses=[by_id[x]["access_status"] for x in refs]
+        statuses=[resolved_status(x) for x in refs]
         flags=[]
         if not refs: flags.append("no_direct_source")
         if refs and all(v not in ("accessible","redirected") for v in statuses): flags.append("no_access_confirmed_source")
