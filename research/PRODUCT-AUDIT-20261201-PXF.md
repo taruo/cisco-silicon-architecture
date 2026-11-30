@@ -7,3 +7,5 @@
 - PRE2の外部列メモリ容量の異なる記載と、PRE4の製品・集計点別帯域は統合せず残す。図の各PXFに重複表示されていた合計コア数を明確化。
 - 未完：PRE3/4個別ASIC数・ダイ、Vanadium/Barium物理配置、PRE2メモリ差の原因、PRE5第五Toasterの役割、全SKU・実機CLI検証、公開ブラウザ目視。E04-B/E08/E11/V01/V02およびT04に継続。
 - 生成・検証結果は別途追記する。
+
+検証追記：build/validate/unittest/audit/build --checkを前段に置いた専用Actionsの生成コミットを確認。PR #2を7c9b467でmainへ統合。mainの分割ページの新見出し・Nickel記述・出典相対リンク、出典662件を再確認。個別ジョブログと公開ブラウザ目視は未確認。
