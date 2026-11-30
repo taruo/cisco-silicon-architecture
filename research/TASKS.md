@@ -1,0 +1,100 @@
+# 作業台帳（進捗の正本）
+
+更新日: 2026-12-01 JST  
+初期棚卸し基準: [91d3b77](https://github.com/taruo/cisco-silicon-architecture/commit/91d3b7792a2f92233663cf9d68f60b08016cb72e)
+
+## 次回着手
+
+**E02-C: Aironet / CleanAir / Meraki / Airespace の製品章再構成。**
+
+既存の WLC・Security・SP 5系列の編集結果を維持し、APのMAC/PHY/RF/CPU、独立監視系、Split MAC、中央転送とクラウド管理を比較する。既存出典・図・記録IDを確認し、標準構成に沿って説明を補強する。その後はE03-C、E03-Dを優先する。
+
+## 運用
+
+- このファイルを現在の工程・優先順位・次回着手の正本とする。ROADMAP.md は長期調査方針、EDITORIAL-GUIDELINES.md は品質基準、日付付き監査記録は当時の証拠・履歴。過去のチェック欄は現在の進捗を意味しない。
+- 状態: TODO（未着手）、DOING（着手済み・再開可能）、PARTIAL（一部完了）、BLOCKED（阻害要因あり）、DONE（定義した範囲を完了）、HOLD（明示的保留）。DONEは調査対象の全事実を確定したという意味ではない。
+- 優先: P0（阻害・重大誤り）、P1（優先編集）、P2（横断監査・改善）、P3（最終校正・追加調査）。同優先度では次回着手欄・依存関係・表順を優先する。
+- 作業開始前に main の最新台帳、AGENTS.md、関連資料を確認。終了時に実施範囲、状態、関連コミット/監査記録、未検証項目、次回着手を更新する。中断時もDOING/PARTIAL/BLOCKEDと再開点を記録する。
+- 根拠確認、生成、検証、mainへの反映を区別する。対象の完了条件を満たすまでDONEにしない。未確認のCIログ・ブラウザ表示は未確認と記録する。完了項目は消さずIDを維持し、新規残件は新しいIDを付与する。
+- 複数の編集が並行した場合は最新blob SHAを取得し、他の変更を保持して更新する。書込み後にmainから再読込し、意図した内容を確認する。
+- ユーザーからの新規指示・優先順位変更はここに反映。MDS/UCS独立章は明示的解除までHOLD。自動実行・定期通知の設定ではない。
+
+## A. 添削工程（E01–E10は初回監査のIDを保持）
+
+| ID | 優先 | 状態 | 対象・完了条件 / 残件 | 証拠・再開点 |
+|---|---|---|---|---|
+| E00 | P1 | DONE | 初回の全体構造棚卸し（全43分割ページ）。技術的全件検証とは別 | [全体監査](EDITORIAL-AUDIT-20261130.md) |
+| E01 | P0 | PARTIAL | 重点名称の編集監査は一巡。全記録の主張・分類・原本照合はE11と連携して継続 | [第3回名称監査](NAME-AUDIT-20261201-P3.md) |
+| E02 | P1 | PARTIAL | WLC・Securityの重点再構成を反映済み。無線AP等を追加で再構成。子項目参照 | E02-A〜C |
+| E03 | P1 | PARTIAL | SP薄い6ページの説明補強。4ページとASR9000主要章に比較追加済み | E03-A〜E |
+| E04 | P1 | TODO | 共通技術の独立解説を充実。製品固有仕様は主掲載先に残す | E04-A〜F |
+| E05 | P1 | TODO | 章内の説明順と代表図、診断章の配置を点検 | E05-A〜D |
+| E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
+| E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
+| E08 | P2 | TODO | 図面と定量仕様を全件監査 | E08-A〜C |
+| E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
+| E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
+| E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
+
+### 製品章・技術章の実行単位
+
+| ID | 優先 | 状態 | 作業範囲・完了条件 |
+|---|---|---|---|
+| E02-A | P1 | DONE | WLCの既存根拠による再構成・図2点。 [WLC監査](PRODUCT-AUDIT-20261201-WLC.md)。未確定部品は T02、未実施検証は V01 |
+| E02-B | P1 | DONE | FWSM/ASA/Firepower/Secure Firewallの処理分岐・暗号・診断説明の反映。 [Security監査](PRODUCT-AUDIT-20261201-SECURITY.md)。部品同定はT01 |
+| E02-C | P1 | TODO | Aironet / CleanAir / Meraki / Airespace。MAC/PHY/RF、独立監視、Split MAC、クラウド管理の違い、図・診断・SKUの根拠整理 |
+| E03-A | P1 | DONE | GSR/CRS/NCS/Cisco8000の主要章の既存根拠による比較・転送解説追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。物理同定・全SKUはT04 |
+| E03-B | P1 | DONE | ASR9000主要章のVOQ/fabric/EOBC比較追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。補助章の再構成はE05-C |
+| E03-C | P1 | TODO | Cisco 10000 / uBR10012：PRE/PXF/Toasterの世代・転送・メモリ・用途差。R15での収録を保持 |
+| E03-D | P1 | TODO | ME / ASR900/920：WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応 |
+| E03-E | P1 | TODO | SP入口および6詳細ページの概説・説明順・関連章導線を再点検。E03-C/Dの後、Engine 0〜5比較等の残る説明不足を確認 |
+| E04-A | P1 | TODO | EARL/PFC/DFC：集中・分散検索、検索資源、世代比較 |
+| E04-B | P1 | TODO | QFP/PXF/CPP：プログラム性、物理・論理実装、サービス処理 |
+| E04-C | P1 | TODO | Cloud Scale/LSE：スライス、検索、キュー、メモリ、ASIC実装 |
+| E04-D | P1 | TODO | 商用ASIC：XGS/DNXの設計・用途・バッファ・ファブリック比較 |
+| E04-E | P2 | TODO | Silicon One/UADP：動作モード・内部構造・世代・製品への導線 |
+| E04-F | P2 | TODO | その他シリコン・暗号：K/STRIDER/SPP/NPU等とMACsec/IPsec、認証名の階層 |
+| E05-A | P1 | TODO | 旧WANルータ：7000/7500→7200/7304の順序、中央/分散転送 |
+| E05-B | P1 | TODO | ISR：全体構成→転送経路→CPU型番、音声独立、8200/8300への導線 |
+| E05-C | P1 | TODO | ASR9000：NPU→RSP/RP/SFC→LC→管理/CPU/PHYの説明順・補助章 |
+| E05-D | P1 | TODO | Nexus9000：主データパス→診断/EPLD、9500/9400の設計差 |
+| E06-A | P2 | TODO | Catalyst 5000：共有バス・EARL結果配布、6500への導入 |
+| E06-B | P2 | TODO | Nexus FEX：親スイッチとの転送/検索/ポート集約分担 |
+| E06-C | P2 | TODO | Catalyst 4500：Sup7/8概要とfig-60の対応、K系列・FPGA区分 |
+| E06-D | P2 | TODO | Catalyst 9000：SKU別実装とUADP技術章の役割分担・IE/Stack/PHY |
+| E06-E | P2 | TODO | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等の未確認説明順と薄い章を再監査 |
+| E08-A | P2 | PARTIAL | 全figureの目的・矢印・凡例・根拠・本文・視認性。名称監査で15図抽出・一部修正済み。現在数は最新版から取得（初期139、WLC後141） |
+| E08-B | P2 | TODO | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合 |
+| E08-C | P2 | TODO | 図面監査台帳をfigure ID単位で作成し、未確認・修正・検証状態を追跡 |
+
+## B. 技術調査（編集工程のDONEと独立）
+
+| ID | 優先 | 状態 | 残件 |
+|---|---|---|---|
+| T01 | P1 | PARTIAL | FWSM/ASA/Firepower：NP/CPUの物理型番、CRUZ等の刻印、CRYPEN製品対応、内部バス、全SKU条件 |
+| T02 | P1 | PARTIAL | WLC/Aironet：NP5c/ASTRO/YODAの物理実装、QFP complexとダイ、CW9800M/H/L、CPU個別SKU、AP部品と基板対応 |
+| T03 | P1 | PARTIAL | 初期Catalyst/HULC：SASQUATCH派生、YETI、STRIDER、LOTR/MIRAGE/PIXAR、ME採用関係 |
+| T04 | P1 | PARTIAL | GSR Engine 3–5、CRS-X、NCS5700 SKU、Cisco8000の物理型番・ダイ・帯域・診断 |
+| T05 | P2 | PARTIAL | Catalyst4500/6500：K6〜K9とK命名由来、パッケージ、LCポート割当、FPGA、EARL関連 |
+| T06 | P2 | PARTIAL | ASR9000：FPD名と物理部品、LC/NPU/fabric世代、Skytrainのフレーム長別性能 |
+| T07 | P2 | PARTIAL | Silicon One/Nexus/Catalyst9000：同名別ダイ、SKUと物理部品、名称派生 |
+| T08 | P2 | TODO | 旧ルータ/IEの追加調査と独立章の必要性 |
+| T09 | P2 | PARTIAL | 構造化データの実体正規化・関係台帳の拡張、証拠と数量単位の維持 |
+| T10 | P2 | PARTIAL | 過去チャット・旧HTMLからの収録漏れ再照合。詳細は [RECOVERY-AUDIT.md](RECOVERY-AUDIT.md)。全履歴回収未完、JAX/TABOM等の回収済み記録を保持 |
+| T11 | P2 | PARTIAL | 外部レビューR01〜R18。詳細・個別状態・完了条件は [REVIEW-BACKLOG-20261130.md](REVIEW-BACKLOG-20261130.md) に委任。現時点のチェック済みはR07/R12/R15、残15件は未完（R18はCI確認待ちの記録） |
+| T12 | — | HOLD | MDS/UCS独立章。ユーザーの解除指示があるまで着手しない。既存関連記録は保持 |
+
+## C. 検証残件
+
+| ID | 優先 | 状態 | 残件・完了条件 |
+|---|---|---|---|
+| V01 | P1 | TODO | WLC・名称監査・Security・SPで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
+| V02 | P2 | TODO | 公開ページの代表ブラウザ表示、旧アンカー、検索、折りたたみ、印刷を確認。検証環境と未実施範囲を記録 |
+| V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
+| V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
+
+## 直近の作業履歴
+
+- 2026-11-30: 全体監査、名称監査第1〜3回。重点名称の編集一巡、全件原本照合は残件。
+- 2026-12-01: WLC再構成（a4213d4）、Security再構成（e3d18d2）、SP主要5系列（91d3b77）。各監査記録に実施範囲・制約を保存。
+- 2026-12-01: この台帳を初期化。既存の完了範囲を維持し、未確認を完了扱いしない。次回 E02-C。
