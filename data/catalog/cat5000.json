@@ -22,7 +22,7 @@
       "description": "SNMP moduleSubType wsf5510(3)、WS-F5510。CatOS show moduleのSub-Typeで確認。",
       "citations": "<a class=\"ref\" href=\"#ref516\">[516]</a> <a class=\"ref\" href=\"#ref517\">[517]</a>",
       "evidence": "official",
-      "index_category": "silicon",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
     },
@@ -34,7 +34,7 @@
       "description": "wsf5511(4)、WS-F5511。",
       "citations": "<a class=\"ref\" href=\"#ref516\">[516]</a> <a class=\"ref\" href=\"#ref517\">[517]</a>",
       "evidence": "official",
-      "index_category": "silicon",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
     },
@@ -46,7 +46,7 @@
       "description": "wsf5520(7)、WS-F5520。",
       "citations": "<a class=\"ref\" href=\"#ref516\">[516]</a> <a class=\"ref\" href=\"#ref517\">[517]</a>",
       "evidence": "official",
-      "index_category": "silicon",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
     },
@@ -58,7 +58,7 @@
       "description": "NFFC / NFFC-A。wsf5521(8)はEARL2/NFFC。A派生の物理差は不明。",
       "citations": "<a class=\"ref\" href=\"#ref516\">[516]</a>",
       "evidence": "official",
-      "index_category": "silicon",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
     },
@@ -70,7 +70,7 @@
       "description": "NFFC II / NFFC II-A。wsf5531(9)はEARL3/NFFC II。A派生の物理差は未確定。",
       "citations": "<a class=\"ref\" href=\"#ref516\">[516]</a>",
       "evidence": "official",
-      "index_category": "silicon",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
     },

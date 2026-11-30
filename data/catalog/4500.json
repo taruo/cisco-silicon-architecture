@@ -478,7 +478,7 @@
       "deployment": "WS-X45-SUP9-E",
       "description": "公式データシートでUADP採用を確認。具体的ダイ・世代未特定。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref200\">[200]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "campus",
       "caveat": true
     },

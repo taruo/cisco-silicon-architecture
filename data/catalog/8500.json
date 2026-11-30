@@ -54,11 +54,11 @@
       "id": "entry-0222",
       "evidence": "other",
       "name": "QFP 3.0",
-      "classification": "製品・世代名称",
+      "classification": "公開転送ASIC世代名",
       "deployment": "C8500系",
       "description": "ハードウェアによるルーティング・サービス処理、メッシュ接続",
       "citations": "資料 <a class=\"ref\" href=\"#ref7\">[7]</a>",
-      "index_category": "board",
+      "index_category": "silicon",
       "index_group": "enterprise",
       "caveat": false
     },

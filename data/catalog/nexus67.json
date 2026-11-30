@@ -94,7 +94,7 @@
       "deployment": "M1 / M2",
       "description": "vPC資料の呼称。ELAMではEUREKA。",
       "citations": "公式・一次資料 <a href=\"#ref267\">[267]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "datacenter",
       "caveat": false
     },

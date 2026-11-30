@@ -190,7 +190,7 @@
       "deployment": "HULC",
       "description": "LEDのみでなくポート状態・PoE・ファン等の管理に関連するプロセス。3750-X/3560-Xでの存在はTAC記事でも確認。",
       "citations": "実機・二次資料 <a href=\"#ref56\">[56]</a> <a class=\"ref\" href=\"#ref405\">[405]</a>",
-      "index_category": "other",
+      "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": false
     },
@@ -202,7 +202,7 @@
       "deployment": "3560G",
       "description": "クラッシュログにASIC固有TCAM処理を確認。",
       "citations": "実機・二次資料 <a href=\"#ref123\">[123]</a>",
-      "index_category": "other",
+      "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": false
     },
@@ -238,7 +238,7 @@
       "deployment": "HULC",
       "description": "2960-S LAN Baseのshow platform tbはTrusted Boundaryのスタックマスター交代時状態を表示し、HULC TB process、CDP安定タイマ・隣接再検証を確認。HULC_LICENSEは2960-Sライセンス初期化のエラー識別。multifs、Warm Upgrade、Collect Entropyの個別資料は未確認。",
       "citations": "部分確認・未確認（TB/LICENSEは公式資料） <a class=\"ref\" href=\"#ref428\">[428]</a> <a class=\"ref\" href=\"#ref429\">[429]</a>",
-      "index_category": "other",
+      "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": true
     },

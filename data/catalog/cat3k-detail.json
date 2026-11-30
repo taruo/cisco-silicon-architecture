@@ -126,11 +126,11 @@
       "id": "entry-0037",
       "evidence": "official",
       "name": "NGWC",
-      "classification": "アーキテクチャ計画",
+      "classification": "有線・無線統合のアーキテクチャ計画",
       "deployment": "3650 / 3850",
       "description": "Next Generation Wiring Closet。アクセス層で有線・無線を統合。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref157\">[157]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": false
     },
@@ -298,7 +298,7 @@
       "deployment": "3650 / 3850",
       "description": "FIPS #2341 Table 8でAES #2879、HMAC #1815、SHS #2420。物理別チップの名称ではない。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref157\">[157]</a>",
-      "index_category": "silicon",
+      "index_category": "function",
       "index_group": "campus",
       "caveat": false
     },
