@@ -55,8 +55,8 @@
       "name": "PRE2 / FP",
       "classification": "転送モジュール構成",
       "deployment": "Cisco 10000 ESR",
-      "description": "FP基板にBackplane Interface ASIC 1基とToaster 4基。EPM/ECM/XCMはECC DDR FCRAM。",
-      "citations": "<a class=\"ref\" href=\"#ref538\">[538]</a>",
+      "description": "FP基板にBackplane Interface ASIC 1基とToaster 4基。EPM/ECM/XCMはECC DDR FCRAM。 uBR10012も同じ製品PID ESR-PRE2を公式発注表でサポートする（entry-2356参照）。各基板Rev・メモリ容量差異は未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref538\">[538]</a> <a class=\"ref\" href=\"#ref634\">[634]</a>",
       "evidence": "official",
       "index_category": "board",
       "index_group": "carrier",
@@ -203,6 +203,42 @@
       "citations": "<a class=\"ref\" href=\"#ref549\">[549]</a>",
       "evidence": "other",
       "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2356",
+      "name": "ESR-PRE2",
+      "classification": "共通製品PID / RP・PXF",
+      "deployment": "Cisco uBR10012",
+      "description": "発注表でCisco 10000 ESRとuBR10012の共通PRE2 PID。RM7000 MIPS 500MHz、L1 I/D各16KB、L2 256KB、L3 4MB、RP DRAM 1GB ECC、Flash 64MB、NVRAM 2MB、packet buffer 256MB。PXF 4基・計64 microcores、構成メモリ128MB/column・計1GB（8 columns）、制御メモリは32MB SDRAM×2と記載。Backplane Interconnect ASICがbuffer/flow control/NP管理を担当。最大6.2Mpps、RF slot 3.2Gbps FD、WAN 6.4Gbps FD。ESR側のメモリ記録との差異や基板Rev、物理配線は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref634\">[634]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2357",
+      "name": "5x20U / 5x20H",
+      "classification": "BPEラインカード製品名",
+      "deployment": "Cisco uBR10012",
+      "description": "正式PID uBR10-MC5X20U/H。DOCSIS 2.0/EuroDOCSIS、DS 5・US 20物理ポート、DS毎にupconverter、PHY/RF変復調、DOCSIS MAC登録・送信機会スケジュール・L2 QoS、オンボードpacket処理。既定MAC domain n=DS nとUS 4n〜4n+3（n=0〜4）。HはUのCPU速度、メモリ、Flash各2倍。ASIC/CPU型番は未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref635\">[635]</a> <a class=\"ref\" href=\"#ref636\">[636]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2358",
+      "name": "MC20X20V",
+      "classification": "DOCSIS 3.0 BPEラインカード",
+      "deployment": "Cisco uBR10012",
+      "description": "正式PID UBR-MC20X20V。5 DS物理ポートに各4チャネル（計20 DS）、20 USポート/チャネル。双方向channel bonding、AES。0D/5D/20DのDSライセンス。5x20U/Hから配線互換で更新可能。筐体8枚で各160 DS/US、Wideband SPA併用で304 DS（当該資料条件）。内部PHY/MAC ASIC型番未確定。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref637\">[637]</a>",
+      "evidence": "official",
+      "index_category": "board",
       "index_group": "carrier",
       "caveat": true
     }

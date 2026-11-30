@@ -145,6 +145,18 @@
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
+    },
+    {
+      "id": "entry-2359",
+      "name": "SBETH",
+      "classification": "内蔵GE MAC・IOS診断識別名",
+      "deployment": "Cisco uBR7200 / C7200 NPE-G1",
+      "description": "CMTS Call Home p.18のサンプルはUBR7200-JK9SU2-M、BCM1250/SB1250とSBETH media interruptを記録。uBR10012の別サンプルとは異なる。CSCed29514はC7200 NPE-G1内蔵GEをSBethと呼ぶ。独立ASIC名やuBR10012 PRE2への採用を示さない。略語の正式展開未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref638\">[638]</a> <a class=\"ref\" href=\"#ref639\">[639]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }
