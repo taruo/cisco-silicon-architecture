@@ -139,7 +139,20 @@ EXPECTED = [
     "entry-2148",
     "fwsm",
     "Daughter Card processors"
-  ]
+  ],
+  ["entry-2149","4500","JAX"],
+  ["entry-2150","4500","TABOM"],
+  ["entry-2151","wlc","AIR-CPU-E52609D / Xeon E5-2609 v3"],
+  ["entry-2152","wlc","AIR-CPU-E52680D / Xeon E5-2680 v3"],
+  ["entry-2153","wlc","Ice Lake-D (12C)"],
+  ["entry-2154","wlc","Ice Lake-D (20C)"],
+  ["entry-2155","wlc","Programmable multicore network processor"],
+  ["entry-2156","wlc","Ice Lake-D LCC (8C)"],
+  ["entry-2157","wlc","CW9800L / Campus Gateway"],
+  ["entry-2158","wlc","Software CPP"],
+  ["entry-2159","wlc","DPDK 24.11.2"],
+  ["entry-2160","wlc","WNCd"],
+  ["entry-2161","wlc","CW9800H / CW9800M / CW9800L"]
 ]
 
 class RecoveryTest(unittest.TestCase):
