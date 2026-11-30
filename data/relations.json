@@ -1203,7 +1203,7 @@
       "subject": "c980040",
       "predicate": "uses",
       "object": "wlc-yoda",
-      "role": "転送",
+      "role": "転送（QFP complex単位）",
       "quantity": 1,
       "certainty": "observed",
       "entry_ids": [
@@ -1213,14 +1213,14 @@
         "ref462",
         "ref463"
       ],
-      "note": "ASR1000のYODAと同一ダイ未確定"
+      "note": "数量は資料上のQFP complex数。物理パッケージ数およびASR1000のYODAとのダイ同一性は未確定"
     },
     {
       "id": "relation-0042",
       "subject": "c980080",
       "predicate": "uses",
       "object": "wlc-yoda",
-      "role": "転送",
+      "role": "転送（QFP complex単位）",
       "quantity": 2,
       "certainty": "observed",
       "entry_ids": [
@@ -1230,7 +1230,7 @@
         "ref462",
         "ref463"
       ],
-      "note": "ASR1000のYODAと同一ダイ未確定"
+      "note": "数量は資料上のQFP complex数。物理パッケージ数およびASR1000のYODAとのダイ同一性は未確定"
     },
     {
       "id": "relation-0043",
