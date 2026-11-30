@@ -325,6 +325,42 @@
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": true
+    },
+    {
+      "id": "entry-2350",
+      "name": "ASHBURTON",
+      "classification": "ASIC名・ポート制御診断識別",
+      "deployment": "Nexus 7000 / 7004 実機例",
+      "description": "NX-OS 6.2 CSCur75014のmodule-4 port 1/6 stateでXAUI状態、VLAN、宛先・送信元index、学習・L3 rewrite、VLAN単位CBL、CTS関連を表示。ASHBURTON_USDの障害ログを公式メッセージ集で確認。2025年講演はASIC名称のみ。搭載LC PID・物理型番・個数・命名由来は未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref610\">[610]</a> <a class=\"ref\" href=\"#ref611\">[611]</a> <a class=\"ref\" href=\"#ref612\">[612]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2351",
+      "name": "BELLAGIO2",
+      "classification": "アービタ診断識別",
+      "deployment": "Cisco NX-OS / MDS 9000（Nexus 7000実装未確定）",
+      "description": "OL-24426-01 p.2-73はアービタの致命的割込み・MBIST異常を記載。MDS公式116400ではActive Supervisor上のGrant arbiterとして明記。旧NX-OS共通メッセージ集への収録はN7Kの特定Supervisorでの搭載証拠ではない。物理型番・N7KのPID未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref613\">[613]</a> <a class=\"ref\" href=\"#ref614\">[614]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2352",
+      "name": "NAXOS",
+      "classification": "FPGA／ASIC表記・ポートイベント診断",
+      "deployment": "Nexus 7000 LC（F2関連報告）",
+      "description": "Cisco 221187はNaxos FPGAとMTS SAP 536を明記し、port 3のLOCAL_FAULTとリンクダウンをPort Client SAP 181経由でETHPMへ通知する例を掲載。NX-OS 5.1 CSCtt38812にはASIC表記（検索抽出、URL転送）、CommunityはF2のClipper/Eureka/Naxosを記載。FPGAとASIC表記の物理rev関係、LC PID、6500 WS-X6716-10GのNAXOSとの同一性は未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref615\">[615]</a> <a class=\"ref\" href=\"#ref616\">[616]</a> <a class=\"ref\" href=\"#ref617\">[617]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": true
     }
   ]
 }
