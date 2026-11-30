@@ -217,6 +217,78 @@
       "index_category": "function",
       "index_group": "carrier",
       "caveat": false
+    },
+    {
+      "id": "entry-2318",
+      "name": "ALPHA",
+      "classification": "ACL診断識別",
+      "deployment": "GSR Engine 3",
+      "description": "show controllers tofab/frfab alpha acl に出現。入出力転送・機能ASICを備えるデュアルステージ。ALPHAの物理パッケージと機能全体は未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref600\">[600]</a>",
+      "evidence": "official",
+      "index_category": "diagnostic",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2319",
+      "name": "GEN6",
+      "classification": "転送ASIC世代識別",
+      "deployment": "GSR Engine 4",
+      "description": "CEF解説書のgen6 ASIC表記。10G級、個別ダイ刻印未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref601\">[601]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2320",
+      "name": "GEN7",
+      "classification": "転送ASIC世代識別",
+      "deployment": "GSR Engine 4+",
+      "description": "公式CLI show access-list gen7 label。CEF解説書でもgen7 ASIC。POS ACLは入出力各1024 ACE、96 ACEまでラインレート（条件は資料参照）。",
+      "citations": "<a class=\"ref\" href=\"#ref600\">[600]</a> <a class=\"ref\" href=\"#ref601\">[601]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2321",
+      "name": "Dual-stage forwarding",
+      "classification": "転送方式",
+      "deployment": "GSR Engine 3 / 4+",
+      "description": "E3は入出力機能ASICを持つ。E4+も出力ACLをハードウェア処理。E0–2の入力側出力ACL代行との違い、混在時のマトリックスは公式資料。",
+      "citations": "<a class=\"ref\" href=\"#ref600\">[600]</a>",
+      "evidence": "official",
+      "index_category": "architecture",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2322",
+      "name": "12000-SIP-601",
+      "classification": "SPA Interface Processor",
+      "deployment": "GSR / XR 12000 Engine 5",
+      "description": "10G multirate modular ISE。Engine 5の物理転送ASIC固有名未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref602\">[602]</a> <a class=\"ref\" href=\"#ref372\">[372]</a>",
+      "evidence": "other",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2323",
+      "name": "ISE packet buffer",
+      "classification": "バッファと検索資源",
+      "deployment": "GSR Channelized ISE LC",
+      "description": "512KB burst buffer、デフォルトRx/Tx各64MB、CEF最大100万エントリ、ASIC queue。全E3カードへの一般化不可。",
+      "citations": "<a class=\"ref\" href=\"#ref603\">[603]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }
