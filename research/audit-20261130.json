@@ -1,14 +1,14 @@
 {
-  "records": 1509,
+  "records": 1512,
   "catalogs": 67,
   "figures": 139,
-  "sources": 609,
+  "sources": 617,
   "evidence": {
-    "official": 1249,
+    "official": 1252,
     "other": 200,
     "pending": 60
   },
-  "caveats": 570,
+  "caveats": 574,
   "without_direct_source": 23,
   "sections": {
     "3750": {
@@ -32,7 +32,7 @@
       "official": 35,
       "other": 21,
       "pending": 2,
-      "caveats": 24,
+      "caveats": 25,
       "without_direct_source": 0
     },
     "8500": {
@@ -404,11 +404,11 @@
       "without_direct_source": 0
     },
     "nexus7k-silicon": {
-      "records": 27,
-      "official": 22,
+      "records": 30,
+      "official": 25,
       "other": 5,
       "pending": 0,
-      "caveats": 5,
+      "caveats": 8,
       "without_direct_source": 0
     },
     "nexus9-diag": {
@@ -550,19 +550,19 @@
   },
   "source_access_status": {
     "not_checked": 382,
-    "accessible": 224,
+    "accessible": 231,
     "unavailable": 2,
-    "redirected": 1
+    "redirected": 2
   },
   "source_metadata_coverage": {
-    "reference_label": 609,
-    "evidence_scope": 609,
-    "publisher": 265,
-    "document_type": 265,
-    "publication_date": 59,
+    "reference_label": 617,
+    "evidence_scope": 617,
+    "publisher": 273,
+    "document_type": 273,
+    "publication_date": 61,
     "updated_at": 30,
-    "locator": 181,
-    "verified_at": 225,
+    "locator": 189,
+    "verified_at": 233,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -1075,6 +1075,17 @@
       "caveat": true,
       "source_ids": [
         "ref141"
+      ]
+    },
+    {
+      "id": "entry-0123",
+      "section": "6500",
+      "name": "NAXOS",
+      "evidence": "other",
+      "caveat": true,
+      "source_ids": [
+        "ref35",
+        "ref615"
       ]
     },
     {
@@ -5177,6 +5188,41 @@
       ]
     },
     {
+      "id": "entry-2350",
+      "section": "nexus7k-silicon",
+      "name": "ASHBURTON",
+      "evidence": "official",
+      "caveat": true,
+      "source_ids": [
+        "ref610",
+        "ref611",
+        "ref612"
+      ]
+    },
+    {
+      "id": "entry-2351",
+      "section": "nexus7k-silicon",
+      "name": "BELLAGIO2",
+      "evidence": "official",
+      "caveat": true,
+      "source_ids": [
+        "ref613",
+        "ref614"
+      ]
+    },
+    {
+      "id": "entry-2352",
+      "section": "nexus7k-silicon",
+      "name": "NAXOS",
+      "evidence": "official",
+      "caveat": true,
+      "source_ids": [
+        "ref615",
+        "ref616",
+        "ref617"
+      ]
+    },
+    {
       "id": "entry-0824",
       "section": "nexus9-diag",
       "name": "APP",
@@ -6637,8 +6683,8 @@
     "covered_entry_ids": 48
   },
   "deployment_index": {
-    "distinct_original_labels": 933,
-    "records": 1509
+    "distinct_original_labels": 936,
+    "records": 1512
   },
   "repeated_names_casefold": {
     "alkindi": [
@@ -6791,6 +6837,10 @@
     "n9k-x9736c-fx3": [
       "entry-0855",
       "entry-0837"
+    ],
+    "naxos": [
+      "entry-0123",
+      "entry-2352"
     ],
     "nfe": [
       "entry-0084",
@@ -6947,7 +6997,7 @@
     "ref330"
   ],
   "mechanical_review_flags": {
-    "no_access_confirmed_source": 969,
+    "no_access_confirmed_source": 968,
     "no_direct_source": 23
   },
   "mechanical_review_records": [
@@ -7680,16 +7730,6 @@
         "ref147",
         "ref148",
         "ref149"
-      ]
-    },
-    {
-      "id": "entry-0123",
-      "name": "NAXOS",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref35"
       ]
     },
     {
@@ -21374,6 +21414,11 @@
       "missing": [
         "locator"
       ]
+    },
+    {
+      "id": "ref616",
+      "status": "redirected",
+      "missing": []
     }
   ],
   "scope_note": "All catalog records and source metadata scanned mechanically; not a live link check or claim-by-claim external fact check."
