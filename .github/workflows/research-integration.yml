@@ -1,0 +1,34 @@
+name: Research integration verification
+on:
+  push:
+    branches: [research/integration-20261130]
+    paths:
+      - 'data/**'
+      - 'research/layout.html'
+      - 'scripts/test_recovery.py'
+permissions:
+  contents: write
+jobs:
+  regenerate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python3 scripts/build.py
+          python3 scripts/validate.py
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/build.py --check
+          python3 scripts/audit.py --output /tmp/research-audit.json
+      - name: Commit generated HTML only to research branch
+        run: |
+          test "$(git branch --show-current)" = "research/integration-20261130"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Regenerate reference after validated research integration"
+            git push origin HEAD:refs/heads/research/integration-20261130
+          fi
