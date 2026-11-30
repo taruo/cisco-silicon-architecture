@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E02-C: Aironet / CleanAir / Meraki / Airespace の製品章再構成。**
+**E02-C: AP製品章の生成・検証・main統合を完了する。**
 
-既存の WLC・Security・SP 5系列の編集結果を維持し、APのMAC/PHY/RF/CPU、独立監視系、Split MAC、中央転送とクラウド管理を比較する。既存出典・図・記録IDを確認し、標準構成に沿って説明を補強する。その後はE03-C、E03-Dを優先する。
+作業ブランチ [research/ap-architecture-20261201](https://github.com/taruo/cisco-silicon-architecture/tree/research/ap-architecture-20261201) に3章の編集・出典655–660・MR26台帳更新・監査記録を保存済み。専用Actionsによる生成コミット、検証結果、分割ページ・リンク確認を行い、mainへ統合する。mainは台帳更新で進むため、統合時に最新mainの変更を保持する。完了後はE03-C、E03-Dを優先する。
 
 ## 運用
 
@@ -42,7 +42,7 @@
 |---|---|---|---|
 | E02-A | P1 | DONE | WLCの既存根拠による再構成・図2点。 [WLC監査](PRODUCT-AUDIT-20261201-WLC.md)。未確定部品は T02、未実施検証は V01 |
 | E02-B | P1 | DONE | FWSM/ASA/Firepower/Secure Firewallの処理分岐・暗号・診断説明の反映。 [Security監査](PRODUCT-AUDIT-20261201-SECURITY.md)。部品同定はT01 |
-| E02-C | P1 | TODO | Aironet / CleanAir / Meraki / Airespace。MAC/PHY/RF、独立監視、Split MAC、クラウド管理の違い、図・診断・SKUの根拠整理 |
+| E02-C | P1 | PARTIAL | Aironet / CleanAir / Meraki / Airespaceの3章編集済み（作業ブランチ）。既存ID・図9点維持、出典655–660追加、MR26部品数明示。生成・検証・main統合未確認。 [監査記録](https://github.com/taruo/cisco-silicon-architecture/blob/research/ap-architecture-20261201/research/PRODUCT-AUDIT-20261201-AP.md) |
 | E03-A | P1 | DONE | GSR/CRS/NCS/Cisco8000の主要章の既存根拠による比較・転送解説追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。物理同定・全SKUはT04 |
 | E03-B | P1 | DONE | ASR9000主要章のVOQ/fabric/EOBC比較追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。補助章の再構成はE05-C |
 | E03-C | P1 | TODO | Cisco 10000 / uBR10012：PRE/PXF/Toasterの世代・転送・メモリ・用途差。R15での収録を保持 |
@@ -98,3 +98,5 @@
 - 2026-11-30: 全体監査、名称監査第1〜3回。重点名称の編集一巡、全件原本照合は残件。
 - 2026-12-01: WLC再構成（a4213d4）、Security再構成（e3d18d2）、SP主要5系列（91d3b77）。各監査記録に実施範囲・制約を保存。
 - 2026-12-01: この台帳を初期化。既存の完了範囲を維持し、未確認を完了扱いしない。次回 E02-C。
+
+- 2026-12-01: E02-Cを作業ブランチに保存（89a84c9、b7509e6、f582454）。再生成用workflow 4c1bf0a。生成・検証・公開反映は未確認、次回は同ブランチから再開。
