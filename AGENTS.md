@@ -1,5 +1,7 @@
 # Research and editing rules
 
+- At the start of every continuation, read [research/TASKS.md](research/TASKS.md) from the latest main branch. It is the canonical current task/progress ledger. Follow the next-action entry and task dependencies unless the user gives a new priority. Check the detailed review backlog when working on T11. Update task status, completion evidence, remaining checks and next action at the end of every work session, including partial or blocked sessions. Preserve stable task IDs and completed entries; do not treat dated audit snapshots as current progress. Fetch the latest file SHA before editing and re-read main after committing. Do not mark unverified checks complete.
+
 - Before editing research content, navigation, figures or technical prose, read [research/EDITORIAL-GUIDELINES.md](research/EDITORIAL-GUIDELINES.md) and apply its editorial standards, product-page structure, evidence rules and audit workflow. Record completed audit scope and remaining issues separately from reader-facing prose; never mark unchecked items complete.
 
 - Edit data/catalog/*.json, data/sources.json, diagrams/*.html, and research/layout.html; regenerate docs/full.html and all split pages under docs/ via scripts/build.py.
