@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E02-C: AP製品章の生成・検証・main統合を完了する。**
+**E03-C: Cisco 10000 / uBR10012 の製品章再構成。**
 
-作業ブランチ [research/ap-architecture-20261201](https://github.com/taruo/cisco-silicon-architecture/tree/research/ap-architecture-20261201) に3章の編集・出典655–660・MR26台帳更新・監査記録を保存済み。専用Actionsによる生成コミット、検証結果、分割ページ・リンク確認を行い、mainへ統合する。mainは台帳更新で進むため、統合時に最新mainの変更を保持する。完了後はE03-C、E03-Dを優先する。
+既存のCisco 10000 / uBR10012の記録と図を保持し、PRE/PXF/Toasterの世代、転送経路、メモリ、用途差を比較する。E02-Cはmain統合済み。次はE03-D、E03-E。
 
 ## 運用
 
@@ -25,7 +25,7 @@
 |---|---|---|---|---|
 | E00 | P1 | DONE | 初回の全体構造棚卸し（全43分割ページ）。技術的全件検証とは別 | [全体監査](EDITORIAL-AUDIT-20261130.md) |
 | E01 | P0 | PARTIAL | 重点名称の編集監査は一巡。全記録の主張・分類・原本照合はE11と連携して継続 | [第3回名称監査](NAME-AUDIT-20261201-P3.md) |
-| E02 | P1 | PARTIAL | WLC・Securityの重点再構成を反映済み。無線AP等を追加で再構成。子項目参照 | E02-A〜C |
+| E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
 | E03 | P1 | PARTIAL | SP薄い6ページの説明補強。4ページとASR9000主要章に比較追加済み | E03-A〜E |
 | E04 | P1 | TODO | 共通技術の独立解説を充実。製品固有仕様は主掲載先に残す | E04-A〜F |
 | E05 | P1 | TODO | 章内の説明順と代表図、診断章の配置を点検 | E05-A〜D |
@@ -42,7 +42,7 @@
 |---|---|---|---|
 | E02-A | P1 | DONE | WLCの既存根拠による再構成・図2点。 [WLC監査](PRODUCT-AUDIT-20261201-WLC.md)。未確定部品は T02、未実施検証は V01 |
 | E02-B | P1 | DONE | FWSM/ASA/Firepower/Secure Firewallの処理分岐・暗号・診断説明の反映。 [Security監査](PRODUCT-AUDIT-20261201-SECURITY.md)。部品同定はT01 |
-| E02-C | P1 | PARTIAL | Aironet / CleanAir / Meraki / Airespaceの3章編集済み（作業ブランチ）。既存ID・図9点維持、出典655–660追加、MR26部品数明示。生成・検証・main統合未確認。 [監査記録](https://github.com/taruo/cisco-silicon-architecture/blob/research/ap-architecture-20261201/research/PRODUCT-AUDIT-20261201-AP.md) |
+| E02-C | P1 | DONE | Aironet / CleanAir / Meraki / Airespaceの3章再構成、図9点・既存ID維持、出典655–660追加、MR26部品数明示。main統合・生成ページ確認済み。 [AP監査](PRODUCT-AUDIT-20261201-AP.md)。物理同定・未実施検証はT02/E08/V01/V02 |
 | E03-A | P1 | DONE | GSR/CRS/NCS/Cisco8000の主要章の既存根拠による比較・転送解説追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。物理同定・全SKUはT04 |
 | E03-B | P1 | DONE | ASR9000主要章のVOQ/fabric/EOBC比較追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。補助章の再構成はE05-C |
 | E03-C | P1 | TODO | Cisco 10000 / uBR10012：PRE/PXF/Toasterの世代・転送・メモリ・用途差。R15での収録を保持 |
@@ -88,7 +88,7 @@
 
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
-| V01 | P1 | TODO | WLC・名称監査・Security・SPで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
+| V01 | P1 | TODO | WLC・名称監査・Security・SP・APで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | TODO | 公開ページの代表ブラウザ表示、旧アンカー、検索、折りたたみ、印刷を確認。検証環境と未実施範囲を記録 |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
@@ -100,3 +100,5 @@
 - 2026-12-01: この台帳を初期化。既存の完了範囲を維持し、未確認を完了扱いしない。次回 E02-C。
 
 - 2026-12-01: E02-Cを作業ブランチに保存（89a84c9、b7509e6、f582454）。再生成用workflow 4c1bf0a。生成・検証・公開反映は未確認、次回は同ブランチから再開。
+
+- 2026-12-01: E02-Cの生成コミット確認、PR #1を80feac5でmainへ統合。無線LAN分割ページと出典660件を確認。個別ジョブログ・ブラウザ目視は残件。次回E03-C。
