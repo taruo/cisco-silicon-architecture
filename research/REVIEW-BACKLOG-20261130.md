@@ -21,7 +21,7 @@
 - [x] R12 Sup720の帯域算出根拠追加。単方向/双方向、crossbar/fabric、バス、slot、実効packet rateを区別。
 - [ ] R13 Skytrainのフレームサイズ別性能追加。entry-0260/0981の60Gbps、FIA・NPU・M2の対応を区別。
 - [ ] R14 JANUS・PINNACLEの定量情報補足。entry-0122/0099を起点に各LCの配置・帯域を確認。
-- [ ] R15 uBR10012 PRE2の内部接続図追加。entry-2247の10000 ESR PRE2を根拠なく流用しない。
+- [x] R15 uBR10012 PRE2の内部接続図追加。entry-2247の10000 ESR PRE2を根拠なく流用しない。
 - [ ] R16 5x20U、5x20H、SBETH、MMAの調査。5x20H/UはuBR10012向けBPEであることを公式MC20X20V DSで確認。SBETH/MMAは未確認。
 - [ ] R17 STARDUSTのIOSデバッグイメージとの関連調査。entry-1083の暗号認証名から物理ダイやデバッグイメージを同一視しない。
 - [ ] R18 旧Catalystの診断コマンド追記。対応機種・IOS/CatOS・出力・実行影響を確認。
@@ -97,3 +97,9 @@
 - 前回588c8b7のCI成功（46380610878）確認。
 - R15: entry-2356 ESR-PRE2を独立追加、entry-2247を補強、既存fig-router10000-pxfにuBR10012機能図を追加。ref634発注表p.10原画像で10000 ESR/uBR10012共通PIDを確認。PXF4基、RM7000、各種メモリ・帯域を収録。詳細物理配線未確定。CI後に完了判断。
 - R16: entry-2357/2358に5x20U/H・MC20X20V BPEのPHY/MAC機能・ポート対応・H/U差を追加（ref635–637）。entry-2359 SBETHはuBR7200/C7200 NPE-G1の内蔵GE関連識別名として別章へ収録（ref638 p.18原画像、ref639 CSCed29514）。uBR10012への採用、独立ASICであること、MMAの対象機種は未確認。
+
+## R17/R18 一巡目調査・収録（2026-11-30）
+- 前回2f32e4bのCI成功（46382355322）確認。R15は公式仕様に基づく機能図の追加完了。物理配線は未確定。
+- R17: NIST CAVP C1673 ref98の原ページを再確認。Implementation Name=UADP SEC、Version=1.0、Type=FIRMWARE、Operating Environment=Stardust 2.28.10。entry-0419/1083を修正。IOSデバッグイメージとの対応は未確認のため部分確認を維持。
+- R18: 旧固定型Catalyst章にIOS/CatOS診断CLIの比較表を追加（ref640–647）。表示系と能動テストを区別し、TAC指示・運用影響を記載。CI成功確認まで完了チェック保留。
+- R01–R18の一巡目調査を実施済み。未確定の物理部品・開発コード等は未完チェックを保持。次は未解決仮説の証拠レベル別整理とカタログの粒度・関係データの横断点検。

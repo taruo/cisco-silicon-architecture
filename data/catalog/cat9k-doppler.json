@@ -104,7 +104,7 @@
       "name": "UADP SEC / Stardust 2.28.10",
       "classification": "CAVP実装・動作環境",
       "deployment": "UADP",
-      "description": "C1673、2020-04-02。SEC内蔵ブロックの認証。Stardustが物理ASIC名かファームウェア識別名かは未確定。",
+      "description": "C1673、2020-04-02。SECはCisco独自ASIC内蔵ブロック。認証実装UADP SEC 1.0はFIRMWARE、Stardust 2.28.10はOperating Environment欄の値。AES-CBC/ECB/GCM/GMAC/XPN等を検証。物理ダイやIOSデバッグイメージとの同一性は確認できない。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref98\">[98]</a>",
       "index_category": "other",
       "index_group": "tech-uadp",
