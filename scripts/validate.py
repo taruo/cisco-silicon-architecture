@@ -2,7 +2,7 @@
 """Validate research data, reference integrity and checked-in output."""
 from collections import Counter
 from html.parser import HTMLParser
-import re
+import re, subprocess
 from build import ROOT, build, load, read
 from relations import validate_graph
 
@@ -130,6 +130,7 @@ def validate(content,data,sources,figures):
 if __name__=="__main__":
     data,sources,figures=validate_data()
     rendered=build()
-    checked=read("docs/index.html")
-    require(checked==rendered,"Checked-in docs/index.html is stale; run python3 scripts/build.py")
+    checked=read("docs/full.html")
+    require(checked==rendered,"Checked-in docs/full.html is stale; run python3 scripts/build.py")
     validate(rendered,data,sources,figures)
+    subprocess.run(["node",str(ROOT/"scripts/split-site.cjs"),"--check"],check=True)

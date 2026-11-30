@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-import collections, html, json, pathlib, re, sys
+import collections, html, json, pathlib, re, sys, subprocess
 from relations import load_graph, graph_html, deployment_html
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def read(p): return (ROOT/p).read_text(encoding="utf-8")
@@ -71,7 +71,8 @@ def build():
     assert not re.search(r"<!--(?:CATALOG:|FIGURE:|SOURCES|INDEX)",layout)
     return layout
 if __name__=="__main__":
-    p=ROOT/"docs/index.html"; rendered=build()
+    p=ROOT/"docs/full.html"; rendered=build()
     if "--check" in sys.argv:
         if p.read_text(encoding="utf-8")!=rendered: sys.exit("Run python3 scripts/build.py")
     else: p.write_text(rendered,encoding="utf-8")
+    subprocess.run(["node",str(ROOT/"scripts/split-site.cjs")]+(["--check"] if "--check" in sys.argv else []),check=True)

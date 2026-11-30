@@ -1,13 +1,13 @@
 # Research and editing rules
 
-- Edit data/catalog/*.json, data/sources.json, diagrams/*.html, and research/layout.html; regenerate docs/index.html.
+- Edit data/catalog/*.json, data/sources.json, diagrams/*.html, and research/layout.html; regenerate docs/full.html and all split pages under docs/ via scripts/build.py.
 - Preserve all established entry, reference, section and figure IDs. Assign unique IDs to new records. Do not erase prior research without justification.
 - Distinguish silicon, board, product PID, logical function, diagnostic identifier, driver, and physical part number. Same name and function do not establish identical physical die, mask or stepping.
 - Cite primary sources, including URL and page or slide when available. Retain contradictory sources and explicit uncertainty. Do not invent sources or product mappings. Distinguish patents from shipped silicon.
 - Use Japanese descriptions and original technical names. No internal work-history commentary in reader-facing prose.
 - Match the depth of the strongest existing product sections where evidence permits. Insert new evidence in the relevant chapter, not at the end.
 - Raw HTML fields are limited to trusted reference markup. Do not insert remote scripts or active content from sources.
-- When adding sections or figures, update layout/navigation/figure index/coverage as needed. Run python3 scripts/build.py and python3 scripts/validate.py before committing.
+- When adding sections or figures, update layout/navigation/figure index/coverage as needed. Run python3 scripts/build.py and python3 scripts/validate.py before committing (Python 3 and Node.js >=18, no external packages).
 - Do not change repository visibility, license or Pages settings without owner direction.
 
 - For source records, retain id and html; keep the structured URL or alias_of synchronized with the reference markup. Set unknown metadata to null and access_status to not_checked until actually checked. Do not infer publisher or authority from a domain alone. Record verification date only after checking the source.
@@ -28,3 +28,5 @@
 - Maintain research/RECOVERY-AUDIT.md when recovering prior research. Preserve recovered entry IDs and provenance; use scripts/test_recovery.py as a regression guard. Record unresolved prior claims, rather than treating an unavailable source as proof of absence.
 
 - Maintain data/relations.json with stable IDs, explicit relation-level source and entry references, and uncertainty. Never turn the original deployment text index into asserted physical BOM relations. Run relation validation and preserve candidate/observed/inferred status. The audit snapshot is not a fact-check certificate.
+
+- Keep the public navigation organized by product application (LAN switching, data center, enterprise WAN, service provider, security, wireless), not rebrandable product brands. Maintain the page-boundary mapping in scripts/split-site.cjs and regenerate the portal, all split pages, the legacy-anchor map and sitemap; never edit generated HTML directly. The full.html output retains the original self-contained reference. Preserve all stable IDs, including those used by old index.html URLs. Do not remove generated pages without checking inbound URLs.
