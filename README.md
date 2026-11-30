@@ -9,6 +9,7 @@ Cisco製品のASIC・CPU・内部開発コード・基板・転送アーキテ�
 ## 編集用ソース
 
 - data/catalog/ — 製品・技術章別JSON。既存のセル内容・安定ID・根拠を保持。
+- data/relations.json — 根拠つきの機種・部品関係（90識別子・70関係）。全記録の機種原表記逆引きとは区別。
 - data/sources.json — 出典一覧。既存ID・表示用HTMLと構造化URL、内部参照、確認状況を保持。未確認のメタデータは null。
 - diagrams/ — SVG構成図のHTML断片。
 - research/layout.html — 本文・目次・図索引・検索UIとテンプレート。
@@ -27,7 +28,7 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 python3 scripts/audit.py --output research-audit.json
 ```
 
-初期HTMLと生成物は横断索引の表示順や空白が異なる場合があります。初期移行は既存記録を分離したものであり、物理シリコンの完全な正規化・全外部出典の再検証は未完です。
+初期HTMLと生成物は横断索引の表示順や空白が異なる場合があります。初期移行は既存記録を分離したものであり、物理シリコンの完全な正規化・全外部出典の再検証は未完です。明示的関係台帳と全機種欄の逆引きを追加し、監査スナップショットは research/audit-20261130.json を参照。
 
 第三者の商標・資料の権利は各権利者に帰属します。出典リンクを参照してください。ライセンスは未指定です。
 

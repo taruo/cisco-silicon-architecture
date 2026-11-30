@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 import collections, html, json, pathlib, re, sys
+from relations import load_graph, graph_html, deployment_html
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 def read(p): return (ROOT/p).read_text(encoding="utf-8")
 def load(p): return json.loads(read(p))
@@ -47,6 +48,13 @@ def build():
         attrs=" ".join('data-'+k+'="'+esc(v)+'"' for k,v in (("category",r["index_category"]),("group",r["index_group"]),("key",key),("note","1" if r["caveat"] else "0"),("source",r["evidence"])))
         index[name].append('<div class="indexrecord" '+attrs+'><a class="recordlink" href="#'+esc(r["id"])+'">'+esc(kind+" — "+product)+'</a><div class="sub">'+esc(title+" · "+status[r["evidence"]]+note)+'</div><p>'+esc(desc)+'</p><span class="sub">'+cites+'</span></div>')
     layout=layout.replace("<!--INDEX-->","".join('<details class="indexentry"><summary><strong>'+esc(name)+'</strong><span class="sub">'+str(len(items))+'記録</span></summary><div class="indexrecords">'+"".join(items)+'</div></details>' for name,items in sorted(index.items(),key=lambda kv:kv[0].casefold())))
+    graph=load_graph()
+    layout=layout.replace("<!--RELATIONS-->",graph_html(graph))
+    layout=layout.replace("<!--DEPLOYMENT-->",deployment_html(entries))
+    layout=layout.replace("<!--RELATION-COUNT-->",str(len(graph["relations"])))
+    layout=layout.replace("<!--ENTITY-COUNT-->",str(len(graph["entities"])))
+    group_counts=collections.Counter(r["index_group"] for r,_ in entries)
+    layout=re.sub(r'(<details><summary>[^<]*（)\d+(行）</summary><div class="tocbody"><a href="#([^"]+)")',lambda m:m[1]+str(group_counts[m[3]])+m[2],layout)
     counts=collections.Counter(r["evidence"] for r,_ in entries)
     n=len(entries)
     layout=re.sub(r'<b>\d+</b><small>製品・技術カテゴリ',f'<b>{len(catalogs)}</b><small>製品・技術カテゴリ',layout)
