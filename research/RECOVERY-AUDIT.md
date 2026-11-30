@@ -64,3 +64,23 @@
 既存記録の再照合：entry-0108（EARL4/5の区別）、0109、0189/0190（processor revisionのPID対応）、0194/0195/0196（ASTRO・EZMAN・NP5c/QFP）。
 
 残件：JAX、TABOM、K6〜K9は検索で直接根拠未取得。MOBATを回収。WLC Xeon E5の個別型番、CW9800H1、FWSMの個別CPU型番、旧ISR・Nexusの履歴全文照合は未完。PDFの一部は画像取得不可で抽出テキストに依拠。
+
+## 第3回回収・統合候補（2026-11-30）
+
+| entry ID | カタログ | 識別名 |
+|---|---|---|
+| entry-2149 | 4500 | JAX |
+| entry-2150 | 4500 | TABOM |
+| entry-2151 | wlc | AIR-CPU-E52609D / Xeon E5-2609 v3 |
+| entry-2152 | wlc | AIR-CPU-E52680D / Xeon E5-2680 v3 |
+| entry-2153 | wlc | Ice Lake-D (12C) |
+| entry-2154 | wlc | Ice Lake-D (20C) |
+| entry-2155 | wlc | Programmable multicore network processor |
+| entry-2156 | wlc | Ice Lake-D LCC (8C) |
+| entry-2157 | wlc | CW9800L / Campus Gateway |
+| entry-2158 | wlc | Software CPP |
+| entry-2159 | wlc | DPDK 24.11.2 |
+| entry-2160 | wlc | WNCd |
+| entry-2161 | wlc | CW9800H / CW9800M / CW9800L |
+
+JAX/TABOMの実機ログを再確認。WLC CPUのPIDとCPU仕様は公式EoLで再確認、個別機種割当は一部原典再取得不能のため候補扱い。K6〜K9とKの命名由来は未確定。WLC-HARDWARE-20261130.md と 4500-FPGA-RECOVERY-20261130.md に詳細。カタログ統合と生成物の検証はブランチで実施する。
