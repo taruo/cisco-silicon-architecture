@@ -68,8 +68,8 @@
       "name": "P100 / P200",
       "classification": "Silicon One ASIC",
       "deployment": "8800 800G世代",
-      "description": "対応LCで28.8Tbpsの前面ポート容量。個々の物理実装は要確認。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref381\">[381]</a>",
+      "description": "対応LCで28.8Tbpsの前面ポート容量。個々の物理実装は要確認。 P200の単体・LCモード仕様と88-LC2-36EF-Mの製品帯域は区別する。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref381\">[381]</a> <a class=\"ref\" href=\"#ref510\">[510]</a> <a class=\"ref\" href=\"#ref511\">[511]</a>",
       "index_category": "silicon",
       "index_group": "carrier",
       "caveat": true
@@ -241,6 +241,18 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": false
+    },
+    {
+      "id": "entry-2188",
+      "name": "88-LC2-36EF-M",
+      "classification": "ラインカードPID",
+      "deployment": "Cisco 8800",
+      "description": "P200採用、36x800GE、前面容量28.8Tbps、8-core x86、64GB DRAM、240GB SSD。RP2とFC1を要求。チップDSのLCモード帯域25.6Tとの違いは未確定、ASIC個数を逆算しない。",
+      "citations": "<a class=\"ref\" href=\"#ref510\">[510]</a> <a class=\"ref\" href=\"#ref511\">[511]</a> <a class=\"ref\" href=\"#ref515\">[515]</a>",
+      "evidence": "official",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }
