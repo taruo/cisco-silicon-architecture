@@ -116,8 +116,8 @@
       "name": "CRYPEN",
       "classification": "ASIC内蔵暗号IP",
       "deployment": "Cisco独自ASIC",
-      "description": "Cisco独自ASIC内蔵のIPsec暗号実装。搭載ASICや製品は未特定。",
-      "citations": "公式・一次資料 <a href=\"#ref189\">[189]</a>",
+      "description": "Cisco独自ASIC内蔵のIPsec暗号実装。搭載ASICや製品は未特定。 NIST HMAC 2588ではFirmware 1.0、SOFTWARE分類、VCS v2014.12mx-SP3-2の検証環境（2016-05-20）。暗号実装名でありFWSM/ASAへの割当根拠なし。",
+      "citations": "公式・一次資料 <a href=\"#ref189\">[189]</a> <a class=\"ref\" href=\"#ref598\">[598]</a>",
       "index_category": "silicon",
       "index_group": "tech-crypto",
       "caveat": true

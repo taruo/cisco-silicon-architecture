@@ -140,8 +140,8 @@
       "name": "KC400",
       "classification": "IPsecオフロードFPGA",
       "deployment": "Secure Firewall 6100",
-      "description": "Cisco公式IPsec flow offloadガイドがKintex 7（KC400）FPGAへのIPsecオフロードを明記。正式なXilinx注文型番は未確認。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref389\">[389]</a>",
+      "description": "Cisco公式IPsec flow offloadガイドがKintex 7（KC400）FPGAへのIPsecオフロードを明記。正式なXilinx注文型番は未確認。 公式VPNガイドでAES-GCM-128/256内蔵機能を確認。正式注文型番は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref389\">[389]</a> <a class=\"ref\" href=\"#ref595\">[595]</a>",
       "index_category": "silicon",
       "index_group": "security",
       "caveat": true
@@ -277,6 +277,126 @@
       "index_category": "silicon",
       "index_group": "security",
       "caveat": false
+    },
+    {
+      "id": "entry-2296",
+      "name": "Geode / CN505",
+      "classification": "CPU・暗号アクセラレータ",
+      "deployment": "ASA5505",
+      "description": "公式CLIでGeode 500MHz、Cavium CN505。CN1000-MC-BOOT、CNLiteのSSL/IPsec microcode表示は別の識別。",
+      "citations": "<a class=\"ref\" href=\"#ref589\">[589]</a>",
+      "evidence": "official",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2297",
+      "name": "CN1010",
+      "classification": "Nitrox Lite暗号アクセラレータ候補",
+      "deployment": "ASA5510 / 5520 / 5540 / 5550",
+      "description": "Community fact sheetの割当。CPU型番候補と同様、全製造ロットを確認したものではない。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2298",
+      "name": "Celeron M 380 / 450",
+      "classification": "CPU候補",
+      "deployment": "ASA5510 / ASA5520",
+      "description": "Community資料の型番候補とCLI表示1.6/2.0GHz。後者はPentium 4 Celeron表記。個別刻印未確認。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2299",
+      "name": "Pentium M 760 / Pentium 4 745",
+      "classification": "CPU候補",
+      "deployment": "ASA5540 / ASA5550",
+      "description": "Community資料の記載候補。CLIのPentium 4表記やSKU表記との整合・物理刻印は未検証。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "pending",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2300",
+      "name": "Opteron 885 / CN1520",
+      "classification": "CPU・暗号候補",
+      "deployment": "ASA5580-20 / -40",
+      "description": "CLIはAMD Opteron 2600MHz、2CPU/4 coresまたは4CPU/8 cores。Community資料のCPU SKU・Nitrox PX CN1520は候補。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2301",
+      "name": "Atom C2508 / C2718 / C2758",
+      "classification": "CPU候補",
+      "deployment": "ASA5506-X / 5508-X / 5516-X",
+      "description": "Community資料の機種順対応候補、4/8/8 cores・1.25/2.0/2.4GHz。Intel i354 Ethernet関連識別。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2302",
+      "name": "Pentium G6950 / Core i3-540",
+      "classification": "CPU候補",
+      "deployment": "ASA5512-X / 5515-X",
+      "description": "Community資料でClarkdale、2.8/3.06GHz、2C/2C4T。SKUは候補。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2303",
+      "name": "Xeon X3430 / X3450 / X3460",
+      "classification": "CPU候補",
+      "deployment": "ASA5525-X / 5545-X / 5555-X",
+      "description": "Community資料でLynnfield、2.4/2.66/2.8GHz。物理コアと論理CPU数の表示を区別。5545-XのCN1610/1620には資料差あり。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2304",
+      "name": "Xeon E5504 / L5518 / E5645",
+      "classification": "CPU候補",
+      "deployment": "ASA5585-X SSP-10 / 20 / 40 / 60",
+      "description": "Community資料の対応候補は10=E5504、20/40=L5518、60=E5645。10/20は1 socket、40/60は2 socketのCLI例。CN1620候補。FP SSPとの割当は別。",
+      "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
+      "evidence": "other",
+      "index_category": "silicon",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2305",
+      "name": "Static flow offload",
+      "classification": "NIC側転送機能",
+      "deployment": "Firepower 4100 / 9300",
+      "description": "適格なprefilter fastpath通信をNIC側処理する公式機能。全通信ではない。CRUZの物理パッケージ割当は未確定。",
+      "citations": "<a class=\"ref\" href=\"#ref591\">[591]</a>",
+      "evidence": "official",
+      "index_category": "function",
+      "index_group": "security",
+      "caveat": true
     }
   ]
 }
