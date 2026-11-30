@@ -1,5 +1,7 @@
 # Research and editing rules
 
+- Before editing research content, navigation, figures or technical prose, read [research/EDITORIAL-GUIDELINES.md](research/EDITORIAL-GUIDELINES.md) and apply its editorial standards, product-page structure, evidence rules and audit workflow. Record completed audit scope and remaining issues separately from reader-facing prose; never mark unchecked items complete.
+
 - Edit data/catalog/*.json, data/sources.json, diagrams/*.html, and research/layout.html; regenerate docs/full.html and all split pages under docs/ via scripts/build.py.
 - Preserve all established entry, reference, section and figure IDs. Assign unique IDs to new records. Do not erase prior research without justification.
 - Distinguish silicon, board, product PID, logical function, diagnostic identifier, driver, and physical part number. Same name and function do not establish identical physical die, mask or stepping.
