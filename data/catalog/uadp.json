@@ -116,8 +116,8 @@
       "name": "Xeon D-1564N",
       "classification": "Intel CPU / Broadwell-DE",
       "deployment": "C9500X",
-      "description": "制御プレーン",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref79\">[79]</a>",
+      "description": "制御プレーン CC認証資料VID11464 p.14のC9500X-28C8DとC9500X-60L4Dの両方に型番明記。公式白書は28C8Dを8コア2.4GHz Xeon-D NSとする。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref11\">[11]</a>",
       "index_category": "silicon",
       "index_group": "tech-uadp",
       "caveat": false
