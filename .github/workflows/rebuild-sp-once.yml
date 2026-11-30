@@ -33,3 +33,5 @@ jobs:
             git commit -m 'Regenerate SP architecture reference'
             git push origin HEAD:research/sp-forwarding-comparison-20261201
           fi
+
+# Rebuild after anchor normalization.
