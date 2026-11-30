@@ -4,6 +4,7 @@ from collections import Counter
 from html.parser import HTMLParser
 import re
 from build import ROOT, build, load, read
+from relations import validate_graph
 
 def require(condition, message):
     if not condition:
@@ -37,13 +38,14 @@ def check_schema(value, schema, path="$"):
 class Audit(HTMLParser):
     def __init__(self):
         super().__init__()
-        self.ids=[]; self.links=[]; self.entries=[]; self.figures=[]; self.indexlinks=[]
+        self.ids=[]; self.links=[]; self.entries=[]; self.figures=[]; self.indexlinks=[]; self.deploymentlinks=[]
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
         if "id" in a: self.ids.append(a["id"])
         if tag=="a" and a.get("href","").startswith("#"):
             self.links.append(a["href"][1:])
             if a.get("class")=="recordlink": self.indexlinks.append(a["href"][1:])
+            if a.get("class")=="deploymentlink": self.deploymentlinks.append(a["href"][1:])
         if tag=="tr" and "data-evidence" in a: self.entries.append(a.get("id"))
         if tag=="figure": self.figures.append(a.get("id"))
 
@@ -101,7 +103,8 @@ def validate_data():
     index=re.search(r'<section\b[^>]*id="figures"[^>]*>([\s\S]*?)</section>',layout)[1]
     index_ids=re.findall(r'href="#(fig-[\w-]+)"',index)
     require(Counter(index_ids)==Counter(figures),"Figure index must list each figure exactly once")
-    for marker in ("<!--SOURCES-->","<!--INDEX-->"):
+    validate_graph(data,sources)
+    for marker in ("<!--SOURCES-->","<!--INDEX-->","<!--RELATIONS-->","<!--DEPLOYMENT-->"):
         require(layout.count(marker)==1,f"{marker} must occur exactly once")
     return data,sources,figures
 
@@ -119,7 +122,7 @@ def validate(content,data,sources,figures):
     require(not dup,f"Duplicate HTML IDs: {dup}")
     require(not set(a.links)-set(a.ids),f"Broken anchors: {set(a.links)-set(a.ids)}")
     ids=[r["id"] for r in data]
-    require(Counter(a.entries)==Counter(ids)==Counter(a.indexlinks),"Record/index mismatch")
+    require(Counter(a.entries)==Counter(ids)==Counter(a.indexlinks)==Counter(a.deploymentlinks),"Record/index/deployment mismatch")
     require({s["id"] for s in sources}<=set(a.ids),"Missing source anchors")
     require(Counter(a.figures)==Counter(figures),"Rendered figure mismatch")
     print(f"OK: {len(ids)} records, {len(a.figures)} figures, {len(sources)} sources")

@@ -5,7 +5,7 @@ on:
     paths:
       - 'data/**'
       - 'research/layout.html'
-      - 'scripts/test_recovery.py'
+      - 'scripts/**'
 permissions:
   contents: write
 jobs:
@@ -21,14 +21,14 @@ jobs:
           python3 scripts/validate.py
           python3 -m unittest discover -s scripts -p 'test_*.py'
           python3 scripts/build.py --check
-          python3 scripts/audit.py --output /tmp/research-audit.json
-      - name: Commit generated HTML only to research branch
+          python3 scripts/audit.py --output research/audit-20261130.json
+      - name: Commit generated HTML and audit snapshot only to research branch
         run: |
           test "$(git branch --show-current)" = "research/integration-20261130"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/index.html
+          git add docs/index.html research/audit-20261130.json
           if ! git diff --cached --quiet; then
-            git commit -m "Regenerate reference after validated research integration"
+            git commit -m "Regenerate reference and audit snapshot after validated research integration"
             git push origin HEAD:refs/heads/research/integration-20261130
           fi

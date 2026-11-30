@@ -26,3 +26,5 @@
 - Treat OSS-disclosure configuration tables (mem_table.txt) as primary evidence for CHAS/ALIAS/RPBOARDTYPE and configured memory, not proof of commercial shipment, physical ASIC identity, or universal product support. Mark extracted-text-only sources and screenshot failures; distinguish historical design plans from shipped hardware.
 
 - Maintain research/RECOVERY-AUDIT.md when recovering prior research. Preserve recovered entry IDs and provenance; use scripts/test_recovery.py as a regression guard. Record unresolved prior claims, rather than treating an unavailable source as proof of absence.
+
+- Maintain data/relations.json with stable IDs, explicit relation-level source and entry references, and uncertainty. Never turn the original deployment text index into asserted physical BOM relations. Run relation validation and preserve candidate/observed/inferred status. The audit snapshot is not a fact-check certificate.

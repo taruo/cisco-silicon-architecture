@@ -1,0 +1,1693 @@
+{
+  "version": "1",
+  "description": "明示的な関係のみ登録。ノードは識別子であってダイの同一性を表さない。数量nullは未確定。",
+  "entities": [
+    {
+      "id": "c4500x16",
+      "label": "WS-C4500X-16",
+      "kind": "product_pid",
+      "scope": "WS-C4500X-16"
+    },
+    {
+      "id": "k10",
+      "label": "K10",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "mpc8572",
+      "label": "MPC8572",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "mobat-4500x",
+      "label": "MOBAT",
+      "kind": "diagnostic",
+      "scope": "WS-C4500X-16"
+    },
+    {
+      "id": "jax-4500x",
+      "label": "JAX",
+      "kind": "firmware_design",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "tabom-4500x",
+      "label": "TABOM",
+      "kind": "firmware_design",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "xc3s1400a",
+      "label": "XC3S1400A/AN",
+      "kind": "fpga",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "xc6slx45",
+      "label": "XC6SLX45/45T",
+      "kind": "fpga",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "c4500x32",
+      "label": "WS-C4500X-32",
+      "kind": "product_pid",
+      "scope": "WS-C4500X-32"
+    },
+    {
+      "id": "c4500x-family",
+      "label": "Catalyst 4500-X",
+      "kind": "product_family",
+      "scope": "Catalyst 4500-X"
+    },
+    {
+      "id": "predator-4500x",
+      "label": "PREDATOR",
+      "kind": "board_code",
+      "scope": "Catalyst 4500-X"
+    },
+    {
+      "id": "c9500x28",
+      "label": "C9500X-28C8D",
+      "kind": "product_pid",
+      "scope": "C9500X-28C8D"
+    },
+    {
+      "id": "q200",
+      "label": "Q200",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "cdr5m",
+      "label": "CDR5M",
+      "kind": "phy",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "c9500x60",
+      "label": "C9500X-60L4D",
+      "kind": "product_pid",
+      "scope": "C9500X-60L4D"
+    },
+    {
+      "id": "c9606r",
+      "label": "C9606R",
+      "kind": "product_pid",
+      "scope": "C9606R"
+    },
+    {
+      "id": "c9600sup1",
+      "label": "C9600-SUP-1",
+      "kind": "module_pid",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "c9600sup2",
+      "label": "C9600X-SUP-2",
+      "kind": "module_pid",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "uadp3",
+      "label": "UADP 3.0",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "sup1x86",
+      "label": "x86 8C 2GHz",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "sup2x86",
+      "label": "x86 8C 2.7GHz",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "npeg1",
+      "label": "NPE-G1",
+      "kind": "module_pid",
+      "scope": "NPE-G1"
+    },
+    {
+      "id": "bcm1250",
+      "label": "BCM1250",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "npeg2",
+      "label": "NPE-G2",
+      "kind": "module_pid",
+      "scope": "NPE-G2"
+    },
+    {
+      "id": "mpc7448",
+      "label": "MPC7448",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "npe300",
+      "label": "NPE-300",
+      "kind": "module_pid",
+      "scope": "NPE-300"
+    },
+    {
+      "id": "rm7000",
+      "label": "RM7000",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "npe400",
+      "label": "NPE-400",
+      "kind": "module_pid",
+      "scope": "NPE-400"
+    },
+    {
+      "id": "nse1",
+      "label": "NSE-1",
+      "kind": "module_pid",
+      "scope": "NSE-1"
+    },
+    {
+      "id": "pxf",
+      "label": "PXF",
+      "kind": "architecture",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "rsp16",
+      "label": "RSP16",
+      "kind": "module_pid",
+      "scope": "RSP16"
+    },
+    {
+      "id": "qa-rsp16",
+      "label": "QA",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "mc-rsp16",
+      "label": "MC",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "memd-rsp16",
+      "label": "MEMD Data ASIC",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "dbus-rsp16",
+      "label": "dBus FPGA",
+      "kind": "fpga",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "r7000a",
+      "label": "R7000A",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "pre1",
+      "label": "PRE1",
+      "kind": "module_pid",
+      "scope": "PRE1"
+    },
+    {
+      "id": "toaster-series",
+      "label": "Toaster",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "bpi-pre1",
+      "label": "Backplane Interface ASIC",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "pre2",
+      "label": "PRE2",
+      "kind": "module_pid",
+      "scope": "PRE2"
+    },
+    {
+      "id": "bpi-pre2",
+      "label": "Backplane Interface ASIC",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "pre5",
+      "label": "PRE5 (uBR10012)",
+      "kind": "module_pid",
+      "scope": "PRE5 (uBR10012)"
+    },
+    {
+      "id": "fwsm",
+      "label": "WS-SVC-FWM-1",
+      "kind": "product_pid",
+      "scope": "WS-SVC-FWM-1"
+    },
+    {
+      "id": "rainier",
+      "label": "RAINIER / NP4GS3",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "fwsm-pentium",
+      "label": "Pentium-class",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "fwsm-piii",
+      "label": "Pentium III 1000MHz",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "c980040",
+      "label": "C9800-40-K9",
+      "kind": "product_pid",
+      "scope": "C9800-40-K9"
+    },
+    {
+      "id": "xeond1548",
+      "label": "Xeon D-1548",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "c980080",
+      "label": "C9800-80-K9",
+      "kind": "product_pid",
+      "scope": "C9800-80-K9"
+    },
+    {
+      "id": "xeon4116t",
+      "label": "Xeon Silver 4116T",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "wlc-yoda",
+      "label": "YODA / QFP complex",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ct5520",
+      "label": "AIR-CT5520-K9",
+      "kind": "product_pid",
+      "scope": "AIR-CT5520-K9"
+    },
+    {
+      "id": "e52609v3",
+      "label": "Xeon E5-2609 v3",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ct8540",
+      "label": "AIR-CT8540-K9",
+      "kind": "product_pid",
+      "scope": "AIR-CT8540-K9"
+    },
+    {
+      "id": "e52680v3",
+      "label": "Xeon E5-2680 v3",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "fp2110",
+      "label": "FP2110",
+      "kind": "product_pid",
+      "scope": "FP2110"
+    },
+    {
+      "id": "cn7230",
+      "label": "CN7230",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "fp2120",
+      "label": "FP2120",
+      "kind": "product_pid",
+      "scope": "FP2120"
+    },
+    {
+      "id": "cn7340",
+      "label": "CN7340",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "fp2130",
+      "label": "FP2130",
+      "kind": "product_pid",
+      "scope": "FP2130"
+    },
+    {
+      "id": "cn7350",
+      "label": "CN7350",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "fp2140",
+      "label": "FP2140",
+      "kind": "product_pid",
+      "scope": "FP2140"
+    },
+    {
+      "id": "cn7360",
+      "label": "CN7360",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "xeond1526",
+      "label": "Xeon D-1526",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "xeond1528",
+      "label": "Xeon D-1528",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "xeond1577",
+      "label": "Xeon D-1577",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "msc400",
+      "label": "MSC400",
+      "kind": "module_pid",
+      "scope": "MSC400"
+    },
+    {
+      "id": "pat",
+      "label": "PAT / nPower X1e",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "inbar",
+      "label": "INBAR",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "fp400",
+      "label": "FP400",
+      "kind": "module_pid",
+      "scope": "FP400"
+    },
+    {
+      "id": "lsp400",
+      "label": "LSP400",
+      "kind": "module_pid",
+      "scope": "LSP400"
+    },
+    {
+      "id": "pat-mark",
+      "label": "08-0963-01",
+      "kind": "part_number",
+      "scope": "PAT / nPower X1e"
+    },
+    {
+      "id": "inbar-mark",
+      "label": "C08-0968-01",
+      "kind": "part_number",
+      "scope": "INBAR"
+    },
+    {
+      "id": "ncs5501",
+      "label": "NCS-5501",
+      "kind": "product_pid",
+      "scope": "NCS-5501"
+    },
+    {
+      "id": "qumranmx",
+      "label": "Qumran-MX",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ncs55a124",
+      "label": "NCS-55A1-24H",
+      "kind": "product_pid",
+      "scope": "NCS-55A1-24H"
+    },
+    {
+      "id": "jerichop",
+      "label": "Jericho+",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ncs57b1",
+      "label": "NCS-57B1-6D24H-S",
+      "kind": "product_pid",
+      "scope": "NCS-57B1-6D24H-S"
+    },
+    {
+      "id": "jericho2",
+      "label": "Jericho2",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ncs57b1se",
+      "label": "NCS-57B1-5D24H-SE",
+      "kind": "product_pid",
+      "scope": "NCS-57B1-5D24H-SE"
+    },
+    {
+      "id": "ncs57c1",
+      "label": "NCS-57C1-48Q6D-S",
+      "kind": "product_pid",
+      "scope": "NCS-57C1-48Q6D-S"
+    },
+    {
+      "id": "qumran2c",
+      "label": "Qumran2c",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ncs57c3",
+      "label": "NCS-57C3-MOD-S",
+      "kind": "product_pid",
+      "scope": "NCS-57C3-MOD-S"
+    },
+    {
+      "id": "jericho2c",
+      "label": "Jericho2c",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ncs57c3se",
+      "label": "NCS-57C3-MOD-SE-S",
+      "kind": "product_pid",
+      "scope": "NCS-57C3-MOD-SE-S"
+    },
+    {
+      "id": "ncs57d2",
+      "label": "NCS-57D2-18DD-S",
+      "kind": "product_pid",
+      "scope": "NCS-57D2-18DD-S"
+    },
+    {
+      "id": "jericho2cp",
+      "label": "Jericho2c+",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "nc5536mac",
+      "label": "NC55-36X100G-S",
+      "kind": "module_pid",
+      "scope": "NC55-36X100G-S"
+    },
+    {
+      "id": "nc5536fwd",
+      "label": "転送ASIC（型番未特定）",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "nc5536crypto",
+      "label": "MACsec ASIC（型番未特定）",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    }
+  ],
+  "relations": [
+    {
+      "id": "relation-0001",
+      "subject": "c4500x16",
+      "predicate": "uses",
+      "object": "k10",
+      "role": "転送",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0078"
+      ],
+      "source_ids": [
+        "ref33"
+      ],
+      "note": "アドバイザリ上のK10系列、個数は未確定"
+    },
+    {
+      "id": "relation-0002",
+      "subject": "c4500x16",
+      "predicate": "uses",
+      "object": "mpc8572",
+      "role": "制御CPU",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-0512"
+      ],
+      "source_ids": [
+        "ref211"
+      ],
+      "note": "公開実機例、ロット差未確認"
+    },
+    {
+      "id": "relation-0003",
+      "subject": "c4500x16",
+      "predicate": "reports",
+      "object": "mobat-4500x",
+      "role": "CPLD識別",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2138"
+      ],
+      "source_ids": [
+        "ref211",
+        "ref458"
+      ],
+      "note": "ROMMON名称、物理型番未確認"
+    },
+    {
+      "id": "relation-0004",
+      "subject": "c4500x16",
+      "predicate": "reports",
+      "object": "jax-4500x",
+      "role": "FPGAイメージ",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2149"
+      ],
+      "source_ids": [
+        "ref467"
+      ],
+      "note": "Primary FPGA image、物理注文型番未確認"
+    },
+    {
+      "id": "relation-0005",
+      "subject": "c4500x16",
+      "predicate": "reports",
+      "object": "tabom-4500x",
+      "role": "FPGAイメージ",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2150"
+      ],
+      "source_ids": [
+        "ref467"
+      ],
+      "note": "Second Primary FPGA image、物理型番未確認"
+    },
+    {
+      "id": "relation-0006",
+      "subject": "jax-4500x",
+      "predicate": "candidate_part",
+      "object": "xc3s1400a",
+      "role": "構成長一致候補",
+      "quantity": null,
+      "certainty": "candidate",
+      "entry_ids": [
+        "entry-2149"
+      ],
+      "source_ids": [
+        "ref467",
+        "ref468"
+      ],
+      "note": "ビットストリーム長一致のみ"
+    },
+    {
+      "id": "relation-0007",
+      "subject": "tabom-4500x",
+      "predicate": "candidate_part",
+      "object": "xc6slx45",
+      "role": "構成長近似候補",
+      "quantity": null,
+      "certainty": "candidate",
+      "entry_ids": [
+        "entry-2150"
+      ],
+      "source_ids": [
+        "ref467",
+        "ref469"
+      ],
+      "note": "8008B差。刻印/JTAG未確認"
+    },
+    {
+      "id": "relation-0008",
+      "subject": "c4500x32",
+      "predicate": "reports",
+      "object": "mobat-4500x",
+      "role": "CPLD識別",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2138"
+      ],
+      "source_ids": [
+        "ref458",
+        "ref459"
+      ],
+      "note": "同名ログは同一ダイの証拠ではない"
+    },
+    {
+      "id": "relation-0009",
+      "subject": "c4500x-family",
+      "predicate": "reports",
+      "object": "predator-4500x",
+      "role": "プラットフォーム候補",
+      "quantity": null,
+      "certainty": "candidate",
+      "entry_ids": [
+        "entry-2139"
+      ],
+      "source_ids": [
+        "ref457"
+      ],
+      "note": "公式不具合に併記"
+    },
+    {
+      "id": "relation-0010",
+      "subject": "c9500x28",
+      "predicate": "uses",
+      "object": "q200",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1053"
+      ],
+      "source_ids": [
+        "ref11"
+      ],
+      "note": "機種別構成、物理rev未確認"
+    },
+    {
+      "id": "relation-0011",
+      "subject": "c9500x28",
+      "predicate": "uses",
+      "object": "cdr5m",
+      "role": "PHY",
+      "quantity": 11,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1053"
+      ],
+      "source_ids": [
+        "ref11",
+        "ref79",
+        "ref356"
+      ],
+      "note": "評価資料のPHY識別と区別"
+    },
+    {
+      "id": "relation-0012",
+      "subject": "c9500x60",
+      "predicate": "uses",
+      "object": "q200",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1054"
+      ],
+      "source_ids": [
+        "ref11"
+      ],
+      "note": "機種別構成、物理rev未確認"
+    },
+    {
+      "id": "relation-0013",
+      "subject": "c9500x60",
+      "predicate": "uses",
+      "object": "cdr5m",
+      "role": "PHY",
+      "quantity": 5,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1054"
+      ],
+      "source_ids": [
+        "ref11",
+        "ref79",
+        "ref356"
+      ],
+      "note": "評価資料のPHY識別と区別"
+    },
+    {
+      "id": "relation-0014",
+      "subject": "c9606r",
+      "predicate": "supports",
+      "object": "c9600sup1",
+      "role": "対応Supervisor",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1055"
+      ],
+      "source_ids": [
+        "ref12"
+      ],
+      "note": "搭載可能なSupervisor、同時装着構成を意味しない"
+    },
+    {
+      "id": "relation-0015",
+      "subject": "c9606r",
+      "predicate": "supports",
+      "object": "c9600sup2",
+      "role": "対応Supervisor",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1056"
+      ],
+      "source_ids": [
+        "ref12"
+      ],
+      "note": "搭載可能なSupervisor"
+    },
+    {
+      "id": "relation-0016",
+      "subject": "c9600sup1",
+      "predicate": "uses",
+      "object": "uadp3",
+      "role": "転送",
+      "quantity": 3,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1055"
+      ],
+      "source_ids": [
+        "ref12"
+      ],
+      "note": "個別ASICコード未確認"
+    },
+    {
+      "id": "relation-0017",
+      "subject": "c9600sup2",
+      "predicate": "uses",
+      "object": "q200",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1056"
+      ],
+      "source_ids": [
+        "ref12"
+      ],
+      "note": "物理rev未確認"
+    },
+    {
+      "id": "relation-0018",
+      "subject": "c9600sup1",
+      "predicate": "uses",
+      "object": "sup1x86",
+      "role": "制御",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1063"
+      ],
+      "source_ids": [
+        "ref12"
+      ],
+      "note": "個別CPU SKU未確認"
+    },
+    {
+      "id": "relation-0019",
+      "subject": "c9600sup2",
+      "predicate": "uses",
+      "object": "sup2x86",
+      "role": "制御",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-1064"
+      ],
+      "source_ids": [
+        "ref12"
+      ],
+      "note": "個別CPU SKU未確認"
+    },
+    {
+      "id": "relation-0020",
+      "subject": "npeg1",
+      "predicate": "uses",
+      "object": "bcm1250",
+      "role": "転送・制御CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2226"
+      ],
+      "source_ids": [
+        "ref530"
+      ],
+      "note": "既存ガイド記載、実機rev未確認"
+    },
+    {
+      "id": "relation-0021",
+      "subject": "npeg2",
+      "predicate": "uses",
+      "object": "mpc7448",
+      "role": "転送・制御CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2227"
+      ],
+      "source_ids": [
+        "ref530"
+      ],
+      "note": "既存ガイド記載、実機rev未確認"
+    },
+    {
+      "id": "relation-0022",
+      "subject": "npe300",
+      "predicate": "uses",
+      "object": "rm7000",
+      "role": "転送・制御CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2225"
+      ],
+      "source_ids": [
+        "ref530"
+      ],
+      "note": "既存ガイド記載、実機rev未確認"
+    },
+    {
+      "id": "relation-0023",
+      "subject": "npe400",
+      "predicate": "uses",
+      "object": "rm7000",
+      "role": "転送・制御CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2225"
+      ],
+      "source_ids": [
+        "ref530"
+      ],
+      "note": "既存ガイド記載、実機rev未確認"
+    },
+    {
+      "id": "relation-0024",
+      "subject": "nse1",
+      "predicate": "uses",
+      "object": "rm7000",
+      "role": "転送・制御CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2225"
+      ],
+      "source_ids": [
+        "ref530"
+      ],
+      "note": "既存ガイド記載、実機rev未確認"
+    },
+    {
+      "id": "relation-0025",
+      "subject": "nse1",
+      "predicate": "uses",
+      "object": "pxf",
+      "role": "転送高速化",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2229",
+        "entry-2243"
+      ],
+      "source_ids": [
+        "ref530",
+        "ref544"
+      ],
+      "note": "PXFのToaster個数未確認"
+    },
+    {
+      "id": "relation-0026",
+      "subject": "rsp16",
+      "predicate": "uses",
+      "object": "qa-rsp16",
+      "role": "U39",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2236"
+      ],
+      "source_ids": [
+        "ref533"
+      ],
+      "note": "基板図の位置番号"
+    },
+    {
+      "id": "relation-0027",
+      "subject": "rsp16",
+      "predicate": "uses",
+      "object": "mc-rsp16",
+      "role": "U51",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2237"
+      ],
+      "source_ids": [
+        "ref533"
+      ],
+      "note": "基板図の位置番号"
+    },
+    {
+      "id": "relation-0028",
+      "subject": "rsp16",
+      "predicate": "uses",
+      "object": "memd-rsp16",
+      "role": "U44/U45",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2238"
+      ],
+      "source_ids": [
+        "ref533"
+      ],
+      "note": "基板図の位置番号"
+    },
+    {
+      "id": "relation-0029",
+      "subject": "rsp16",
+      "predicate": "uses",
+      "object": "dbus-rsp16",
+      "role": "U38",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2239"
+      ],
+      "source_ids": [
+        "ref533"
+      ],
+      "note": "基板図の位置番号"
+    },
+    {
+      "id": "relation-0030",
+      "subject": "rsp16",
+      "predicate": "uses",
+      "object": "r7000a",
+      "role": "U58",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2240"
+      ],
+      "source_ids": [
+        "ref533"
+      ],
+      "note": "基板図の位置番号"
+    },
+    {
+      "id": "relation-0031",
+      "subject": "pre1",
+      "predicate": "uses",
+      "object": "toaster-series",
+      "role": "転送",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2246"
+      ],
+      "source_ids": [
+        "ref537"
+      ],
+      "note": "FP基板のASIC数、rev未確定"
+    },
+    {
+      "id": "relation-0032",
+      "subject": "pre1",
+      "predicate": "uses",
+      "object": "bpi-pre1",
+      "role": "接続",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2246"
+      ],
+      "source_ids": [
+        "ref537"
+      ],
+      "note": "一般名称、同一ダイ未確定"
+    },
+    {
+      "id": "relation-0033",
+      "subject": "pre2",
+      "predicate": "uses",
+      "object": "toaster-series",
+      "role": "転送",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2247"
+      ],
+      "source_ids": [
+        "ref538"
+      ],
+      "note": "FP基板のASIC数、rev未確定"
+    },
+    {
+      "id": "relation-0034",
+      "subject": "pre2",
+      "predicate": "uses",
+      "object": "bpi-pre2",
+      "role": "接続",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2247"
+      ],
+      "source_ids": [
+        "ref538"
+      ],
+      "note": "一般名称、同一ダイ未確定"
+    },
+    {
+      "id": "relation-0035",
+      "subject": "pre5",
+      "predicate": "uses",
+      "object": "toaster-series",
+      "role": "転送",
+      "quantity": 5,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2257"
+      ],
+      "source_ids": [
+        "ref542",
+        "ref543"
+      ],
+      "note": "uBR10012専用資料"
+    },
+    {
+      "id": "relation-0036",
+      "subject": "fwsm",
+      "predicate": "uses",
+      "object": "rainier",
+      "role": "NP",
+      "quantity": 3,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-0141",
+        "entry-2294"
+      ],
+      "source_ids": [
+        "ref36",
+        "ref37",
+        "ref586"
+      ],
+      "note": "公開ログ＋特許、個別刻印未確認"
+    },
+    {
+      "id": "relation-0037",
+      "subject": "fwsm",
+      "predicate": "uses",
+      "object": "fwsm-pentium",
+      "role": "制御CPU",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2147"
+      ],
+      "source_ids": [
+        "ref386"
+      ],
+      "note": "公式maintenance imageの表示"
+    },
+    {
+      "id": "relation-0038",
+      "subject": "fwsm",
+      "predicate": "reports",
+      "object": "fwsm-piii",
+      "role": "実機CPU表示",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2291"
+      ],
+      "source_ids": [
+        "ref587"
+      ],
+      "note": "全2基のSKU一致は未確認"
+    },
+    {
+      "id": "relation-0039",
+      "subject": "c980040",
+      "predicate": "uses",
+      "object": "xeond1548",
+      "role": "制御CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0198"
+      ],
+      "source_ids": [
+        "ref85"
+      ],
+      "note": "評価構成、製造ロット差未確認"
+    },
+    {
+      "id": "relation-0040",
+      "subject": "c980080",
+      "predicate": "uses",
+      "object": "xeon4116t",
+      "role": "制御CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0199"
+      ],
+      "source_ids": [
+        "ref85"
+      ],
+      "note": "評価構成、製造ロット差未確認"
+    },
+    {
+      "id": "relation-0041",
+      "subject": "c980040",
+      "predicate": "uses",
+      "object": "wlc-yoda",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2144"
+      ],
+      "source_ids": [
+        "ref462",
+        "ref463"
+      ],
+      "note": "ASR1000のYODAと同一ダイ未確定"
+    },
+    {
+      "id": "relation-0042",
+      "subject": "c980080",
+      "predicate": "uses",
+      "object": "wlc-yoda",
+      "role": "転送",
+      "quantity": 2,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2144"
+      ],
+      "source_ids": [
+        "ref462",
+        "ref463"
+      ],
+      "note": "ASR1000のYODAと同一ダイ未確定"
+    },
+    {
+      "id": "relation-0043",
+      "subject": "ct5520",
+      "predicate": "candidate_part",
+      "object": "e52609v3",
+      "role": "CPU候補",
+      "quantity": null,
+      "certainty": "candidate",
+      "entry_ids": [
+        "entry-2151"
+      ],
+      "source_ids": [
+        "ref470",
+        "ref471"
+      ],
+      "note": "機種別割当原典再取得不能"
+    },
+    {
+      "id": "relation-0044",
+      "subject": "ct8540",
+      "predicate": "candidate_part",
+      "object": "e52680v3",
+      "role": "CPU候補",
+      "quantity": null,
+      "certainty": "candidate",
+      "entry_ids": [
+        "entry-2152"
+      ],
+      "source_ids": [
+        "ref470",
+        "ref472"
+      ],
+      "note": "機種別割当原典再取得不能"
+    },
+    {
+      "id": "relation-0045",
+      "subject": "fp2110",
+      "predicate": "uses",
+      "object": "cn7230",
+      "role": "暗号",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0154"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0046",
+      "subject": "fp2120",
+      "predicate": "uses",
+      "object": "cn7340",
+      "role": "暗号",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0155"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0047",
+      "subject": "fp2130",
+      "predicate": "uses",
+      "object": "cn7350",
+      "role": "暗号",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0156"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0048",
+      "subject": "fp2140",
+      "predicate": "uses",
+      "object": "cn7360",
+      "role": "暗号",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0157"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0049",
+      "subject": "fp2110",
+      "predicate": "uses",
+      "object": "xeond1526",
+      "role": "主CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0154"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0050",
+      "subject": "fp2120",
+      "predicate": "uses",
+      "object": "xeond1528",
+      "role": "主CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0155"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0051",
+      "subject": "fp2130",
+      "predicate": "uses",
+      "object": "xeond1548",
+      "role": "主CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0156"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0052",
+      "subject": "fp2140",
+      "predicate": "uses",
+      "object": "xeond1577",
+      "role": "主CPU",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0157"
+      ],
+      "source_ids": [
+        "ref81"
+      ],
+      "note": "評価構成の記載"
+    },
+    {
+      "id": "relation-0053",
+      "subject": "msc400",
+      "predicate": "uses",
+      "object": "pat",
+      "role": "転送",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2332",
+        "entry-2337"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "400Gカード、200G modeは1slice停止"
+    },
+    {
+      "id": "relation-0054",
+      "subject": "msc400",
+      "predicate": "uses",
+      "object": "inbar",
+      "role": "キュー／fabric",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2333",
+        "entry-2337"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "400Gカード、物理rev未確定"
+    },
+    {
+      "id": "relation-0055",
+      "subject": "fp400",
+      "predicate": "uses",
+      "object": "pat",
+      "role": "転送",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2332",
+        "entry-2337"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "400Gカード、200G modeは1slice停止"
+    },
+    {
+      "id": "relation-0056",
+      "subject": "fp400",
+      "predicate": "uses",
+      "object": "inbar",
+      "role": "キュー／fabric",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2333",
+        "entry-2337"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "400Gカード、物理rev未確定"
+    },
+    {
+      "id": "relation-0057",
+      "subject": "lsp400",
+      "predicate": "uses",
+      "object": "pat",
+      "role": "転送",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2332",
+        "entry-2337"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "400Gカード、200G modeは1slice停止"
+    },
+    {
+      "id": "relation-0058",
+      "subject": "lsp400",
+      "predicate": "uses",
+      "object": "inbar",
+      "role": "キュー／fabric",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2333",
+        "entry-2337"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "400Gカード、物理rev未確定"
+    },
+    {
+      "id": "relation-0059",
+      "subject": "pat",
+      "predicate": "marking",
+      "object": "pat-mark",
+      "role": "写真刻印",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2332"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "slide 78、写真の個体"
+    },
+    {
+      "id": "relation-0060",
+      "subject": "inbar",
+      "predicate": "marking",
+      "object": "inbar-mark",
+      "role": "写真刻印",
+      "quantity": null,
+      "certainty": "observed",
+      "entry_ids": [
+        "entry-2333"
+      ],
+      "source_ids": [
+        "ref599"
+      ],
+      "note": "slide 79、写真の個体"
+    },
+    {
+      "id": "relation-0061",
+      "subject": "ncs5501",
+      "predicate": "uses",
+      "object": "qumranmx",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2035"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0062",
+      "subject": "ncs55a124",
+      "predicate": "uses",
+      "object": "jerichop",
+      "role": "転送",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2042"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0063",
+      "subject": "ncs57b1",
+      "predicate": "uses",
+      "object": "jericho2",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2340"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0064",
+      "subject": "ncs57b1se",
+      "predicate": "uses",
+      "object": "jericho2",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2340"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0065",
+      "subject": "ncs57c1",
+      "predicate": "uses",
+      "object": "qumran2c",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2341"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0066",
+      "subject": "ncs57c3",
+      "predicate": "uses",
+      "object": "jericho2c",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2342"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0067",
+      "subject": "ncs57c3se",
+      "predicate": "uses",
+      "object": "jericho2c",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2342"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0068",
+      "subject": "ncs57d2",
+      "predicate": "uses",
+      "object": "jericho2cp",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2344"
+      ],
+      "source_ids": [
+        "ref377"
+      ],
+      "note": "公式白書、部品rev未確認"
+    },
+    {
+      "id": "relation-0069",
+      "subject": "nc5536mac",
+      "predicate": "uses",
+      "object": "nc5536fwd",
+      "role": "転送",
+      "quantity": 6,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2053"
+      ],
+      "source_ids": [
+        "ref608",
+        "ref378"
+      ],
+      "note": "専用データシート6基、白書には別PID混入疑い"
+    },
+    {
+      "id": "relation-0070",
+      "subject": "nc5536mac",
+      "predicate": "uses",
+      "object": "nc5536crypto",
+      "role": "暗号",
+      "quantity": 18,
+      "certainty": "inferred",
+      "entry_ids": [
+        "entry-2053"
+      ],
+      "source_ids": [
+        "ref378"
+      ],
+      "note": "6×3の資料記述から算出。物理刻印未確認"
+    }
+  ]
+}
