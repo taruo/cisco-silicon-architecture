@@ -8,7 +8,7 @@
     "other": 200,
     "pending": 60
   },
-  "caveats": 568,
+  "caveats": 570,
   "without_direct_source": 23,
   "sections": {
     "3750": {
@@ -24,7 +24,7 @@
       "official": 48,
       "other": 17,
       "pending": 3,
-      "caveats": 27,
+      "caveats": 28,
       "without_direct_source": 1
     },
     "6500": {
@@ -208,7 +208,7 @@
       "official": 9,
       "other": 0,
       "pending": 1,
-      "caveats": 4,
+      "caveats": 5,
       "without_direct_source": 0
     },
     "cat9k-stack": {
@@ -549,20 +549,20 @@
     }
   },
   "source_access_status": {
-    "not_checked": 383,
-    "accessible": 223,
+    "not_checked": 382,
+    "accessible": 224,
     "unavailable": 2,
     "redirected": 1
   },
   "source_metadata_coverage": {
     "reference_label": 609,
     "evidence_scope": 609,
-    "publisher": 264,
-    "document_type": 264,
-    "publication_date": 58,
-    "updated_at": 29,
-    "locator": 180,
-    "verified_at": 224,
+    "publisher": 265,
+    "document_type": 265,
+    "publication_date": 59,
+    "updated_at": 30,
+    "locator": 181,
+    "verified_at": 225,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -743,6 +743,17 @@
       "source_ids": [
         "ref33",
         "ref202",
+        "ref1"
+      ]
+    },
+    {
+      "id": "entry-0078",
+      "section": "4500",
+      "name": "K10",
+      "evidence": "official",
+      "caveat": true,
+      "source_ids": [
+        "ref33",
         "ref1"
       ]
     },
@@ -3531,6 +3542,18 @@
       "caveat": true,
       "source_ids": [
         "ref358"
+      ]
+    },
+    {
+      "id": "entry-1119",
+      "section": "cat9k-silicon-id",
+      "name": "DopplerD / DopplerG",
+      "evidence": "official",
+      "caveat": true,
+      "source_ids": [
+        "ref360",
+        "ref365",
+        "ref438"
       ]
     },
     {
@@ -6924,8 +6947,7 @@
     "ref330"
   ],
   "mechanical_review_flags": {
-    "no_access_confirmed_source": 973,
-    "caveat_text_mismatch_candidate": 2,
+    "no_access_confirmed_source": 969,
     "no_direct_source": 23
   },
   "mechanical_review_records": [
@@ -6988,52 +7010,6 @@
       ],
       "sources": [
         "ref1"
-      ]
-    },
-    {
-      "id": "entry-0076",
-      "name": "K2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref33",
-        "ref1"
-      ]
-    },
-    {
-      "id": "entry-0077",
-      "name": "K5",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref33",
-        "ref202",
-        "ref1"
-      ]
-    },
-    {
-      "id": "entry-0078",
-      "name": "K10",
-      "flags": [
-        "no_access_confirmed_source",
-        "caveat_text_mismatch_candidate"
-      ],
-      "sources": [
-        "ref33",
-        "ref1"
-      ]
-    },
-    {
-      "id": "entry-0079",
-      "name": "K10 + UADP",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref33",
-        "ref197"
       ]
     },
     {
@@ -11440,18 +11416,6 @@
       ],
       "sources": [
         "ref358"
-      ]
-    },
-    {
-      "id": "entry-1119",
-      "name": "DopplerD / DopplerG",
-      "flags": [
-        "caveat_text_mismatch_candidate"
-      ],
-      "sources": [
-        "ref360",
-        "ref365",
-        "ref438"
       ]
     },
     {
@@ -17395,16 +17359,6 @@
     },
     {
       "id": "ref32",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref33",
       "status": "not_checked",
       "missing": [
         "publisher",
