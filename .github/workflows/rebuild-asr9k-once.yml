@@ -33,3 +33,5 @@ jobs:
             git commit -m 'Regenerate ASR9000 chapter'
             git push origin HEAD:research/asr9k-20261201
           fi
+
+# Retry after source schema correction
