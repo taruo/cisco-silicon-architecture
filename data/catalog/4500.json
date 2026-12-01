@@ -22,7 +22,7 @@
       "deployment": "Sup I",
       "description": "L2転送Cisco Live BRKARC-3467 slide 48では2000年 Sup I、L2転送。",
       "citations": "資料 <a class=\"ref\" href=\"#ref1\">[1]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": false
     },
@@ -34,7 +34,7 @@
       "deployment": "Sup V-10GE / 4948（公式確認）；II+ / III / V（資料1）",
       "description": "L2–L4転送。初期製品との対応は個別確認を要する。 Cisco Live BRKARC-3467 slide 48では2002年 Sup III。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref33\">[33]</a> <a class=\"ref\" href=\"#ref1\">[1]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": false
     },
@@ -46,7 +46,7 @@
       "deployment": "Sup6-E / 6L-E / 4900M / 4948E(-F)",
       "description": "Ciscoアドバイザリ本文の分類。6L-EはNVDのK10表記と不一致。 Cisco Live BRKARC-3467 slide 48では2007年 Sup6-E、90nm、6億トランジスタ。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref33\">[33]</a> <a class=\"ref\" href=\"#ref202\">[202]</a> <a class=\"ref\" href=\"#ref1\">[1]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
     },
@@ -58,7 +58,7 @@
       "deployment": "Sup7-E / 7L-E / 8-E / 8L-E / 9-E / 4500-X",
       "description": "Ciscoアドバイザリ本文の分類。物理ダイの個数やリビジョンは示さない。 Cisco Live BRKARC-3467 slide 48では2010年 Sup7-E、90nm、12億トランジスタ。K6〜K9の存在・命名由来は未確認。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref33\">[33]</a> <a class=\"ref\" href=\"#ref1\">[1]</a>",
-      "index_category": "other",
+      "index_category": "architecture",
       "index_group": "campus",
       "caveat": true
     },
@@ -69,7 +69,7 @@
       "classification": "複合構成",
       "deployment": "Sup8-E",
       "description": "有線のPacket Processor・Forwarding Engine・NetFlow ASICとは別に無線終端用UADPを搭載。DOPPLERの個別リビジョンは未特定。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref33\">[33]</a> <a class=\"ref\" href=\"#ref197\">[197]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref33\">[33]</a> <a class=\"ref\" href=\"#ref197\">[197]</a> <a class=\"ref\" href=\"#ref702\">[702]</a>",
       "index_category": "other",
       "index_group": "campus",
       "caveat": true
@@ -82,7 +82,7 @@
       "deployment": "初期K系列",
       "description": "パケット保持、送信制御、書換",
       "citations": "資料 <a class=\"ref\" href=\"#ref2\">[2]</a>",
-      "index_category": "other",
+      "index_category": "function",
       "index_group": "campus",
       "caveat": false
     },
@@ -94,7 +94,7 @@
       "deployment": "初期K系列",
       "description": "MAC・経路検索、ACL/QoS、マルチキャスト",
       "citations": "資料 <a class=\"ref\" href=\"#ref2\">[2]</a>",
-      "index_category": "other",
+      "index_category": "function",
       "index_group": "campus",
       "caveat": false
     },
@@ -106,7 +106,7 @@
       "deployment": "4500系",
       "description": "公式エラーメッセージでCPU IF、パケット書換、送信管理、パケットメモリなどの内部機能を確認。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref214\">[214]</a>",
-      "index_category": "other",
+      "index_category": "function",
       "index_group": "campus",
       "caveat": false
     },
@@ -190,7 +190,7 @@
       "deployment": "Sup8-E / 4500-X",
       "description": "4500-X-16では064、4500-X-32では064/065のイメージ識別が記録される。論理機能・物理個数未確定。",
       "citations": "実機記録・技術資料 <a class=\"ref\" href=\"#ref205\">[205]</a> <a class=\"ref\" href=\"#ref210\">[210]</a> <a class=\"ref\" href=\"#ref211\">[211]</a> <a class=\"ref\" href=\"#ref218\">[218]</a>",
-      "index_category": "silicon",
+      "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": true
     },
@@ -202,7 +202,7 @@
       "deployment": "Sup8-E",
       "description": "show versionおよびROMMONのイメージロードで確認。Flex Uplink FPGA等との対応は未確定。",
       "citations": "実機記録・技術資料 <a class=\"ref\" href=\"#ref205\">[205]</a> <a class=\"ref\" href=\"#ref210\">[210]</a>",
-      "index_category": "silicon",
+      "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": true
     },
@@ -250,7 +250,7 @@
       "deployment": "4500系",
       "description": "公式メッセージで検索・分類・L2・複製・送信キュー等の内部機能を確認。個別ダイ型番未特定。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref214\">[214]</a>",
-      "index_category": "other",
+      "index_category": "function",
       "index_group": "campus",
       "caveat": true
     },
@@ -345,7 +345,7 @@
       "classification": "8ポート10/100 Stub ASIC",
       "deployment": "WS-X4148-RJ45V",
       "description": "8ポートを1Gbpsのバックプレーン接続にまとめる。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref203\">[203]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref203\">[203]</a> <a class=\"ref\" href=\"#ref707\">[707]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": false
@@ -357,7 +357,7 @@
       "classification": "4ポートGbE Stub ASIC",
       "deployment": "WS-X4418-GB（3–18番ポート）",
       "description": "4ポートのGigabit Ethernetを制御。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref203\">[203]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref203\">[203]</a> <a class=\"ref\" href=\"#ref707\">[707]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": false
@@ -369,7 +369,7 @@
       "classification": "8ポート10/100/1000 Stub ASIC",
       "deployment": "WS-X4448-GB-RJ",
       "description": "8ポートの銅線Gigabit Ethernetを制御。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref203\">[203]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref203\">[203]</a> <a class=\"ref\" href=\"#ref707\">[707]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": false
@@ -393,7 +393,7 @@
       "classification": "独立したフロー処理ASIC",
       "deployment": "Sup7-E / Sup8-E",
       "description": "Forwarding Engineと別ブロック。固有コード名未確定。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref197\">[197]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref197\">[197]</a> <a class=\"ref\" href=\"#ref702\">[702]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": true
@@ -405,8 +405,8 @@
       "classification": "統合転送エンジン",
       "deployment": "Sup7L-E / 4500-X",
       "description": "独立していたフロー処理機能を転送エンジンに統合。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref197\">[197]</a>",
-      "index_category": "other",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref197\">[197]</a> <a class=\"ref\" href=\"#ref702\">[702]</a>",
+      "index_category": "function",
       "index_group": "campus",
       "caveat": false
     },
