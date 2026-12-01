@@ -2,14 +2,14 @@
   "scope": "Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
   "figure_count": 141,
   "flags": {
-    "line_semantics_not_explicit_in_caption_candidate": 1,
+    "line_semantics_not_explicit_in_caption_candidate": 2,
     "no_access_confirmed_reference_in_metadata": 78,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 14,
-    "edited_against_repository": 70,
-    "pending": 57
+    "caption_reviewed_against_repository": 20,
+    "edited_against_repository": 88,
+    "pending": 33
   },
   "figures": [
     {
@@ -1880,7 +1880,7 @@
         "nexus-fex"
       ],
       "title": "FEX-01　2148T：ホストASICとアップリンク集約（図78）",
-      "caption": "PDF p.3の診断ポートマッピングを概念化。ASIC 0–5は各8 HIF、ASIC 6は上り側。矢印は集約関係を示し片方向転送を意味しない。ASIC 6の物理型番は未確定。 [262]",
+      "caption": "PDF p.3の診断ポートマッピングを概念化。ASIC 0–5は各8 HIF、ASIC 6は上り側。実線は集約関係であり、内部の全物理配線ではない。ASIC 6の物理型番は未確定。FEXは親スイッチ側で転送判断を行う。  [262]",
       "refs": [
         "ref262"
       ],
@@ -1914,13 +1914,13 @@
         "8 × 1G",
         "8 × 1G"
       ],
-      "line_element_count": 14,
+      "line_element_count": 7,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "712d5845ab931774d48abedd65a92775b46563db653ff6f807a1aba22f48f2f5",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "0caa30ff8c2c9bf4d2eb397b8b94bd57e447975d7c49f8d15092ae200ea824b3",
+      "review_status": "edited_against_repository",
+      "review_note": "片方向に見える矢印先端を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1935,7 +1935,7 @@
         "nexus-fixed"
       ],
       "title": "NFIX-01　Nexus 5500：UPCとUCF（図79）",
-      "caption": "各UPC間の転送はUCF経由。論理接続図。 [264] [263]",
+      "caption": "各Port groupと担当UPCの機能接続、UPC間の転送を担う単段UCFを示す。実線は論理接続で、全前面ポートが全UPCに直結することを意味しない。専用12G/portは5548P資料の内部接続表記であり、前面ポート速度とは別。  [264] [263]",
       "refs": [
         "ref264",
         "ref263"
@@ -1963,14 +1963,14 @@
         "専用12G/port",
         "専用12G/port"
       ],
-      "line_element_count": 12,
+      "line_element_count": 1,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "338f72dfb216c100b4609ba735f83146031b65393fd440074783f246d14104ea",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "6635e8873e143df5074d4e287ebe511ecf5b31ed31a7e54398b8f202be51bf31",
+      "review_status": "edited_against_repository",
+      "review_note": "各ポート群から全UPCへの誤った全結合を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2050,8 +2050,8 @@
         "no_access_confirmed_reference_in_metadata"
       ],
       "sha256": "59d49b39d74adb8225e68d947f577f456d57b972a4a67ed9179d2a3ab41eaeae",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "独立した商用ASIC採用例を比較し、型番末尾から推測しない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2066,7 +2066,7 @@
         "nexus3k-xgs"
       ],
       "title": "NFIX-04　3132C-Zと34180YCの共通基板（図97）",
-      "caption": "2製品の対比。横方向は別装置であり相互接続ではない。 [310]",
+      "caption": "上段は2製品の共通基板識別（Chimay CPU、Leffe管理I/O）、下2段は左の3132C-Zと右の34180YCの個別転送ASIC・ポート構成。配置は製品比較であり、相互接続やCPU/ASICの物理配線ではない。  [310]",
       "refs": [
         "ref310"
       ],
@@ -2088,14 +2088,14 @@
         "48×10/25G + 6×100G",
         "BearValley ×3"
       ],
-      "line_element_count": 2,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "c3f668b15b1861fca3f40e51c5deb70c8e6eb02e2ab9792e4fd6efe309b72e69",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "700cf1691d682b4accdc677fac0f74f239eb8736c24a0f58db50e250be68feca",
+      "review_status": "edited_against_repository",
+      "review_note": "列境界にある破線を削除。共通部品と製品別実装の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2110,7 +2110,7 @@
         "nexus3k-xgs"
       ],
       "title": "NFIX-05　3264C-E：Tomahawk2内部パイプとMACsec（図98）",
-      "caption": "パイプと前面ポートは論理的分類。正確な配線は原資料スライド28参照。 [309]",
+      "caption": "3264C-Eの管理系、Tomahawk2の4パイプ、前面64×100Gの機能群を整理。48×100GとBearValleyを介する16×100Gはポート側分類であり、特定パイプに固定割当する図ではない。正確な配線は原資料スライド28参照。  [309]",
       "refs": [
         "ref309"
       ],
@@ -2140,14 +2140,14 @@
         "48×100G",
         "BearValley×8 → 16×100G"
       ],
-      "line_element_count": 2,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "c1203243c4308202573739808b3cabc4b70e693c7727d844712480eb9544a2d2",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "edd733c7656bd6e86112b9739271bcf4c550349a4f0e67440a012411db8334d7",
+      "review_status": "edited_against_repository",
+      "review_note": "列境界にある破線を削除。管理系や個別パイプ割当を誤認しない構成。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2209,7 +2209,7 @@
         "nexus3k-deep"
       ],
       "title": "NFIX-07　Redcastle：3636C-R内部ファブリック（図100）",
-      "caption": "各Jericho+は両XBARに接続。MACsec側は第4 ASIC。概念図。 [310] [309]",
+      "caption": "各Jericho+は両XBARに接続する構成例。●はファブリックの論理接続関係を表し、XBAR同士の直列接続や全物理配線を示さない。CPU管理系は接続省略、4GB GDDR5は各ASICの資料値、MACsec側は第4 ASIC。28ポート側の個別配線は省略。   [310] [309]",
       "refs": [
         "ref310",
         "ref309"
@@ -2218,38 +2218,40 @@
         "ref310": "not_checked",
         "ref309": "not_checked"
       },
-      "viewbox": "0 0 760 342",
+      "viewbox": "0 0 760 335",
       "labels": [
         "Redcastle CPU Board / Broadwell-DE",
+        "管理・制御（接続省略）",
+        "ファブリック接続の対応表（●：論理接続）",
+        "転送ASIC",
+        "各4GB GDDR5",
         "XBAR1",
+        "ファブリック",
         "XBAR2",
+        "ファブリック",
         "Jericho+ 1",
-        "4GB GDDR5",
         "Jericho+ 2",
-        "4GB GDDR5",
         "Jericho+ 3",
-        "4GB GDDR5",
         "Jericho+ 4",
-        "4GB GDDR5",
         "28×100G",
-        "BearValley×4 → 8×100G"
+        "前面ポート群（個別配線省略）",
+        "BearValley ×4",
+        "第4 ASIC側 → 8×100G"
       ],
       "quantitative_label_candidates": [
-        "4GB GDDR5",
-        "4GB GDDR5",
-        "4GB GDDR5",
-        "4GB GDDR5",
+        "各4GB GDDR5",
         "28×100G",
-        "BearValley×4 → 8×100G"
+        "BearValley ×4",
+        "第4 ASIC側 → 8×100G"
       ],
-      "line_element_count": 3,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "5ed9b1da1efd00846da932b932796b22f5887d059fdcd4e19e3d0a2cc8849435",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "8eed874cb7237bec44c48c1a337d314bbb198aabc56152af830270a076437a8c",
+      "review_status": "edited_against_repository",
+      "review_note": "4 FA×2 XBARの接続を行列として明記し重複線を回避。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2264,7 +2266,7 @@
         "nexus67"
       ],
       "title": "N7K-01　Nexus 7000のラインカード別ELAM ASIC（図59）",
-      "caption": "ラインカードの選択肢を並べた機能比較。同一シャーシ内での混載可否・物理接続を示す図ではない。 [3] [190] [191] [192] [194] [193]",
+      "caption": "各列はLC系列とELAMで指定するASIC識別名の対応。下段は分散転送・fabricという共通設計上の特徴であり、同一筐体での混載・一つの物理fabricへの全接続を意味しない。F4はM3のELAM識別で、F4シリーズLCとは区別する。  [3] [190] [191] [192] [194] [193]",
       "refs": [
         "ref3",
         "ref190",
@@ -2296,11 +2298,11 @@
         "Distributed switching / Fabric"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 10,
+      "line_element_count": 5,
       "mechanical_flags": [],
-      "sha256": "09e111aa3d6a33139e9af8f76bf56229edea6a471a27dfe052a0ab7a6c158004",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "5ff4ffb232d8b361936086326e667513aaaf6327f23b3de0249c300255fd34ca",
+      "review_status": "edited_against_repository",
+      "review_note": "全LC混載と読める共通ブロックへの線を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2315,7 +2317,7 @@
         "nexus67"
       ],
       "title": "N7K-02　Nexus 7000 M2：転送・複製・ファブリック（図81）",
-      "caption": "M2の機能分担。物理配線・チップ数を示す図ではない。 [276] [277]",
+      "caption": "M2の受信/送信、検索、複製、VOQ/credit、LC側fabric、中央fabricの機能群。配置はユニキャスト・マルチキャスト共通の固定処理順序、物理接続やチップ数を示さない。複製機能とクレジット制御を通常パケットが必ず直列通過するわけではない。  [276] [277]",
       "refs": [
         "ref276",
         "ref277"
@@ -2334,13 +2336,13 @@
         "Chassis crossbar modules"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 12,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "39af461486129e4a35a53c5c6dc9f8bd9c8ad3fd88b7d8130e01cb883e666c4e",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "195bdec47f633135b5f000eac96631500265f3ec3317326b388ff07bc656507b",
+      "review_status": "edited_against_repository",
+      "review_note": "根拠未確認の複製・検索並列パスを撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2355,7 +2357,7 @@
         "nexus67"
       ],
       "title": "N7K-03　Nexus 7000：ファブリック世代とLC上限（図82）",
-      "caption": "LC側ファブリック上限があり、Fab2への交換のみでM1が高速化するわけではない。矢印は比較関係。 [276]",
+      "caption": "上段はLCごとの公称fabric側上限、下段はFab1/Fab2の1モジュール当たりの公称帯域と5枚構成の比較。LC側制約があり、Fab2交換のみでM1が高速化するわけではない。組合せの互換性や全帯域利用を保証する図ではない。  [276]",
       "refs": [
         "ref276"
       ],
@@ -2382,14 +2384,14 @@
         "46G ×5",
         "110G ×5"
       ],
-      "line_element_count": 12,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "2505e132e722116ecb14af7bd0b65ecfa2b335c071bf4c7f27d929c7325a1b2b",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "0749e43a0905f13400864eabcbcf93de2bb97d88ac8ab5f3a9d11bbd1e96c7b0",
+      "review_status": "edited_against_repository",
+      "review_note": "全LCから全FMへの矢印を除去し、互換表と誤認しない構成。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2454,8 +2456,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "260a49179adc0ce16679172fda9447be1206aecc09690f2d30757382166cf051",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "2×24、4×6、6×2のポート数と各SKUの表示が整合。M348XPのELAM資料との不一致留保を確認。原典の物理個数は再確認が必要。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2470,7 +2472,7 @@
         "nexus67"
       ],
       "title": "N7K-05　F3カード：物理ASICのポート分担（図89）",
-      "caption": "各ブロックは物理ASIC。VDC設定ガイド記載のグループ構成。 [288]",
+      "caption": "各ブロックはVDC設定ガイド記載のASIC単位のポートグループを表す。ポート割当と物理パッケージ数の独立確認を区別し、全リビジョンの物理部品表とはしない。  [288]",
       "refs": [
         "ref288"
       ],
@@ -2541,9 +2543,9 @@
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "19710f989e272d39dea6ec4539228d71b9471e6910b058dfc7394df8434afb49",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "cdc74242aea904031b7e8e9896ef8dd4c46f01fad9f7ec2e1089e9b30ae4265e",
+      "review_status": "edited_against_repository",
+      "review_note": "VDC論理グループと物理実装の確度を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2608,8 +2610,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "74ec19a9291f788ea3795730bed2d47a4d54a1c39d2cd75ade99a83537f11e5d",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "CPUコア数とパッケージ数を区別しSup2Eの2ソケットを明示した比較。クロック・メモリ値の原典照合は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2624,7 +2626,7 @@
         "nexus7k-silicon"
       ],
       "title": "N7K-07　M系分離型転送エンジンの役割（図103）",
-      "caption": "識別名と機能の対応。各段は機能分類であり、物理配線・検索順序を示さない。 [323] [324] [194] [326]",
+      "caption": "M系の識別名と機能の対応。R2D2/MAC、OCTOPUS、EUREKA/LAMIRA、検索メモリ、METROPOLIS、SANTA-CRUZを機能分類で示す。配置は固定された検索順序や物理配線を表さず、診断インスタンスは物理個数の証明ではない。  [323] [324] [194] [326]",
       "refs": [
         "ref323",
         "ref324",
@@ -2659,13 +2661,13 @@
         "ファブリック"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 6,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "86565d3a9706c59c70a76d5ec75be0274999f6bcdd65792c83648c3bc35dec4a",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "e6755162da4baf3c19e190552cf5d0a25a74c5980621a8164c701428faef7a65",
+      "review_status": "edited_against_repository",
+      "review_note": "列境界の矢印を削除し機能分類へ。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2680,7 +2682,7 @@
         "nexus7k-silicon"
       ],
       "title": "N7K-08　F2eとF3のSoC資源比較（図104）",
-      "caption": "FIBはSoC間で複製されるため、SoC数を乗じた値がカードの経路収容数とはならない。 [326] [329]",
+      "caption": "左右はCLIPPER/F2eとFLANKER/F3のSoC単位の資料値の比較。MAC/FIB/CL TCAMは別資源で、IPv4/IPv6の最大値が同時に成立するとは限らない。FIBはSoC間で複製されるため、SoC数を乗じた値がカードの経路収容数とはならない。  [326] [329]",
       "refs": [
         "ref326",
         "ref329"
@@ -2708,14 +2710,14 @@
         "4×10G / 60Mpps",
         "最大1×100G / 148Mpps"
       ],
-      "line_element_count": 4,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "d7a21341becae5937601f6c4e03f6cffbccf61ad25b0d5c9f3111282798c8595",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "cb2b5452bdda2f499ba903822fa621b73c42af57eab1f16d6fe950ebcf23122c",
+      "review_status": "edited_against_repository",
+      "review_note": "比較列間の矢印を撤去。資源の集計単位を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2782,7 +2784,7 @@
         "nexus9-legacy"
       ],
       "title": "N9K-01　初期Nexus 9000：異種ASIC構成（図83）",
-      "caption": "機種により構成・接続・ポート範囲が異なる。概念図。 [270] [271]",
+      "caption": "初期Nexus 9000のNFEとALE/ALE2の異種ASIC構成の概念。線は前面ポート群・補助処理・fabric側の機能関係を示し、全ポートが両ASICに直結する意味ではない。N9332PQでは1–26番がNFE、27–32番がALE2に対応する例がある。実装・個別配線は機種依存。  [270] [271]",
       "refs": [
         "ref270",
         "ref271"
@@ -2801,13 +2803,13 @@
         "Fabric / egress"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 8,
+      "line_element_count": 4,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "4963e2ebb47d5862cf9469b9a75056cc785bdcee4d65764082877cc3decccd96",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "db19ffebf9b73310fc5e5a318dcd7ce39a53c4c160a711ab2e3f9b3e57bbd233",
+      "review_status": "edited_against_repository",
+      "review_note": "一律の片方向パスを示す矢印先端を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2822,7 +2824,7 @@
         "nexus"
       ],
       "title": "N9K-02　Cloud Scale：スライス内パケット処理（図84）",
-      "caption": "機能分担を示す概念図。分類と転送検索は別の資源。 [278] [279] [280]",
+      "caption": "Cloud Scaleの機能分担を示す論理図。実線は受信データの移送、破線は検索・分類・出力処理の機能関係。分類TCAMは転送検索とは別資源で、パケット本体が検索メモリを直列に通過する意味ではない。実際のバッファ位置・スライス間接続・OFCの実行順は世代と実装に依存する。  [278] [279] [280]",
       "refs": [
         "ref278",
         "ref279",
@@ -2833,25 +2835,31 @@
         "ref279": "accessible",
         "ref280": "accessible"
       },
-      "viewbox": "0 0 760 520",
+      "viewbox": "0 0 760 342",
       "labels": [
         "MAC / Parser",
+        "受信データ",
+        "Slice interconnect",
+        "転送・宛先側への移送",
+        "Egress buffer",
+        "キュー／複製",
         "IFC",
         "Forwarding lookup",
         "Classification TCAM",
         "ACL / QoS",
-        "Slice interconnect",
-        "Egress buffer / replication",
         "OFC",
         "Rewrite / egress classification",
-        "TX MAC"
+        "TX MAC",
+        "送信",
+        "破線：検索・分類・書換の機能関係（厳密な信号経路は省略）",
+        "実線：データ移送の概念　バッファ・複製・OFCの配置は世代依存"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 14,
+      "line_element_count": 5,
       "mechanical_flags": [],
-      "sha256": "cab1829955a7370fee9904f5303b08665b9e1ec2084ddaf028167466b949dab2",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "ae9a7773f99a2eabfdc94b82247c2efdb6247e5dd3fe8997b0fe7402f073c41a",
+      "review_status": "edited_against_repository",
+      "review_note": "データ移送と検索・分類・出力機能の関係を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2866,7 +2874,7 @@
         "nexus"
       ],
       "title": "N9K-04　Cloud Scale H系：HBM搭載有無（図86）",
-      "caption": "機種の比較。H2Rに外部深層バッファを追加。 [278]",
+      "caption": "H1・H2・H2Rの独立した比較列。帯域とスライス数、オンチップバッファと外部HBMは別指標であり、H2Rのみ深層バッファを追加する構成例。HBM容量の資料間表記差は共通技術章を参照。全Hシリーズのバッファ相互接続を示さない。  [278]",
       "refs": [
         "ref278"
       ],
@@ -2893,14 +2901,14 @@
         "80 MB",
         "80 MB + 8G HBM"
       ],
-      "line_element_count": 18,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "8c9e96eb9e4bdada60428a0c05d79ffd484cbf822c59cc10b376c285c08bc6d9",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "11d9fbfb8a37ffdf53c9f09591ee99607d6350046c29ea9530125045e01bacc9",
+      "review_status": "edited_against_repository",
+      "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2935,8 +2943,8 @@
       "line_element_count": 4,
       "mechanical_flags": [],
       "sha256": "40c61986e577d384ce39c4f961d0adc1ac330c377f3bd94fa41fbf7e666a495a",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "FMのflex tile割当による検索分担例であり追加検索は常時ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2951,7 +2959,7 @@
         "nexus95-lc"
       ],
       "title": "N9K-05　X9716D-GXの転送・暗号・ファブリック（図92）",
-      "caption": "個数と帯域を示す概念図。MACsec個別配線は未確認。 [281]",
+      "caption": "X9716D-GXの前面16×400G、MACsec ASIC 8個、2基のLS6400GX、4 FM-Gの代表構成。線はポート・暗号・転送・fabricの論理関係を示し、個々のPHYやMACsec ASICの配線・暗号有効時の性能を確定しない。6.4T/slotは片方向の公称容量。  [281]",
       "refs": [
         "ref281"
       ],
@@ -2982,9 +2990,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "2556f891d0c300b6b605ea8ee02abd247602c0a3f3f2c8112d3b4e8fa7da5bb5",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "fd7aaef6d7f16a79de1ff69b8d1f75d6ff3d97e20657f49e9617a89660686501",
+      "review_status": "edited_against_repository",
+      "review_note": "論理接続と公称帯域の集計単位を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3031,8 +3039,8 @@
       "line_element_count": 16,
       "mechanical_flags": [],
       "sha256": "fd7fa2946bf3a8befe087b0fbe841e0a9f81647be66eb7aa6d1682dcb5864fb7",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "LC–FM–LCの論理Clos、異なるASIC間の経路とiEthハッシュ、全物理配線ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3141,7 +3149,7 @@
         "nexus94-h"
       ],
       "title": "N9K-10　9408の集中型スイッチカード（図95）",
-      "caption": "集中型データプレーンの論理経路。SUP-Aは別の管理カード。 [306] [18]",
+      "caption": "前面ポートを収容するLEM群と集中型スイッチカードの論理接続。送受信双方向であり、前面ポート群はLEMとは別の転送段ではない。SUP-Aは管理カードでデータ経路とは別。25.6Tは装置の対応構成の公称値。  [306] [18]",
       "refs": [
         "ref306",
         "ref18"
@@ -3150,14 +3158,14 @@
         "ref306": "accessible",
         "ref18": "accessible"
       },
-      "viewbox": "0 0 760 288",
+      "viewbox": "0 0 760 222",
       "labels": [
-        "LEM群",
-        "8スロット",
-        "N9K-C9400-SW-GX2A",
-        "LS25600GX2A / 25.6T",
         "前面ポート群",
-        "LEMのポート構成に依存"
+        "LEMのポート構成に依存",
+        "LEM群",
+        "最大8スロット",
+        "N9K-C9400-SW-GX2A",
+        "LS25600GX2A / 25.6T"
       ],
       "quantitative_label_candidates": [
         "LS25600GX2A / 25.6T"
@@ -3166,9 +3174,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "275901d94198ecc2d448e5a72133314b577fe058010b1dcac040174061297461",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "599fd5157bb63bcd9864eb61885cc7c3ead3d938f6d7dc82973a641b9cd4e564",
+      "review_status": "edited_against_repository",
+      "review_note": "LEMと前面ポートの配置順を是正。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3215,8 +3223,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "f80bc479b36c3752f978fca2e9d07da06142cd2abeed18986fbee596371e58c3",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "HBMのスライス別論理割当と物理HBM数の区別、静的／動的閾値を明記。容量の原典照合は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3231,7 +3239,7 @@
         "nexus-silicon-one"
       ],
       "title": "N9K-12　Nexus新世代：Cloud ScaleとSilicon Oneの採用分岐（図87）",
-      "caption": "製品系列によるシリコン採用の比較で、設計の直接継承は示さない。 [278] [283] [285] [286] [287]",
+      "caption": "線はNexusの製品群におけるシリコン／プラットフォーム採用の分類。Cloud Scale、Silicon One、Spectrum-Xは独立した設計・採用例で、世代順・直接継承・全SKUへの一律対応ではない。Spectrum-Xはプラットフォーム名であり個別ASICの型番ではない。  [278] [283] [285] [286] [287]",
       "refs": [
         "ref278",
         "ref283",
@@ -3257,13 +3265,13 @@
         "N9100系列"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 6,
+      "line_element_count": 3,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "02b88ab6f9b813a3dd4fc9b1722d1181448c48e99c0e68d395ce27b010d4b69a",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "6f74e3a8400f1c54697b1692f4077a2325c26a16607fccec17a83729047b7541",
+      "review_status": "edited_against_repository",
+      "review_note": "採用分類と設計継承を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3278,7 +3286,7 @@
         "nexus9-epld"
       ],
       "title": "N9K-09　EPLD更新対象とFPGAイメージ領域（図94）",
-      "caption": "主・予備はイメージ領域の区別。物理チップ個数やすべてのMI FPGAでの領域対応は断定しない。 [304]",
+      "caption": "上段の線はEPLD更新パッケージと更新対象の関係。下段のPrimary/Goldenはイメージ領域の例で、個々のIOFPGA/MIFPGAに両領域が存在すること、物理FPGA個数・領域配置を示さない。  [304]",
       "refs": [
         "ref304"
       ],
@@ -3299,11 +3307,13 @@
         "予備領域"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 6,
-      "mechanical_flags": [],
-      "sha256": "bff3c0ebed6e95ac0254184e7915230d79cccefd5456ec14506eef73e786e1d2",
-      "review_status": "pending",
-      "review_note": "",
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "6cea13755d01f78048fee8cb8b641f4365c322bb3ed1a8375af22d46f9d35aa4",
+      "review_status": "edited_against_repository",
+      "review_note": "両FPGAから両イメージ領域への全結合を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"

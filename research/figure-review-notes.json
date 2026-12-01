@@ -676,167 +676,191 @@
     "review_note": "片方向に見える矢印先端を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "0caa30ff8c2c9bf4d2eb397b8b94bd57e447975d7c49f8d15092ae200ea824b3"
   },
   "fig-nexus-79": {
     "review_status": "edited_against_repository",
     "review_note": "各ポート群から全UPCへの誤った全結合を撤去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "6635e8873e143df5074d4e287ebe511ecf5b31ed31a7e54398b8f202be51bf31"
   },
   "fig-nexus-91": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "独立した商用ASIC採用例を比較し、型番末尾から推測しない旨を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "59d49b39d74adb8225e68d947f577f456d57b972a4a67ed9179d2a3ab41eaeae"
   },
   "fig-nexus-97": {
     "review_status": "edited_against_repository",
     "review_note": "列境界にある破線を削除。共通部品と製品別実装の区別を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "700cf1691d682b4accdc677fac0f74f239eb8736c24a0f58db50e250be68feca"
   },
   "fig-nexus-98": {
     "review_status": "edited_against_repository",
     "review_note": "列境界にある破線を削除。管理系や個別パイプ割当を誤認しない構成。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "edd733c7656bd6e86112b9739271bcf4c550349a4f0e67440a012411db8334d7"
   },
   "fig-nexus-100": {
     "review_status": "edited_against_repository",
     "review_note": "4 FA×2 XBARの接続を行列として明記し重複線を回避。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "8eed874cb7237bec44c48c1a337d314bbb198aabc56152af830270a076437a8c"
   },
   "fig-59": {
     "review_status": "edited_against_repository",
     "review_note": "全LC混載と読める共通ブロックへの線を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "5ff4ffb232d8b361936086326e667513aaaf6327f23b3de0249c300255fd34ca"
   },
   "fig-nexus-81": {
     "review_status": "edited_against_repository",
     "review_note": "根拠未確認の複製・検索並列パスを撤去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "195bdec47f633135b5f000eac96631500265f3ec3317326b388ff07bc656507b"
   },
   "fig-nexus-82": {
     "review_status": "edited_against_repository",
     "review_note": "全LCから全FMへの矢印を除去し、互換表と誤認しない構成。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "0749e43a0905f13400864eabcbcf93de2bb97d88ac8ab5f3a9d11bbd1e96c7b0"
   },
   "fig-nexus-88": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "2×24、4×6、6×2のポート数と各SKUの表示が整合。M348XPのELAM資料との不一致留保を確認。原典の物理個数は再確認が必要。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "260a49179adc0ce16679172fda9447be1206aecc09690f2d30757382166cf051"
   },
   "fig-nexus-89": {
     "review_status": "edited_against_repository",
     "review_note": "VDC論理グループと物理実装の確度を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "cdc74242aea904031b7e8e9896ef8dd4c46f01fad9f7ec2e1089e9b30ae4265e"
   },
   "fig-nexus-90": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "CPUコア数とパッケージ数を区別しSup2Eの2ソケットを明示した比較。クロック・メモリ値の原典照合は別工程。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "74ec19a9291f788ea3795730bed2d47a4d54a1c39d2cd75ade99a83537f11e5d"
   },
   "fig-nexus-103": {
     "review_status": "edited_against_repository",
     "review_note": "列境界の矢印を削除し機能分類へ。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "e6755162da4baf3c19e190552cf5d0a25a74c5980621a8164c701428faef7a65"
   },
   "fig-nexus-104": {
     "review_status": "edited_against_repository",
     "review_note": "比較列間の矢印を撤去。資源の集計単位を明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "cb2b5452bdda2f499ba903822fa621b73c42af57eab1f16d6fe950ebcf23122c"
   },
   "fig-nexus-83": {
     "review_status": "edited_against_repository",
     "review_note": "一律の片方向パスを示す矢印先端を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "db19ffebf9b73310fc5e5a318dcd7ce39a53c4c160a711ab2e3f9b3e57bbd233"
   },
   "fig-nexus-84": {
     "review_status": "edited_against_repository",
     "review_note": "データ移送と検索・分類・出力機能の関係を分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "ae9a7773f99a2eabfdc94b82247c2efdb6247e5dd3fe8997b0fe7402f073c41a"
   },
   "fig-nexus-86": {
     "review_status": "edited_against_repository",
     "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "11d9fbfb8a37ffdf53c9f09591ee99607d6350046c29ea9530125045e01bacc9"
   },
   "fig-nexus-85": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "FMのflex tile割当による検索分担例であり追加検索は常時ではない旨を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "40c61986e577d384ce39c4f961d0adc1ac330c377f3bd94fa41fbf7e666a495a"
   },
   "fig-nexus-92": {
     "review_status": "edited_against_repository",
     "review_note": "論理接続と公称帯域の集計単位を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "fd7aaef6d7f16a79de1ff69b8d1f75d6ff3d97e20657f49e9617a89660686501"
   },
   "fig-nexus-93": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "LC–FM–LCの論理Clos、異なるASIC間の経路とiEthハッシュ、全物理配線ではない旨を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "fd7fa2946bf3a8befe087b0fbe841e0a9f81647be66eb7aa6d1682dcb5864fb7"
   },
   "fig-nexus-95": {
     "review_status": "edited_against_repository",
     "review_note": "LEMと前面ポートの配置順を是正。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "599fd5157bb63bcd9864eb61885cc7c3ead3d938f6d7dc82973a641b9cd4e564"
   },
   "fig-nexus-96": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "HBMのスライス別論理割当と物理HBM数の区別、静的／動的閾値を明記。容量の原典照合は別工程。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "f80bc479b36c3752f978fca2e9d07da06142cd2abeed18986fbee596371e58c3"
   },
   "fig-nexus-87": {
     "review_status": "edited_against_repository",
     "review_note": "採用分類と設計継承を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "6f74e3a8400f1c54697b1692f4077a2325c26a16607fccec17a83729047b7541"
   },
   "fig-nexus-94": {
     "review_status": "edited_against_repository",
     "review_note": "両FPGAから両イメージ領域への全結合を撤去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "6cea13755d01f78048fee8cb8b641f4365c322bb3ed1a8375af22d46f9d35aa4"
   }
 }
