@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E04-D: 商用ASIC XGS / DNX の共通技術章充実。**
+**E04-E: Silicon One / UADP の共通技術章充実。**
 
-E04-A〜Cはmain統合済み。XGS/DNXの設計、用途、検索・バッファ、ファブリックを比較する。次はE04-E。
+E04-A〜Dはmain統合済み。Silicon One/UADPの動作モード、内部構造、世代、製品別の導線を比較・補強する。次はE04-F。
 
 ## 運用
 
@@ -27,7 +27,7 @@ E04-A〜Cはmain統合済み。XGS/DNXの設計、用途、検索・バッファ
 | E01 | P0 | PARTIAL | 重点名称の編集監査は一巡。全記録の主張・分類・原本照合はE11と連携して継続 | [第3回名称監査](NAME-AUDIT-20261201-P3.md) |
 | E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
 | E03 | P1 | DONE | SP入口・7詳細ページの主要章・概要・比較軸・導線の編集を完了。ASR9000補助章と全図・原典検証はE05-C/E08/E11に残す | E03-A〜E |
-| E04 | P1 | PARTIAL | 共通技術の独立解説を充実。EARL・QFP/PXF/CPP・Cloud Scale/LSE完了。製品固有仕様は主掲載先に残す | E04-A〜F |
+| E04 | P1 | PARTIAL | 共通技術の独立解説を充実。EARL・QFP/PXF/CPP・Cloud Scale/LSE・XGS/DNX完了。製品固有仕様は主掲載先に残す | E04-A〜F |
 | E05 | P1 | TODO | 章内の説明順と代表図、診断章の配置を点検 | E05-A〜D |
 | E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
 | E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
@@ -51,7 +51,7 @@ E04-A〜Cはmain統合済み。XGS/DNXの設計、用途、検索・バッファ
 | E04-A | P1 | DONE | EARL/PFC/DFC独立技術章：世代比較、集中・分散検索、fabric mode、IFE/OFE、FIB複製とNetFlow、512K経路問題。既存URL・ID維持、生成ページ確認済み。[EARL監査](TECH-AUDIT-20261201-EARL.md) |
 | E04-B | P1 | DONE | QFP/PXF/CPP独立技術章：VLIWとPPE、ESP資源、FIA/GPM/BQS、Software CPP、診断、10720のPXF採用。既存URL・ID維持、生成ページ確認済み。[QFP監査](TECH-AUDIT-20261201-QFP.md) |
 | E04-C | P1 | DONE | Cloud Scale/LSE独立技術章：ASIC/slice、forwarding/classification TCAM、flex tiles、輻輳制御、HBM記載差、LC/FM検索・複製。既存URL・ID維持、生成ページ確認済み。[Cloud Scale監査](TECH-AUDIT-20261201-CLOUD-SCALE.md) |
-| E04-D | P1 | TODO | 商用ASIC：XGS/DNXの設計・用途・バッファ・ファブリック比較 |
+| E04-D | P1 | DONE | XGS/DNX独立技術章：MMU、PP/TM、VOQ/credit、外部bufferと検索資源、Jericho/Qumran/Ramon、製品採用と診断。既存URL・ID維持、生成ページ確認済み。[商用ASIC監査](TECH-AUDIT-20261201-MERCHANT.md) |
 | E04-E | P2 | TODO | Silicon One/UADP：動作モード・内部構造・世代・製品への導線 |
 | E04-F | P2 | TODO | その他シリコン・暗号：K/STRIDER/SPP/NPU等とMACsec/IPsec、認証名の階層 |
 | E05-A | P1 | TODO | 旧WANルータ：7000/7500→7200/7304の順序、中央/分散転送 |
@@ -88,7 +88,7 @@ E04-A〜Cはmain統合済み。XGS/DNXの設計、用途、検索・バッファ
 
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
-| V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scaleで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
+| V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNXで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | TODO | 公開ページの代表ブラウザ表示、旧アンカー、検索、折りたたみ、印刷を確認。検証環境と未実施範囲を記録 |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
@@ -114,3 +114,5 @@ E04-A〜Cはmain統合済み。XGS/DNXの設計、用途、検索・バッファ
 - 2026-12-01: E04-BをPR #6（01b0ae9）でmain統合。QFP/PXF/CPP独立技術章、出典674件、生成ページ・逆リンク・技術入口確認。個別CIログ・ブラウザ目視は残件。次回E04-C。
 
 - 2026-12-01: E04-CをPR #7（d4ebe18）でmain統合。Cloud Scale/LSE独立技術章、出典675件、生成ページ・逆リンク・技術入口確認。HBM白書記載差は未解決、個別CIログ・ブラウザ目視は残件。次回E04-D。
+
+- 2026-12-01: E04-DをPR #8（3b1a9fc）でmain統合。XGS/DNX独立技術章、出典681件、生成ページ・逆リンク・技術入口確認。R2/RSP3の個別ASIC同定、個別CIログ・ブラウザ目視は残件。次回E04-E。
