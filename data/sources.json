@@ -56,11 +56,11 @@
     "document_type": "support_document",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-29",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco Catalyst 6500 Sup2T ELAM Procedure",
     "evidence_scope": "Eureka/Lamiraの役割",
-    "locator": "Supervisor Engine 2T ELAM procedure",
+    "locator": "Introduction; Locate the Ingress Forwarding Engine; ELAM results",
     "updated_at": "2013-10-21"
   },
   {
@@ -2280,11 +2280,11 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco PFC/DFC/CFC FAQ",
     "evidence_scope": "EARL7とPFC3/DFC3の関係",
-    "locator": null,
+    "locator": "PFC/DFC compatibility; DFC benefits; CFC",
     "updated_at": null
   },
   {
@@ -2312,11 +2312,11 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco Catalyst 6500/6800 Supervisor 6T Architecture White Paper",
     "evidence_scope": "FIRE、PFC4-E、ファブリック、パケットウォーク",
-    "locator": null,
+    "locator": "PFC4 Architecture; Figures 14–15; Tables 10–15; FIB",
     "updated_at": null
   },
   {
@@ -2440,11 +2440,11 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco Sup2T Data Sheet",
     "evidence_scope": "PFC4の機能と仕様",
-    "locator": null,
+    "locator": "Product overview; performance and scalability",
     "updated_at": null
   },
   {
@@ -8264,11 +8264,11 @@
     "document_type": "security_advisory",
     "publication_date": "2001-04-13",
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco 2001年Catalyst 5000 advisory",
     "evidence_scope": "EARL1/1+/1++とEARL2以降の区別、正式展開",
-    "locator": "Affected Products",
+    "locator": "Affected Products; EARL generations",
     "updated_at": null
   },
   {
@@ -10685,6 +10685,38 @@
     "reference_label": "Cisco 12000 Series POS Line Cards",
     "evidence_scope": "Engine 6の2×OC-192c、8×OC-48cと12810/12816対応",
     "locator": "Tables 2–3",
+    "updated_at": null
+  },
+  {
+    "id": "ref669",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/field-notices/638/fn63866.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Field Notice FN63866</a> — PFC3BXL/3CXLのFIB割当とTCAM枯渇、PFC/DFCへの複製",
+    "url": "https://www.cisco.com/c/en/us/support/docs/field-notices/638/fn63866.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "field_notice",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco Field Notice FN63866",
+    "evidence_scope": "PFC3BXL/3CXLのFIB割当とTCAM枯渇、PFC/DFCへの複製",
+    "locator": "Background; Problem Symptom",
+    "updated_at": "2014-08-20"
+  },
+  {
+    "id": "ref670",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst6500/ios/15-3SY/config_guide/sup2T/15_2_sy_swcg_2T/switch_fabric.html\" rel=\"noopener noreferrer\" target=\"_blank\">Catalyst 6500 IOS 15.3SY Switch Fabric Functionality</a> — 集中/分散検索、ローカル転送、compact/truncated/bus mode",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst6500/ios/15-3SY/config_guide/sup2T/15_2_sy_swcg_2T/switch_fabric.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "configuration_guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Catalyst 6500 IOS 15.3SY Switch Fabric Functionality",
+    "evidence_scope": "集中/分散検索、ローカル転送、compact/truncated/bus mode",
+    "locator": "Table 18-1; Forwarding Decisions for Layer 3-Switched Traffic",
     "updated_at": null
   }
 ]
