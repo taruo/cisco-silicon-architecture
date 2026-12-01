@@ -2,15 +2,14 @@
   "scope": "Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
   "figure_count": 141,
   "flags": {
-    "generic_caption_candidate": 2,
-    "line_semantics_not_explicit_in_caption_candidate": 33,
+    "line_semantics_not_explicit_in_caption_candidate": 19,
     "no_access_confirmed_reference_in_metadata": 78,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
     "caption_reviewed_against_repository": 6,
-    "edited_against_repository": 19,
-    "pending": 116
+    "edited_against_repository": 35,
+    "pending": 100
   },
   "figures": [
     {
@@ -77,7 +76,7 @@
         "development-lineage"
       ],
       "title": "HIST-05　Dune/BroadcomとSilicon Oneの人的技術系譜",
-      "caption": "公式略歴とCiscoの開発回顧に基づく。Broadcomの設計資産をCiscoが取得したことを示さない。 [565] [566] [567] [507]",
+      "caption": "公式略歴とCiscoの開発回顧に基づく。実線は買収・チーム合流・Cisco社内開発の経緯、BroadcomとLeabaの間の破線は人的経験の連続性を示す。Broadcomの設計資産の取得・RTL継承・LeabaのBroadcomからの組織分割を意味しない。  [565] [566] [567] [507]",
       "refs": [
         "ref565",
         "ref566",
@@ -108,12 +107,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 5,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "a56426008d64a3e74e58e5b81cab06e0e832b495c20513d128e58dd73fdbac93",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "ff2435ca3df54d99f3da6f94d721f86c9598da636109fb4c2c8d0ba79645121c",
+      "review_status": "edited_against_repository",
+      "review_note": "組織関係と人的連続性を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1984,7 +1981,7 @@
         "nexus-fixed"
       ],
       "title": "NFIX-02　BIGSUR：UPC単位のパケットメモリ（図80）",
-      "caption": "入力・出力に分割された共有バッファ。 [266]",
+      "caption": "BIGSUR / UPC単位の前面ポート構成例と入力・出力バッファ資源を対比する。Ingress 16 MB、Egress 9 MBは資料記載値。上下の配置はフレーム本体の直列経路や物理メモリ配線を示さない。  [266]",
       "refs": [
         "ref266"
       ],
@@ -2005,15 +2002,14 @@
         "16 MB",
         "9 MB"
       ],
-      "line_element_count": 6,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "4817a534d0aa89f897c23b4b9138058c0cac966c825b9d6f1654201fe1dd6333",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "81b319381ef1d7197e4a87356d5b267a6918337c8ab3e06f4704224cde58b88a",
+      "review_status": "edited_against_repository",
+      "review_note": "バッファ資源への矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2162,7 +2158,7 @@
         "nexus3k-deep"
       ],
       "title": "NFIX-06　Monticello CRの3分割バッファ（図99）",
-      "caption": "各グループ16ポート。ポート番号は原資料スライド64参照。 [309]",
+      "caption": "破線はDecision Engineと3つのバッファグループ・各16ポートの機能対応を示す。実際の内部配線や物理転送順序ではない。各6MBは資料値であり、ポート番号は原資料スライド64参照。  [309]",
       "refs": [
         "ref309"
       ],
@@ -2190,12 +2186,11 @@
       "line_element_count": 2,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "5e1d10f6bbb5955ecefe49e82ee1550bafc1b18dc2cfea23412286849d8c916a",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "8acbe5dfc3965e62ca9713a446a5bc820a9b472a0778b19bc0e6b9724500d2bf",
+      "review_status": "edited_against_repository",
+      "review_note": "中央グループだけにつながる破線を3グループの対応に変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -2731,7 +2726,7 @@
         "nexus7k-silicon"
       ],
       "title": "N7K-09　Nexus 7000と7700の3段クロスバー（図105）",
-      "caption": "2段目はFM上、1・3段目はLC上。実装帯域はLC世代による制約を受ける。 [326]",
+      "caption": "左右は7000と7700の独立した構成例。各列の矢印は入力LC（第1段）・FM（第2段）・出力LC（第3段）の論理セル転送経路を示す。FM帯域はslot当たりの資料値で、実効帯域はLC世代・FM構成の制約を受ける。  [326]",
       "refs": [
         "ref326"
       ],
@@ -2764,12 +2759,11 @@
       "line_element_count": 4,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "ac43eb62b2c77d452535fcf99cf6445b2108b6a10d02d21711cce0edcc1fb801",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "2a5bfd410771adef3492fe618699a88f10e703130c5559f9451310b1a11304c8",
+      "review_status": "edited_against_repository",
+      "review_note": "2装置の列間にあった矢印を各列の段間に移動。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3049,30 +3043,38 @@
         "nexus95-merchant"
       ],
       "title": "N9K-07　9500-Rのセル転送とクレジット（図101）",
-      "caption": "出口クレジットが入口VOQの送出を調停。セル長64–256B。 [313]",
+      "caption": "実線は入口PPからVOQ、セルファブリック、出口再構成・送信への論理データ経路。破線は出口クレジットに基づく入口VOQ送出許可の概念であり、パケットがSchedulerを直列通過する意味ではない。セル長64–256Bは資料値。  [313]",
       "refs": [
         "ref313"
       ],
       "reference_status_from_metadata": {
         "ref313": "not_checked"
       },
-      "viewbox": "0 0 760 342",
+      "viewbox": "0 0 760 286",
       "labels": [
-        "Ingress PP / 分類・検索",
+        "Ingress PP",
+        "分類・検索",
         "VOQ / GDDR5",
+        "出口別・クラス別",
+        "Fabric",
+        "可変長セル",
+        "Egress",
+        "再構成・送信",
         "Credit Scheduler",
-        "可変長セル / Fabric",
-        "Egress 再構成・送信"
+        "送出許可",
+        "出口クレジット（制御情報）",
+        "実線：データの論理経路　破線：クレジット制御の概念",
+        "セル長 64–256 B（資料値）",
+        "内部制御の物理配線・詳細な調停手順は省略"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 3,
+      "line_element_count": 5,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "2f50dcda4774b59f9f72df8cbf671c26201047543d9f51ecc2110c5b04cccce1",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "1d634c08faab7b9e769f1c52474216966f4277ed3eea97ffdb5bc2c6c4bebe98",
+      "review_status": "edited_against_repository",
+      "review_note": "データ経路と逆方向のクレジット制御を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3087,7 +3089,7 @@
         "nexus95-merchant"
       ],
       "title": "N9K-08　Classic・S・R・R2のファブリック分岐（図102）",
-      "caption": "R2のチップ型番は未確認。FMとLCの互換はリリースノートを参照。 [314] [312] [322]",
+      "caption": "各列はClassic・S・R・R2の独立したLC/ASIC/FM構成例。列内の表示は採用構成の比較であり、直列経路や世代間の設計継承ではない。R2のチップ型番は未確認。FMとLCの互換はリリースノートを参照。  [314] [312] [322]",
       "refs": [
         "ref314",
         "ref312",
@@ -3114,14 +3116,13 @@
         "FM-R2"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 2,
+      "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "c9c8df035ae15e8a1f6440ed99c2ddc8b2b7b6c2b0ba7808cdcbcdd9e33bb1fb",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "b311a4a684379b5cb8474ef8159aeec171c53ee54bc16afa97c4763a33ecbbd4",
+      "review_status": "edited_against_repository",
+      "review_note": "列間の不明瞭な線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3438,7 +3439,7 @@
         "isr-g2"
       ],
       "title": "ISR-02　XFORMERS：MGF派生と対応機種（図71）",
-      "caption": "初期7モデルのMGF系列。数字の意味は未確定。 [235]",
+      "caption": "線はXFORMERSのMGF派生名と初期7モデルの対応を示す。個別型番間のダイ継承や物理接続ではない。DXNの数字の意味は未確定。  [235]",
       "refs": [
         "ref235"
       ],
@@ -3458,12 +3459,11 @@
       "quantitative_label_candidates": [],
       "line_element_count": 6,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "f85cfbafc87f094e8d0b0b276aacc516f70f2809c0abc338f199bdc9b2321ae7",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "dfebd8d210c86f72e6f5db95f977c42ef6551e5caf46c6c0a3d725da7c3d7b3b",
+      "review_status": "edited_against_repository",
+      "review_note": "機種・派生名の対応を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3559,7 +3559,7 @@
         "isr-dp"
       ],
       "title": "ISR-05　ISR 4400：物理的に分離した制御・転送（図74）",
-      "caption": "ISR4400の分離モデル。4461は制御4コア、データ16コア。 [242] [247]",
+      "caption": "ISR4400の物理分離モデル。各列の線はCPU/SoCと担当する論理機能の対応で、パケットの固定処理順序やCPU間の物理配線を示さない。4461は制御CPU4コアとデータSoC16コアで集計対象が異なる。  [242] [247]",
       "refs": [
         "ref242",
         "ref247"
@@ -3580,12 +3580,11 @@
       "quantitative_label_candidates": [],
       "line_element_count": 4,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "d380fa4809f3cb27054ae10a64bd8cf7b3d0a436ab7302e521742119a8e4606b",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "af6873b33ccbef6bf9be6bc7c4b0e4b7a261e14cadab41a69f050774287dcc49",
+      "review_status": "edited_against_repository",
+      "review_note": "物理分離と機能対応を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3600,7 +3599,7 @@
         "isr-dp"
       ],
       "title": "ISR-06　ISR 4200/4300：共有SoC内の論理分離（図75）",
-      "caption": "物理QFP ASICを持つASR1000とは異なる。 [241] [242]",
+      "caption": "4200/4300の共有Intel SoCにおけるコア役割の分離。線はコアの論理機能への割当を示し、独立ダイ・バス接続・直列転送順序ではない。Aggregate ShaperはI/O用データプレーンコア上の機能。物理QFP ASICを持つASR1000とは異なる。  [241] [242]",
       "refs": [
         "ref241",
         "ref242"
@@ -3622,12 +3621,11 @@
       "quantitative_label_candidates": [],
       "line_element_count": 6,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "442934fabcff3d93f293d45557adf710a12e15f024e8559ab8c72ca9a8ac8789",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "e1fd898de3bbe3bd003190d8adc3aaccf2226e5b721f722f3569ad7ae1e6f06b",
+      "review_status": "edited_against_repository",
+      "review_note": "共有SoCの論理分離とShaper配置を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3687,7 +3685,7 @@
         "isr-voice"
       ],
       "title": "ISR-07　PVDM：音声処理の世代変遷（図76）",
-      "caption": "DSPの物理SKUと診断識別の確度は索引を参照。 [248] [249] [250] [252] [253]",
+      "caption": "各列はISR世代・PVDM系列・DSP識別子・実装基板の比較。SP2600は診断名、SP2700はCLI識別名であり、物理DSPの発注型番と同一視しない。機種別対応と確度は索引を参照。  [248] [249] [250] [252] [253]",
       "refs": [
         "ref248",
         "ref249",
@@ -3715,14 +3713,13 @@
         "NIM / 対応本体"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 6,
+      "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "0fddac1aebe1a95520030710435528addc53430d5a8724ca05caa59f09fb793d",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "41451e797bd2ef8c02a76f2530433d830651e0b34a7b3f9f1d8ab875773d25f4",
+      "review_status": "edited_against_repository",
+      "review_note": "DSPと基板の物理配線と読める線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3737,7 +3734,7 @@
         "asr"
       ],
       "title": "ASR1K-01　ASR1000 QFP構成（図13）",
-      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [21] [22] [50]",
+      "caption": "矢印はSIP/SPAからESP上のQFPへパケットを送り、PPEの機能処理とBQSのキュー・スケジューリングを経て出力する論理経路。BQSはQFPの機能であり常に独立チップとは限らない。実装・個数は機種とESP世代に依存する。  [21] [22] [50]",
       "refs": [
         "ref21",
         "ref22",
@@ -3759,12 +3756,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "generic_caption_candidate"
-      ],
-      "sha256": "5e55d1bb11d54493af73629afd57e74d2d8f00dfa67810dcb248fd06482770a1",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "3ffc34af1b84fc85f90dfc45f0406a42748acd0340add702dd720fbe2bc94fc1",
+      "review_status": "edited_against_repository",
+      "review_note": "QFPとBQSの機能階層を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3779,7 +3774,7 @@
         "asr"
       ],
       "title": "ASR1K-02　ASR1000 初期モジュラー構成：SCOOBYとMARMOT（図65）",
-      "caption": "集中型データプレーンの代表的な論理構成。冗長系と制御ネットワークの一部を省略。 [219] [220]",
+      "caption": "集中型データプレーンの代表的な論理構成。実線はESP・ESI・SIP/SPAのデータ系、破線はRPを含む管理系の機能関係。EOBCの全物理配線、冗長系、一部制御ネットワークは省略。通常の通過パケットはRPを経由しない。  [219] [220]",
       "refs": [
         "ref219",
         "ref220"
@@ -3790,11 +3785,12 @@
       },
       "viewbox": "0 0 760 318",
       "labels": [
+        "EOBC（管理系・概念）",
         "RP",
         "CPU / SCOOBY",
         "Active ESP",
         "FECP / QFP / SCOOBY",
-        "Midplane / ESI",
+        "Midplane / ESI（データ系）",
         "SIP：SCOOBY",
         "MARMOT / IOCP",
         "SIP：SCOOBY",
@@ -3805,12 +3801,11 @@
       "quantitative_label_candidates": [],
       "line_element_count": 6,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "7c71207dfd71e284ea9e968f715770c154bf63ba3308eb0a054ebf5a630aa707",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "b36958a7e2ab10d7ba54cac4f6da23480a1dc8b1be2ae784be611f18e871408c",
+      "review_status": "edited_against_repository",
+      "review_note": "RPをESIの通常データ経路から分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3825,7 +3820,7 @@
         "asr"
       ],
       "title": "ASR1K-03　初代QFPとYODAの統合（図66）",
-      "caption": "POPEYE/SPINACHの名称は二次資料。初代の分離型とYODA世代の機能統合を示す概念図。 [21] [229] [230]",
+      "caption": "POPEYE/SPINACHの名称は二次資料。上段の実線は初代の機能分担と付随メモリ資源、下段への破線はYODA世代との機能統合の比較。パケットが外部メモリを直列通過する経路や、同一物理ダイの継承を示さない。  [21] [229] [230]",
       "refs": [
         "ref21",
         "ref229",
@@ -3838,6 +3833,7 @@
       },
       "viewbox": "0 0 760 280",
       "labels": [
+        "機能統合の比較",
         "POPEYE / PPE",
         "40 PPE / 160 threads",
         "SPINACH / BQS",
@@ -3849,12 +3845,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "e9bf387467bee2ce04d1e5ba0c203d1f1cb16df9920c6e004dff948aacf21e6d",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "c6ab7e6285f757ae53778d21bbbb0225798f076e59a3a063bdd0503d5fd04f87",
+      "review_status": "edited_against_repository",
+      "review_note": "機能統合とメモリ接続を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3869,7 +3863,7 @@
         "asr"
       ],
       "title": "ASR1K-04　SIP40：MARMOTの機能構成（図67）",
-      "caption": "SIP40の公開構成図に基づく。入力128MB・出力8MBは図の表記。 [219] [222]",
+      "caption": "SIP40の公開構成図に基づく機能関係。実線はESI・MARMOT・SPAおよび付随バッファの論理接続、破線はIOCPの制御系。バッファは直列の処理段ではない。入力128MB・出力8MBは資料図の表記で、全SIPへの外挿はしない。  [219] [222]",
       "refs": [
         "ref219",
         "ref222"
@@ -3898,12 +3892,11 @@
       ],
       "line_element_count": 5,
       "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "3ff6f6d57197e4b537f68676bd9c7a1320b9a2dfbbb9afb3ff3bfd48073fc02f",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "5675e7b9cc156a8b81fcff34f13aa45d1f2c2d0002e0e917efb7fca1795a99ce",
+      "review_status": "edited_against_repository",
+      "review_note": "IOCPと転送経路を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3969,7 +3962,7 @@
         "asr"
       ],
       "title": "ASR1K-06　ASR1000 外部暗号処理から内蔵暗号処理へ（図69）",
-      "caption": "認証対象の機能関係。QFP内蔵暗号IPの固有コード名は未特定。 [221] [22]",
+      "caption": "上2段の横線は外部暗号ASICとの機能分担、下段への破線は第3世代QFPの内蔵方式との比較。すべてのパケットが外部暗号ASICを通る意味ではなく、内部配線・ダイ継承も示さない。QFP内蔵暗号IPの固有コード名は未特定。  [221] [22]",
       "refs": [
         "ref221",
         "ref22"
@@ -3980,6 +3973,7 @@
       },
       "viewbox": "0 0 760 272",
       "labels": [
+        "内蔵方式との比較",
         "CPP10 / CPP10+",
         "ESP5–40",
         "NITROX CN24xx",
@@ -3993,12 +3987,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 3,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "9a385aed063c351807aba7a91485b8d659d99828492f35b5be9031e1018df2e8",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "35e5adeb7ff7294995fe13cd0d24da2ab2a965193cf6a017d5a83f9e63c5e599",
+      "review_status": "edited_against_repository",
+      "review_note": "外部暗号処理の委譲と世代比較を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4013,7 +4005,7 @@
         "8500"
       ],
       "title": "ASR1K-07　Catalyst 8500 QFPデータプレーン（図14）",
-      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [7] [54]",
+      "caption": "QFP搭載8500のデータ経路を示す模式図。矢印はポート/PHY・EP0/EP1のL2集約・QFPのPPE/暗号処理・BQS/送信の論理関係。BQSはQFP内部機能。物理配線・個数は機種依存で、CPUベースの8500Lには適用しない。  [7] [54]",
       "refs": [
         "ref7",
         "ref54"
@@ -4033,12 +4025,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "generic_caption_candidate"
-      ],
-      "sha256": "62d742122965e6402a552928bb9d442c142fae05c8fa3cf98b1606827e09ebde",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "129e3ce686b3e7352a60f34484bdcbc685930bb197a2f27ff72037133fd962fa",
+      "review_status": "edited_against_repository",
+      "review_note": "8500Lを対象外としBQSの内部機能を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"

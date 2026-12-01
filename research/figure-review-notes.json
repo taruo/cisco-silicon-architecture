@@ -204,111 +204,127 @@
     "review_note": "組織関係と人的連続性を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "ff2435ca3df54d99f3da6f94d721f86c9598da636109fb4c2c8d0ba79645121c"
   },
   "fig-nexus-80": {
     "review_status": "edited_against_repository",
     "review_note": "バッファ資源への矢印を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "81b319381ef1d7197e4a87356d5b267a6918337c8ab3e06f4704224cde58b88a"
   },
   "fig-nexus-99": {
     "review_status": "edited_against_repository",
     "review_note": "中央グループだけにつながる破線を3グループの対応に変更。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "8acbe5dfc3965e62ca9713a446a5bc820a9b472a0778b19bc0e6b9724500d2bf"
   },
   "fig-nexus-105": {
     "review_status": "edited_against_repository",
     "review_note": "2装置の列間にあった矢印を各列の段間に移動。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "2a5bfd410771adef3492fe618699a88f10e703130c5559f9451310b1a11304c8"
   },
   "fig-nexus-101": {
     "review_status": "edited_against_repository",
     "review_note": "データ経路と逆方向のクレジット制御を分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "1d634c08faab7b9e769f1c52474216966f4277ed3eea97ffdb5bc2c6c4bebe98"
   },
   "fig-nexus-102": {
     "review_status": "edited_against_repository",
     "review_note": "列間の不明瞭な線を除去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "b311a4a684379b5cb8474ef8159aeec171c53ee54bc16afa97c4763a33ecbbd4"
   },
   "fig-isr-71": {
     "review_status": "edited_against_repository",
     "review_note": "機種・派生名の対応を明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "dfebd8d210c86f72e6f5db95f977c42ef6551e5caf46c6c0a3d725da7c3d7b3b"
   },
   "fig-isr-74": {
     "review_status": "edited_against_repository",
     "review_note": "物理分離と機能対応を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "af6873b33ccbef6bf9be6bc7c4b0e4b7a261e14cadab41a69f050774287dcc49"
   },
   "fig-isr-75": {
     "review_status": "edited_against_repository",
     "review_note": "共有SoCの論理分離とShaper配置を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "e1fd898de3bbe3bd003190d8adc3aaccf2226e5b721f722f3569ad7ae1e6f06b"
   },
   "fig-isr-76": {
     "review_status": "edited_against_repository",
     "review_note": "DSPと基板の物理配線と読める線を除去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "41451e797bd2ef8c02a76f2530433d830651e0b34a7b3f9f1d8ab875773d25f4"
   },
   "fig-40": {
     "review_status": "edited_against_repository",
     "review_note": "QFPとBQSの機能階層を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "3ffc34af1b84fc85f90dfc45f0406a42748acd0340add702dd720fbe2bc94fc1"
   },
   "fig-asr-65": {
     "review_status": "edited_against_repository",
     "review_note": "RPをESIの通常データ経路から分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "b36958a7e2ab10d7ba54cac4f6da23480a1dc8b1be2ae784be611f18e871408c"
   },
   "fig-asr-66": {
     "review_status": "edited_against_repository",
     "review_note": "機能統合とメモリ接続を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "c6ab7e6285f757ae53778d21bbbb0225798f076e59a3a063bdd0503d5fd04f87"
   },
   "fig-asr-67": {
     "review_status": "edited_against_repository",
     "review_note": "IOCPと転送経路を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "5675e7b9cc156a8b81fcff34f13aa45d1f2c2d0002e0e917efb7fca1795a99ce"
   },
   "fig-asr-69": {
     "review_status": "edited_against_repository",
     "review_note": "外部暗号処理の委譲と世代比較を分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "35e5adeb7ff7294995fe13cd0d24da2ab2a965193cf6a017d5a83f9e63c5e599"
   },
   "fig-41": {
     "review_status": "edited_against_repository",
     "review_note": "8500Lを対象外としBQSの内部機能を明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "129e3ce686b3e7352a60f34484bdcbc685930bb197a2f27ff72037133fd962fa"
   }
 }
