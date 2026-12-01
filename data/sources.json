@@ -88,12 +88,12 @@
     "document_type": "configuration_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-29",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco Catalyst 8500 / 8500L configuration guide",
     "evidence_scope": "QFP 3.0とソフトウェアデータプレーン",
-    "locator": "Overview",
-    "updated_at": null
+    "locator": "Table 1. Catalyst 8500 and Edge 8500L Platforms",
+    "updated_at": "2026-02-06"
   },
   {
     "id": "ref7",
@@ -11341,6 +11341,38 @@
     "reference_label": "Cisco — C9350 Hardware Installation Guide, Switch models",
     "evidence_scope": "後発SKUのポート仕様（ASIC割当は証明しない）",
     "locator": "Switch models",
+    "updated_at": null
+  },
+  {
+    "id": "ref710",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/nx-os/unicast/configuration/guide/b-7k-Cisco-Nexus-7000-Series-NX-OS-Unicast-Routing-Configuration-Guide-Release/n7k_unicast_overview.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 7000 NX-OS Unicast Routing Configuration Guide 7.x</a> — F1 L3 proxy、M/F混在条件",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/datacenter/sw/nx-os/unicast/configuration/guide/b-7k-Cisco-Nexus-7000-Series-NX-OS-Unicast-Routing-Configuration-Guide-Release/n7k_unicast_overview.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "configuration guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Nexus 7000 NX-OS Unicast Routing Configuration Guide 7.x",
+    "evidence_scope": "F1 L3 proxy、M/F混在条件",
+    "locator": "Layer 3 Interoperation with the N7K-F132-15 Module",
+    "updated_at": null
+  },
+  {
+    "id": "ref711",
+    "html": "<a href=\"https://www.cisco.com/site/us/en/products/collateral/networking/switches/c9550-series-smart-switches/index.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — C9550 Series Smart Switches Data Sheet</a> — 5 SKUのASIC、装置帯域、SMS/HBM、CPU、SDM",
+    "url": "https://www.cisco.com/site/us/en/products/collateral/networking/switches/c9550-series-smart-switches/index.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "data sheet",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — C9550 Series Smart Switches Data Sheet",
+    "evidence_scope": "5 SKUのASIC、装置帯域、SMS/HBM、CPU、SDM",
+    "locator": "Tables 11–13; Cisco C9550 Series models",
     "updated_at": null
   }
 ]
