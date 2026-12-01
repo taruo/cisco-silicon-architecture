@@ -7,9 +7,8 @@
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 25,
-    "edited_against_repository": 101,
-    "pending": 15
+    "caption_reviewed_against_repository": 28,
+    "edited_against_repository": 113
   },
   "figures": [
     {
@@ -4561,7 +4560,7 @@
         "whales"
       ],
       "title": "SPACC-02　アクセス・キャリアEthernetバッファ容量（図16）",
-      "caption": "公称値。バッファ配置・ECC・利用可能量は異なる。 [120] [127] [128]",
+      "caption": "公称値の比較。ME3600X/ME3800Xは通常24ポート型の2 NILE合計（各22/176 MB）で、24CXは対象外。ASIC間で自由に共用できる容量ではない。バッファ配置・ECC・利用可能量は異なる。 [120] [127] [128]",
       "refs": [
         "ref120",
         "ref127",
@@ -4591,9 +4590,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "65225ad605c6555c62415c7a422023803fe9e778d4ad34dbc76e0c55cd7bb368",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "d51bcf3826fb18aad8b8d3c873e415129cf3bde5b52af57e98210e5bffd2f2e0",
+      "review_status": "edited_against_repository",
+      "review_note": "通常24ポート型2 NILEの総容量とASIC単位を分離、24CX除外。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4608,7 +4607,7 @@
         "whales"
       ],
       "title": "SPACC-03　ME3600X-24CX：TDM処理系統（図17）",
-      "caption": "機能関係を整理した図。正確なバス・MUX配線は省略。 [131]",
+      "caption": "左右はEthernet系・TDM系の機能分類。上段のCPUは制御・管理用で通過パケットの直列経路ではない。矢印は各系の概略の機能関係で、転送方向・個別バス・MUX配線・系間接続は確定していない。 [131]",
       "refs": [
         "ref131"
       ],
@@ -4633,14 +4632,14 @@
       "quantitative_label_candidates": [
         "GE / 10GE"
       ],
-      "line_element_count": 12,
+      "line_element_count": 8,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "3daf46da4d13f62a9e224514dd11acebc06124b1c5be2ea2d5ebe84b6f53bf5e",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "4f66a2f745c0f0d27bb8a31acf60566eaae93068ba52eae40f3ff1d764a8afcf",
+      "review_status": "edited_against_repository",
+      "review_note": "CPUからデータ経路への矢印を削除、Ethernet/TDM機能分類と配線未確定を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4703,7 +4702,7 @@
         "uea"
       ],
       "title": "SPACC-05　NILEとCYLONのメモリ統合（図19）",
-      "caption": "メモリ依存型と統合型の機能比較。世代間の物理接続ではない。 [127] [134]",
+      "caption": "上半分はNILEと外部検索・バッファ資源（線は機能関係）、下半分はCYLONの内蔵機能を列挙。世代間の接続や直接のダイ継承を示さない。RLDRAMにはFIB用領域もあり、CPUやFPGAの外部メモリは転送メモリとは別。 [127] [134]",
       "refs": [
         "ref127",
         "ref134"
@@ -4729,13 +4728,13 @@
       "quantitative_label_candidates": [
         "12 MB（報告値）"
       ],
-      "line_element_count": 18,
+      "line_element_count": 3,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "1bbb58fc89c981f7610acd493b2d49c769cac7b81e0448a0f56a0763a692e47b",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "32c735620491aa2568cd9804f80edcc39e1d428817253c937caa72364e464cbe",
+      "review_status": "edited_against_repository",
+      "review_note": "世代間の接続線と内蔵機能への矢印を除去。外部資源と内蔵機能の比較に整理。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4800,7 +4799,7 @@
         "asr9k"
       ],
       "title": "ASR9K-02　ASR9K NPU公称帯域（図21）",
-      "caption": "NPU単体の世代比較。 [61] [62]",
+      "caption": "NPU単体の公称帯域を比較。ラインカード全体の帯域・実効pps・フレーム長別性能ではない。方向と集計条件は各資料の定義に従う。 [61] [62]",
       "refs": [
         "ref61",
         "ref62"
@@ -4834,9 +4833,9 @@
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "ebf7f13385b25e7a7ff08398172c8ba43391856c418d91b7b3e6672892384e2e",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "d239e569813b04b394ccdf9d4d0b6f392ee1731ab50b045190e44322d249e214",
+      "review_status": "edited_against_repository",
+      "review_note": "NPU単体とLC・実効pps・方向条件の区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4851,7 +4850,7 @@
         "asr9k"
       ],
       "title": "ASR9K-03　EZchip TOPパケット処理モデル（図22）",
-      "caption": "タスク別プロセッサを並列化する概念。各TOPの物理個数・メモリ接続は示さない。 [66] [67] [68]",
+      "caption": "矢印はタスク別TOPの論理処理順を示す。複数パケットを並列処理するモデルで、最下段は処理系が利用するメモリ・統計資源の一覧（最終段ではない）。各TOPの物理個数・個別メモリ接続は示さない。 [66] [67] [68]",
       "refs": [
         "ref66",
         "ref67",
@@ -4875,13 +4874,13 @@
         "外部検索メモリ / 統計 / Frame buffer"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 8,
+      "line_element_count": 6,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "886dffad46eb32ffc2f3ceb3fc5c404f4c67317fef405615356a7948f7eced84",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "7db3187ec99000e6fb74720dcb398676258256cb269aa828ae05a1c2122404ba",
+      "review_status": "edited_against_repository",
+      "review_note": "メモリを最終処理段に見せる矢印を削除、論理処理順と並列処理を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4981,7 +4980,7 @@
         "asr9k"
       ],
       "title": "ASR9K-06　Lightspeed Plus：内部TCAMの割当（図25）",
-      "caption": "論理割当の比較。合計16ブロック以内。設定反映にはLCの再起動が必要。 [140]",
+      "caption": "内部TCAMの論理ブロック配分例。色はIPv4/IPv6と入出力の用途を示し、番号は図中の区画番号。合計16ブロック以内であり、エントリ容量や物理アドレスの比較ではない。設定反映にはLCの再起動が必要。 [140]",
       "refs": [
         "ref140"
       ],
@@ -5034,9 +5033,9 @@
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "afa971f2720191596e3011e2d6e3f4cc2ee9c58c9a86737934e1712056a50df6",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "58e799010238dac8e4e2ed1d8192fa98998e17f8b3ab3562bda79b9e02ca3ef2",
+      "review_status": "edited_against_repository",
+      "review_note": "TCAMブロック配分とエントリ容量・物理アドレスを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5145,7 +5144,7 @@
         "asr9k-lc"
       ],
       "title": "ASR9K-07　ISMとVSMのサービス処理（図56）",
-      "caption": "論理機能の比較。矢印は物理バスや内部接続順序を保証しない。 [69] [172] [173]",
+      "caption": "ISM-100とVSM-500の各行は構成機能の比較。XR CPUは管理・制御、HW Assistはアクセラレーションを担い、すべてのパケットが各箱を順に通ることを意味しない。内部バス・CPU型番は未確定。 [69] [172] [173]",
       "refs": [
         "ref69",
         "ref172",
@@ -5177,14 +5176,14 @@
         "アプリCPU×2",
         "40物理コア"
       ],
-      "line_element_count": 4,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "49a10f73473387763f306c05f80b29e2b3b897fa8a44a36b10ed72e3f21a069d",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "b94d0880a36c253006a2c233b5bb3925016b67f612f55a73b295741b489b318d",
+      "review_status": "edited_against_repository",
+      "review_note": "サービス処理をXR CPU/HW Assistへの直列経路に見せる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5199,7 +5198,7 @@
         "asr9k-fpd"
       ],
       "title": "ASR9K-09　独立管理系とデータプレーン（図26）",
-      "caption": "機能分担を示す論理図。実機配線ではない。 [71] [73] [76]",
+      "caption": "左右は主CPUによる転送系制御と独立管理系の機能分担。線は機能関係で、CPUを通過するユーザデータ経路ではない。NPU/FIAとfabricの間はデータ転送、CBC/CANは管理系。EOBC・実機配線は省略。 [71] [73] [76]",
       "refs": [
         "ref71",
         "ref73",
@@ -5223,13 +5222,13 @@
         "CBC / CAN"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 8,
+      "line_element_count": 4,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "850a107bc62627d8cef3cede5853894743a72376bb9ebcb31e7df2b60c51a4da",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "b841fa085b2aef1bf4c905496233facbc677ad1ebcd98e5e6ff418f46edf64e1",
+      "review_status": "edited_against_repository",
+      "review_note": "主CPU制御、独立管理、ユーザデータ転送の関係を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5244,7 +5243,7 @@
         "asr9k-fpd"
       ],
       "title": "ASR9K-12　PCIe管理系と高速データパス（図29）",
-      "caption": "管理系の概念図。個別PLX配線は未特定。 [64] [65] [76]",
+      "caption": "線はPCIe管理系の機能関係で、個別PLX配線は未特定。高速データはNPUとfabric ASICの間を流れ、CPU/PCIe管理ネットワークを通常の通過パケットが経由することを意味しない。高速データ側の実配線は省略。 [64] [65] [76]",
       "refs": [
         "ref64",
         "ref65",
@@ -5267,11 +5266,11 @@
         "NPU"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 6,
+      "line_element_count": 3,
       "mechanical_flags": [],
-      "sha256": "a50e4daf40f16173060b706579ef980ed77c68ef6d2b5de09012228885d4920f",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "466de47c56dd6be69c3677e1d1b1614da2effece597d28ba2e2074c06b0426be",
+      "review_status": "edited_against_repository",
+      "review_note": "PCIe管理接続とNPU/fabric間の高速データ経路を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5363,8 +5362,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "6525f27352c710f2eff432952a6ffa18d2731eeb69f0ee0b510aa29b0233f3ff",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "ポート構成とFPD名称の製品別対照、接続関係でない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5379,7 +5378,7 @@
         "asr9k-fpd"
       ],
       "title": "ASR9K-14　Lightspeed Plus世代の代表基板とFPD（図58）",
-      "caption": "基板上の識別名の比較。接続や物理チップ個数を示さない。 [170] [74]",
+      "caption": "基板別の代表FPD更新対象名の比較（全件一覧ではない）。-0/1は更新インスタンス識別で、物理チップ個数を示さない。Sunstreaker等の更新依存関係は本文参照。 [170] [74]",
       "refs": [
         "ref170",
         "ref74"
@@ -5420,9 +5419,9 @@
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "d9984400a85f2d2d5ed04719e1f6646113e7b0f92f8ced41adc9760061adf737",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "28f5e1094d7d177fb13e8ef5b8fcf2926529623844f33b6a9879be1db38568b8",
+      "review_status": "edited_against_repository",
+      "review_note": "FPD更新対象、インスタンス番号と物理個数の区別、代表例であることを明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5465,8 +5464,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "ae7bf58f1a9df872a22ea295293977eaf0a6bda77c5ead7bcdd10a949c58f2b3",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "CPU単体公称TDPと装置実測の区別、評価構成のCPU型番を確認。数値原典は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5509,8 +5508,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "1c8572323fbf2487dd8694cae6ad4a960a889aad6932f4020076c49c42e002c5",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "CPU単体ベースクロックと実効性能の区別、評価構成のCPU型番を確認。数値原典は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5525,7 +5524,7 @@
         "asr9k-cpu"
       ],
       "title": "ASR9K-15　外部MACsec PHYとLightspeed Plus（図30）",
-      "caption": "機能分担。レーン配線とチップ数は機種依存。 [75]",
+      "caption": "矢印は受信側の論理データ経路（送信側は逆方向）。FIA機能はLightspeed Plusに内蔵され、外付けFIAを必須とする図ではない。MACsec/PTPは外部MAC/PHY側の機能。レーン配線とチップ数は機種依存。 [75]",
       "refs": [
         "ref75"
       ],
@@ -5538,17 +5537,17 @@
         "PM6110 / PM6108",
         "MACsec・PHY・PTP",
         "Lightspeed Plus",
-        "Lookup / ACL / Traffic Manager",
-        "FIA / Fabric"
+        "Lookup / ACL / TM / FIA統合",
+        "Fabric"
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "dfdaea9b29f5047b0175d8ecdbb8fa4090d44f980447ea52ecb636e08495268c",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "9269560c89f5c29c1e622ca7735618129e6eb32468226a45524a0311112d5880",
+      "review_status": "edited_against_repository",
+      "review_note": "Lightspeed PlusにFIA内蔵、受信側の論理経路とMACsec位置を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5608,7 +5607,7 @@
         "asr9k-cpu"
       ],
       "title": "ASR9K-17　同期クロックと監視（図32）",
-      "caption": "同期回路の機能関係。個別配線やZarlinkのSKUは未確認。 [76] [78]",
+      "caption": "矢印は同期基準選択・DPLL・クロック供給の概念的な関係。STARKADは監視側の機能であり、クロック供給の直列段ではない。入力基準の種類・監視信号の個別配線やZarlinkのSKUは未確認。 [76] [78]",
       "refs": [
         "ref76",
         "ref78"
@@ -5631,13 +5630,13 @@
         "Line Card / PHY Clock"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 14,
+      "line_element_count": 11,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "10406c950e35d70d1989209ccb11b1e09f8558ca609edd5136263d1a94481393",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "575e6b6f6393911080f2eba24a085f0f296fc4024a2de736c6a2eaf25365c360",
+      "review_status": "edited_against_repository",
+      "review_note": "STARKAD監視側からクロック供給への接続線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
