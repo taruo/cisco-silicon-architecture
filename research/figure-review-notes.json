@@ -562,5 +562,89 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked"
+  },
+  "fig-48": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "2ポート群、R2D2・TIANGANG・METRO_ARGOS・SSAの集約例であり全物理配線ではない旨を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-49": {
+    "review_status": "edited_against_repository",
+    "review_note": "LAMIRA側の入力関係が欠落していたため検索の機能関係として分岐を追加。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-109": {
+    "review_status": "edited_against_repository",
+    "review_note": "列間の誤った矢印を対応する左右の線へ変更。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-112": {
+    "review_status": "edited_against_repository",
+    "review_note": "比較列の境界の矢印を削除し、720Gとの表記差を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-115": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "TACのGig1/0/13個別例としてStub ASIC0、NIF MAC23、SLI MAC9、SUP ASIC1/core0を区別。逆方向・OCIの留保を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-113": {
+    "review_status": "edited_against_repository",
+    "review_note": "比較列間の矢印を削除し片方向相当・合算の両方を表示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-117": {
+    "review_status": "edited_against_repository",
+    "review_note": "観測点を直列経路に見せる矢印を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-silicon-one-buffer": {
+    "review_status": "edited_against_repository",
+    "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-118": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "ASIC version、FPGA board ID、FPGA register、PCI VID:DIDの別名前空間、異なる装置の例示値という留保を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-114": {
+    "review_status": "edited_against_repository",
+    "review_note": "IFCが直列の本体経路に見える既存図を、PBCへの本体経路とIFC側の参照・記述子の関係へ変更。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-120": {
+    "review_status": "edited_against_repository",
+    "review_note": "内部リンクとモジュール内L2転送の区別を追加。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-25": {
+    "review_status": "edited_against_repository",
+    "review_note": "2方式を合流させず、内蔵方式をASIC内の包含として描画。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
   }
 }
