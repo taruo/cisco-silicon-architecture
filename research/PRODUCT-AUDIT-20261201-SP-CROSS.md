@@ -6,3 +6,5 @@
 - GSRはEngine 0/1のCPUとSalsaの区別、Engine 3のdual-stageとTCAM、E4+のPOS/Ethernet ACL差を追加。ref370/600を再照合。ref667（SIP公式表2–4）、ref668（POS公式表2–3）を追加し、Engine 5のSIP-401/501/601とEngine 6の20G級POSカードを記録。Engine 6の物理ASIC・内部パスは未確定。
 - ASR9000補助章の章順・深掘りはE05-C、全図面と仕様の原典照合はE08/E11、全分野の導線監査はE07、ブラウザ検証はV02に残す。MDS/UCSは保留。
 - 生成・検証結果は別途追記する。
+
+検証追記：専用Actionsのbuild/validate/unittest/audit/build --checkを前段とする生成コミットを確認。目次・coverageの旧Engine 0〜5表記も同期し再生成。PR #4（dfac24b）でmainへ統合。入口＋7詳細ページをmainから再取得し、概要、GSR Engine 6記録と出典リンク、旧見出しの除去、出典668件を確認。個別CIジョブログ、ブラウザ目視、実機検証は未確認。
