@@ -1,0 +1,6746 @@
+{
+  "scope": "Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
+  "figure_count": 141,
+  "flags": {
+    "generic_caption_candidate": 4,
+    "line_semantics_not_explicit_in_caption_candidate": 44,
+    "missing_aria_label": 2,
+    "no_access_confirmed_reference_in_metadata": 78,
+    "quantitative_labels_review_required": 65
+  },
+  "review_status": {
+    "caption_reviewed_against_repository": 6,
+    "edited_against_repository": 4,
+    "pending": 131
+  },
+  "figures": [
+    {
+      "id": "fig-history-spinin",
+      "path": "diagrams/fig-history-spinin.html",
+      "placement_ids": [
+        "part-history",
+        "history-core",
+        "development-lineage"
+      ],
+      "title": "HIST-04　Spin-inとCiscoのデータセンター製品史",
+      "caption": "組織と製品の対応。Nexus 7000はCiscoの社内開発と別に明記される。個々のASICの直接継承を示さない。 [557] [558] [559] [560] [561] [562] [563]",
+      "refs": [
+        "ref557",
+        "ref558",
+        "ref559",
+        "ref560",
+        "ref561",
+        "ref562",
+        "ref563"
+      ],
+      "reference_status_from_metadata": {
+        "ref557": "accessible",
+        "ref558": "accessible",
+        "ref559": "accessible",
+        "ref560": "accessible",
+        "ref561": "accessible",
+        "ref562": "accessible",
+        "ref563": "accessible"
+      },
+      "viewbox": "0 0 760 250",
+      "labels": [
+        "Cisco / MPLS team",
+        "人・組織の関係",
+        "Andiamo",
+        "2001→2004",
+        "MDS 9000",
+        "SAN",
+        "Nuova",
+        "2006→2008",
+        "Nexus 5000",
+        "unified fabric",
+        "Insieme",
+        "2012→2013",
+        "Nexus 9000 / ACI",
+        "application-centric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [],
+      "sha256": "f3d0ec054c9aa62a82995bb8ac5e79518f42629382f83509d7ac6de939ea898f",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-history-dune",
+      "path": "diagrams/fig-history-dune.html",
+      "placement_ids": [
+        "part-history",
+        "history-core",
+        "development-lineage"
+      ],
+      "title": "HIST-05　Dune/BroadcomとSilicon Oneの人的技術系譜",
+      "caption": "公式略歴とCiscoの開発回顧に基づく。Broadcomの設計資産をCiscoが取得したことを示さない。 [565] [566] [567] [507]",
+      "refs": [
+        "ref565",
+        "ref566",
+        "ref567",
+        "ref507"
+      ],
+      "reference_status_from_metadata": {
+        "ref565": "accessible",
+        "ref566": "accessible",
+        "ref567": "accessible",
+        "ref507": "accessible"
+      },
+      "viewbox": "0 0 760 250",
+      "labels": [
+        "Dune Networks",
+        "2009 Broadcom買収",
+        "Broadcom",
+        "Petra / Arad / Jericho",
+        "Leaba",
+        "Eyal Dagan / Ofer Iny",
+        "Cisco CHG",
+        "2016 チーム合流",
+        "Cisco社内構想",
+        "2014–2015",
+        "Silicon One",
+        "2019 Q100",
+        "人的経験の連続性 ≠ IP / RTL の継承"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 5,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "a56426008d64a3e74e58e5b81cab06e0e832b495c20513d128e58dd73fdbac93",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cross-106",
+      "path": "diagrams/fig-cross-106.html",
+      "placement_ids": [
+        "part-history",
+        "history-core",
+        "silicon-cross-family"
+      ],
+      "title": "HIST-01　ファブリックASIC識別名の製品横断比較（図106）",
+      "caption": "名称と機能が一致する組合せ。Nexusの製造プロセス・帯域および同一ダイは未証明。 [334] [335] [337]",
+      "refs": [
+        "ref334",
+        "ref335",
+        "ref337"
+      ],
+      "reference_status_from_metadata": {
+        "ref334": "not_checked",
+        "ref335": "not_checked",
+        "ref337": "not_checked"
+      },
+      "viewbox": "0 0 760 260",
+      "labels": [
+        "Nexus M1 / ASR9K Trident",
+        "共通識別名候補",
+        "OCTOPUS",
+        "Queue / FIA",
+        "SANTA CRUZ",
+        "Crossbar",
+        "60G / 90G（ASR9K公表値）",
+        "130nm（ASR9K公表値）",
+        "Nexus M2 / ASR9K Typhoon",
+        "共通識別名候補",
+        "SKYTRAIN",
+        "Queue / FIA",
+        "SACRAMENTO",
+        "Crossbar",
+        "60G / 220G（ASR9K公表値）",
+        "65nm（ASR9K公表値）"
+      ],
+      "quantitative_label_candidates": [
+        "60G / 90G（ASR9K公表値）",
+        "130nm（ASR9K公表値）",
+        "60G / 220G（ASR9K公表値）",
+        "65nm（ASR9K公表値）"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "f4b831f40d04d67eaf8ef7cda6c19bff2710111d1da0aaafca23b135f21010a3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cross-107",
+      "path": "diagrams/fig-cross-107.html",
+      "placement_ids": [
+        "part-history",
+        "history-core",
+        "silicon-cross-family"
+      ],
+      "title": "HIST-02　N7K-M224XP-23L：ポート群と内部デバイスの対応（図107）",
+      "caption": "公式dev-port-mapの論理グループを可視化。矢印はグループ関係で、検索エンジン間やSerDesの実配線ではない。 [334] [336]",
+      "refs": [
+        "ref334",
+        "ref336"
+      ],
+      "reference_status_from_metadata": {
+        "ref334": "not_checked",
+        "ref336": "not_checked"
+      },
+      "viewbox": "0 0 760 464",
+      "labels": [
+        "前面ポート 1–12",
+        "EDC ×3",
+        "4ポートごとのPHYS番号",
+        "GARUDA 0",
+        "MAC / Linksec候補",
+        "VALKYRIE 0/1",
+        "Rewrite",
+        "EUREKA 0",
+        "L2検索",
+        "LAMIRA 0",
+        "L3/L4検索",
+        "SKYTRAIN 0/1",
+        "QUEUE",
+        "前面ポート 13–24",
+        "EDC ×3",
+        "4ポートごとのPHYS番号",
+        "GARUDA 1",
+        "MAC / Linksec候補",
+        "VALKYRIE 2/3",
+        "Rewrite",
+        "EUREKA 1",
+        "L2検索",
+        "LAMIRA 1",
+        "L3/L4検索",
+        "SKYTRAIN 2/3",
+        "QUEUE",
+        "SACRAMENTO 0",
+        "共通クロスバー"
+      ],
+      "quantitative_label_candidates": [
+        "前面ポート 1–12",
+        "EDC ×3",
+        "4ポートごとのPHYS番号",
+        "前面ポート 13–24",
+        "EDC ×3",
+        "4ポートごとのPHYS番号"
+      ],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "4e4b8bd7985ddf47bd8496ab36f25720d12f2cd5b2670cfef01fab1d4f652d9c",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cross-108",
+      "path": "diagrams/fig-cross-108.html",
+      "placement_ids": [
+        "part-history",
+        "history-core",
+        "silicon-cross-family"
+      ],
+      "title": "HIST-03　Nexus 7018 M1/Fab1：CRC検出位置（図108）",
+      "caption": "受信LCが検出したCRCは受信LCだけの故障を意味しない。3段を切り分ける。 [335]",
+      "refs": [
+        "ref335"
+      ],
+      "reference_status_from_metadata": {
+        "ref335": "not_checked"
+      },
+      "viewbox": "0 0 760 108",
+      "labels": [
+        "送信M1 LC",
+        "OCTOPUS / Stage 1",
+        "FAB-1 XBAR",
+        "Santa Cruz ×2 / Stage 2",
+        "受信M1 LC",
+        "OCTOPUS / Stage 3",
+        "送信起点の障害候補",
+        "中段の障害候補",
+        "受信側でCRC検出"
+      ],
+      "quantitative_label_candidates": [
+        "OCTOPUS / Stage 1",
+        "Santa Cruz ×2 / Stage 2",
+        "OCTOPUS / Stage 3"
+      ],
+      "line_element_count": 1,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "38feab4b2fca1e5f30f0b918ea0cb76d40b72551e9da7000e07de730a2785c87",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat-fixed-notify",
+      "path": "diagrams/fig-cat-fixed-notify.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "cat-fixed-early"
+      ],
+      "title": "XL-01　サテライト・共有メモリ・通知リング",
+      "caption": "2900XL/3500XLの概念図。通知とデータ経路を分ける。satellite数は模式例であり個別SKUの個数ではない。 [520]",
+      "refs": [
+        "ref520"
+      ],
+      "reference_status_from_metadata": {
+        "ref520": "accessible"
+      },
+      "viewbox": "0 0 760 265",
+      "labels": [
+        "Notify ring (signaling)",
+        "Satellite",
+        "Port group",
+        "Satellite",
+        "Port group",
+        "Satellite",
+        "Port group",
+        "Switching fabric / memory",
+        "Cells / reference counter"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [],
+      "sha256": "26f9dcfb7591fce271237501f045e3987be8b27333987b1748eda9a47651bf88",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-35",
+      "path": "diagrams/fig-35.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "3750"
+      ],
+      "title": "C3K-01　初期HULC CPU・ASICの役割（図1）",
+      "caption": "機能分担を示す模式図。CPUとASIC間の破線は制御・例外処理、実線はポート／スタックの機能上の接続。通常のパケット転送はCPUを経由しない。物理接続や個数は機種依存。 [27] [28] [56]",
+      "refs": [
+        "ref27",
+        "ref28",
+        "ref56"
+      ],
+      "reference_status_from_metadata": {
+        "ref27": "not_checked",
+        "ref28": "not_checked",
+        "ref56": "accessible"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "制御・例外処理",
+        "YETI / CPU",
+        "SASQUATCH",
+        "L2/L3転送",
+        "Ethernet ports",
+        "Stack / Fabric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 3,
+      "mechanical_flags": [],
+      "sha256": "fb36190abb8f941c94d3e12930aea7c43e9f36ad57f3d9e1b7fb40fb6667a8c4",
+      "review_status": "edited_against_repository",
+      "review_note": "CPUを通常転送経路から区別するため破線と注記を追加。下向き矢印を機能接続線に変更。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-01",
+      "path": "diagrams/fig-01.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "hulc"
+      ],
+      "title": "C3K-02　HULCの名称階層（図2）",
+      "caption": "製品プラットフォームと採用ASICを区別。外枠はHULC関連の比較範囲で、全SKUの確定した包含関係ではない。LOTRとMIRAGE間の破線は二次引用に基づく派生関係。 [56] [410] [409] [412] [414]",
+      "refs": [
+        "ref56",
+        "ref410",
+        "ref409",
+        "ref412",
+        "ref414"
+      ],
+      "reference_status_from_metadata": {
+        "ref56": "accessible",
+        "ref410": "accessible",
+        "ref409": "accessible",
+        "ref412": "accessible",
+        "ref414": "accessible"
+      },
+      "viewbox": "0 0 760 295",
+      "labels": [
+        "DSBU",
+        "開発部門",
+        "HULC：共通設計基盤（定義は64641の二次引用）",
+        "LOTR",
+        "初代3750・SASQUATCH",
+        "PIXAR",
+        "3750-E / 3560-E・STRIDER / MADMAX",
+        "MIRAGE",
+        "EtherSwitch・LOTR派生",
+        "INCREDIBLES",
+        "3750-X系・FRU電源識別",
+        "PIXARとINCREDIBLESの包含関係は未確定",
+        "WALL-E：X世代のサービスモジュール名（筐体名ではない）"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 1,
+      "mechanical_flags": [],
+      "sha256": "fa9278f1ee3c7bb74b6a963a99f2d687d5e018676c15309c88f3d62dbfaa3a62",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "名称監査済みのHULC比較範囲と破線の定義を確認。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-02",
+      "path": "diagrams/fig-02.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "hulc"
+      ],
+      "title": "C3K-03　HULCソフトウェア・ハードウェア階層（図3）",
+      "caption": "論理階層。各モジュールの物理APIは未公開。 [120] [121] [123]",
+      "refs": [
+        "ref120",
+        "ref121",
+        "ref123"
+      ],
+      "reference_status_from_metadata": {
+        "ref120": "not_checked",
+        "ref121": "not_checked",
+        "ref123": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "Classic IOS",
+        "HFTM",
+        "L2/L3",
+        "HQATM",
+        "QoS/ACL",
+        "LED / Stack",
+        "管理",
+        "SASQUATCH / STRIDER",
+        "転送ASIC",
+        "PHY / PoE",
+        "ポート管理",
+        "MADMAX",
+        "Fabric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "16780df16077e14675d65f3e35346869228403511a015895ddcd62530fd63b04",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-03",
+      "path": "diagrams/fig-03.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "hulc"
+      ],
+      "title": "C3K-04　STRIDERとMADMAXの統合（図4）",
+      "caption": "48G＋4XG比較設計では5個から1個へ統合。ASIC消費電力90W→25W。 [120]",
+      "refs": [
+        "ref120"
+      ],
+      "reference_status_from_metadata": {
+        "ref120": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "STRIDER 0",
+        "STRIDER 1",
+        "STRIDER 2",
+        "STRIDER 3",
+        "MADMAX",
+        "分離型Fabric",
+        "STRIDER88G",
+        "単一物理ASIC"
+      ],
+      "quantitative_label_candidates": [
+        "STRIDER88G"
+      ],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "b45930bdccf365021a5f472c84bcd06e89333e20055441249b72d7b46c37cba1",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-04",
+      "path": "diagrams/fig-04.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "hulc"
+      ],
+      "title": "C3K-05　STRIDER88G内部構成（図5）",
+      "caption": "4データパスと2 FCを示す概念図。MICは2960-Sでは未使用。 [120]",
+      "refs": [
+        "ref120"
+      ],
+      "reference_status_from_metadata": {
+        "ref120": "not_checked"
+      },
+      "viewbox": "0 0 760 426",
+      "labels": [
+        "QSGMII ×12",
+        "XGXS ×4",
+        "PCIe ×1",
+        "HULC MIC",
+        "Network Interface",
+        "Supervisor Interface",
+        "Strider FC 0",
+        "ACL / lookup",
+        "Strider FC 1",
+        "ACL / lookup",
+        "Data Path 0",
+        "Data Path 1",
+        "Data Path 2",
+        "Data Path 3",
+        "TX Packet Buffer",
+        "2 MB",
+        "MADMAX Fabric"
+      ],
+      "quantitative_label_candidates": [
+        "QSGMII ×12",
+        "XGXS ×4",
+        "PCIe ×1",
+        "2 MB"
+      ],
+      "line_element_count": 16,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "70bd535caa962000ff9e2dd910012f122ea27e82f4ae500aa36ae5ea56ad70ed",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-05",
+      "path": "diagrams/fig-05.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "hulc"
+      ],
+      "title": "C3K-06　HULCから後期アクセススイッチへの採用系譜（図6）",
+      "caption": "HULCの関連製品を共通枠にまとめた。物理回路の直接継承、全SKUのHULC範囲、NG3KへのHULCコード継承は未確定。 [410] [412] [418] [416] [417] [56] [120] [402] [403] [404] [160] [347]",
+      "refs": [
+        "ref410",
+        "ref412",
+        "ref418",
+        "ref416",
+        "ref417",
+        "ref56",
+        "ref120",
+        "ref402",
+        "ref403",
+        "ref404",
+        "ref160",
+        "ref347"
+      ],
+      "reference_status_from_metadata": {
+        "ref410": "accessible",
+        "ref412": "accessible",
+        "ref418": "accessible",
+        "ref416": "accessible",
+        "ref417": "accessible",
+        "ref56": "accessible",
+        "ref120": "not_checked",
+        "ref402": "accessible",
+        "ref403": "accessible",
+        "ref404": "accessible",
+        "ref160": "not_checked",
+        "ref347": "not_checked"
+      },
+      "viewbox": "0 0 760 285",
+      "labels": [
+        "HULC：Classic IOS共通設計・関連実装",
+        "SASQUATCH",
+        "初代3750：LOTR",
+        "STRIDER + MADMAX",
+        "PIXAR（E）／INCREDIBLES（X系）",
+        "STRIDER88G",
+        "2960-S",
+        "STRIDER系ソフトウェア",
+        "2960-X / XR：ダイ未特定",
+        "NG3K：ARCHIMEDES（3650-48PS）／EDISON（共通ビルド）",
+        "DOPPLER",
+        "初代3850：UADP 1.0（公開世代名）"
+      ],
+      "quantitative_label_candidates": [
+        "STRIDER88G"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "bbe0c3b1a0187aea0f44a869c616f360ff4f9ae58a7d15f60920ae622eec249d",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "HULCとNG3Kの名称層、直接継承の留保を確認。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-06",
+      "path": "diagrams/fig-06.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "hulc"
+      ],
+      "title": "C3K-07　ASIC統合による電力比較（図7）",
+      "caption": "48G＋4XGの比較条件。装置全体の電力ではない。 [120]",
+      "refs": [
+        "ref120"
+      ],
+      "reference_status_from_metadata": {
+        "ref120": "not_checked"
+      },
+      "viewbox": "0 0 760 120",
+      "labels": [
+        "STRIDER-CR / MADMAX-CR構成",
+        "90 W",
+        "STRIDER88G",
+        "25 W"
+      ],
+      "quantitative_label_candidates": [
+        "90 W",
+        "STRIDER88G",
+        "25 W"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "c9fdc1ee2d0519ea18b167bbf015baaa77f8cfddf3cedf163aacc726c0f42006",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-51",
+      "path": "diagrams/fig-51.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "cat3k-detail"
+      ],
+      "title": "C3K-08　Catalyst 3Kのシリコン採用系譜（図51）",
+      "caption": "HULCは初期・後期Classic IOS世代にまたがる共通設計基盤。LOTRは初代3750の開発名。上段の太字は内部ASICコード（複数ASICを含む場合あり）。UADP 1.xは公開ASIC系列・世代名。初代3850のDOPPLERは開発者資料で確認。3650もUADP 1.x採用系列だが個別内部コードは未確定。横矢印は製品採用世代の推移、縦矢印は対応するソフトウェア・プラットフォームを示し、直接の回路継承や物理接続を示さない。 [347] [157] [160] [168]",
+      "refs": [
+        "ref347",
+        "ref157",
+        "ref160",
+        "ref168"
+      ],
+      "reference_status_from_metadata": {
+        "ref347": "not_checked",
+        "ref157": "not_checked",
+        "ref160": "not_checked",
+        "ref168": "not_checked"
+      },
+      "viewbox": "0 0 760 180",
+      "labels": [
+        "SASQUATCH",
+        "3560G / 3750G",
+        "STRIDER + MADMAX",
+        "3560/3750-E・X",
+        "DOPPLER",
+        "初代3850：UADP 1.0",
+        "Classic IOS",
+        "HULC関連実装",
+        "Classic IOS",
+        "HULC関連実装",
+        "IOS XE",
+        "NG3K（NGWC計画）"
+      ],
+      "quantitative_label_candidates": [
+        "3560G / 3750G"
+      ],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "160cda1d461dcfe4427bc511bbcdc98d0439956f1663242927ad2fc516dfcd29",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "横縦矢印の意味が明示されていることを確認。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-52",
+      "path": "diagrams/fig-52.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "cat3k-detail"
+      ],
+      "title": "C3K-09　初期3850-48のCPU・ASIC構成（図52）",
+      "caption": "初期48ポートモデルの論理構成。24ポート版は原則1 ASIC。PCIe接続・スタック接続を簡略化。 [156] [158] [160]",
+      "refs": [
+        "ref156",
+        "ref158",
+        "ref160"
+      ],
+      "reference_status_from_metadata": {
+        "ref156": "not_checked",
+        "ref158": "not_checked",
+        "ref160": "not_checked"
+      },
+      "viewbox": "0 0 760 280",
+      "labels": [
+        "CN6230",
+        "4-core MIPS64 / 800 MHz",
+        "DDR3 ECC / Flash",
+        "4 GB / 2 GB",
+        "UADP 1.0 #0",
+        "24×1GE + uplink group",
+        "UADP 1.0 #1",
+        "24×1GE + uplink group",
+        "Stack Interface",
+        "StackWise-480 / Spatial Reuse"
+      ],
+      "quantitative_label_candidates": [
+        "4-core MIPS64 / 800 MHz",
+        "4 GB / 2 GB",
+        "24×1GE + uplink group",
+        "24×1GE + uplink group"
+      ],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "c66d662a9a4edaf049c5f75c1e85b9fb4b6137712d2e789a45d62dcdfa44c2e2",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-53",
+      "path": "diagrams/fig-53.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "cat3k-detail"
+      ],
+      "title": "C3K-10　UADP 1.0 内部パケット処理（図53）",
+      "caption": "機能ブロックの論理図。IFC/EFCは物理的に同じASIC内。再投入経路やスタック経路は簡略化。 [158]",
+      "refs": [
+        "ref158"
+      ],
+      "reference_status_from_metadata": {
+        "ref158": "not_checked"
+      },
+      "viewbox": "0 0 760 335",
+      "labels": [
+        "Network IF / Ingress FIFO",
+        "IFC",
+        "Lookup / ACL / QoS",
+        "Packet Buffer",
+        "6 MB",
+        "SQS",
+        "Stack Queue Scheduler",
+        "EQS / AQM",
+        "Queue / Replication",
+        "Stack Interface",
+        "Remote switching",
+        "EFC / Rewrite",
+        "Egress processing",
+        "Recirculation",
+        "DTLS / Reassembly"
+      ],
+      "quantitative_label_candidates": [
+        "6 MB"
+      ],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "a8e0d05e6ad4cd71b1d7500bdbca2c27ac02845dab05ccbbc0e0dc0207b12de1",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-54",
+      "path": "diagrams/fig-54.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat-legacy",
+        "cat3k-detail"
+      ],
+      "title": "C3K-11　UADP 1.0 と 1.1 の物理ASIC・コア比較（図54）",
+      "caption": "コア数と物理ASIC数を分離。数値はCisco eBookの同一資料内比較。 [159]",
+      "refs": [
+        "ref159"
+      ],
+      "reference_status_from_metadata": {
+        "ref159": "not_checked"
+      },
+      "viewbox": "0 0 760 192",
+      "labels": [
+        "UADP 1.0",
+        "1 physical ASIC / 1 core",
+        "UADP 1.1",
+        "1 physical ASIC / 2 cores",
+        "Core 0",
+        "56 Gbps (公称)",
+        "Core 0",
+        "80 Gbps",
+        "Core 1",
+        "80 Gbps"
+      ],
+      "quantitative_label_candidates": [
+        "56 Gbps (公称)",
+        "80 Gbps",
+        "80 Gbps"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "13c7e84e5caa863e2e08a6d4753ed04bc1fdb95b03e49ece99a97f8d41c88cf4",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-37",
+      "path": "diagrams/fig-37.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat4500",
+        "4500"
+      ],
+      "title": "C45-01　Catalyst 4500 PPE / FFE（図9）",
+      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [2] [14]",
+      "refs": [
+        "ref2",
+        "ref14"
+      ],
+      "reference_status_from_metadata": {
+        "ref2": "not_checked",
+        "ref14": "accessible"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "Ingress port",
+        "PPE / FFE",
+        "転送処理",
+        "Supervisor switching path",
+        "Egress port"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "generic_caption_candidate"
+      ],
+      "sha256": "942ef15612877e87b8e808cf8c5f61da45a8401baade3333c243d641342e3dba",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-64",
+      "path": "diagrams/fig-64.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat4500",
+        "4500"
+      ],
+      "title": "C45-06　IPPとVFEの内部機能（図64）",
+      "caption": "公式システムメッセージで確認できる機能群。物理配置・処理順序・チップ間接続を示さない。 [214]",
+      "refs": [
+        "ref214"
+      ],
+      "reference_status_from_metadata": {
+        "ref214": "accessible"
+      },
+      "viewbox": "0 0 760 300",
+      "labels": [
+        "IPP — パケット処理",
+        "CIM / CPU IF",
+        "LLC / Link List",
+        "PFM / PLD FIFO",
+        "PRM / Rewrite",
+        "PSM / Statistics",
+        "TMM / TX Management",
+        "VFE — 転送判断",
+        "FL / Lookup",
+        "IC・IM / Ingress",
+        "L2 / L2 Processing",
+        "OC・OP / Egress",
+        "RM / Replication",
+        "SU・TQ / Statistics・Queue"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 0,
+      "mechanical_flags": [],
+      "sha256": "22f028015205d50713f8713a363d9d870ac3b317cf9e3bee637ce435916f7521",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-60",
+      "path": "diagrams/fig-60.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat4500",
+        "4500"
+      ],
+      "title": "C45-02　Sup7-EとSup7L-E：NetFlowの統合（図60）",
+      "caption": "BRKARC-3445 slides 35–36。機能ブロックの比較であり、NetFlowへフレーム本体が直列に流れることや、物理配線を示さない。 [197] [702]",
+      "refs": [
+        "ref197",
+        "ref702"
+      ],
+      "reference_status_from_metadata": {
+        "ref197": "unavailable",
+        "ref702": "accessible"
+      },
+      "viewbox": "0 0 760 205",
+      "labels": [
+        "Sup7-E",
+        "Packet Processor",
+        "Forwarding Engine",
+        "NetFlow ASIC",
+        "Sup7L-E",
+        "Packet Processor",
+        "Forwarding + NetFlow"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 3,
+      "mechanical_flags": [],
+      "sha256": "170d8c18a99a2a332981f9906cd14956224fa3cec5724ac8fc4e6f79d35c361d",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "NetFlowを直列経路とみなさないキャプションを確認。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-61",
+      "path": "diagrams/fig-61.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat4500",
+        "4500"
+      ],
+      "title": "C45-03　Sup8-E：有線転送と無線終端（図61）",
+      "caption": "各行は独立した機能群であり、左から右への接続順を示さない。 BRKARC-3445 p.34。機能グループを対比する図で、全配線は示さない。 [197] [702]",
+      "refs": [
+        "ref197",
+        "ref702"
+      ],
+      "reference_status_from_metadata": {
+        "ref197": "unavailable",
+        "ref702": "accessible"
+      },
+      "viewbox": "0 0 760 205",
+      "labels": [
+        "有線処理",
+        "Backplane",
+        "Packet Processor",
+        "Forwarding Engine",
+        "NetFlow ASIC",
+        "無線・制御",
+        "UADP / Wireless",
+        "Flex Uplink FPGA",
+        "CPU Glue Logic",
+        "Quad-core CPU"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 0,
+      "mechanical_flags": [],
+      "sha256": "5647ce359d39551c9cccacdc5bb7bb7befba16089b6985d344642f8536295505",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "有線と無線/制御の独立機能群として矢印がないことを確認。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-62",
+      "path": "diagrams/fig-62.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat4500",
+        "4500"
+      ],
+      "title": "C45-04　初期4500のStub ASIC（図62）",
+      "caption": "Cisco Doc 45640。ポート集約の模式図。 [203]",
+      "refs": [
+        "ref203"
+      ],
+      "reference_status_from_metadata": {
+        "ref203": "not_checked"
+      },
+      "viewbox": "0 0 760 205",
+      "labels": [
+        "ASTRO",
+        "8 × 10/100",
+        "ASTRO",
+        "SERDES",
+        "1G Backplane",
+        "NiceR / LEMANS",
+        "4 × GE / 8 × GE",
+        "NiceR / LEMANS",
+        "SERDES",
+        "Backplane"
+      ],
+      "quantitative_label_candidates": [
+        "8 × 10/100",
+        "1G Backplane",
+        "4 × GE / 8 × GE"
+      ],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "3df768027e6ae3d323f3f58c0adca6c056a918892015a1ca95a3799e8d66ecad",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-63",
+      "path": "diagrams/fig-63.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat4500",
+        "4500"
+      ],
+      "title": "C45-05　47xxラインカードの集約（図63）",
+      "caption": "BRKARC-3445 pp.30–32。グループごとの帯域は12Gbps、全ポート線速を意味しない。 [197] [702] [201]",
+      "refs": [
+        "ref197",
+        "ref702",
+        "ref201"
+      ],
+      "reference_status_from_metadata": {
+        "ref197": "unavailable",
+        "ref702": "accessible",
+        "ref201": "not_checked"
+      },
+      "viewbox": "0 0 760 205",
+      "labels": [
+        "WS-X4748-UPOE+E",
+        "48 × GE",
+        "4 × MACsec Stub",
+        "8 × 6G lane",
+        "48G / slot",
+        "WS-X4712-SFP+E",
+        "12 × SFP+",
+        "4 × MACsec Stub",
+        "8 × 6G lane",
+        "48G / slot"
+      ],
+      "quantitative_label_candidates": [
+        "48 × GE",
+        "4 × MACsec Stub",
+        "8 × 6G lane",
+        "48G / slot",
+        "12 × SFP+",
+        "4 × MACsec Stub",
+        "8 × 6G lane",
+        "48G / slot"
+      ],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "5c428d0ddb7de6790704e59611f6b2b66855f6cc9e9d59c628f52f7fb3073806",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat5000-bus",
+      "path": "diagrams/fig-cat5000-bus.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat5000-series",
+        "cat5000"
+      ],
+      "title": "C5K-01　共有バス・EARLの検索結果配布",
+      "caption": "受信LCがバスへ投入し、ヘッダはEARLへ、結果はresult busへ配布される。LCの送出・破棄は一例。矢印は論理経路であり物理配線やASIC個数の図ではない。 [520] [519]",
+      "refs": [
+        "ref520",
+        "ref519"
+      ],
+      "reference_status_from_metadata": {
+        "ref520": "accessible",
+        "ref519": "accessible"
+      },
+      "viewbox": "0 0 760 294",
+      "labels": [
+        "Supervisor / EARL",
+        "NMPは管理CPU",
+        "header ↑",
+        "Result bus / destination index",
+        "Shared switching bus / packet",
+        "Line card",
+        "Port ASIC / buffer",
+        "Line card",
+        "Port ASIC / buffer",
+        "Line card",
+        "Port ASIC / buffer",
+        "受信・バス投入 ↑",
+        "LTL/CBL → 送出",
+        "LTL/CBL → flush"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [],
+      "sha256": "b61900ae32c263a058eca07ad0c411ed5ab5808ce5f29d10ca0c179a3d8268b9",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-38",
+      "path": "diagrams/fig-38.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat6500",
+        "6500"
+      ],
+      "title": "C65-01　Sup720の主要ASIC機能（図10）",
+      "caption": "Sup720の主要機能を列挙した図。上下・左右の位置は信号経路、処理順序、物理チップ間接続を示さない。個別機能の範囲は資料で確認できる記述に限る。 [34]",
+      "refs": [
+        "ref34"
+      ],
+      "reference_status_from_metadata": {
+        "ref34": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "Pinnacle",
+        "Port ASIC",
+        "Superman",
+        "L2",
+        "Tycho",
+        "L3/L4",
+        "Hyperion",
+        "Fabric / Replication",
+        "Mistral",
+        "EOBC / Parser"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "cc641e9d1df619e0928cfd8ccb3c0b0253787695646877637e3b787cdb78f000",
+      "review_status": "edited_against_repository",
+      "review_note": "未確定のPinnacle→Superman/Tycho→Hyperion/Mistralの配線・処理順と読める矢印を削除。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-46",
+      "path": "diagrams/fig-46.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat6500",
+        "6500"
+      ],
+      "title": "C65-02　EARL世代と転送ASICの変遷（図46）",
+      "caption": "製品採用の比較。Sup1はEARL4、Sup1AはEARL5（個別ダイ未特定）。SUPERTYCHOは二次資料。 [35] [143] [145] [154] [456]",
+      "refs": [
+        "ref35",
+        "ref143",
+        "ref145",
+        "ref154",
+        "ref456"
+      ],
+      "reference_status_from_metadata": {
+        "ref35": "not_checked",
+        "ref143": "accessible",
+        "ref145": "accessible",
+        "ref154": "not_checked",
+        "ref456": "accessible"
+      },
+      "viewbox": "0 0 760 303",
+      "labels": [
+        "Sup1 / Sup1A • PFC",
+        "Sup2 • PFC2",
+        "Sup32 / 720 • PFC3",
+        "EARL4 / EARL5",
+        "LYRA / POLARIS",
+        "SUPERMAN / TYCHO",
+        "RSP720 • PFC3C",
+        "Sup2T • PFC4",
+        "Sup6T • PFC4-E",
+        "SUPERTYCHO (報告)",
+        "EUREKA / LAMIRA",
+        "L2/L3統合"
+      ],
+      "quantitative_label_candidates": [
+        "Sup2T • PFC4",
+        "Sup6T • PFC4-E"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "98b875b68e69cb526592e057557bd0c697044bd73bd22358ee2549127f98b91c",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-47",
+      "path": "diagrams/fig-47.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat6500",
+        "6500"
+      ],
+      "title": "C65-03　WS-X6748：ポートグループとファブリック（図47）",
+      "caption": "代表的な6748の機能接続。DFCによる検索経路は省略。 [35] [148]",
+      "refs": [
+        "ref35",
+        "ref148"
+      ],
+      "reference_status_from_metadata": {
+        "ref35": "not_checked",
+        "ref148": "not_checked"
+      },
+      "viewbox": "0 0 760 303",
+      "labels": [
+        "12 GE",
+        "12 GE",
+        "12 GE",
+        "12 GE",
+        "ROHINI 0",
+        "ROHINI 1",
+        "ROHINI 2",
+        "ROHINI 3",
+        "JANUS 0",
+        "JANUS 1",
+        "SSA 0 (20G)",
+        "SSA 1 (20G)"
+      ],
+      "quantitative_label_candidates": [
+        "12 GE",
+        "12 GE",
+        "12 GE",
+        "12 GE",
+        "SSA 0 (20G)",
+        "SSA 1 (20G)"
+      ],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "70dfc25de899ce7d57a90378eb85e64059f1a1cfcaf7042a0971c9bc24c9c441",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-48",
+      "path": "diagrams/fig-48.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat6500",
+        "6500"
+      ],
+      "title": "C65-04　WS-X6708：2ポート単位の集約（図48）",
+      "caption": "公開技術資料に基づく論理構成。全インスタンスの物理配線ではない。 [35] [141]",
+      "refs": [
+        "ref35",
+        "ref141"
+      ],
+      "reference_status_from_metadata": {
+        "ref35": "not_checked",
+        "ref141": "not_checked"
+      },
+      "viewbox": "0 0 760 375",
+      "labels": [
+        "10GE ×2",
+        "10GE ×2",
+        "10GE ×2",
+        "10GE ×2",
+        "R2D2 ×2",
+        "R2D2 ×2",
+        "R2D2 ×2",
+        "R2D2 ×2",
+        "TIANGANG",
+        "TIANGANG",
+        "TIANGANG",
+        "TIANGANG",
+        "METRO_ARGOS",
+        "METRO_ARGOS",
+        "SSA",
+        "SSA"
+      ],
+      "quantitative_label_candidates": [
+        "10GE ×2",
+        "10GE ×2",
+        "10GE ×2",
+        "10GE ×2",
+        "R2D2 ×2",
+        "R2D2 ×2",
+        "R2D2 ×2",
+        "R2D2 ×2"
+      ],
+      "line_element_count": 14,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "ef8e517080cb532ae6a0dd8f56720698e1d62f37dbf993ce502cd7279dde33b5",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-49",
+      "path": "diagrams/fig-49.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat6500",
+        "6500"
+      ],
+      "title": "C65-05　Sup2T：DBUS・RBUSとL2/L3検索（図49）",
+      "caption": "ELAMの観測点と機能関係。実配線を示さない。 [4]",
+      "refs": [
+        "ref4"
+      ],
+      "reference_status_from_metadata": {
+        "ref4": "accessible"
+      },
+      "viewbox": "0 0 760 303",
+      "labels": [
+        "入力ヘッダ / DBUS",
+        "EUREKA：L2",
+        "LAMIRA：L3/L4",
+        "RBUS：検索結果・rewrite情報",
+        "ポート / fabric側処理"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 4,
+      "mechanical_flags": [],
+      "sha256": "77a6a6e442b269aa1db8537d3841e1f6eb6335e23092741d50e44928151475ee",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-50",
+      "path": "diagrams/fig-50.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat6500",
+        "6500"
+      ],
+      "title": "C65-06　Sup6T：FIREとPFC4-Eの分業（図50）",
+      "caption": "ヘッダ処理往復を時系列で示す概念図。ペイロードはFIREに保持。 [145]",
+      "refs": [
+        "ref145"
+      ],
+      "reference_status_from_metadata": {
+        "ref145": "accessible"
+      },
+      "viewbox": "0 0 760 447",
+      "labels": [
+        "PHY / Port ASIC",
+        "FIRE：payload buffer",
+        "Inband FPGA / header",
+        "PFC4-E：L2/L3・ACL・NetFlow",
+        "FIRE：結果適用 / fabric header",
+        "Switch Fabric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 5,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "60cf403ea4761a998960145f719af261c32cb13a6ed8e728d3f536ed2015a1e7",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-109",
+      "path": "diagrams/fig-cat9k-109.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-access"
+      ],
+      "title": "C9K-01　9200L-48PXG-4XのASIC割当（図109）",
+      "caption": "論理グループ図。実配線ではない。 [183]",
+      "refs": [
+        "ref183"
+      ],
+      "reference_status_from_metadata": {
+        "ref183": "not_checked"
+      },
+      "viewbox": "0 0 760 280",
+      "labels": [
+        "1–40",
+        "ASIC1側",
+        "41–48",
+        "ASIC0側",
+        "UADP mini #1",
+        "Core0 / uplink×2",
+        "UADP mini #0",
+        "Core0 / uplink×2",
+        "内部Stack IF",
+        "40Gリング×2"
+      ],
+      "quantitative_label_candidates": [
+        "Core0 / uplink×2",
+        "Core0 / uplink×2",
+        "40Gリング×2"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "3c9ad26ca27a7866d0602b3bfbce22cdef49f5d31ff1b4785917f6461650f01e",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-110",
+      "path": "diagrams/fig-cat9k-110.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-stack"
+      ],
+      "title": "C9K-02　9300X-48HXと24HXの構成差（図110）",
+      "caption": "機種比較図。左列は48HX、右列は24HX。各列のポート数・ASIC数・uplink割当の対応を示し、物理接続・パケット転送順序ではない。 [182]",
+      "refs": [
+        "ref182"
+      ],
+      "reference_status_from_metadata": {
+        "ref182": "accessible"
+      },
+      "viewbox": "0 0 760 280",
+      "labels": [
+        "48HX",
+        "48×10G",
+        "24HX",
+        "24×10G",
+        "2 × UADP 2.0sec",
+        "24ポート/ASIC",
+        "1 × UADP 2.0sec",
+        "24ポート/ASIC",
+        "最大4×100G uplink",
+        "2本/ASIC",
+        "最大2×100G uplink",
+        "1 ASIC"
+      ],
+      "quantitative_label_candidates": [
+        "48×10G",
+        "24×10G",
+        "2 × UADP 2.0sec",
+        "24ポート/ASIC",
+        "1 × UADP 2.0sec",
+        "24ポート/ASIC",
+        "最大4×100G uplink",
+        "最大2×100G uplink"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "d6bafc177d477d78c80ff029825fb5f580c3d780359c0abdc220726cad3bb03d",
+      "review_status": "edited_against_repository",
+      "review_note": "左右の列の境界に描かれていた無意味な矢印を削除、比較の対応を明記。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-111",
+      "path": "diagrams/fig-cat9k-111.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-modular"
+      ],
+      "title": "C9K-03　9400の集中型転送（図111）",
+      "caption": "機能階層。Stubの物理型番は未確定。 [341]",
+      "refs": [
+        "ref341"
+      ],
+      "reference_status_from_metadata": {
+        "ref341": "accessible"
+      },
+      "viewbox": "0 0 760 360",
+      "labels": [
+        "Line card",
+        "Ethernet PHY",
+        "Stub ASIC",
+        "PHY集約・転送検索なし",
+        "Backplane",
+        "スロット接続",
+        "Supervisor",
+        "3 × UADP"
+      ],
+      "quantitative_label_candidates": [
+        "3 × UADP"
+      ],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "f86ab9c722c6ac1e23a39b0f3e28f7ad9355052e6d217f25748c1b67eaa189fb",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-112",
+      "path": "diagrams/fig-cat9k-112.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-modular"
+      ],
+      "title": "C9K-04　9400 Supervisor世代比較（図112）",
+      "caption": "比較図。帯域の方向定義に注意。 [341]",
+      "refs": [
+        "ref341"
+      ],
+      "reference_status_from_metadata": {
+        "ref341": "accessible"
+      },
+      "viewbox": "0 0 760 200",
+      "labels": [
+        "SUP-1系列",
+        "UADP 2.0 XL ×3",
+        "SUP-2系列",
+        "UADP 3.0sec ×3",
+        "リング",
+        "6×60G / 360G",
+        "直接P2P",
+        "1.6T公称"
+      ],
+      "quantitative_label_candidates": [
+        "UADP 2.0 XL ×3",
+        "UADP 3.0sec ×3",
+        "6×60G / 360G"
+      ],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "ebcb2eec5c087e990df439e6c48ac771f7f9609e522cdfade407d706623228d6",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-115",
+      "path": "diagrams/fig-cat9k-115.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-stub-path"
+      ],
+      "title": "C9K-05　C9400：Gig1/0/13の内部データパス（図115）",
+      "caption": "公式TACの診断例。逆方向も存在し、OCIは別の制御経路。 [349]",
+      "refs": [
+        "ref349"
+      ],
+      "reference_status_from_metadata": {
+        "ref349": "not_checked"
+      },
+      "viewbox": "0 0 760 332",
+      "labels": [
+        "Gig1/0/13",
+        "前面ポート",
+        "Stub ASIC 0 / NIF MAC 23",
+        "port12・IQS・AQM",
+        "SLI MAC 9",
+        "アクティブSupervisor側へのリンク",
+        "Supervisor ASIC 1 / core 0",
+        "port12・MAC0・転送検索"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 3,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "c9652d0d719359b984eb827e730d2d6b1bfef34f526ccc726858988a592b7022",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-116",
+      "path": "diagrams/fig-cat9k-116.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-stub-path"
+      ],
+      "title": "C9K-06　C9400：データリンクと制御リンクの役割（図116）",
+      "caption": "機能関係の図でありSLIとOCIは直列ではない。 [349]",
+      "refs": [
+        "ref349"
+      ],
+      "reference_status_from_metadata": {
+        "ref349": "not_checked"
+      },
+      "viewbox": "0 0 760 252",
+      "labels": [
+        "Line card Stub ASIC",
+        "ローカルキュー・ポート状態",
+        "SLI / OCI",
+        "データ経路と帯域外フロー制御を分離",
+        "Supervisor UADP",
+        "転送判定・キュー・輻輳管理"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "3c77611c2c8669e2ea4bcb9d5883f9413b4fb9d1fa5238aedae3f934983b1c7c",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-113",
+      "path": "diagrams/fig-cat9k-113.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-core"
+      ],
+      "title": "C9K-07　9600 Supervisorの構成変化（図113）",
+      "caption": "比較図。Q200の6スライスは白書の性能記載。 [12]",
+      "refs": [
+        "ref12"
+      ],
+      "reference_status_from_metadata": {
+        "ref12": "accessible"
+      },
+      "viewbox": "0 0 760 280",
+      "labels": [
+        "SUP-1",
+        "3 × UADP 3.0",
+        "SUP-2",
+        "1 × Q200",
+        "6コア",
+        "ASIC間接続",
+        "6スライス",
+        "内蔵クロスバー / VOQ",
+        "4.8T",
+        "片方向相当",
+        "12.8T",
+        "片方向相当"
+      ],
+      "quantitative_label_candidates": [
+        "3 × UADP 3.0",
+        "1 × Q200",
+        "6コア",
+        "4.8T",
+        "12.8T"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "474870cbcbba4ca19bca708838b50dc97e6ccc794922a364dcee55ca9f15f8d6",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-119",
+      "path": "diagrams/fig-cat9k-119.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-phy-crypto"
+      ],
+      "title": "C9K-08　C9600-LC-40YL4CD：Supervisor別の暗号処理（図119）",
+      "caption": "同じLCでも暗号処理担当が変化する。 [12]",
+      "refs": [
+        "ref12"
+      ],
+      "reference_status_from_metadata": {
+        "ref12": "accessible"
+      },
+      "viewbox": "0 0 760 261",
+      "labels": [
+        "SUP-1 / UADP 3.0",
+        "内蔵 LAN MACsec",
+        "CDR5M",
+        "暗号機能をバイパス",
+        "Front panel",
+        "Ethernet",
+        "SUP-2 / Q200",
+        "暗号エンジンなし",
+        "CDR5M",
+        "LAN / WAN MACsec",
+        "Front panel",
+        "Ethernet"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "c980347f24447eb8df7a8b01538fd8cb18b359797b1d37d6fea442eaa105aefb",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-117",
+      "path": "diagrams/fig-cat9k-117.html",
+      "placement_ids": [
+        "part-products",
+        "campus",
+        "cat9000",
+        "cat9k-ring-ie"
+      ],
+      "title": "C9K-09　StackWiseのレジスタ観測点（図117）",
+      "caption": "診断観測点の階層。物理回路の直列接続を示すものではない。 [350]",
+      "refs": [
+        "ref350"
+      ],
+      "reference_status_from_metadata": {
+        "ref350": "not_checked"
+      },
+      "viewbox": "0 0 760 332",
+      "labels": [
+        "SIF / RAC",
+        "リング制御・挿入・コピー",
+        "PBC ↔ SIF",
+        "エラー・破棄カウンタ",
+        "SerDes HSS / PMA",
+        "マクロ・チャネル状態",
+        "CRC",
+        "データ／書換関連の異常"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 3,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "efd0928b3db0182da3cc07033bd73cee8a201d265a712b2af284abb0ac3eec1d",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-78",
+      "path": "diagrams/fig-nexus-78.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fex",
+        "nexus-fex"
+      ],
+      "title": "FEX-01　2148T：ホストASICとアップリンク集約（図78）",
+      "caption": "PDF p.3の診断ポートマッピングを概念化。ASIC 0–5は各8 HIF、ASIC 6は上り側。矢印は集約関係を示し片方向転送を意味しない。ASIC 6の物理型番は未確定。 [262]",
+      "refs": [
+        "ref262"
+      ],
+      "reference_status_from_metadata": {
+        "ref262": "accessible"
+      },
+      "viewbox": "0 0 760 265",
+      "labels": [
+        "Fabric 10G ×4",
+        "ASIC 6",
+        "アップリンク集約",
+        "ASIC 0",
+        "8 × 1G",
+        "ASIC 1",
+        "8 × 1G",
+        "ASIC 2",
+        "8 × 1G",
+        "ASIC 3",
+        "8 × 1G",
+        "ASIC 4",
+        "8 × 1G",
+        "ASIC 5",
+        "8 × 1G"
+      ],
+      "quantitative_label_candidates": [
+        "Fabric 10G ×4",
+        "8 × 1G",
+        "8 × 1G",
+        "8 × 1G",
+        "8 × 1G",
+        "8 × 1G",
+        "8 × 1G"
+      ],
+      "line_element_count": 14,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "712d5845ab931774d48abedd65a92775b46563db653ff6f807a1aba22f48f2f5",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-79",
+      "path": "diagrams/fig-nexus-79.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fixed",
+        "nexus-fixed"
+      ],
+      "title": "NFIX-01　Nexus 5500：UPCとUCF（図79）",
+      "caption": "各UPC間の転送はUCF経由。論理接続図。 [264] [263]",
+      "refs": [
+        "ref264",
+        "ref263"
+      ],
+      "reference_status_from_metadata": {
+        "ref264": "not_checked",
+        "ref263": "not_checked"
+      },
+      "viewbox": "0 0 760 265",
+      "labels": [
+        "Port group",
+        "8 × 10G/FC",
+        "Port group",
+        "8 × 10G/FC",
+        "UPC 0",
+        "専用12G/port",
+        "UPC n",
+        "専用12G/port",
+        "UCF",
+        "単段クロスバー / scheduler"
+      ],
+      "quantitative_label_candidates": [
+        "8 × 10G/FC",
+        "8 × 10G/FC",
+        "専用12G/port",
+        "専用12G/port"
+      ],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "338f72dfb216c100b4609ba735f83146031b65393fd440074783f246d14104ea",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-80",
+      "path": "diagrams/fig-nexus-80.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fixed",
+        "nexus-fixed"
+      ],
+      "title": "NFIX-02　BIGSUR：UPC単位のパケットメモリ（図80）",
+      "caption": "入力・出力に分割された共有バッファ。 [266]",
+      "refs": [
+        "ref266"
+      ],
+      "reference_status_from_metadata": {
+        "ref266": "not_checked"
+      },
+      "viewbox": "0 0 760 265",
+      "labels": [
+        "12 × 10G または 3 × 40G",
+        "BIGSUR / UPC",
+        "Ingress",
+        "16 MB",
+        "Egress",
+        "9 MB"
+      ],
+      "quantitative_label_candidates": [
+        "12 × 10G または 3 × 40G",
+        "16 MB",
+        "9 MB"
+      ],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "4817a534d0aa89f897c23b4b9138058c0cac966c825b9d6f1654201fe1dd6333",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-91",
+      "path": "diagrams/fig-nexus-91.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fixed",
+        "nexus-fixed"
+      ],
+      "title": "NFIX-03　Nexus 3400系列の商用ASIC分岐（図91）",
+      "caption": "同じNexus 3400系列でも異なるシリコン。型番末尾からASICを推測しない。 [297] [299]",
+      "refs": [
+        "ref297",
+        "ref299"
+      ],
+      "reference_status_from_metadata": {
+        "ref297": "not_checked",
+        "ref299": "not_checked"
+      },
+      "viewbox": "0 0 760 184",
+      "labels": [
+        "34180YC / 3464C",
+        "Barefoot Tofino：プログラマブル転送",
+        "3408-S / 3432D-S",
+        "Innovium Teralynx：マザーボード実装"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "59d49b39d74adb8225e68d947f577f456d57b972a4a67ed9179d2a3ab41eaeae",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-97",
+      "path": "diagrams/fig-nexus-97.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fixed",
+        "nexus3k-xgs"
+      ],
+      "title": "NFIX-04　3132C-Zと34180YCの共通基板（図97）",
+      "caption": "2製品の対比。横方向は別装置であり相互接続ではない。 [310]",
+      "refs": [
+        "ref310"
+      ],
+      "reference_status_from_metadata": {
+        "ref310": "not_checked"
+      },
+      "viewbox": "0 0 760 259",
+      "labels": [
+        "Chimay CPU / Xeon",
+        "Leffe 管理I/O",
+        "Haggan / Trident 3",
+        "Boddington / Tofino",
+        "32×100G + 2×10G",
+        "48×10/25G + 6×100G",
+        "BearValley ×3"
+      ],
+      "quantitative_label_candidates": [
+        "32×100G + 2×10G",
+        "48×10/25G + 6×100G",
+        "BearValley ×3"
+      ],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "c3f668b15b1861fca3f40e51c5deb70c8e6eb02e2ab9792e4fd6efe309b72e69",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-98",
+      "path": "diagrams/fig-nexus-98.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fixed",
+        "nexus3k-xgs"
+      ],
+      "title": "NFIX-05　3264C-E：Tomahawk2内部パイプとMACsec（図98）",
+      "caption": "パイプと前面ポートは論理的分類。正確な配線は原資料スライド28参照。 [309]",
+      "refs": [
+        "ref309"
+      ],
+      "reference_status_from_metadata": {
+        "ref309": "not_checked"
+      },
+      "viewbox": "0 0 760 259",
+      "labels": [
+        "Tyskie / Xeon",
+        "MIFPGA 0/1・CPLD",
+        "Pipe 0",
+        "1.6T / 10.5MB",
+        "Pipe 1",
+        "1.6T / 10.5MB",
+        "Pipe 2",
+        "1.6T / 10.5MB",
+        "Pipe 3",
+        "1.6T / 10.5MB",
+        "48×100G",
+        "BearValley×8 → 16×100G"
+      ],
+      "quantitative_label_candidates": [
+        "1.6T / 10.5MB",
+        "1.6T / 10.5MB",
+        "1.6T / 10.5MB",
+        "1.6T / 10.5MB",
+        "48×100G",
+        "BearValley×8 → 16×100G"
+      ],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "c1203243c4308202573739808b3cabc4b70e693c7727d844712480eb9544a2d2",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-99",
+      "path": "diagrams/fig-nexus-99.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fixed",
+        "nexus3k-deep"
+      ],
+      "title": "NFIX-06　Monticello CRの3分割バッファ（図99）",
+      "caption": "各グループ16ポート。ポート番号は原資料スライド64参照。 [309]",
+      "refs": [
+        "ref309"
+      ],
+      "reference_status_from_metadata": {
+        "ref309": "not_checked"
+      },
+      "viewbox": "0 0 760 259",
+      "labels": [
+        "Decision Engine / Admission Control",
+        "Buffer 0",
+        "6MB",
+        "Buffer 1",
+        "6MB",
+        "Buffer 2",
+        "6MB",
+        "ReWrite / 16 ports",
+        "ReWrite / 16 ports",
+        "ReWrite / 16 ports"
+      ],
+      "quantitative_label_candidates": [
+        "6MB",
+        "6MB",
+        "6MB"
+      ],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "5e1d10f6bbb5955ecefe49e82ee1550bafc1b18dc2cfea23412286849d8c916a",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-100",
+      "path": "diagrams/fig-nexus-100.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc-fixed",
+        "nexus3k-deep"
+      ],
+      "title": "NFIX-07　Redcastle：3636C-R内部ファブリック（図100）",
+      "caption": "各Jericho+は両XBARに接続。MACsec側は第4 ASIC。概念図。 [310] [309]",
+      "refs": [
+        "ref310",
+        "ref309"
+      ],
+      "reference_status_from_metadata": {
+        "ref310": "not_checked",
+        "ref309": "not_checked"
+      },
+      "viewbox": "0 0 760 342",
+      "labels": [
+        "Redcastle CPU Board / Broadwell-DE",
+        "XBAR1",
+        "XBAR2",
+        "Jericho+ 1",
+        "4GB GDDR5",
+        "Jericho+ 2",
+        "4GB GDDR5",
+        "Jericho+ 3",
+        "4GB GDDR5",
+        "Jericho+ 4",
+        "4GB GDDR5",
+        "28×100G",
+        "BearValley×4 → 8×100G"
+      ],
+      "quantitative_label_candidates": [
+        "4GB GDDR5",
+        "4GB GDDR5",
+        "4GB GDDR5",
+        "4GB GDDR5",
+        "28×100G",
+        "BearValley×4 → 8×100G"
+      ],
+      "line_element_count": 3,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "5ed9b1da1efd00846da932b932796b22f5887d059fdcd4e19e3d0a2cc8849435",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-59",
+      "path": "diagrams/fig-59.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus67"
+      ],
+      "title": "N7K-01　Nexus 7000のラインカード別ELAM ASIC（図59）",
+      "caption": "ラインカードの選択肢を並べた機能比較。同一シャーシ内での混載可否・物理接続を示す図ではない。 [3] [190] [191] [192] [194] [193]",
+      "refs": [
+        "ref3",
+        "ref190",
+        "ref191",
+        "ref192",
+        "ref194",
+        "ref193"
+      ],
+      "reference_status_from_metadata": {
+        "ref3": "accessible",
+        "ref190": "not_checked",
+        "ref191": "not_checked",
+        "ref192": "not_checked",
+        "ref194": "not_checked",
+        "ref193": "not_checked"
+      },
+      "viewbox": "0 0 760 258",
+      "labels": [
+        "F1",
+        "ORION",
+        "F2",
+        "CLIPPER",
+        "F3",
+        "FLANKER",
+        "M1 / M2",
+        "EUREKA",
+        "M3",
+        "F4",
+        "Distributed switching / Fabric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 10,
+      "mechanical_flags": [],
+      "sha256": "09e111aa3d6a33139e9af8f76bf56229edea6a471a27dfe052a0ab7a6c158004",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-81",
+      "path": "diagrams/fig-nexus-81.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus67"
+      ],
+      "title": "N7K-02　Nexus 7000 M2：転送・複製・ファブリック（図81）",
+      "caption": "M2の機能分担。物理配線・チップ数を示す図ではない。 [276] [277]",
+      "refs": [
+        "ref276",
+        "ref277"
+      ],
+      "reference_status_from_metadata": {
+        "ref276": "not_checked",
+        "ref277": "not_checked"
+      },
+      "viewbox": "0 0 760 435",
+      "labels": [
+        "Port MAC / LinkSec",
+        "L2 / L3 Forwarding Engine",
+        "Replication Engine",
+        "VOQ / credit",
+        "Local Fabric 2",
+        "Chassis crossbar modules"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "39af461486129e4a35a53c5c6dc9f8bd9c8ad3fd88b7d8130e01cb883e666c4e",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-82",
+      "path": "diagrams/fig-nexus-82.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus67"
+      ],
+      "title": "N7K-03　Nexus 7000：ファブリック世代とLC上限（図82）",
+      "caption": "LC側ファブリック上限があり、Fab2への交換のみでM1が高速化するわけではない。矢印は比較関係。 [276]",
+      "refs": [
+        "ref276"
+      ],
+      "reference_status_from_metadata": {
+        "ref276": "not_checked"
+      },
+      "viewbox": "0 0 760 180",
+      "labels": [
+        "M1",
+        "80G",
+        "M2",
+        "240G",
+        "F2/F2e",
+        "480G",
+        "Fab1",
+        "46G ×5",
+        "Fab2",
+        "110G ×5"
+      ],
+      "quantitative_label_candidates": [
+        "80G",
+        "240G",
+        "480G",
+        "46G ×5",
+        "110G ×5"
+      ],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "2505e132e722116ecb14af7bd0b65ecfa2b335c071bf4c7f27d929c7325a1b2b",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-88",
+      "path": "diagrams/fig-nexus-88.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus67"
+      ],
+      "title": "N7K-04　M3カード：物理転送ASIC数（図88）",
+      "caption": "VDC資料に基づく。ELAM資料の48ポートカードにおける各12ポート表記は不一致。 [288] [193]",
+      "refs": [
+        "ref288",
+        "ref193"
+      ],
+      "reference_status_from_metadata": {
+        "ref288": "not_checked",
+        "ref193": "not_checked"
+      },
+      "viewbox": "0 0 760 267",
+      "labels": [
+        "48×10G：M348XP",
+        "24×10G 0",
+        "24×10G 1",
+        "24×40G：M324FQ",
+        "6×40G 0",
+        "6×40G 1",
+        "6×40G 2",
+        "6×40G 3",
+        "12×100G：M312CQ",
+        "2×100G 0",
+        "2×100G 1",
+        "2×100G 2",
+        "2×100G 3",
+        "2×100G 4",
+        "2×100G 5"
+      ],
+      "quantitative_label_candidates": [
+        "48×10G：M348XP",
+        "24×10G 0",
+        "24×10G 1",
+        "24×40G：M324FQ",
+        "6×40G 0",
+        "6×40G 1",
+        "6×40G 2",
+        "6×40G 3",
+        "12×100G：M312CQ",
+        "2×100G 0",
+        "2×100G 1",
+        "2×100G 2",
+        "2×100G 3",
+        "2×100G 4",
+        "2×100G 5"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "260a49179adc0ce16679172fda9447be1206aecc09690f2d30757382166cf051",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-89",
+      "path": "diagrams/fig-nexus-89.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus67"
+      ],
+      "title": "N7K-05　F3カード：物理ASICのポート分担（図89）",
+      "caption": "各ブロックは物理ASIC。VDC設定ガイド記載のグループ構成。 [288]",
+      "refs": [
+        "ref288"
+      ],
+      "reference_status_from_metadata": {
+        "ref288": "not_checked"
+      },
+      "viewbox": "0 0 760 267",
+      "labels": [
+        "N7K-F312FQ-25：12×40G",
+        "2×40G 0",
+        "2×40G 1",
+        "2×40G 2",
+        "2×40G 3",
+        "2×40G 4",
+        "2×40G 5",
+        "N77-F312CK-26：12×100G",
+        "100G 0",
+        "100G 1",
+        "100G 2",
+        "100G 3",
+        "100G 4",
+        "100G 5",
+        "100G 6",
+        "100G 7",
+        "100G 8",
+        "100G 9",
+        "100G 10",
+        "100G 11",
+        "N77-F348XP-23：48×10G",
+        "8×10G 0",
+        "8×10G 1",
+        "8×10G 2",
+        "8×10G 3",
+        "8×10G 4",
+        "8×10G 5"
+      ],
+      "quantitative_label_candidates": [
+        "N7K-F312FQ-25：12×40G",
+        "2×40G 0",
+        "2×40G 1",
+        "2×40G 2",
+        "2×40G 3",
+        "2×40G 4",
+        "2×40G 5",
+        "N77-F312CK-26：12×100G",
+        "100G 0",
+        "100G 1",
+        "100G 2",
+        "100G 3",
+        "100G 4",
+        "100G 5",
+        "100G 6",
+        "100G 7",
+        "100G 8",
+        "100G 9",
+        "100G 10",
+        "100G 11",
+        "N77-F348XP-23：48×10G",
+        "8×10G 0",
+        "8×10G 1",
+        "8×10G 2",
+        "8×10G 3",
+        "8×10G 4",
+        "8×10G 5"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "19710f989e272d39dea6ec4539228d71b9471e6910b058dfc7394df8434afb49",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-90",
+      "path": "diagrams/fig-nexus-90.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus67"
+      ],
+      "title": "N7K-06　SupervisorのCPU構成（図90）",
+      "caption": "物理CPUコアの比較。ボックスはCPUパッケージではない。 [289] [290]",
+      "refs": [
+        "ref289",
+        "ref290"
+      ],
+      "reference_status_from_metadata": {
+        "ref289": "not_checked",
+        "ref290": "not_checked"
+      },
+      "viewbox": "0 0 760 350",
+      "labels": [
+        "Sup1：1.66GHz / 8GB",
+        "Core 0",
+        "Core 1",
+        "Sup2：2.13GHz / 12GB",
+        "Core 0",
+        "Core 1",
+        "Core 2",
+        "Core 3",
+        "Sup2E：2.13GHz / 32GB（2ソケット）",
+        "Core 0",
+        "Core 1",
+        "Core 2",
+        "Core 3",
+        "Core 4",
+        "Core 5",
+        "Core 6",
+        "Core 7",
+        "Sup3E：2GHz / 64GB（Broadwell DE）",
+        "Core 0",
+        "Core 1",
+        "Core 2",
+        "Core 3",
+        "Core 4",
+        "Core 5",
+        "Core 6",
+        "Core 7"
+      ],
+      "quantitative_label_candidates": [
+        "Sup1：1.66GHz / 8GB",
+        "Sup2：2.13GHz / 12GB",
+        "Sup2E：2.13GHz / 32GB（2ソケット）",
+        "Sup3E：2GHz / 64GB（Broadwell DE）"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "74ec19a9291f788ea3795730bed2d47a4d54a1c39d2cd75ade99a83537f11e5d",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-103",
+      "path": "diagrams/fig-nexus-103.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus7k-silicon"
+      ],
+      "title": "N7K-07　M系分離型転送エンジンの役割（図103）",
+      "caption": "識別名と機能の対応。各段は機能分類であり、物理配線・検索順序を示さない。 [323] [324] [194] [326]",
+      "refs": [
+        "ref323",
+        "ref324",
+        "ref194",
+        "ref326"
+      ],
+      "reference_status_from_metadata": {
+        "ref323": "not_checked",
+        "ref324": "not_checked",
+        "ref194": "not_checked",
+        "ref326": "not_checked"
+      },
+      "viewbox": "0 0 760 310",
+      "labels": [
+        "R2D2 / MAC",
+        "ポート受信・送信",
+        "OCTOPUS",
+        "データ保持・仲裁",
+        "EUREKA",
+        "L2検索",
+        "LAMIRA",
+        "L3/L4検索",
+        "MAC Table",
+        "L2検索資源",
+        "CL TCAM",
+        "ACL/QoS",
+        "FIB / ADJ",
+        "L3検索資源",
+        "METROPOLIS",
+        "リライト機能",
+        "SANTA-CRUZ",
+        "ファブリック"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "86565d3a9706c59c70a76d5ec75be0274999f6bcdd65792c83648c3bc35dec4a",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-104",
+      "path": "diagrams/fig-nexus-104.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus7k-silicon"
+      ],
+      "title": "N7K-08　F2eとF3のSoC資源比較（図104）",
+      "caption": "FIBはSoC間で複製されるため、SoC数を乗じた値がカードの経路収容数とはならない。 [326] [329]",
+      "refs": [
+        "ref326",
+        "ref329"
+      ],
+      "reference_status_from_metadata": {
+        "ref326": "not_checked",
+        "ref329": "not_checked"
+      },
+      "viewbox": "0 0 760 238",
+      "labels": [
+        "CLIPPER / F2e",
+        "4×10G / 60Mpps",
+        "FLANKER / F3",
+        "最大1×100G / 148Mpps",
+        "MAC 16K",
+        "FIB IPv4 32K・IPv6 16K",
+        "MAC 64K",
+        "FIB IPv4 64K・IPv6 32K",
+        "CL TCAM 16K",
+        "SoC当たり",
+        "CL TCAM 16K",
+        "SoC当たり"
+      ],
+      "quantitative_label_candidates": [
+        "4×10G / 60Mpps",
+        "最大1×100G / 148Mpps"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "d7a21341becae5937601f6c4e03f6cffbccf61ad25b0d5c9f3111282798c8595",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-105",
+      "path": "diagrams/fig-nexus-105.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc7k",
+        "nexus7k-silicon"
+      ],
+      "title": "N7K-09　Nexus 7000と7700の3段クロスバー（図105）",
+      "caption": "2段目はFM上、1・3段目はLC上。実装帯域はLC世代による制約を受ける。 [326]",
+      "refs": [
+        "ref326"
+      ],
+      "reference_status_from_metadata": {
+        "ref326": "not_checked"
+      },
+      "viewbox": "0 0 760 238",
+      "labels": [
+        "7000 入力LC",
+        "Fabric ASIC ×1（図示例）",
+        "7700 入力LC",
+        "Fabric ASIC ×2（図示例）",
+        "Fabric 2 ×5 FM",
+        "110G/slot/FM → 550G",
+        "Fabric 2 ×6 FM",
+        "220G/slot/FM → 1.32T",
+        "7000 出力LC",
+        "第3段",
+        "7700 出力LC",
+        "第3段"
+      ],
+      "quantitative_label_candidates": [
+        "Fabric ASIC ×1（図示例）",
+        "Fabric ASIC ×2（図示例）",
+        "Fabric 2 ×5 FM",
+        "110G/slot/FM → 550G",
+        "Fabric 2 ×6 FM",
+        "220G/slot/FM → 1.32T"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "ac43eb62b2c77d452535fcf99cf6445b2108b6a10d02d21711cce0edcc1fb801",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-83",
+      "path": "diagrams/fig-nexus-83.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus9-legacy"
+      ],
+      "title": "N9K-01　初期Nexus 9000：異種ASIC構成（図83）",
+      "caption": "機種により構成・接続・ポート範囲が異なる。概念図。 [270] [271]",
+      "refs": [
+        "ref270",
+        "ref271"
+      ],
+      "reference_status_from_metadata": {
+        "ref270": "not_checked",
+        "ref271": "not_checked"
+      },
+      "viewbox": "0 0 760 265",
+      "labels": [
+        "Front panel / GEM",
+        "NFE",
+        "Broadcom T2",
+        "ALE / ALE2",
+        "Cisco補助処理",
+        "Fabric / egress"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "4963e2ebb47d5862cf9469b9a75056cc785bdcee4d65764082877cc3decccd96",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-84",
+      "path": "diagrams/fig-nexus-84.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus"
+      ],
+      "title": "N9K-02　Cloud Scale：スライス内パケット処理（図84）",
+      "caption": "機能分担を示す概念図。分類と転送検索は別の資源。 [278] [279] [280]",
+      "refs": [
+        "ref278",
+        "ref279",
+        "ref280"
+      ],
+      "reference_status_from_metadata": {
+        "ref278": "not_checked",
+        "ref279": "accessible",
+        "ref280": "accessible"
+      },
+      "viewbox": "0 0 760 520",
+      "labels": [
+        "MAC / Parser",
+        "IFC",
+        "Forwarding lookup",
+        "Classification TCAM",
+        "ACL / QoS",
+        "Slice interconnect",
+        "Egress buffer / replication",
+        "OFC",
+        "Rewrite / egress classification",
+        "TX MAC"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 14,
+      "mechanical_flags": [],
+      "sha256": "cab1829955a7370fee9904f5303b08665b9e1ec2084ddaf028167466b949dab2",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-86",
+      "path": "diagrams/fig-nexus-86.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus"
+      ],
+      "title": "N9K-04　Cloud Scale H系：HBM搭載有無（図86）",
+      "caption": "機種の比較。H2Rに外部深層バッファを追加。 [278]",
+      "refs": [
+        "ref278"
+      ],
+      "reference_status_from_metadata": {
+        "ref278": "not_checked"
+      },
+      "viewbox": "0 0 760 180",
+      "labels": [
+        "H1",
+        "6.4T / 2 slices",
+        "H2",
+        "12.8T / 4 slices",
+        "H2R",
+        "12.8T / 4 slices",
+        "40 MB",
+        "80 MB",
+        "80 MB + 8G HBM"
+      ],
+      "quantitative_label_candidates": [
+        "6.4T / 2 slices",
+        "12.8T / 4 slices",
+        "12.8T / 4 slices",
+        "40 MB",
+        "80 MB",
+        "80 MB + 8G HBM"
+      ],
+      "line_element_count": 18,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "8c9e96eb9e4bdada60428a0c05d79ffd484cbf822c59cc10b376c285c08bc6d9",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-85",
+      "path": "diagrams/fig-nexus-85.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus"
+      ],
+      "title": "N9K-03　Nexus 9500：ラインカードとFMの検索分担（図85）",
+      "caption": "FMのflex tile割当次第で検索処理を分担。すべての転送で追加検索するわけではない。 [281]",
+      "refs": [
+        "ref281"
+      ],
+      "reference_status_from_metadata": {
+        "ref281": "accessible"
+      },
+      "viewbox": "0 0 760 265",
+      "labels": [
+        "Ingress LC",
+        "IPv4/L2等の検索",
+        "Fabric Module",
+        "IPv6等の追加検索（設定例）",
+        "Egress LC",
+        "共有バッファ・出力処理"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 4,
+      "mechanical_flags": [],
+      "sha256": "40c61986e577d384ce39c4f961d0adc1ac330c377f3bd94fa41fbf7e666a495a",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-92",
+      "path": "diagrams/fig-nexus-92.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus95-lc"
+      ],
+      "title": "N9K-05　X9716D-GXの転送・暗号・ファブリック（図92）",
+      "caption": "個数と帯域を示す概念図。MACsec個別配線は未確認。 [281]",
+      "refs": [
+        "ref281"
+      ],
+      "reference_status_from_metadata": {
+        "ref281": "accessible"
+      },
+      "viewbox": "0 0 760 374",
+      "labels": [
+        "前面ポート",
+        "16 × 400G",
+        "MACsec ASIC",
+        "8個、型番未特定",
+        "LS6400GX #0",
+        "8×400G 前面 / 8×400G 内部",
+        "LS6400GX #1",
+        "8×400G 前面 / 8×400G 内部",
+        "FM-G ×4",
+        "合計6.4T/slot"
+      ],
+      "quantitative_label_candidates": [
+        "16 × 400G",
+        "8×400G 前面 / 8×400G 内部",
+        "8×400G 前面 / 8×400G 内部",
+        "FM-G ×4",
+        "合計6.4T/slot"
+      ],
+      "line_element_count": 5,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "2556f891d0c300b6b605ea8ee02abd247602c0a3f3f2c8112d3b4e8fa7da5bb5",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-93",
+      "path": "diagrams/fig-nexus-93.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus95-lc"
+      ],
+      "title": "N9K-06　9500 Cloud Scaleの折り畳みClos（図93）",
+      "caption": "異なるASIC間の転送はFM経由。FMへのiEth選択はハッシュに依存。概念図であり物理配線の全数を示さない。 [281] [305]",
+      "refs": [
+        "ref281",
+        "ref305"
+      ],
+      "reference_status_from_metadata": {
+        "ref281": "accessible",
+        "ref305": "accessible"
+      },
+      "viewbox": "0 0 760 288",
+      "labels": [
+        "LC ASIC 0",
+        "LSE / FX / GX",
+        "LC ASIC 1",
+        "LSE / FX / GX",
+        "FM 1",
+        "ASE2 / S6400 / GX",
+        "FM 2",
+        "同系列",
+        "FM 3",
+        "同系列",
+        "FM 4",
+        "同系列",
+        "LC ASIC 2",
+        "受信側と異なるASIC",
+        "LC ASIC 3",
+        "別LCの場合を含む"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 16,
+      "mechanical_flags": [],
+      "sha256": "fd7fa2946bf3a8befe087b0fbe841e0a9f81647be66eb7aa6d1682dcb5864fb7",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-101",
+      "path": "diagrams/fig-nexus-101.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus95-merchant"
+      ],
+      "title": "N9K-07　9500-Rのセル転送とクレジット（図101）",
+      "caption": "出口クレジットが入口VOQの送出を調停。セル長64–256B。 [313]",
+      "refs": [
+        "ref313"
+      ],
+      "reference_status_from_metadata": {
+        "ref313": "not_checked"
+      },
+      "viewbox": "0 0 760 342",
+      "labels": [
+        "Ingress PP / 分類・検索",
+        "VOQ / GDDR5",
+        "Credit Scheduler",
+        "可変長セル / Fabric",
+        "Egress 再構成・送信"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 3,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "2f50dcda4774b59f9f72df8cbf671c26201047543d9f51ecc2110c5b04cccce1",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-102",
+      "path": "diagrams/fig-nexus-102.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus95-merchant"
+      ],
+      "title": "N9K-08　Classic・S・R・R2のファブリック分岐（図102）",
+      "caption": "R2のチップ型番は未確認。FMとLCの互換はリリースノートを参照。 [314] [312] [322]",
+      "refs": [
+        "ref314",
+        "ref312",
+        "ref322"
+      ],
+      "reference_status_from_metadata": {
+        "ref314": "not_checked",
+        "ref312": "not_checked",
+        "ref322": "not_checked"
+      },
+      "viewbox": "0 0 760 259",
+      "labels": [
+        "Classic",
+        "S",
+        "R",
+        "R2",
+        "Trident II",
+        "Tomahawk",
+        "Jericho LC",
+        "ASIC未確定",
+        "FM",
+        "FM-S",
+        "FM-R",
+        "FM-R2"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "c9c8df035ae15e8a1f6440ed99c2ddc8b2b7b6c2b0ba7808cdcbcdd9e33bb1fb",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-95",
+      "path": "diagrams/fig-nexus-95.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus94-h"
+      ],
+      "title": "N9K-10　9408の集中型スイッチカード（図95）",
+      "caption": "集中型データプレーンの論理経路。SUP-Aは別の管理カード。 [306] [18]",
+      "refs": [
+        "ref306",
+        "ref18"
+      ],
+      "reference_status_from_metadata": {
+        "ref306": "accessible",
+        "ref18": "accessible"
+      },
+      "viewbox": "0 0 760 288",
+      "labels": [
+        "LEM群",
+        "8スロット",
+        "N9K-C9400-SW-GX2A",
+        "LS25600GX2A / 25.6T",
+        "前面ポート群",
+        "LEMのポート構成に依存"
+      ],
+      "quantitative_label_candidates": [
+        "LS25600GX2A / 25.6T"
+      ],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "275901d94198ecc2d448e5a72133314b577fe058010b1dcac040174061297461",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-96",
+      "path": "diagrams/fig-nexus-96.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus94-h"
+      ],
+      "title": "N9K-11　H2RのオンチップとHBMバッファ（図96）",
+      "caption": "HBMの論理割当。4個の物理HBMチップを意味しない。外部HBMは静的閾値、オンチップは動的alpha対応。 [307]",
+      "refs": [
+        "ref307"
+      ],
+      "reference_status_from_metadata": {
+        "ref307": "accessible"
+      },
+      "viewbox": "0 0 760 202",
+      "labels": [
+        "LS12800 H2R",
+        "4 slices / 80MB on-chip",
+        "Slice 0",
+        "最大2GB HBM",
+        "Slice 1",
+        "最大2GB HBM",
+        "Slice 2",
+        "最大2GB HBM",
+        "Slice 3",
+        "最大2GB HBM"
+      ],
+      "quantitative_label_candidates": [
+        "4 slices / 80MB on-chip",
+        "最大2GB HBM",
+        "最大2GB HBM",
+        "最大2GB HBM",
+        "最大2GB HBM"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "f80bc479b36c3752f978fca2e9d07da06142cd2abeed18986fbee596371e58c3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-87",
+      "path": "diagrams/fig-nexus-87.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus-silicon-one"
+      ],
+      "title": "N9K-12　Nexus新世代：Cloud ScaleとSilicon Oneの採用分岐（図87）",
+      "caption": "製品系列によるシリコン採用の比較で、設計の直接継承は示さない。 [278] [283] [285] [286] [287]",
+      "refs": [
+        "ref278",
+        "ref283",
+        "ref285",
+        "ref286",
+        "ref287"
+      ],
+      "reference_status_from_metadata": {
+        "ref278": "not_checked",
+        "ref283": "not_checked",
+        "ref285": "not_checked",
+        "ref286": "not_checked",
+        "ref287": "not_checked"
+      },
+      "viewbox": "0 0 760 180",
+      "labels": [
+        "Nexus data center portfolio",
+        "Cloud Scale",
+        "EX / FX / GX / H",
+        "Silicon One",
+        "Q200 / G200 / P200",
+        "Spectrum-X",
+        "N9100系列"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "02b88ab6f9b813a3dd4fc9b1722d1181448c48e99c0e68d395ce27b010d4b69a",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-nexus-94",
+      "path": "diagrams/fig-nexus-94.html",
+      "placement_ids": [
+        "part-products",
+        "datacenter",
+        "dc9k",
+        "nexus9-epld"
+      ],
+      "title": "N9K-09　EPLD更新対象とFPGAイメージ領域（図94）",
+      "caption": "主・予備はイメージ領域の区別。物理チップ個数やすべてのMI FPGAでの領域対応は断定しない。 [304]",
+      "refs": [
+        "ref304"
+      ],
+      "reference_status_from_metadata": {
+        "ref304": "accessible"
+      },
+      "viewbox": "0 0 760 288",
+      "labels": [
+        "NX-OS / EPLD",
+        "更新パッケージ",
+        "IOFPGA",
+        "更新対象",
+        "MIFPGA",
+        "対応機種で確認",
+        "Primary",
+        "通常領域",
+        "Golden",
+        "予備領域"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [],
+      "sha256": "bff3c0ebed6e95ac0254184e7915230d79cccefd5456ec14506eef73e786e1d2",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-router7500-vip",
+      "path": "diagrams/fig-router7500-vip.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-legacy",
+        "router7500"
+      ],
+      "title": "R75-01　7500の分散転送判断と共有バス",
+      "caption": "RSPとVIPの分業を示す論理図。個別筐体のバス接続・VIP個数は異なる。 [532] [535]",
+      "refs": [
+        "ref532",
+        "ref535"
+      ],
+      "reference_status_from_metadata": {
+        "ref532": "accessible",
+        "ref535": "accessible"
+      },
+      "viewbox": "0 0 760 240",
+      "labels": [
+        "RSP",
+        "Routing / QA / MEMD",
+        "CyBus / shared MEMD data path",
+        "VIP + PA",
+        "local forwarding",
+        "VIP + PA",
+        "local forwarding",
+        "VIP + PA",
+        "local forwarding"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 4,
+      "mechanical_flags": [],
+      "sha256": "874418817ecb83519edd65ab459990c752e56e9ed8d20fc78b07d48957d7f4e2",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-router7200-pci",
+      "path": "diagrams/fig-router7200-pci.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-legacy",
+        "router7200"
+      ],
+      "title": "R72-01　7200 NPEとPCIバス",
+      "caption": "G1/G2の論理接続。mb0はI/O controllerまたはJacket Cardの選択構成。旧NPEのI/O割当は異なる。 [529] [531]",
+      "refs": [
+        "ref529",
+        "ref531"
+      ],
+      "reference_status_from_metadata": {
+        "ref529": "accessible",
+        "ref531": "accessible"
+      },
+      "viewbox": "0 0 760 240",
+      "labels": [
+        "NPE CPU / controller",
+        "packet memory",
+        "mb1",
+        "PA slots",
+        "Port adapter",
+        "I/O",
+        "mb2",
+        "PA slots",
+        "Port adapter",
+        "I/O",
+        "mb0",
+        "G1/G2 I/O or jacket",
+        "I/O / Jacket PA",
+        "選択構成"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [],
+      "sha256": "37ffedf6d1069e20e87e13e9fa478addcb7ac36836e34bfefd6b1c1b800b4673",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-70",
+      "path": "diagrams/fig-isr-70.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-g1"
+      ],
+      "title": "ISR-01　ISR G1：CPU中心の転送とI/O集約（図70）",
+      "caption": "機能分担の概念図。FIOの物理配線は未確認。 [236]",
+      "refs": [
+        "ref236"
+      ],
+      "reference_status_from_metadata": {
+        "ref236": "not_checked"
+      },
+      "viewbox": "0 0 760 390",
+      "labels": [
+        "WAN/LAN",
+        "HWIC/NM",
+        "FIO / I/O集約",
+        "MIPS CPU",
+        "暗号アクセラレータ",
+        "DDR / ECC"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "a91e2dbb5795045a7560301f214ab9391c003b3e274b54df3e7ef36cb90cbd90",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-71",
+      "path": "diagrams/fig-isr-71.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-g2"
+      ],
+      "title": "ISR-02　XFORMERS：MGF派生と対応機種（図71）",
+      "caption": "初期7モデルのMGF系列。数字の意味は未確定。 [235]",
+      "refs": [
+        "ref235"
+      ],
+      "reference_status_from_metadata": {
+        "ref235": "not_checked"
+      },
+      "viewbox": "0 0 760 295",
+      "labels": [
+        "XFORMERS 共通基盤",
+        "DXN06",
+        "DXN11",
+        "DXN17",
+        "1941",
+        "2901–2921",
+        "2951–3945"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "f85cfbafc87f094e8d0b0b276aacc516f70f2809c0abc338f199bdc9b2321ae7",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-72",
+      "path": "diagrams/fig-isr-72.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-g2"
+      ],
+      "title": "ISR-03　XFORMERS：MGFによる内部L2転送（図72）",
+      "caption": "線は論理接続の概念で、基板配線ではない。MGFは対応モジュール間L2通信を提供し、非MGFモジュールのPCIe接続は省略。資料上の各SerDesは1.25 Gbps、各方向1 Gbpsペイロード。GE PHYはCPU側接続。 [235] [237]",
+      "refs": [
+        "ref235",
+        "ref237"
+      ],
+      "reference_status_from_metadata": {
+        "ref235": "not_checked",
+        "ref237": "not_checked"
+      },
+      "viewbox": "0 0 760 295",
+      "labels": [
+        "Cavium / Freescale CPU",
+        "GE PHY",
+        "MGF / DXN",
+        "ISM",
+        "SM",
+        "EHWIC",
+        "PVDM3"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "20b0973162c05c59101aa81545abd6c57110d53a857dd4a7513d60e35d211da3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-73",
+      "path": "diagrams/fig-isr-73.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-g2"
+      ],
+      "title": "ISR-04　TRIPOD：基板上の独立部品（図73）",
+      "caption": "基板写真で確認した部品分類。矢印は基板構成の分類であって配線ではない。 [235]",
+      "refs": [
+        "ref235"
+      ],
+      "reference_status_from_metadata": {
+        "ref235": "not_checked"
+      },
+      "viewbox": "0 0 760 295",
+      "labels": [
+        "2901 / 2911 TRIPOD",
+        "Cavium CPU",
+        "I/O Controller ASIC",
+        "MGF",
+        "I/O FPGA",
+        "DIMM",
+        "PVDM3",
+        "ISM"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "a5e35af6c63ecc332d8595040787ab61ec604436770cd292687a7d892e6a8ebc",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-74",
+      "path": "diagrams/fig-isr-74.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-dp"
+      ],
+      "title": "ISR-05　ISR 4400：物理的に分離した制御・転送（図74）",
+      "caption": "ISR4400の分離モデル。4461は制御4コア、データ16コア。 [242] [247]",
+      "refs": [
+        "ref242",
+        "ref247"
+      ],
+      "reference_status_from_metadata": {
+        "ref242": "not_checked",
+        "ref247": "not_checked"
+      },
+      "viewbox": "0 0 760 295",
+      "labels": [
+        "Intel 制御CPU",
+        "Cavium 転送SoC",
+        "IOSd / Linux",
+        "PPE / BQS",
+        "制御パケット",
+        "I/O / 暗号処理"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "d380fa4809f3cb27054ae10a64bd8cf7b3d0a436ab7302e521742119a8e4606b",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-75",
+      "path": "diagrams/fig-isr-75.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-dp"
+      ],
+      "title": "ISR-06　ISR 4200/4300：共有SoC内の論理分離（図75）",
+      "caption": "物理QFP ASICを持つASR1000とは異なる。 [241] [242]",
+      "refs": [
+        "ref241",
+        "ref242"
+      ],
+      "reference_status_from_metadata": {
+        "ref241": "not_checked",
+        "ref242": "not_checked"
+      },
+      "viewbox": "0 0 760 295",
+      "labels": [
+        "Intel マルチコアSoC",
+        "制御 / IOSd",
+        "PPEコア",
+        "I/O・暗号コア",
+        "制御プレーン",
+        "転送処理",
+        "Aggregate Shaper"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "442934fabcff3d93f293d45557adf710a12e15f024e8559ab8c72ca9a8ac8789",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-77",
+      "path": "diagrams/fig-isr-77.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-c8k"
+      ],
+      "title": "ISR-08　Catalyst 8300：x86上のデータプレーン（図77）",
+      "caption": "論理データパス。QATは必要時の処理分岐、IOSdは制御宛の分岐・注入であり、通常の通過パケットの直列処理ではない。物理ダイ・バス配線を表さない。 [256]",
+      "refs": [
+        "ref256"
+      ],
+      "reference_status_from_metadata": {
+        "ref256": "not_checked"
+      },
+      "viewbox": "0 0 760 440",
+      "labels": [
+        "ポート / PHY / MAC",
+        "DPDK / Rx・バッファ",
+        "PPE：入力機能・FIB検索",
+        "出力機能",
+        "QAT",
+        "IPsec処理",
+        "IOSd",
+        "制御プレーン",
+        "I/Oコア：BQS / QoS",
+        "Tx / 出力バッファ",
+        "出力ポート / PHY",
+        "暗号処理を委譲・復帰",
+        "punt / inject"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "df0ed94db55efe294c7b61f4e577915388b5083633297bf82db963dcddddc634",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-isr-76",
+      "path": "diagrams/fig-isr-76.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-isr",
+        "isr-voice"
+      ],
+      "title": "ISR-07　PVDM：音声処理の世代変遷（図76）",
+      "caption": "DSPの物理SKUと診断識別の確度は索引を参照。 [248] [249] [250] [252] [253]",
+      "refs": [
+        "ref248",
+        "ref249",
+        "ref250",
+        "ref252",
+        "ref253"
+      ],
+      "reference_status_from_metadata": {
+        "ref248": "not_checked",
+        "ref249": "not_checked",
+        "ref250": "not_checked",
+        "ref252": "not_checked",
+        "ref253": "not_checked"
+      },
+      "viewbox": "0 0 760 295",
+      "labels": [
+        "G1 / PVDM2",
+        "G2 / PVDM3",
+        "ISR4K / PVDM4",
+        "TI TNETV25xx",
+        "SP2600（診断）",
+        "SP2700（CLI）",
+        "SIMM",
+        "PVDM3基板",
+        "NIM / 対応本体"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "0fddac1aebe1a95520030710435528addc53430d5a8724ca05caa59f09fb793d",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-40",
+      "path": "diagrams/fig-40.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-asr",
+        "asr"
+      ],
+      "title": "ASR1K-01　ASR1000 QFP構成（図13）",
+      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [21] [22] [50]",
+      "refs": [
+        "ref21",
+        "ref22",
+        "ref50"
+      ],
+      "reference_status_from_metadata": {
+        "ref21": "accessible",
+        "ref22": "accessible",
+        "ref50": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "SIP / SPA",
+        "ESP / QFP",
+        "PPE群",
+        "BQS",
+        "Queue / scheduling",
+        "Egress"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "generic_caption_candidate"
+      ],
+      "sha256": "5e55d1bb11d54493af73629afd57e74d2d8f00dfa67810dcb248fd06482770a1",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-asr-65",
+      "path": "diagrams/fig-asr-65.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-asr",
+        "asr"
+      ],
+      "title": "ASR1K-02　ASR1000 初期モジュラー構成：SCOOBYとMARMOT（図65）",
+      "caption": "集中型データプレーンの代表的な論理構成。冗長系と制御ネットワークの一部を省略。 [219] [220]",
+      "refs": [
+        "ref219",
+        "ref220"
+      ],
+      "reference_status_from_metadata": {
+        "ref219": "not_checked",
+        "ref220": "not_checked"
+      },
+      "viewbox": "0 0 760 318",
+      "labels": [
+        "RP",
+        "CPU / SCOOBY",
+        "Active ESP",
+        "FECP / QFP / SCOOBY",
+        "Midplane / ESI",
+        "SIP：SCOOBY",
+        "MARMOT / IOCP",
+        "SIP：SCOOBY",
+        "MARMOT / IOCP",
+        "SPA / ingress ports",
+        "SPA / egress ports"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "7c71207dfd71e284ea9e968f715770c154bf63ba3308eb0a054ebf5a630aa707",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-asr-66",
+      "path": "diagrams/fig-asr-66.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-asr",
+        "asr"
+      ],
+      "title": "ASR1K-03　初代QFPとYODAの統合（図66）",
+      "caption": "POPEYE/SPINACHの名称は二次資料。初代の分離型とYODA世代の機能統合を示す概念図。 [21] [229] [230]",
+      "refs": [
+        "ref21",
+        "ref229",
+        "ref230"
+      ],
+      "reference_status_from_metadata": {
+        "ref21": "accessible",
+        "ref229": "not_checked",
+        "ref230": "not_checked"
+      },
+      "viewbox": "0 0 760 280",
+      "labels": [
+        "POPEYE / PPE",
+        "40 PPE / 160 threads",
+        "SPINACH / BQS",
+        "Traffic Manager",
+        "Resource DRAM / TCAM",
+        "Packet Buffer DRAM",
+        "YODA：PPE + Traffic Manager",
+        "ASR1001-HX：62 PPE / 248 threads"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "e9bf387467bee2ce04d1e5ba0c203d1f1cb16df9920c6e004dff948aacf21e6d",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-asr-67",
+      "path": "diagrams/fig-asr-67.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-asr",
+        "asr"
+      ],
+      "title": "ASR1K-04　SIP40：MARMOTの機能構成（図67）",
+      "caption": "SIP40の公開構成図に基づく。入力128MB・出力8MBは図の表記。 [219] [222]",
+      "refs": [
+        "ref219",
+        "ref222"
+      ],
+      "reference_status_from_metadata": {
+        "ref219": "not_checked",
+        "ref222": "accessible"
+      },
+      "viewbox": "0 0 760 292",
+      "labels": [
+        "SCOOBY / ESI",
+        "Ingress Buffer",
+        "128 MB",
+        "MARMOT",
+        "分類 / スケジューラ / 状態管理",
+        "Egress Buffer",
+        "8 MB",
+        "IOCP",
+        "SC854x SoC",
+        "SPA × 最大4"
+      ],
+      "quantitative_label_candidates": [
+        "128 MB",
+        "8 MB",
+        "SPA × 最大4"
+      ],
+      "line_element_count": 5,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "3ff6f6d57197e4b537f68676bd9c7a1320b9a2dfbbb9afb3ff3bfd48073fc02f",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-asr-68",
+      "path": "diagrams/fig-asr-68.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-asr",
+        "asr"
+      ],
+      "title": "ASR1K-05　ESP100/200 と ESP100-X/200-X の物理QFP数（図68）",
+      "caption": "旧型はYODA複数基、新型は第3世代QFPを使用。異なる世代の帯域を単純比較しない。 [22] [220]",
+      "refs": [
+        "ref22",
+        "ref220"
+      ],
+      "reference_status_from_metadata": {
+        "ref22": "accessible",
+        "ref220": "not_checked"
+      },
+      "viewbox": "0 0 760 184",
+      "labels": [
+        "ESP100",
+        "ESP200",
+        "ESP100-X",
+        "ESP200-X",
+        "YODA",
+        "YODA",
+        "YODA",
+        "YODA",
+        "YODA",
+        "YODA",
+        "Gen3 ×1",
+        "crypto内蔵",
+        "Gen3 ×2",
+        "crypto内蔵"
+      ],
+      "quantitative_label_candidates": [
+        "Gen3 ×1",
+        "Gen3 ×2"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "3e8af4f90f5ab6e26d4cb67549f9dd5f1d6886feab12a29fbed478b21fb8d581",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-asr-69",
+      "path": "diagrams/fig-asr-69.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-asr",
+        "asr"
+      ],
+      "title": "ASR1K-06　ASR1000 外部暗号処理から内蔵暗号処理へ（図69）",
+      "caption": "認証対象の機能関係。QFP内蔵暗号IPの固有コード名は未特定。 [221] [22]",
+      "refs": [
+        "ref221",
+        "ref22"
+      ],
+      "reference_status_from_metadata": {
+        "ref221": "not_checked",
+        "ref22": "accessible"
+      },
+      "viewbox": "0 0 760 272",
+      "labels": [
+        "CPP10 / CPP10+",
+        "ESP5–40",
+        "NITROX CN24xx",
+        "外部暗号ASIC",
+        "YODA",
+        "ESP100",
+        "CN6870",
+        "OCTEON II",
+        "第3世代QFP",
+        "ESP100-X / ESP200-X：暗号内蔵"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 3,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "9a385aed063c351807aba7a91485b8d659d99828492f35b5be9031e1018df2e8",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-41",
+      "path": "diagrams/fig-41.html",
+      "placement_ids": [
+        "part-products",
+        "enterprise",
+        "ent-asr",
+        "8500"
+      ],
+      "title": "ASR1K-07　Catalyst 8500 QFPデータプレーン（図14）",
+      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [7] [54]",
+      "refs": [
+        "ref7",
+        "ref54"
+      ],
+      "reference_status_from_metadata": {
+        "ref7": "accessible",
+        "ref54": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "Ports / PHY",
+        "EP0 / EP1",
+        "L2集約",
+        "QFP 3.0",
+        "PPE / Crypto",
+        "BQS / Egress"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "generic_caption_candidate"
+      ],
+      "sha256": "62d742122965e6402a552928bb9d442c142fae05c8fa3cf98b1606827e09ebde",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-router10000-pxf",
+      "path": "diagrams/fig-router10000-pxf.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-pxf",
+        "router10000"
+      ],
+      "title": "R10K-01　PRE1 / PRE2のFP基板ASIC数",
+      "caption": "ASIC個数と外部メモリ種別の比較。線は機能上の関係を示し、共有XCMを意味しない。Toasterの実際の直列・並列配線はこの図から推定しない。 [537] [538]",
+      "refs": [
+        "ref537",
+        "ref538",
+        "ref634"
+      ],
+      "reference_status_from_metadata": {
+        "ref537": "accessible",
+        "ref538": "accessible",
+        "ref634": "accessible"
+      },
+      "viewbox": "0 0 760 240",
+      "labels": [
+        "PRE1",
+        "Backplane Interface ASIC × 1",
+        "T0",
+        "Toaster",
+        "T1",
+        "Toaster",
+        "ECC SDRAM",
+        "external column memory",
+        "PRE2",
+        "Backplane Interface ASIC × 1",
+        "T0",
+        "Toaster",
+        "T1",
+        "Toaster",
+        "T2",
+        "Toaster",
+        "T3",
+        "Toaster",
+        "ECC DDR FCRAM",
+        "external column memory",
+        "RM7000 MIPS 500MHz",
+        "RP DRAM 1GB ECC",
+        "PXF memory",
+        "8 columns / 1GB; packet buffer 256MB",
+        "PXF 0",
+        "1 of 4 NP",
+        "PXF 1",
+        "1 of 4 NP",
+        "PXF 2",
+        "1 of 4 NP",
+        "PXF 3",
+        "1 of 4 NP",
+        "Backplane Interconnect ASIC",
+        "buffer management / flow control / NP management",
+        "WAN",
+        "max 6.4Gbps full duplex",
+        "RF BPE slots",
+        "max 3.2Gbps full duplex / slot"
+      ],
+      "quantitative_label_candidates": [
+        "Backplane Interface ASIC × 1",
+        "Backplane Interface ASIC × 1",
+        "RM7000 MIPS 500MHz",
+        "RP DRAM 1GB ECC",
+        "8 columns / 1GB; packet buffer 256MB",
+        "max 6.4Gbps full duplex",
+        "max 3.2Gbps full duplex / slot"
+      ],
+      "line_element_count": 19,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "405be19270d44a281331ef379b5f49ec6de2ba2356ce801d4eb42e88f207720d",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-gsr-engine2",
+      "path": "diagrams/fig-gsr-engine2.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-core",
+        "gsr12000"
+      ],
+      "title": "GSR-01　Engine 2のパケット処理",
+      "caption": "通常のハードウェア転送（論理経路）。 [371]",
+      "refs": [
+        "ref371"
+      ],
+      "reference_status_from_metadata": {
+        "ref371": "accessible"
+      },
+      "viewbox": "0 0 760 120",
+      "labels": [
+        "PLIM",
+        "受信・FIFO",
+        "PSA",
+        "検索・書換",
+        "RBM / VOQ",
+        "入力バッファ",
+        "FIM / FIA",
+        "セル化・転送",
+        "Fabric",
+        "セル交換",
+        "TBM / PLIM",
+        "再構成・送信"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 10,
+      "mechanical_flags": [],
+      "sha256": "7721cc5d11bb62ef6491b544ec0784b8c5c4298fd444b3853a73e48a8ac887f6",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-crs-benes",
+      "path": "diagrams/fig-crs-benes.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-core",
+        "crs"
+      ],
+      "title": "CRS-01　4-slot CRSの3段Benesファブリック",
+      "caption": "1プレーンの機能関係（実配線ではない）。 [374]",
+      "refs": [
+        "ref374"
+      ],
+      "reference_status_from_metadata": {
+        "ref374": "accessible"
+      },
+      "viewbox": "0 0 760 120",
+      "labels": [
+        "PLIM / MSC",
+        "セル化",
+        "S1",
+        "分配",
+        "S2",
+        "交換・複製",
+        "S3",
+        "交換・複製",
+        "MSC / PLIM",
+        "再順序化・送信"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [],
+      "sha256": "6a7526a4b5346d3b3320a1b2607ba8289ed7daa33782b7d0d8df9a89162983f8",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-crs-x-slices",
+      "path": "diagrams/fig-crs-x-slices.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-core",
+        "crs"
+      ],
+      "title": "CRS-02　400Gカードの2スライス構成",
+      "caption": "slide 76/81でPAT×2・INBAR×4を確認。legacy 200G modeでは1sliceを停止。CDRの箱は論理接続であり物理個数ではない。 [599]",
+      "refs": [
+        "ref599"
+      ],
+      "reference_status_from_metadata": {
+        "ref599": "accessible"
+      },
+      "viewbox": "0 0 760 230",
+      "labels": [
+        "PAT / nPower X1e",
+        "200G slice 0",
+        "INBAR 0",
+        "",
+        "CDR / Fabric",
+        "",
+        "INBAR 1",
+        "",
+        "CDR / Fabric",
+        "",
+        "PAT / nPower X1e",
+        "200G slice 1",
+        "INBAR 2",
+        "",
+        "CDR / Fabric",
+        "",
+        "INBAR 3",
+        "",
+        "CDR / Fabric",
+        ""
+      ],
+      "quantitative_label_candidates": [
+        "200G slice 0",
+        "200G slice 1"
+      ],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "c31666ac81b4ffdb9377c43cbff445fb5f88d3578428c84c2c0a49de273c0637",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-ncs-fe3600",
+      "path": "diagrams/fig-ncs-fe3600.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-core",
+        "ncs55"
+      ],
+      "title": "NCS-01　55A1-36Hの4転送ASICとFE3600",
+      "caption": "3.6Tbps固定型の概念図。 [377]",
+      "refs": [
+        "ref377"
+      ],
+      "reference_status_from_metadata": {
+        "ref377": "accessible"
+      },
+      "viewbox": "0 0 760 190",
+      "labels": [
+        "Jericho+ #0",
+        "900G",
+        "Jericho+ #1",
+        "900G",
+        "FE3600",
+        "SFE",
+        "Jericho+ #2",
+        "900G",
+        "Jericho+ #3",
+        "900G"
+      ],
+      "quantitative_label_candidates": [
+        "900G",
+        "900G",
+        "900G",
+        "900G"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "d9e9ddfef5c90921f633f5aa76275488095a06833110e9302b75c76d892ff9c3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-ncs-fabric",
+      "path": "diagrams/fig-ncs-fabric.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-core",
+        "ncs55"
+      ],
+      "title": "NCS-02　モジュラー機のセル転送",
+      "caption": "異なるFA間のセル転送（概念図）。 [378]",
+      "refs": [
+        "ref378"
+      ],
+      "reference_status_from_metadata": {
+        "ref378": "accessible"
+      },
+      "viewbox": "0 0 760 120",
+      "labels": [
+        "Ingress FA",
+        "セル分割",
+        "FE3600 / Ramon",
+        "各FCへ分散",
+        "Egress FA",
+        "再構成・出力"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 4,
+      "mechanical_flags": [],
+      "sha256": "e5b7b77ecdb4141f79b12c3d2a0be17bae07b61511e3539a6520296aca0a7239",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-ncs-macsec-lc",
+      "path": "diagrams/fig-ncs-macsec-lc.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-core",
+        "ncs55"
+      ],
+      "title": "NCS-03　NC55-36X100G-SのMACsec分担",
+      "caption": "6 forwarding ASIC、各3 MACsec ASIC、各2ポートという資料記述の模式化。内部物理配線・暗号ASIC型番は未確認。 [378] [608] [609]",
+      "refs": [
+        "ref378",
+        "ref608",
+        "ref609"
+      ],
+      "reference_status_from_metadata": {
+        "ref378": "accessible",
+        "ref608": "accessible",
+        "ref609": "accessible"
+      },
+      "viewbox": "0 0 760 230",
+      "labels": [
+        "Forwarding",
+        "ASIC 1",
+        "MACsec 1",
+        "2×100GE",
+        "MACsec 2",
+        "2×100GE",
+        "MACsec 3",
+        "2×100GE",
+        "Forwarding",
+        "ASIC 2",
+        "MACsec 1",
+        "2×100GE",
+        "MACsec 2",
+        "2×100GE",
+        "MACsec 3",
+        "2×100GE",
+        "Forwarding",
+        "ASIC 3",
+        "MACsec 1",
+        "2×100GE",
+        "MACsec 2",
+        "2×100GE",
+        "MACsec 3",
+        "2×100GE",
+        "Forwarding",
+        "ASIC 4",
+        "MACsec 1",
+        "2×100GE",
+        "MACsec 2",
+        "2×100GE",
+        "MACsec 3",
+        "2×100GE",
+        "Forwarding",
+        "ASIC 5",
+        "MACsec 1",
+        "2×100GE",
+        "MACsec 2",
+        "2×100GE",
+        "MACsec 3",
+        "2×100GE",
+        "Forwarding",
+        "ASIC 6",
+        "MACsec 1",
+        "2×100GE",
+        "MACsec 2",
+        "2×100GE",
+        "MACsec 3",
+        "2×100GE"
+      ],
+      "quantitative_label_candidates": [
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE",
+        "2×100GE"
+      ],
+      "line_element_count": 18,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "eee38821848b17dc0ec3947e3a3b767758c44ad5d13e7d494150674b79af2a40",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-c8k-roc",
+      "path": "diagrams/fig-c8k-roc.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-core",
+        "cisco8000"
+      ],
+      "title": "C8K-01　固定型RoCと8800分散型の比較",
+      "caption": "同一アーキテクチャの異なる実装。ASIC個数は推定しない。。 [382]",
+      "refs": [
+        "ref382"
+      ],
+      "reference_status_from_metadata": {
+        "ref382": "accessible"
+      },
+      "viewbox": "0 0 760 180",
+      "labels": [
+        "固定型（独立構成）",
+        "8100 / 8200",
+        "単一RoC",
+        "モジュラー型（別構成）",
+        "8800 LC",
+        "転送ASIC",
+        "8800 FC",
+        "Q100 / Q200 / F100",
+        "8800 LC",
+        "転送ASIC"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 2,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "fbb0343067a0035c596e18a5e120d4a674f4422fd952e7beaf8adfd4e71b438b",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-07",
+      "path": "diagrams/fig-07.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-access",
+        "whales"
+      ],
+      "title": "SPACC-01　ME3600X / ME3800X：2 NILE構成（図15）",
+      "caption": "24TS/24FSの機能構成。外部メモリは各NILEに付随する資源で、ポートへの直列転送段ではない。実線は機能上の接続、破線は制御系。内部物理配線・メモリ個数を確定する図ではない。 [127] [128] [131]",
+      "refs": [
+        "ref127",
+        "ref128",
+        "ref131"
+      ],
+      "reference_status_from_metadata": {
+        "ref127": "accessible",
+        "ref128": "accessible",
+        "ref131": "not_checked"
+      },
+      "viewbox": "0 0 760 300",
+      "labels": [
+        "MPC8572",
+        "PowerPC CPU",
+        "PCIe / PCI bridge",
+        "制御系（破線）",
+        "NILE 0",
+        "NILE 1",
+        "外部メモリ",
+        "TCAM/RLDRAM/QDR",
+        "外部メモリ",
+        "TCAM/RLDRAM/QDR",
+        "24 × 1GE",
+        "2 × 10GE",
+        "実線：機能上の接続。NILE間配線・メモリ個数は省略。"
+      ],
+      "quantitative_label_candidates": [
+        "24 × 1GE",
+        "2 × 10GE"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "0a16d0fdd8166e820a12d0c81cfcfee1059a79f14ef58aedf14a97127221256d",
+      "review_status": "edited_against_repository",
+      "review_note": "外部メモリをポート経路の側方資源に変更。制御接続とデータ側を区別。既存図の部品・ポート表記を保持。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-08",
+      "path": "diagrams/fig-08.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-access",
+        "whales"
+      ],
+      "title": "SPACC-02　アクセス・キャリアEthernetバッファ容量（図16）",
+      "caption": "公称値。バッファ配置・ECC・利用可能量は異なる。 [120] [127] [128]",
+      "refs": [
+        "ref120",
+        "ref127",
+        "ref128"
+      ],
+      "reference_status_from_metadata": {
+        "ref120": "not_checked",
+        "ref127": "accessible",
+        "ref128": "accessible"
+      },
+      "viewbox": "0 0 760 168",
+      "labels": [
+        "2960-S：S88G",
+        "2 MB",
+        "ME3600X：2 NILE",
+        "44 MB",
+        "ME3800X：2 NILE",
+        "352 MB"
+      ],
+      "quantitative_label_candidates": [
+        "2960-S：S88G",
+        "2 MB",
+        "44 MB",
+        "352 MB"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "65225ad605c6555c62415c7a422023803fe9e778d4ad34dbc76e0c55cd7bb368",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-09",
+      "path": "diagrams/fig-09.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-access",
+        "whales"
+      ],
+      "title": "SPACC-03　ME3600X-24CX：TDM処理系統（図17）",
+      "caption": "機能関係を整理した図。正確なバス・MUX配線は省略。 [131]",
+      "refs": [
+        "ref131"
+      ],
+      "reference_status_from_metadata": {
+        "ref131": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "MPC8572",
+        "メインCPU",
+        "MPC8378",
+        "補助CPU",
+        "NILE complex",
+        "WinPath3",
+        "Ethernet PHY",
+        "UFE4",
+        "Universal Front End",
+        "GE / 10GE",
+        "PMC4358",
+        "E1/T1 framer"
+      ],
+      "quantitative_label_candidates": [
+        "GE / 10GE"
+      ],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "3daf46da4d13f62a9e224514dd11acebc06124b1c5be2ea2d5ebe84b6f53bf5e",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-10",
+      "path": "diagrams/fig-10.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-access",
+        "uea"
+      ],
+      "title": "SPACC-04　Carrier Ethernetシリコンの採用系譜（図18）",
+      "caption": "製品の採用系譜であり、ARADへの回路継承を意味しない。 [127] [133] [134] [136] [137]",
+      "refs": [
+        "ref127",
+        "ref133",
+        "ref134",
+        "ref136",
+        "ref137"
+      ],
+      "reference_status_from_metadata": {
+        "ref127": "accessible",
+        "ref133": "not_checked",
+        "ref134": "accessible",
+        "ref136": "not_checked",
+        "ref137": "accessible"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "NILE",
+        "外部メモリ",
+        "WHALES",
+        "ME3600X / 3800X",
+        "UEA",
+        "ASR900 RSP1",
+        "CYLON",
+        "ASR920 / RSP2",
+        "ARAD",
+        "RSP3"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "594f6e863a7d6baccd213764252b6cbb8057a36489613d5a99bf6af638c9dc32",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-11",
+      "path": "diagrams/fig-11.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-access",
+        "uea"
+      ],
+      "title": "SPACC-05　NILEとCYLONのメモリ統合（図19）",
+      "caption": "メモリ依存型と統合型の機能比較。世代間の物理接続ではない。 [127] [134]",
+      "refs": [
+        "ref127",
+        "ref134"
+      ],
+      "reference_status_from_metadata": {
+        "ref127": "accessible",
+        "ref134": "accessible"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "NILE",
+        "転送・H-QoS",
+        "External TCAM",
+        "RLDRAM",
+        "QDR SRAM",
+        "CYLON",
+        "統合型ASIC",
+        "内蔵TCAM",
+        "共有バッファ",
+        "12 MB（報告値）",
+        "OAM機能"
+      ],
+      "quantitative_label_candidates": [
+        "12 MB（報告値）"
+      ],
+      "line_element_count": 18,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "1bbb58fc89c981f7610acd493b2d49c769cac7b81e0448a0f56a0763a692e47b",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-12",
+      "path": "diagrams/fig-12.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k"
+      ],
+      "title": "ASR9K-01　ASR 9000 世代別転送パス（図20）",
+      "caption": "各列は世代別の代表的なNPU・FIA・クロスバー。LC/中央Fabricの実装位置は機種依存。 [61] [62] [63] [64]",
+      "refs": [
+        "ref61",
+        "ref62",
+        "ref63",
+        "ref64"
+      ],
+      "reference_status_from_metadata": {
+        "ref61": "not_checked",
+        "ref62": "not_checked",
+        "ref63": "not_checked",
+        "ref64": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "Trident",
+        "Typhoon",
+        "Tomahawk",
+        "Lightspeed / Plus",
+        "Bridge3 / Octopus",
+        "Skytrain",
+        "Tigershark",
+        "FIA 内蔵",
+        "Santa Cruz",
+        "Sacramento",
+        "SM15",
+        "Skybolt"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 16,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "1e45dd8c72507a6dd19c5aa0a2bee76b07752fae0c13944875c7bde3b56cd644",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-13",
+      "path": "diagrams/fig-13.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k"
+      ],
+      "title": "ASR9K-02　ASR9K NPU公称帯域（図21）",
+      "caption": "NPU単体の世代比較。 [61] [62]",
+      "refs": [
+        "ref61",
+        "ref62"
+      ],
+      "reference_status_from_metadata": {
+        "ref61": "not_checked",
+        "ref62": "not_checked"
+      },
+      "viewbox": "0 0 760 264",
+      "labels": [
+        "Trident",
+        "15 Gbps",
+        "Typhoon",
+        "60 Gbps",
+        "Tomahawk",
+        "240 Gbps",
+        "Lightspeed",
+        "400 Gbps",
+        "Lightspeed Plus",
+        "400 Gbps"
+      ],
+      "quantitative_label_candidates": [
+        "15 Gbps",
+        "60 Gbps",
+        "240 Gbps",
+        "400 Gbps",
+        "400 Gbps"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "ebf7f13385b25e7a7ff08398172c8ba43391856c418d91b7b3e6672892384e2e",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-14",
+      "path": "diagrams/fig-14.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k"
+      ],
+      "title": "ASR9K-03　EZchip TOPパケット処理モデル（図22）",
+      "caption": "タスク別プロセッサを並列化する概念。各TOPの物理個数・メモリ接続は示さない。 [66] [67] [68]",
+      "refs": [
+        "ref66",
+        "ref67",
+        "ref68"
+      ],
+      "reference_status_from_metadata": {
+        "ref66": "not_checked",
+        "ref67": "not_checked",
+        "ref68": "not_checked"
+      },
+      "viewbox": "0 0 760 426",
+      "labels": [
+        "TOPparse",
+        "ヘッダ解析",
+        "TOPsearch",
+        "検索",
+        "TOPresolve",
+        "処理決定",
+        "TOPmodify",
+        "書換",
+        "外部検索メモリ / 統計 / Frame buffer"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "886dffad46eb32ffc2f3ceb3fc5c404f4c67317fef405615356a7948f7eced84",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-16",
+      "path": "diagrams/fig-16.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k"
+      ],
+      "title": "ASR9K-05　NPU外部メモリの機能分担（図24）",
+      "caption": "メモリ用途の概念図。世代・LCで構成が異なる。 [63] [69] [77]",
+      "refs": [
+        "ref63",
+        "ref69",
+        "ref77"
+      ],
+      "reference_status_from_metadata": {
+        "ref63": "not_checked",
+        "ref69": "not_checked",
+        "ref77": "not_checked"
+      },
+      "viewbox": "0 0 760 171",
+      "labels": [
+        "Trident / Typhoon NPU",
+        "RLDRAM",
+        "FIB / MAC",
+        "QDR SRAM",
+        "統計 / Policer",
+        "TCAM",
+        "ACL / QoS",
+        "Frame Memory",
+        "Packet buffer"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "b9ba35f2823f89824f2b3cd5510506bf85244e020b94747283048d4228434b4c",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-15",
+      "path": "diagrams/fig-15.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k"
+      ],
+      "title": "ASR9K-04　Lightspeed Plus 統合NPU（図23）",
+      "caption": "4-in-1の機能統合を示す概念。コア数・内部配置は非公開。 [61] [62] [65]",
+      "refs": [
+        "ref61",
+        "ref62",
+        "ref65"
+      ],
+      "reference_status_from_metadata": {
+        "ref61": "not_checked",
+        "ref62": "not_checked",
+        "ref65": "accessible"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "PHY / MAC / SerDes",
+        "プログラマブル処理コア",
+        "専用検索・書換アクセラレータ",
+        "Traffic Manager / Buffer",
+        "FIA / VOQ",
+        "Switch Fabric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "c885427a94c60e0861e466dd09955f09eff6fefcce467ce353a5d0e68d5debe3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-45",
+      "path": "diagrams/fig-45.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k"
+      ],
+      "title": "ASR9K-06　Lightspeed Plus：内部TCAMの割当（図25）",
+      "caption": "論理割当の比較。合計16ブロック以内。設定反映にはLCの再起動が必要。 [140]",
+      "refs": [
+        "ref140"
+      ],
+      "reference_status_from_metadata": {
+        "ref140": "not_checked"
+      },
+      "viewbox": "0 0 760 160",
+      "labels": [
+        "標準",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "MAP-T向け例",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "IPv4 ingress",
+        "IPv4 egress",
+        "IPv6 ingress",
+        "IPv6 egress"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "afa971f2720191596e3011e2d6e3f4cc2ee9c58c9a86737934e1712056a50df6",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-55",
+      "path": "diagrams/fig-55.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-rsp"
+      ],
+      "title": "ASR9K-08　3段ファブリック：RSP型とRP＋SFC型（図55）",
+      "caption": "中央Fabricの実装位置の違い。RPは中央調停等を担う。9906/9910のRSP内蔵2面＋専用SFC最大5面の混成型は本文参照。 [64] [174]",
+      "refs": [
+        "ref64",
+        "ref174"
+      ],
+      "reference_status_from_metadata": {
+        "ref64": "not_checked",
+        "ref174": "not_checked"
+      },
+      "viewbox": "0 0 760 207",
+      "labels": [
+        "9006 / 9010",
+        "Ingress LC",
+        "Stage 1",
+        "RSP内蔵Fabric",
+        "Stage 2",
+        "Egress LC",
+        "Stage 3",
+        "9912 / 9922",
+        "Ingress LC",
+        "Stage 1",
+        "専用SFC",
+        "Stage 2：最大7枚",
+        "Egress LC",
+        "Stage 3"
+      ],
+      "quantitative_label_candidates": [
+        "Stage 1",
+        "Stage 2",
+        "Stage 3",
+        "Stage 1",
+        "Stage 2：最大7枚",
+        "Stage 3"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "3a05db06bdbfb257c4f3949e18325433484ec6ffd0e5a5f10f62faffd9653b40",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-18",
+      "path": "diagrams/fig-18.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-lc"
+      ],
+      "title": "ASR9K-10　Bridge3とFIA接続（図27）",
+      "caption": "Typhoon 100GE LCなどはBridge FPGAを持つ例外がある。 [63] [65]",
+      "refs": [
+        "ref63",
+        "ref65"
+      ],
+      "reference_status_from_metadata": {
+        "ref63": "not_checked",
+        "ref65": "accessible"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "Trident",
+        "Typhoon",
+        "Bridge3 FPGA",
+        "一般的LC：直接接続",
+        "Octopus",
+        "Skytrain"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "99bc15e6b2425efbf2f85e2a8df99eaa9f5d74efed77ac0f78966a01c2eb9b32",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-56",
+      "path": "diagrams/fig-56.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-lc"
+      ],
+      "title": "ASR9K-07　ISMとVSMのサービス処理（図56）",
+      "caption": "論理機能の比較。矢印は物理バスや内部接続順序を保証しない。 [69] [172] [173]",
+      "refs": [
+        "ref69",
+        "ref172",
+        "ref173"
+      ],
+      "reference_status_from_metadata": {
+        "ref69": "not_checked",
+        "ref172": "not_checked",
+        "ref173": "not_checked"
+      },
+      "viewbox": "0 0 760 207",
+      "labels": [
+        "ISM-100",
+        "Fabric",
+        "内部接続",
+        "アプリCPU×2",
+        "サービス処理",
+        "XR CPU",
+        "管理・制御",
+        "VSM-500",
+        "SIM",
+        "第2世代NP / FIA",
+        "x86 Compute",
+        "40物理コア",
+        "HW Assist",
+        "暗号・正規表現"
+      ],
+      "quantitative_label_candidates": [
+        "アプリCPU×2",
+        "40物理コア"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "49a10f73473387763f306c05f80b29e2b3b897fa8a44a36b10ed72e3f21a069d",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-17",
+      "path": "diagrams/fig-17.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-fpd"
+      ],
+      "title": "ASR9K-09　独立管理系とデータプレーン（図26）",
+      "caption": "機能分担を示す論理図。実機配線ではない。 [71] [73] [76]",
+      "refs": [
+        "ref71",
+        "ref73",
+        "ref76"
+      ],
+      "reference_status_from_metadata": {
+        "ref71": "not_checked",
+        "ref73": "not_checked",
+        "ref76": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "メインCPU",
+        "IOS XR",
+        "CMP / IPU",
+        "OOB管理",
+        "NPU / FIA",
+        "低レベル管理",
+        "初期化・診断",
+        "Switch Fabric",
+        "CBC / CAN"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "850a107bc62627d8cef3cede5853894743a72376bb9ebcb31e7df2b60c51a4da",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-20",
+      "path": "diagrams/fig-20.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-fpd"
+      ],
+      "title": "ASR9K-12　PCIe管理系と高速データパス（図29）",
+      "caption": "管理系の概念図。個別PLX配線は未特定。 [64] [65] [76]",
+      "refs": [
+        "ref64",
+        "ref65",
+        "ref76"
+      ],
+      "reference_status_from_metadata": {
+        "ref64": "not_checked",
+        "ref65": "accessible",
+        "ref76": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "x86 CPU",
+        "PCIe Root Complex",
+        "PCIe管理ネットワーク",
+        "PLX等の搭載報告",
+        "Skybolt",
+        "Fabric ASIC",
+        "Lightspeed",
+        "NPU"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [],
+      "sha256": "a50e4daf40f16173060b706579ef980ed77c68ef6d2b5de09012228885d4920f",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-19",
+      "path": "diagrams/fig-19.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-fpd"
+      ],
+      "title": "ASR9K-11　RSPパントパス（図28）",
+      "caption": "初期RSPの論理パス。世代によって実装は変わる。 [63] [65]",
+      "refs": [
+        "ref63",
+        "ref65"
+      ],
+      "reference_status_from_metadata": {
+        "ref63": "not_checked",
+        "ref65": "accessible"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "Switch Fabric",
+        "Fabric Interface",
+        "PUNT FPGA",
+        "ヘッダ・レート変換",
+        "Route Processor CPU"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "455ad6c4fd3397d155c1c274d8a06133eb310fce5a04e4ae1657792d674124c9",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-57",
+      "path": "diagrams/fig-57.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-fpd"
+      ],
+      "title": "ASR9K-13　MPAのFPD識別名とポート構成（図57）",
+      "caption": "横並びは製品別対照であり、接続関係を示さない。 [169]",
+      "refs": [
+        "ref169"
+      ],
+      "reference_status_from_metadata": {
+        "ref169": "not_checked"
+      },
+      "viewbox": "0 0 760 207",
+      "labels": [
+        "1G / 10G",
+        "GAMBIT",
+        "20×1GE",
+        "ROGUE",
+        "2/4×10GE",
+        "PIXIE",
+        "8×10GE",
+        "SKYQUAKE",
+        "20×10GE",
+        "40G / 100G",
+        "SAGE",
+        "2×40GE",
+        "SPRINGER",
+        "2×100GE"
+      ],
+      "quantitative_label_candidates": [
+        "1G / 10G",
+        "20×1GE",
+        "2/4×10GE",
+        "8×10GE",
+        "20×10GE",
+        "40G / 100G",
+        "2×40GE",
+        "2×100GE"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "6525f27352c710f2eff432952a6ffa18d2731eeb69f0ee0b510aa29b0233f3ff",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-58",
+      "path": "diagrams/fig-58.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-fpd"
+      ],
+      "title": "ASR9K-14　Lightspeed Plus世代の代表基板とFPD（図58）",
+      "caption": "基板上の識別名の比較。接続や物理チップ個数を示さない。 [170] [74]",
+      "refs": [
+        "ref170",
+        "ref74"
+      ],
+      "reference_status_from_metadata": {
+        "ref170": "not_checked",
+        "ref74": "not_checked"
+      },
+      "viewbox": "0 0 760 293",
+      "labels": [
+        "4HG-FLEX",
+        "MOONRACER",
+        "FPD",
+        "SKYWARP-0/1",
+        "FPD",
+        "SUNSTREAKER",
+        "Akido FPD",
+        "10X400GE-X",
+        "BEACHCOMBER-0/1",
+        "FPD",
+        "TRAILBREAKER-0/1",
+        "FPD",
+        "SUNSTREAKER",
+        "Akido FPD",
+        "ASR 9903",
+        "HARPOON-0/1",
+        "FPD",
+        "METALMASTER-0/1",
+        "FPD",
+        "WARSTAR-0/1",
+        "FPD"
+      ],
+      "quantitative_label_candidates": [
+        "10X400GE-X"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "d9984400a85f2d2d5ed04719e1f6646113e7b0f92f8ced41adc9760061adf737",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-42",
+      "path": "diagrams/fig-42.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-cpu"
+      ],
+      "title": "ASR9K-18　RSP/RP CPUの公称TDP（図33）",
+      "caption": "CPU単体の公称仕様。装置実測値ではない。CPU型番は認証資料。 [75]",
+      "refs": [
+        "ref75"
+      ],
+      "reference_status_from_metadata": {
+        "ref75": "not_checked"
+      },
+      "viewbox": "0 0 760 168",
+      "labels": [
+        "RSP5：Xeon Silver 4109T",
+        "70 W",
+        "RSP5-X：Xeon D-1573N",
+        "54 W",
+        "RP-F：Xeon D-1533N",
+        "45 W"
+      ],
+      "quantitative_label_candidates": [
+        "RSP5：Xeon Silver 4109T",
+        "70 W",
+        "54 W",
+        "45 W"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "ae7bf58f1a9df872a22ea295293977eaf0a6bda77c5ead7bcdd10a949c58f2b3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-43",
+      "path": "diagrams/fig-43.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-cpu"
+      ],
+      "title": "ASR9K-19　RSP/RP CPUベースクロック（図34）",
+      "caption": "CPU単体の公称仕様。実測性能ではない。 [75]",
+      "refs": [
+        "ref75"
+      ],
+      "reference_status_from_metadata": {
+        "ref75": "not_checked"
+      },
+      "viewbox": "0 0 760 168",
+      "labels": [
+        "RSP5：4109T",
+        "2 GHz",
+        "RSP5-X：D-1573N",
+        "2.7 GHz",
+        "RP-F：D-1533N",
+        "2.1 GHz"
+      ],
+      "quantitative_label_candidates": [
+        "RSP5：4109T",
+        "2 GHz",
+        "2.7 GHz",
+        "2.1 GHz"
+      ],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "1c8572323fbf2487dd8694cae6ad4a960a889aad6932f4020076c49c42e002c5",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-21",
+      "path": "diagrams/fig-21.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-cpu"
+      ],
+      "title": "ASR9K-15　外部MACsec PHYとLightspeed Plus（図30）",
+      "caption": "機能分担。レーン配線とチップ数は機種依存。 [75]",
+      "refs": [
+        "ref75"
+      ],
+      "reference_status_from_metadata": {
+        "ref75": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "QSFP / 光モジュール",
+        "PM6110 / PM6108",
+        "MACsec・PHY・PTP",
+        "Lightspeed Plus",
+        "Lookup / ACL / Traffic Manager",
+        "FIA / Fabric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "dfdaea9b29f5047b0175d8ecdbb8fa4090d44f980447ea52ecb636e08495268c",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-22",
+      "path": "diagrams/fig-22.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-cpu"
+      ],
+      "title": "ASR9K-16　ASR9903最大構成（帯域モデル）（図31）",
+      "caption": "合計3.6Tbps。NPU個数を帯域から推定する場合は実装確認が別途必要。 [69] [75]",
+      "refs": [
+        "ref69",
+        "ref75"
+      ],
+      "reference_status_from_metadata": {
+        "ref69": "not_checked",
+        "ref75": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "RP0 / A99-RP-F",
+        "RP1 / A99-RP-F",
+        "冗長内蔵Fabric",
+        "固定基板",
+        "1.6 Tbps",
+        "PEC拡張基板",
+        "最大2.0 Tbps"
+      ],
+      "quantitative_label_candidates": [
+        "1.6 Tbps",
+        "最大2.0 Tbps"
+      ],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "d028f2d502cf1a8c59cd77079bc7b56eab9270354dba487d20644c5449f20ad7",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-23",
+      "path": "diagrams/fig-23.html",
+      "placement_ids": [
+        "part-products",
+        "carrier",
+        "sp-asr9k",
+        "asr9k-cpu"
+      ],
+      "title": "ASR9K-17　同期クロックと監視（図32）",
+      "caption": "同期回路の機能関係。個別配線やZarlinkのSKUは未確認。 [76] [78]",
+      "refs": [
+        "ref76",
+        "ref78"
+      ],
+      "reference_status_from_metadata": {
+        "ref76": "not_checked",
+        "ref78": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "BITS",
+        "SyncE",
+        "外部基準信号",
+        "SETS",
+        "同期基準選択",
+        "ZARLINK",
+        "DPLL",
+        "STARKAD FPGA",
+        "異常監視",
+        "Line Card / PHY Clock"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 14,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "10406c950e35d70d1989209ccb11b1e09f8558ca609edd5136263d1a94481393",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-39",
+      "path": "diagrams/fig-39.html",
+      "placement_ids": [
+        "part-products",
+        "security",
+        "fwsm"
+      ],
+      "title": "SEC-01　FWSM パケット処理分担（図11）",
+      "caption": "論理処理の分岐を示す。NP1/2は受信時に処理し、必要に応じてNP3、さらにCPへ渡す。NP3・CPからの戻り経路は省略。6GbEは接続リンクの合計で、実効FW性能ではない。物理配線の完全な復元図ではない。 [648] [15] [36] [37]",
+      "refs": [
+        "ref648",
+        "ref15",
+        "ref36",
+        "ref37"
+      ],
+      "reference_status_from_metadata": {
+        "ref648": "accessible",
+        "ref15": "accessible",
+        "ref36": "not_checked",
+        "ref37": "not_checked"
+      },
+      "viewbox": "0 0 760 365",
+      "labels": [
+        "6500 backplane：6 × 1GbE",
+        "NP1：3 × 1GbE",
+        "NP2：3 × 1GbE",
+        "既存接続：送信へ",
+        "NP3：新規・例外処理",
+        "CP：必要時のL7・管理",
+        "NP1/2の検索・NAT・TCP検証",
+        "ACL・接続生成・再組立等",
+        "選択処理"
+      ],
+      "quantitative_label_candidates": [
+        "6500 backplane：6 × 1GbE",
+        "NP1：3 × 1GbE",
+        "NP2：3 × 1GbE"
+      ],
+      "line_element_count": 14,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "cfe937c327cec3859d80f155ad8822809ed096bcb2b1b9b381e36d23595f2ab7",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-24",
+      "path": "diagrams/fig-24.html",
+      "placement_ids": [
+        "part-products",
+        "security",
+        "asa"
+      ],
+      "title": "SEC-02　Firepower 2100 異種CPU構成（図12）",
+      "caption": "機能分担。バス配線は省略。 [81]",
+      "refs": [
+        "ref81"
+      ],
+      "reference_status_from_metadata": {
+        "ref81": "not_checked"
+      },
+      "viewbox": "0 0 760 171",
+      "labels": [
+        "Intel Xeon D",
+        "x86-64",
+        "Cavium OCTEON III",
+        "MIPS64",
+        "ソフトウェア処理",
+        "暗号処理"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "eb226e053ce26ac1a7f5fa9e7a449e98e893b23bdee939b40b276b6fff82fb53",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-sec-4200-offload",
+      "path": "diagrams/fig-sec-4200-offload.html",
+      "placement_ids": [
+        "part-products",
+        "security",
+        "secure-fw-modern"
+      ],
+      "title": "SEC-03　4200のCPU・FPGA・暗号エンジン",
+      "caption": "2025年Cisco Live slide 9の機能・リンク関係を簡略化。物理配線・ASIC個数を確定する図ではない。 [592] [594]",
+      "refs": [
+        "ref592",
+        "ref594"
+      ],
+      "reference_status_from_metadata": {
+        "ref592": "accessible",
+        "ref594": "accessible"
+      },
+      "viewbox": "0 0 760 270",
+      "labels": [
+        "x86 CPU Complex",
+        "4215 / 4225 / 4245",
+        "Flow / Crypto Offload (FPGA)",
+        "Eligible flows",
+        "Crypto Engines",
+        "Nitrox V",
+        "50/100/200G",
+        "100 / 2×100G",
+        "Internal Switch Fabric",
+        "On-board / expansion interface modules"
+      ],
+      "quantitative_label_candidates": [
+        "50/100/200G",
+        "100 / 2×100G"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "a74e118943ba6f4d0abd21e134f735bd0579a36df119500326cca9ec6bc867e5",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-wlc-9800-hw",
+      "path": "diagrams/fig-wlc-9800-hw.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "wlc"
+      ],
+      "title": "WLAN-10　Catalyst 9800-40 / 80：ハードウェア転送構成",
+      "caption": "BRKEWN-3013のLife of a PacketとCisco Press Chapter 2の資料記載に基づく機能配置。暗号チップとASTROの接続は既存資料の記述、CPUとの破線は制御・転送間の論理関係。QFP complex数は物理パッケージ数を証明しない。個別バス、バッファ容量、配線は未確認。 [19] [462] [463] [464]",
+      "refs": [
+        "ref19",
+        "ref462",
+        "ref463",
+        "ref464"
+      ],
+      "reference_status_from_metadata": {
+        "ref19": "not_checked",
+        "ref462": "accessible",
+        "ref463": "accessible",
+        "ref464": "not_checked"
+      },
+      "viewbox": "0 0 760 280",
+      "labels": [
+        "前面ポート",
+        "10G PHY / SFP+",
+        "EZchip NP5c",
+        "インターフェース側",
+        "ASTRO",
+        "中間処理",
+        "YODA / QFP",
+        "転送 complex",
+        "Crypto chip",
+        "暗号支援",
+        "x86 CPU",
+        "制御処理",
+        "主経路は双方向。破線は論理的な制御連携で、物理配線ではない。",
+        "C9800-40",
+        "QFP complex ×1",
+        "C9800-80",
+        "QFP complex ×2"
+      ],
+      "quantitative_label_candidates": [
+        "10G PHY / SFP+",
+        "QFP complex ×1",
+        "QFP complex ×2"
+      ],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "01adfa8cf3eea9ed61d0011d79b02081a55f237b54a52dcdf4a3f8e5f35aee4d",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-wlc-9800-cpdp",
+      "path": "diagrams/fig-wlc-9800-cpdp.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "wlc"
+      ],
+      "title": "WLAN-11　Catalyst 9800：制御プレーンとデータプレーン",
+      "caption": "中央転送時の機能モデル。AP参加・クライアント参加などの制御トラフィックはCPU側へ渡り、応答は転送側へ戻される。確立したデータフローはデータプレーンで処理する。図は論理関係であり、CPUとASIC間の物理接続を示さない。旧9800の実装区分をCW9800新世代へ外挿しない。 [19] [462] [464] [478]",
+      "refs": [
+        "ref19",
+        "ref462",
+        "ref464",
+        "ref478"
+      ],
+      "reference_status_from_metadata": {
+        "ref19": "not_checked",
+        "ref462": "accessible",
+        "ref464": "not_checked",
+        "ref478": "accessible"
+      },
+      "viewbox": "0 0 760 292",
+      "labels": [
+        "制御プレーン（IOS XE）",
+        "WNCd / IOSd / RRMd / その他",
+        "データプレーン",
+        "CAPWAP・ポリシー・転送",
+        "ネットワーク",
+        "AP / 有線側",
+        "ネットワーク",
+        "AP / 有線側",
+        "punt",
+        "inject",
+        "状態の設定",
+        "実装：9800-40/80 = hardware QFP、旧9800-L/CL = software CPP",
+        "9800-SW = Catalyst 9KのDopplerによる転送",
+        "実線：パケット経路　破線：転送状態のプログラミング"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 7,
+      "mechanical_flags": [],
+      "sha256": "9b00c763de4280dc9c6238be9b88241ade2ffe32e2cc6e491caf7407881722f3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-26",
+      "path": "diagrams/fig-26.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "aironet"
+      ],
+      "title": "WLAN-01　Aironet 3502E 無線構成（図37）",
+      "caption": "部品調査に基づく概念図。 [102]",
+      "refs": [
+        "ref102"
+      ],
+      "reference_status_from_metadata": {
+        "ref102": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "BCM54610",
+        "GbE PHY",
+        "Applied Micro PowerPC 460",
+        "88W8364C",
+        "2.4GHz MAC/BBP",
+        "88W8364C",
+        "5GHz MAC/BBP",
+        "88W8063 Raven RF",
+        "88W8063 Raven RF"
+      ],
+      "quantitative_label_candidates": [
+        "2.4GHz MAC/BBP",
+        "5GHz MAC/BBP"
+      ],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "d2ae2c64ca4807d056cfac7e20dd07c26c63897f1f04d94ea1ce44b2291c4cd6",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-27",
+      "path": "diagrams/fig-27.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "aironet"
+      ],
+      "title": "WLAN-02　Aironet 3702 無線構成（図38）",
+      "caption": "実機ログに基づく構成報告。個別ログへの直接参照は未特定。 [100] [101]",
+      "refs": [
+        "ref100",
+        "ref101"
+      ],
+      "reference_status_from_metadata": {
+        "ref100": "not_checked",
+        "ref101": "not_checked"
+      },
+      "viewbox": "0 0 760 171",
+      "labels": [
+        "Freescale P1020",
+        "PowerPC e500",
+        "88W8764",
+        "2.4GHz",
+        "88W8864",
+        "5GHz"
+      ],
+      "quantitative_label_candidates": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "5fb7d5c104c6acf0c751394c521071122450387732ce2a2767f825da9fb2d9e5",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-28",
+      "path": "diagrams/fig-28.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "aironet"
+      ],
+      "title": "WLAN-03　Aironet 4800 Analytics Radio（図39）",
+      "caption": "機能構成。物理ICの型番は未特定。 [114]",
+      "refs": [
+        "ref114"
+      ],
+      "reference_status_from_metadata": {
+        "ref114": "not_checked"
+      },
+      "viewbox": "0 0 760 171",
+      "labels": [
+        "AP-COS / CPU",
+        "Flexible Radio",
+        "2.4 / 5 GHz",
+        "Dedicated Radio",
+        "5 GHz",
+        "Analytics Radio",
+        "RF監視・位置測定",
+        "BLE"
+      ],
+      "quantitative_label_candidates": [
+        "2.4 / 5 GHz",
+        "5 GHz"
+      ],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "bf706d264d63f739d9a363352b0b74287bf84f0911d1b7fc1ce3691c6c1a9aec",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-29",
+      "path": "diagrams/fig-29.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "rf"
+      ],
+      "title": "WLAN-04　SAgE・DAvE スペクトル処理（図40）",
+      "caption": "公式ガイドの機能ブロックを整理。 [109]",
+      "refs": [
+        "ref109"
+      ],
+      "reference_status_from_metadata": {
+        "ref109": "not_checked"
+      },
+      "viewbox": "0 0 760 426",
+      "labels": [
+        "RF / I-Q samples",
+        "256-point FFT",
+        "Pulse Engine",
+        "Statistics Engine",
+        "DAvE",
+        "DSP Accelerated Vector Engine",
+        "干渉源分類 / CleanAir"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "c3093ccb3219c22c48cf455a5ced2b1e304f74e4391ac639dcd39507d51f12bd",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-30",
+      "path": "diagrams/fig-30.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "rf"
+      ],
+      "title": "WLAN-05　Cognio特許：SAgE詳細機能（図41）",
+      "caption": "US7254191B2の機能構成。すべての機能が製品実装されたとは限らない。 [110]",
+      "refs": [
+        "ref110"
+      ],
+      "reference_status_from_metadata": {
+        "ref110": "not_checked"
+      },
+      "viewbox": "0 0 760 426",
+      "labels": [
+        "RF Receiver / ADC",
+        "SA",
+        "FFT / Power / Statistics",
+        "SD",
+        "Peak / Pulse Detector",
+        "SB",
+        "Snapshot Buffer",
+        "USS / UCM",
+        "周期同期",
+        "DPR",
+        "Dual Port RAM",
+        "Host CPU / MAC"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 14,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "93a1041d4f722437b359660afeee263f7d7512422ea07de27322115e968ec9a2",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-31",
+      "path": "diagrams/fig-31.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "rf"
+      ],
+      "title": "WLAN-06　CHILLWAVE 専用RF解析系統（図42）",
+      "caption": "専用解析系の独立性。CHILLWAVEが単一チップかサブシステム名かは未確定。 [111] [112] [113]",
+      "refs": [
+        "ref111",
+        "ref112",
+        "ref113"
+      ],
+      "reference_status_from_metadata": {
+        "ref111": "not_checked",
+        "ref112": "not_checked",
+        "ref113": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "通信Radio 0 / 1",
+        "補助アンテナ",
+        "クライアント通信",
+        "RF ASIC #1",
+        "RF / I-Q",
+        "通信データパス",
+        "RF ASIC #2",
+        "Baseband / SAgE",
+        "AP制御",
+        "CleanAir / DFS補助"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "1d30296d2b1b78ccbfe8a5f6ddf7b93171dd8f1e1238d365e5964c7005f5de2a",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-32",
+      "path": "diagrams/fig-32.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "meraki"
+      ],
+      "title": "WLAN-07　Meraki MR32 ESPRESSO（図43）",
+      "caption": "Linux DTSによる論理構成。 [117]",
+      "refs": [
+        "ref117"
+      ],
+      "reference_status_from_metadata": {
+        "ref117": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "GbE / PoE",
+        "BCM53016A1",
+        "Dual-core ARM",
+        "BCM43520",
+        "2.4GHz",
+        "BCM43520",
+        "5GHz",
+        "BCM43428",
+        "Air Marshal",
+        "BCM20732",
+        "BLE"
+      ],
+      "quantitative_label_candidates": [
+        "2.4GHz",
+        "5GHz"
+      ],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "f74ffcaee83002e04a166ecdfafe6815c67c5de0f07997e5babcfdd5d2ea3b6c",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-33",
+      "path": "diagrams/fig-33.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "meraki"
+      ],
+      "title": "WLAN-08　Airespace Split MAC（図44）",
+      "caption": "処理分担の概念図。製品世代によって異なる。 [118] [119]",
+      "refs": [
+        "ref118",
+        "ref119"
+      ],
+      "reference_status_from_metadata": {
+        "ref118": "not_checked",
+        "ref119": "not_checked"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "AP：Atheros PHY / MAC",
+        "AP：リアルタイムMAC処理",
+        "LWAPP",
+        "WLC：認証・鍵管理",
+        "WLC：RRM / 集中管理"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "85d35d3c0a146629c52438efb98209989aa4c55e70c889d50c42d767cd21e64e",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-34",
+      "path": "diagrams/fig-34.html",
+      "placement_ids": [
+        "part-products",
+        "wireless",
+        "meraki"
+      ],
+      "title": "WLAN-09　Cisco無線技術の系譜（図45）",
+      "caption": "買収による技術資産の統合。各技術が単一ASICへ統合されたという意味ではない。 [109] [110] [118] [119]",
+      "refs": [
+        "ref109",
+        "ref110",
+        "ref118",
+        "ref119"
+      ],
+      "reference_status_from_metadata": {
+        "ref109": "not_checked",
+        "ref110": "not_checked",
+        "ref118": "not_checked",
+        "ref119": "not_checked"
+      },
+      "viewbox": "0 0 760 171",
+      "labels": [
+        "Aironet",
+        "独自MAC",
+        "Airespace",
+        "Split MAC",
+        "Cognio",
+        "SAgE",
+        "Meraki",
+        "クラウド管理",
+        "Cisco WLAN製品群",
+        "Aironet / Catalyst / Meraki"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "faafa6154471fe1905c66e67ac393ff8fc4d5cc3a5dd923d8e4c2695b9aa9eaa",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-silicon-one-modes",
+      "path": "diagrams/fig-silicon-one-modes.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-silicon-one",
+        "silicon-one"
+      ],
+      "title": "S1-01　共通アーキテクチャと実装モード",
+      "caption": "対応するモードの論理比較。物理実装・内部配線ではない。 [505] [508] [510]",
+      "refs": [
+        "ref505",
+        "ref508",
+        "ref510"
+      ],
+      "reference_status_from_metadata": {
+        "ref505": "accessible",
+        "ref508": "accessible",
+        "ref510": "accessible"
+      },
+      "viewbox": "0 0 760 270",
+      "labels": [
+        "Silicon One architecture / SDK",
+        "共通設計とプログラミング層",
+        "SA",
+        "Standalone",
+        "LC",
+        "Line Card",
+        "FE",
+        "Fabric Element",
+        "例：Q100 / Q200は3モード、G300はSA、P200はSA/LC",
+        "全デバイス共通のモード構成ではない"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 5,
+      "mechanical_flags": [],
+      "sha256": "37442289344dae2746700da6f9fd1aade0dd1157573a6501bb63dd767aa32a28",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "共通アーキテクチャとモードの論理比較、全デバイス共通でない留保を確認。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-silicon-one-buffer",
+      "path": "diagrams/fig-silicon-one-buffer.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-silicon-one",
+        "silicon-one"
+      ],
+      "title": "S1-02　G300とP200の転送・バッファ比較",
+      "caption": "データシートの主要機能の比較。パイプライン順序やチップレット実装を確定する図ではない。 [508] [510]",
+      "refs": [
+        "ref508",
+        "ref510"
+      ],
+      "reference_status_from_metadata": {
+        "ref508": "accessible",
+        "ref510": "accessible"
+      },
+      "viewbox": "0 0 760 270",
+      "labels": [
+        "G300　102.4T SA",
+        "512×224G SerDes",
+        "P200　51.2T SA / 25.6T LC",
+        "512×112G SerDes",
+        "Programmable NPU",
+        "低遅延最適化 / RTC柔軟性",
+        "Programmable NPU",
+        "Run-to-completion",
+        "共有オンダイバッファ",
+        "外部バッファの追加は未記載",
+        "共有オンダイバッファ",
+        "＋パッケージ内外部バッファ"
+      ],
+      "quantitative_label_candidates": [
+        "G300　102.4T SA",
+        "512×224G SerDes",
+        "P200　51.2T SA / 25.6T LC",
+        "512×112G SerDes"
+      ],
+      "line_element_count": 4,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "fb42f5c908f87eb796525173845334c6699d18abc943d6ce6c85f10f2a557b57",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-36",
+      "path": "diagrams/fig-36.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-uadp",
+        "uadp"
+      ],
+      "title": "UADP-01　UADP転送パイプライン（図8）",
+      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [11] [12] [13]",
+      "refs": [
+        "ref11",
+        "ref12",
+        "ref13"
+      ],
+      "reference_status_from_metadata": {
+        "ref11": "accessible",
+        "ref12": "accessible",
+        "ref13": "accessible"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "Ingress / MAC",
+        "L2/L3 lookup",
+        "ACL / QoS",
+        "Rewrite / Buffer",
+        "Egress / Stack"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "generic_caption_candidate"
+      ],
+      "sha256": "752ceacfd545b5bc00e2651be6e405a1f74996aeffd8944dc1d49affeb1380ea",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-118",
+      "path": "diagrams/fig-cat9k-118.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-uadp",
+        "cat9k-silicon-id"
+      ],
+      "title": "UADP-02　DOPPLERの識別値の名前空間（図118）",
+      "caption": "別資料の例示値。同じ機器の値の組ではない。 [350] [358]",
+      "refs": [
+        "ref350",
+        "ref358"
+      ],
+      "reference_status_from_metadata": {
+        "ref350": "not_checked",
+        "ref358": "not_checked"
+      },
+      "viewbox": "0 0 760 261",
+      "labels": [
+        "9300 ASIC",
+        "version 0x448",
+        "9300 FPGA",
+        "Board ID 0x6053 / ver 0x0206",
+        "9300 FPGA register",
+        "0x34 → 0x311",
+        "9500 FPGA",
+        "version 0x0110",
+        "9500 FPGA register",
+        "0x38 → 0xff",
+        "PCI VID:DID",
+        "未確認・別の識別体系"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "06c450de95b6dd65f85e15d3c70fc71a340e89e6c77bd00bae4c4c38a22ab762",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-121",
+      "path": "diagrams/fig-cat9k-121.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-uadp",
+        "cat9k-patent-lookup"
+      ],
+      "title": "UADP-03　特許Fig.2Eの主要データパス（図121）",
+      "caption": "US20230077101A1の機能関係を簡略化。矢印は概念上の処理関係。MACsec、IQS等を省略。 [366]",
+      "refs": [
+        "ref366"
+      ],
+      "reference_status_from_metadata": {
+        "ref366": "not_checked"
+      },
+      "viewbox": "0 0 760 310",
+      "labels": [
+        "Ingress FIFO",
+        "PBC",
+        "原パケット保持",
+        "EQS / AQM",
+        "IFC",
+        "検索結果を記述子へ",
+        "Shared lookup tables",
+        "EFC",
+        "出力側検索",
+        "Rewrite / TX",
+        "Recirculation"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 10,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "missing_aria_label"
+      ],
+      "sha256": "2b5eca66d0adb357db621c0b8df460c5c7d1cb1c97c869872ad475f9e22043cc",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-122",
+      "path": "diagrams/fig-cat9k-122.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-uadp",
+        "cat9k-patent-lookup"
+      ],
+      "title": "UADP-04　UADP 2.0と3.0：経路検索資源の相違（図122）",
+      "caption": "Ciscoの実機CLI例のMax値。ASIC単位の特定テンプレートであり、全SKU・全設定に共通する値ではない。 [368]",
+      "refs": [
+        "ref368"
+      ],
+      "reference_status_from_metadata": {
+        "ref368": "accessible"
+      },
+      "viewbox": "0 0 760 310",
+      "labels": [
+        "C9500-12Q / UADP 2.0 XL",
+        "EM 49,152",
+        "TCAM 65,536",
+        "ホスト / プレフィックスを分離",
+        "C9500-48Y4C / UADP 3.0",
+        "EM/LPM 212,992",
+        "TCAM 1,536",
+        "共通検索資源 + 例外TCAM"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 0,
+      "mechanical_flags": [
+        "missing_aria_label"
+      ],
+      "sha256": "43259f954e772a81f471d5ffac19490a0ca3689e99d88a30f67cdc86aecdcdb3",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-114",
+      "path": "diagrams/fig-cat9k-114.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-uadp",
+        "cat9k-diagnostics"
+      ],
+      "title": "UADP-05　UADP miniの入口処理（図114）",
+      "caption": "機能の論理順序。IFCはPBCへのデータ流を監視しdescriptorを生成するため、直列の実配線ではない。 [183]",
+      "refs": [
+        "ref183"
+      ],
+      "reference_status_from_metadata": {
+        "ref183": "not_checked"
+      },
+      "viewbox": "0 0 760 360",
+      "labels": [
+        "PHY",
+        "受信ビット列",
+        "NIF / MACsec",
+        "256B chunk",
+        "IFC",
+        "検索・descriptor",
+        "PBC",
+        "パケット保持 / QoS"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 6,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
+      "sha256": "e42726a1a29b31a03f25dbd6998ef84ad53e62c9e08b93868d89241ff0b24559",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-cat9k-120",
+      "path": "diagrams/fig-cat9k-120.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-uadp",
+        "cat9k-doppler-reuse"
+      ],
+      "title": "UADP-06　EtherSwitchモジュール：ルータとの機能分担（図120）",
+      "caption": "機能ブロック図。実配線・ASIC搭載数は示さない。 [362]",
+      "refs": [
+        "ref362"
+      ],
+      "reference_status_from_metadata": {
+        "ref362": "not_checked"
+      },
+      "viewbox": "0 0 760 344",
+      "labels": [
+        "Catalyst 8300",
+        "ホストルータの転送処理",
+        "内部リンク",
+        "2 × 10G",
+        "C-SM-16P4M2X",
+        "UADP 2.0 mini 準拠",
+        "前面ポート",
+        "16×1G + 4×mGig + 2×10G",
+        "Catalyst 8300",
+        "ホストルータの転送処理",
+        "内部リンク",
+        "2 × 10G",
+        "C-SM-40P8M2X",
+        "UADP 2.0 mini 準拠",
+        "前面ポート",
+        "40×1G + 8×mGig + 2×10G"
+      ],
+      "quantitative_label_candidates": [
+        "2 × 10G",
+        "16×1G + 4×mGig + 2×10G",
+        "2 × 10G",
+        "40×1G + 8×mGig + 2×10G"
+      ],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata",
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "2dacf37c2e2c4ed7908b20d723e56669fe0a40c1ecf9d0ae855acbf6e2ba976c",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-25",
+      "path": "diagrams/fig-25.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-crypto",
+        "crypto"
+      ],
+      "title": "CRYPTO-01　MACsecの外付け方式・内蔵方式（図35）",
+      "caption": "方式比較。MSCとSECが同一ダイに共存するとは限らない。 [86] [87] [97] [98]",
+      "refs": [
+        "ref86",
+        "ref87",
+        "ref97",
+        "ref98"
+      ],
+      "reference_status_from_metadata": {
+        "ref86": "not_checked",
+        "ref87": "not_checked",
+        "ref97": "not_checked",
+        "ref98": "accessible"
+      },
+      "viewbox": "0 0 760 256",
+      "labels": [
+        "外付けMACsec ASIC / PHY",
+        "UADP MSC / SEC",
+        "内蔵IP",
+        "主転送ASIC",
+        "転送パイプライン",
+        "Ethernet / Fabric"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 8,
+      "mechanical_flags": [],
+      "sha256": "f3d994bdb7592f33dc1be04820b413466fdd18fa5ff968d5d4cf29940906c69e",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    },
+    {
+      "id": "fig-44",
+      "path": "diagrams/fig-44.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-crypto",
+        "crypto"
+      ],
+      "title": "CRYPTO-02　MACsec関連技術の認証時系列（図36）",
+      "caption": "初回認証時期の概略。回路の直接継承ではない。 [90] [91] [92] [93] [94] [95] [97] [98] [99]",
+      "refs": [
+        "ref90",
+        "ref91",
+        "ref92",
+        "ref93",
+        "ref94",
+        "ref95",
+        "ref97",
+        "ref98",
+        "ref99"
+      ],
+      "reference_status_from_metadata": {
+        "ref90": "not_checked",
+        "ref91": "not_checked",
+        "ref92": "not_checked",
+        "ref93": "not_checked",
+        "ref94": "not_checked",
+        "ref95": "not_checked",
+        "ref97": "not_checked",
+        "ref98": "accessible",
+        "ref99": "not_checked"
+      },
+      "viewbox": "0 0 760 341",
+      "labels": [
+        "2009 RUMI",
+        "2010 ALKINDI / GANITA",
+        "2011 RADIAN",
+        "2012 XGSTUB",
+        "2013 GARUDA",
+        "2017 UADP MSC",
+        "2020 UADP SEC",
+        "Silicon One",
+        "内蔵暗号処理"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 12,
+      "mechanical_flags": [
+        "line_semantics_not_explicit_in_caption_candidate"
+      ],
+      "sha256": "93a5f746c6c007820b9ef38e486beb1ba5bdc0e64dde798a51338106943eca06",
+      "review_status": "pending",
+      "review_note": "",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked"
+    }
+  ]
+}
