@@ -106,7 +106,7 @@
       "deployment": "搭載PID未確認",
       "description": "それぞれ4コア、16コア。PVDM4の物理SKUを確定する情報ではない。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref254\">[254]</a>",
-      "index_category": "board",
+      "index_category": "silicon",
       "index_group": "enterprise",
       "caveat": false
     },
@@ -178,7 +178,7 @@
       "deployment": "ISR4000 / Catalyst対応機種",
       "description": "NIM形式のDSPリソース。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref250\">[250]</a>",
-      "index_category": "silicon",
+      "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
     },
@@ -202,7 +202,7 @@
       "deployment": "ISR音声機能",
       "description": "診断メニューに現れる管理機能。ASIC名ではない。",
       "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref252\">[252]</a>",
-      "index_category": "silicon",
+      "index_category": "diagnostic",
       "index_group": "enterprise",
       "caveat": false
     },

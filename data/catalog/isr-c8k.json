@@ -70,7 +70,7 @@
       "deployment": "C8300 / C8200",
       "description": "コンテナなどにCPUを割当。転送重視モードで配分変更。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref257\">[257]</a>",
-      "index_category": "silicon",
+      "index_category": "function",
       "index_group": "enterprise",
       "caveat": false
     },
@@ -82,7 +82,7 @@
       "deployment": "C8300",
       "description": "専用モジュールスロット。ASIC名ではない。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
-      "index_category": "function",
+      "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
     },
@@ -94,7 +94,7 @@
       "deployment": "C8300 / C8200",
       "description": "入力機能→FIB検索→出力機能の順。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref256\">[256]</a>",
-      "index_category": "other",
+      "index_category": "function",
       "index_group": "enterprise",
       "caveat": false
     }
