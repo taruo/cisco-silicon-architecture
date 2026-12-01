@@ -8268,8 +8268,8 @@
     "access_status": "accessible",
     "reference_label": "Cisco 2001年Catalyst 5000 advisory",
     "evidence_scope": "EARL1/1+/1++とEARL2以降の区別、正式展開",
-    "locator": "Affected Products; EARL generations",
-    "updated_at": null
+    "locator": "Affected Products; Vulnerable Products",
+    "updated_at": "2011-12-10"
   },
   {
     "id": "ref518",
@@ -8280,11 +8280,11 @@
     "document_type": "installation_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco Supervisor Engine I and II Installation & Configuration Note（外部ミラー）",
     "evidence_scope": "5000/5500バックプレーン、MC68EC040、冗長構成",
-    "locator": "Catalyst 5000 Series Switch Overview / Supervisor Engine Overview",
+    "locator": "Catalyst 5500; Supervisor Engine Overview; Common Features",
     "updated_at": null
   },
   {
@@ -8296,11 +8296,11 @@
     "document_type": "book",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco LAN Switch Configuration / CLSC Exam Certification Guide（書籍の外部ミラー）",
     "evidence_scope": "SAINT/SAGE/SAMBA/PHOENIX/BIGA、バスとプロセッサ",
-    "locator": "Ch.5 pp.120, 134–140",
+    "locator": "Ch.5 pp.120, 132–134; switching components; PHOENIX",
     "updated_at": null
   },
   {
@@ -8312,12 +8312,12 @@
     "document_type": "technote",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco Configure Catalyst SPAN",
     "evidence_scope": "5000/6500の共有バス、XLのサテライトと共有メモリ",
-    "locator": "Performance Impact / Architecture Overview",
-    "updated_at": null
+    "locator": "Catalyst 5500/5000 and 6500/6000 Series; Architecture Overview",
+    "updated_at": "2026-08-31"
   },
   {
     "id": "ref521",
@@ -11086,5 +11086,69 @@
     "evidence_scope": "世代別NP/FIA接続、RP診断経路、共通故障点",
     "locator": "Punt Fabric Diagnostic Packet Path; Analyze Faults",
     "updated_at": null
+  },
+  {
+    "id": "ref694",
+    "html": "<a href=\"https://docstore.mik.ua/univercd/cc/td/doc/product/lan/cat5000/hardware/supervis/01oview.htm\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 5000 Family Supervisor Engines, Product Overview（ミラー）</a> — バス調停、優先度、ポートバッファ、NFFC搭載",
+    "url": "https://docstore.mik.ua/univercd/cc/td/doc/product/lan/cat5000/hardware/supervis/01oview.htm",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "hardware installation guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Catalyst 5000 Family Supervisor Engines, Product Overview（ミラー）",
+    "evidence_scope": "バス調停、優先度、ポートバッファ、NFFC搭載",
+    "locator": "General Switch Architecture; Core Switching and Layer 3 Switching",
+    "updated_at": null
+  },
+  {
+    "id": "ref695",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/lan-switching/ethernet/12006-chapter22.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot LAN Switching Environments</a> — candidate/enabler、shortcut、MLS-RP/SE、flow mask",
+    "url": "https://www.cisco.com/c/en/us/support/docs/lan-switching/ethernet/12006-chapter22.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "technical note",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Troubleshoot LAN Switching Environments",
+    "evidence_scope": "candidate/enabler、shortcut、MLS-RP/SE、flow mask",
+    "locator": "Multilayer Switching; Troubleshoot IP MLS Technology",
+    "updated_at": "2022-12-02"
+  },
+  {
+    "id": "ref696",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6000-series-switches/12022-39.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — IP MultiLayer Switching Sample Configuration</a> — 5000 NFFC、6000 Sup1/1A MLS、Sup2/Sup720 CEF、show mls",
+    "url": "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-6000-series-switches/12022-39.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "technical note",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — IP MultiLayer Switching Sample Configuration",
+    "evidence_scope": "5000 NFFC、6000 Sup1/1A MLS、Sup2/Sup720 CEF、show mls",
+    "locator": "Components Used; MLS Operation",
+    "updated_at": null
+  },
+  {
+    "id": "ref697",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/product_data_sheet0900aecd801459a7.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Catalyst 6500 Series Mixed Media Gigabit Ethernet Modules</a> — Classic/CEF256/dCEF256/CEF720の接続と分散転送",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-6500-series-switches/product_data_sheet0900aecd801459a7.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "data sheet",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Catalyst 6500 Series Mixed Media Gigabit Ethernet Modules",
+    "evidence_scope": "Classic/CEF256/dCEF256/CEF720の接続と分散転送",
+    "locator": "Gigabit Ethernet Interface Module Switch Fabric and Forwarding Characteristics; CEF720",
+    "updated_at": "2014-08-06"
   }
 ]
