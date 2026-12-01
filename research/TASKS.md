@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E08-A: 機械候補外の残り81図を章単位で個別レビュー。**
+**E08-A: データセンターの残り24図を個別レビュー。**
 
-E08-C完了、E08-Aは60/141図個別レビュー済み（修正54、キャプション確認6）。線意味候補・汎用キャプション・aria-label不足は機械抽出上0。候補外でも図面の正確性は未確認なので、次は技術史・LAN・共通技術の残り23図（history-core 2、campus 17、tech-silicon-one 1、tech-uadp 3）と暗号1図を優先。続いてDC 24、企業WAN 7、SP 21、security 3、wireless 2。research/FIGURE-AUDIT.json と figure-review-notes.json に沿い、変更後SHA256を手動メモに記録して台帳を再生成。E08-Bの数値候補65図、出典アクセス確認記録なし78図、原本・ブラウザ・定量は未確認。
+E08-C完了、E08-Aは84/141図個別レビュー済み（修正70、キャプション確認14）。技術史・LAN・共通技術の残り24図を一巡。次はDC 24、企業WAN 7、SP 21、security 3、wireless 2の計57図。機械線意味候補はfig-54の1図（包含関係を明記しているが現行正規表現では検出できない偽陽性）、汎用キャプション・aria-label不足0。research/FIGURE-AUDIT.json と figure-review-notes.json に沿い、変更後SHA256を手動メモに記録して台帳を再生成。E08-Bの数値候補65図、出典アクセス確認記録なし78図、原本・ブラウザ・定量は未確認。
 
 ## 運用
 
@@ -31,7 +31,7 @@ E08-C完了、E08-Aは60/141図個別レビュー済み（修正54、キャプ�
 | E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
 | E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
 | E07 | P2 | DONE | 全6分野・技術入口・製品一覧・比較ガイド・目次・相互リンクの役割整理、C9350/C9550/C9610導線、4回帰テスト。全43ページ・旧アンカー・一括版維持。 | [監査](NAVIGATION-AUDIT-20261201.md) |
-| E08 | P2 | PARTIAL | 全141図の機械棚卸し・台帳完了、個別60図確認（54修正）、81図未レビュー。定量・原本・目視は残件 | E08-A〜C |
+| E08 | P2 | PARTIAL | 全141図の機械棚卸し・台帳完了、個別84図確認（70修正）、57図未レビュー。定量・原本・目視は残件 | E08-A〜C |
 | E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
 | E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
@@ -63,7 +63,7 @@ E08-C完了、E08-Aは60/141図個別レビュー済み（修正54、キャプ�
 | E06-C | P2 | DONE | Catalyst 4500：集中転送、Sup7/7L/8比較、無線UADP、Stub、名称階層の5節、既存68記録・6図維持、分類11件・図60/61/63修正、出典6件追加。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT4500.md) |
 | E06-D | P2 | DONE | Catalyst 9000：既存7製品節のSKU/Stub/Stack/PHY/IE補強、C9350/C9610独立節と確認済みポート割当、LAN入口導線、出典2件追加。全SKU/全slot/slice未確定事項はT07とE06-Eへ。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT9000.md) |
 | E06-E | P2 | DONE | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等12節を編集監査、10節補強、C9550独立節追加。既存全カタログ・図マーカー保持。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-REMAINING.md) |
-| E08-A | P2 | PARTIAL | 全141図機械点検、個別60図を既存資料記録に照合（54図修正・6図キャプション確認）。81図未レビュー。線意味候補0、汎用キャプション0、aria-label不足0、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
+| E08-A | P2 | PARTIAL | 全141図機械点検、個別84図を既存資料記録に照合（70図修正・14図キャプション確認）。57図未レビュー。線意味候補1（fig-54偽陽性）、汎用キャプション0、aria-label不足0、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
 | E08-B | P2 | TODO | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合。図面の数値候補65図を抽出済み、本文・原典照合は未実施 |
 | E08-C | P2 | DONE | 全141図のID・配置・出典・SVG・数値候補・個別状態・SHA256付き台帳を生成、回帰テスト成功。[運用](FIGURE-AUDIT-README.md) |
 
@@ -148,3 +148,5 @@ E08-C完了、E08-Aは60/141図個別レビュー済み（修正54、キャプ�
 - 2026-12-02: E08-A第3回をPR #23（c8600c1）でmain統合。DC・企業WAN・技術史16図修正（9500-Rクレジット/データ経路、ASR1000管理/データ系、7000/7700別列、ISRの物理/論理分離等）。個別41/141図、残100、線意味候補33→19、汎用キャプション2→0、aria-label不足0。数値候補65、出典アクセス確認記録なし78は不変。生成コミット9d01654、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46676921342) figure_audit --check・build/validate/unittest/audit/build --check成功。main台帳確認済み。原本・定量・目視の独立検証は未実施。次回SP・無線優先。[監査](FIGURE-AUDIT-BATCH-20261202-DC-WAN.md)
 
 - 2026-12-02: E08-A第4回をPR #24（13bf226）でmain統合。SP・無線19図修正（NPU外部メモリ、RSP/SFC、NILE/WHALES/UEAの名称階層、CHILLWAVE、SAgE、Split MAC等）。個別60/141図、残81、線意味候補19→0、汎用キャプション0、aria-label不足0。数値候補65、出典アクセス確認記録なし78は不変。生成コミット35ce506、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46694713574) figure_audit --check・build/validate/unittest/audit/build --check成功。main台帳確認済み。原本・定量・目視の独立検証は未実施。次回候補外の技術史・LAN・共通技術から。[監査](FIGURE-AUDIT-BATCH-20261202-SP-WLAN.md)
+
+- 2026-12-02: E08-A第5回をPR #25（17a4ba5）でmain統合。技術史・LAN・共通技術24図を個別点検（16図修正、8図既存説明確認）。IFC/PBC経路、CPU制御系、ASIC/コア包含、比較列、外付け/内蔵MACsec方式等を改善。個別84/141図、残57。fig-54の包含関係明記は線意味検出の偽陽性1件として記録、汎用キャプション0、aria-label不足0、数値候補65、出典アクセス確認記録なし78。生成コミット368a893、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46756553157) figure_audit --check・build/validate/unittest/audit/build --check成功。main台帳確認済み。原典・定量・目視の独立検証は未実施。次回DC24図。[監査](FIGURE-AUDIT-BATCH-20261202-LAN-REMAINING.md)
