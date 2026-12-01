@@ -33,3 +33,5 @@ jobs:
             git commit -m 'Regenerate Silicon One and UADP chapters'
             git push origin HEAD:research/silicon-uadp-20261201
           fi
+
+# Rebuild after Krypton and fabric clarification.
