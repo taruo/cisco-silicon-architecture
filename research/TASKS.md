@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E08-A: 企業WAN・セキュリティ・無線の残り12図を個別レビュー。**
+**E08-A: 通信事業者向け製品の残り21図を個別レビュー。**
 
-E08-C完了、E08-Aは108/141図個別レビュー済み（修正88、キャプション確認20）。DC24図一巡。次は企業WAN 7、security 3、wireless 2の計12図、続いてSP 21図。機械線意味候補2件はfig-54の包含関係、fig-nexus-94の更新対象との関係を明記した図（正規表現の偽陽性）。汎用キャプション・aria-label不足0。research/FIGURE-AUDIT.json と figure-review-notes.json に沿い、変更後SHA256を手動メモに記録して台帳を再生成。E08-Bの数値候補65図、出典アクセス確認記録なし78図、原本・ブラウザ・定量は未確認。
+E08-C完了、E08-Aは120/141図個別レビュー済み（修正96、キャプション確認24）。企業WAN・セキュリティ・無線12図一巡。残りはSP 21図のみ。機械線意味候補2件はfig-54の包含関係、fig-nexus-94の更新対象との関係を明記した図（正規表現の偽陽性）。汎用キャプション・aria-label不足0。research/FIGURE-AUDIT.json と figure-review-notes.json に沿い、変更後SHA256を手動メモに記録して台帳を再生成。全141図の既存資料との個別レビュー完了後、E08-Bの数値候補65図と本文・原典の定量照合へ進む。出典アクセス確認記録なし78図、原本・ブラウザ・定量は未確認。
 
 
 ## 運用
@@ -32,7 +32,7 @@ E08-C完了、E08-Aは108/141図個別レビュー済み（修正88、キャプ�
 | E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
 | E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
 | E07 | P2 | DONE | 全6分野・技術入口・製品一覧・比較ガイド・目次・相互リンクの役割整理、C9350/C9550/C9610導線、4回帰テスト。全43ページ・旧アンカー・一括版維持。 | [監査](NAVIGATION-AUDIT-20261201.md) |
-| E08 | P2 | PARTIAL | 全141図の機械棚卸し・台帳完了、個別108図確認（88修正）、33図未レビュー。定量・原本・目視は残件 | E08-A〜C |
+| E08 | P2 | PARTIAL | 全141図の機械棚卸し・台帳完了、個別120図確認（96修正）、21図未レビュー。定量・原本・目視は残件 | E08-A〜C |
 | E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
 | E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
@@ -64,7 +64,7 @@ E08-C完了、E08-Aは108/141図個別レビュー済み（修正88、キャプ�
 | E06-C | P2 | DONE | Catalyst 4500：集中転送、Sup7/7L/8比較、無線UADP、Stub、名称階層の5節、既存68記録・6図維持、分類11件・図60/61/63修正、出典6件追加。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT4500.md) |
 | E06-D | P2 | DONE | Catalyst 9000：既存7製品節のSKU/Stub/Stack/PHY/IE補強、C9350/C9610独立節と確認済みポート割当、LAN入口導線、出典2件追加。全SKU/全slot/slice未確定事項はT07とE06-Eへ。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT9000.md) |
 | E06-E | P2 | DONE | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等12節を編集監査、10節補強、C9550独立節追加。既存全カタログ・図マーカー保持。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-REMAINING.md) |
-| E08-A | P2 | PARTIAL | 全141図機械点検、個別108図を既存資料記録に照合（88図修正・20図キャプション確認）。33図未レビュー。線意味候補2（fig-54、fig-nexus-94の偽陽性）、汎用キャプション0、aria-label不足0、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
+| E08-A | P2 | PARTIAL | 全141図機械点検、個別120図を既存資料記録に照合（96図修正・24図キャプション確認）。21図未レビュー。線意味候補2（fig-54、fig-nexus-94の偽陽性）、汎用キャプション0、aria-label不足0、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
 | E08-B | P2 | TODO | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合。図面の数値候補65図を抽出済み、本文・原典照合は未実施 |
 | E08-C | P2 | DONE | 全141図のID・配置・出典・SVG・数値候補・個別状態・SHA256付き台帳を生成、回帰テスト成功。[運用](FIGURE-AUDIT-README.md) |
 
@@ -153,3 +153,5 @@ E08-C完了、E08-Aは108/141図個別レビュー済み（修正88、キャプ�
 - 2026-12-02: E08-A第5回をPR #25（17a4ba5）でmain統合。技術史・LAN・共通技術24図を個別点検（16図修正、8図既存説明確認）。IFC/PBC経路、CPU制御系、ASIC/コア包含、比較列、外付け/内蔵MACsec方式等を改善。個別84/141図、残57。fig-54の包含関係明記は線意味検出の偽陽性1件として記録、汎用キャプション0、aria-label不足0、数値候補65、出典アクセス確認記録なし78。生成コミット368a893、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46756553157) figure_audit --check・build/validate/unittest/audit/build --check成功。main台帳確認済み。原典・定量・目視の独立検証は未実施。次回DC24図。[監査](FIGURE-AUDIT-BATCH-20261202-LAN-REMAINING.md)
 
 - 2026-12-02: E08-A第6回をPR #26（83c46e1）でmain統合。DC残り24図を個別点検（18図修正、6図既存説明確認）。Nexus 5500 UPC/UCF、Redcastle 4 FA×2 XBAR対応表、M2/ELAM識別、Cloud Scale検索・分類とデータ移送、H系比較、9408 LEM、EPLD更新対象等を改善。個別108/141図、残33。線意味候補2（fig-54、fig-nexus-94はキャプションの明示的機能関係を正規表現が拾えない偽陽性）、汎用キャプション0、aria-label不足0、数値候補65、出典アクセス確認記録なし78。生成コミット454614a、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46757718364) figure_audit --check・build/validate/unittest/audit/build --check成功。main台帳確認済み。原典・定量・目視の独立検証は未実施。次回企業WAN/セキュリティ/無線12図。[監査](FIGURE-AUDIT-BATCH-20261202-DC-REMAINING.md)
+
+- 2026-12-02: E08-A第7回をPR #27（85b25b9）でmain統合。企業WAN・セキュリティ・無線の残り12図を個別点検（8図修正、4図既存説明確認）。7500 VIP/dCEF、ISR G1/FIOとTRIPOD、ESP QFP世代呼称、Firepower内部リンク、WLC双方向矢印を改善。個別120/141図、残21（SPのみ）。線意味候補2（fig-54、fig-nexus-94の偽陽性）、汎用キャプション0、aria-label不足0、数値候補65、出典アクセス確認記録なし78。生成コミット9c1cb04、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46758465631) figure_audit --check・build/validate/unittest/audit/build --check成功。main台帳確認済み。原典・定量・目視の独立検証は未実施。次回SP21図。[監査](FIGURE-AUDIT-BATCH-20261202-WAN-SEC-WLAN.md)
