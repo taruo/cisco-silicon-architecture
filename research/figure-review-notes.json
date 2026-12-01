@@ -670,5 +670,89 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "sha256": "f1fc92f946cc93f55a4e7ec1c5d9064ccdc615a4f79d7b570d027006bfccf8f7"
+  },
+  "fig-nexus-78": {
+    "review_status": "edited_against_repository",
+    "review_note": "片方向に見える矢印先端を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-79": {
+    "review_status": "edited_against_repository",
+    "review_note": "各ポート群から全UPCへの誤った全結合を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-91": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "独立した商用ASIC採用例を比較し、型番末尾から推測しない旨を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-97": {
+    "review_status": "edited_against_repository",
+    "review_note": "列境界にある破線を削除。共通部品と製品別実装の区別を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-98": {
+    "review_status": "edited_against_repository",
+    "review_note": "列境界にある破線を削除。管理系や個別パイプ割当を誤認しない構成。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-100": {
+    "review_status": "edited_against_repository",
+    "review_note": "2 XBARと4 FAの全接続関係を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-59": {
+    "review_status": "edited_against_repository",
+    "review_note": "全LC混載と読める共通ブロックへの線を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-81": {
+    "review_status": "edited_against_repository",
+    "review_note": "根拠未確認の複製・検索並列パスを撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-82": {
+    "review_status": "edited_against_repository",
+    "review_note": "全LCから全FMへの矢印を除去し、互換表と誤認しない構成。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-88": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "2×24、4×6、6×2のポート数と各SKUの表示が整合。M348XPのELAM資料との不一致留保を確認。原典の物理個数は再確認が必要。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-89": {
+    "review_status": "edited_against_repository",
+    "review_note": "VDC論理グループと物理実装の確度を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-nexus-90": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "CPUコア数とパッケージ数を区別しSup2Eの2ソケットを明示した比較。クロック・メモリ値の原典照合は別工程。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
   }
 }
