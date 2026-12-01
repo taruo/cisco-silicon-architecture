@@ -1038,9 +1038,8 @@
     "review_note": "NPU単体とLC・実効pps・方向条件の区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "blocked_source_unavailable",
-    "sha256": "d239e569813b04b394ccdf9d4d0b6f392ee1731ab50b045190e44322d249e214",
-    "quantitative_note": "本文世代表と一致。ref61およびref62のPDF取得は404。方向・処理条件・原典数値は未確認、代替資料を探す。"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref715 PDF第7ページ原画像で15/60/240/400/400 Gbps・90/55/28/16/7 nmと初期FIA帯域を確認。方向・フレーム長・計測条件は資料に明示なし。ref61/62の取得阻害は残す。2020年資料の初代スロット容量40Gと既存の120G級最大LC値は同一指標としない。"
   },
   "fig-14": {
     "review_status": "edited_against_repository",
@@ -1088,8 +1087,8 @@
     "review_note": "FPD更新対象、インスタンス番号と物理個数の区別、代表例であることを明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "28f5e1094d7d177fb13e8ef5b8fcf2926529623844f33b6a9879be1db38568b8"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref170 Firmware Support/FPD package のA99-10X400GE-X-CM/SE/TR、A9K/A99-4HG-FLEX、ASR-9903-LCの該当行で識別名を照合。ref717でSE/TRの10×400GE、4T級を確認。ref74のAkido対応・TAMFW依存を確認。FPD番号はチップ数ではない。"
   },
   "fig-21": {
     "review_status": "edited_against_repository",
@@ -1108,12 +1107,12 @@
     "sha256": "575e6b6f6393911080f2eba24a085f0f296fc4024a2de736c6a2eaf25365c360"
   },
   "fig-57": {
-    "review_status": "caption_reviewed_against_repository",
+    "review_status": "edited_against_repository",
     "review_note": "ポート構成とFPD名称の製品別対照、接続関係でない旨を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "6525f27352c710f2eff432952a6ffa18d2731eeb69f0ee0b510aa29b0233f3ff"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref169 FPD package のMPA各PID行、ref716 Ordering informationで20×1GE、2/4×10GE、8×10GE、20×10GE、2×40GE、2×100GEを照合。公称物理ポート数でありLCの対応・保証帯域とは別。"
   },
   "fig-42": {
     "review_status": "caption_reviewed_against_repository",
