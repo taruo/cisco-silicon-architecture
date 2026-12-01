@@ -406,7 +406,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref179 機能と利点、英語版Features and benefitsで固定1.6T、20HG PEC 2T、8HG PEC 800Gを確認。装置3.6T全二重は片方向ポート帯域基準。"
+    "quantitative_note": "ref179 機能と利点、英語版Features and benefitsで固定1.6T、20HG PEC 2T、8HG PEC 800Gを確認。装置3.6T全二重は片方向ポート帯域基準。",
+    "sha256": "e8d3a34dd0d7c87a8adddd2e3704eda3f8f6ff6cf384552be7f0d435bdd2737b"
   },
   "fig-26": {
     "review_status": "edited_against_repository",
@@ -1120,7 +1121,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "NIAP ST v1.1 Table 4 pp.11–13原画像でCPU対応、Intel ref712–714 CPU Specificationsで70/54/45 W TDPを照合。CPU単体の熱設計指標。"
+    "quantitative_note": "NIAP ST v1.1 Table 4 pp.11–13原画像でCPU対応、Intel ref712–714 CPU Specificationsで70/54/45 W TDPを照合。CPU単体の熱設計指標。",
+    "sha256": "d1900ba1645dac58615bda2335416a04e7702522145efaf3526da45f481a8537"
   },
   "fig-43": {
     "review_status": "caption_reviewed_against_repository",
@@ -1128,6 +1130,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "NIAP ST Table 4 pp.11–13原画像＋Intel ref712–714 CPU Specificationsで2.00/2.70/2.10 GHzベースクロックを照合。Turbo/実測性能ではない。"
+    "quantitative_note": "NIAP ST Table 4 pp.11–13原画像＋Intel ref712–714 CPU Specificationsで2.00/2.70/2.10 GHzベースクロックを照合。Turbo/実測性能ではない。",
+    "sha256": "43ad65374bd31b8f91e05d93d895a31ebd99129db9db60b17a5163cf2f309392"
   }
 }

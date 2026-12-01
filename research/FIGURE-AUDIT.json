@@ -3,12 +3,17 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 78,
+    "no_access_confirmed_reference_in_metadata": 71,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
     "caption_reviewed_against_repository": 28,
     "edited_against_repository": 113
+  },
+  "quantitative_review_status": {
+    "blocked_source_unavailable": 1,
+    "not_checked": 59,
+    "verified_primary_source": 5
   },
   "figures": [
     {
@@ -64,7 +69,8 @@
       "review_note": "組織と製品の線を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-history-dune",
@@ -112,7 +118,8 @@
       "review_note": "組織関係と人的連続性を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cross-106",
@@ -169,7 +176,8 @@
       "review_note": "OCTOPUSとSANTA CRUZ等の上下を直列配線と読ませる線を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cross-107",
@@ -238,7 +246,8 @@
       "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cross-108",
@@ -283,7 +292,8 @@
       "review_note": "CRC観測位置と故障箇所を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat-fixed-notify",
@@ -322,7 +332,8 @@
       "review_note": "通知リングの破線と共有メモリ側の実線、satellite数は模式例という留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-35",
@@ -362,7 +373,8 @@
       "review_note": "CPUを通常転送経路から区別するため破線と注記を追加。下向き矢印を機能接続線に変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-01",
@@ -413,7 +425,8 @@
       "review_note": "名称監査済みのHULC比較範囲と破線の定義を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-02",
@@ -462,7 +475,8 @@
       "review_note": "HFTM/HQATM等と各ASICの恣意的な一対一対応の矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-03",
@@ -506,7 +520,8 @@
       "review_note": "統合前の接続と設計比較を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-04",
@@ -561,7 +576,8 @@
       "review_note": "不完全なFC→データパス・バッファ配線を撤去し、機能群の概観に限定。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-05",
@@ -629,7 +645,8 @@
       "review_note": "HULCとNG3Kの名称層、直接継承の留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-06",
@@ -670,7 +687,8 @@
       "review_note": "90W対25Wの棒の比率は25/90、48G＋4XG比較で装置電力ではない旨を確認。資料値そのものは未照合。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-51",
@@ -723,7 +741,8 @@
       "review_note": "横縦矢印の意味が明示されていることを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-52",
@@ -775,7 +794,8 @@
       "review_note": "CPUのメモリと管理系を通常転送と区別し方向を外した。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-53",
@@ -827,7 +847,8 @@
       "review_note": "SQS→EQS→EFC→再投入を通常転送の必須直列段と読める矢印を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-54",
@@ -875,7 +896,8 @@
       "review_note": "コア包含に方向付き矢印を使用しない。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-37",
@@ -912,7 +934,8 @@
       "review_note": "集中検索と論理フローを明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-64",
@@ -956,7 +979,8 @@
       "review_note": "IPP/VFEの機能群を別枠に列挙し物理接続を主張しない構成を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-60",
@@ -995,7 +1019,8 @@
       "review_note": "NetFlowを直列経路とみなさないキャプションを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-61",
@@ -1037,7 +1062,8 @@
       "review_note": "有線と無線/制御の独立機能群として矢印がないことを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-62",
@@ -1084,7 +1110,8 @@
       "review_note": "ポート集約の接続線の意味を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-63",
@@ -1139,7 +1166,8 @@
       "review_note": "集約比・グループ単位・片方向の区別を既存本文に合わせた。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat5000-bus",
@@ -1185,7 +1213,8 @@
       "review_note": "ヘッダ、共有バス、検索結果配布が分離され、LCの送出/破棄は例示であることを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-38",
@@ -1227,7 +1256,8 @@
       "review_note": "未確定のPinnacle→Superman/Tycho→Hyperion/Mistralの配線・処理順と読める矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-46",
@@ -1282,7 +1312,8 @@
       "review_note": "PFC製品世代と対応名称の比較、SUPERTYCHO二次資料・EARL4/5の留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-47",
@@ -1336,7 +1367,8 @@
       "review_note": "ポート群とfabric容量の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-48",
@@ -1396,7 +1428,8 @@
       "review_note": "2ポート群、R2D2・TIANGANG・METRO_ARGOS・SSAの集約例であり全物理配線ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-49",
@@ -1431,7 +1464,8 @@
       "review_note": "LAMIRA側の入力関係が欠落していたため検索の機能関係として分岐を追加。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-50",
@@ -1467,7 +1501,8 @@
       "review_note": "ヘッダ往復とペイロードの経路、FIRE二重表示の意味を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-109",
@@ -1514,7 +1549,8 @@
       "review_note": "列間の誤った矢印を対応する左右の線へ変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-110",
@@ -1567,7 +1603,8 @@
       "review_note": "左右の列の境界に描かれていた無意味な矢印を削除、比較の対応を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-111",
@@ -1609,7 +1646,8 @@
       "review_note": "集中型転送の方向とStubの機能を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-112",
@@ -1653,7 +1691,8 @@
       "review_note": "比較列の境界の矢印を削除し、720Gとの表記差を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-115",
@@ -1693,7 +1732,8 @@
       "review_note": "TACのGig1/0/13個別例としてStub ASIC0、NIF MAC23、SLI MAC9、SUP ASIC1/core0を区別。逆方向・OCIの留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-116",
@@ -1735,7 +1775,8 @@
       "review_note": "SLI/OCIを独立した並列リンクに描き直した。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-113",
@@ -1785,7 +1826,8 @@
       "review_note": "比較列間の矢印を削除し片方向相当・合算の両方を表示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-119",
@@ -1827,7 +1869,8 @@
       "review_note": "暗号位置、送信経路、別構成の区別を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-117",
@@ -1867,7 +1910,8 @@
       "review_note": "観測点を直列経路に見せる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-78",
@@ -1922,7 +1966,8 @@
       "review_note": "片方向に見える矢印先端を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-79",
@@ -1972,7 +2017,8 @@
       "review_note": "各ポート群から全UPCへの誤った全結合を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-80",
@@ -2015,7 +2061,8 @@
       "review_note": "バッファ資源への矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-91",
@@ -2053,7 +2100,8 @@
       "review_note": "独立した商用ASIC採用例を比較し、型番末尾から推測しない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-97",
@@ -2097,7 +2145,8 @@
       "review_note": "列境界にある破線を削除。共通部品と製品別実装の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-98",
@@ -2149,7 +2198,8 @@
       "review_note": "列境界にある破線を削除。管理系や個別パイプ割当を誤認しない構成。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-99",
@@ -2196,7 +2246,8 @@
       "review_note": "中央グループだけにつながる破線を3グループの対応に変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-100",
@@ -2253,7 +2304,8 @@
       "review_note": "4 FA×2 XBARの接続を行列として明記し重複線を回避。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-59",
@@ -2304,7 +2356,8 @@
       "review_note": "全LC混載と読める共通ブロックへの線を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-81",
@@ -2344,7 +2397,8 @@
       "review_note": "根拠未確認の複製・検索並列パスを撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-82",
@@ -2393,7 +2447,8 @@
       "review_note": "全LCから全FMへの矢印を除去し、互換表と誤認しない構成。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-88",
@@ -2459,7 +2514,8 @@
       "review_note": "2×24、4×6、6×2のポート数と各SKUの表示が整合。M348XPのELAM資料との不一致留保を確認。原典の物理個数は再確認が必要。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-89",
@@ -2547,7 +2603,8 @@
       "review_note": "VDC論理グループと物理実装の確度を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-90",
@@ -2613,7 +2670,8 @@
       "review_note": "CPUコア数とパッケージ数を区別しSup2Eの2ソケットを明示した比較。クロック・メモリ値の原典照合は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-103",
@@ -2669,7 +2727,8 @@
       "review_note": "列境界の矢印を削除し機能分類へ。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-104",
@@ -2719,7 +2778,8 @@
       "review_note": "比較列間の矢印を撤去。資源の集計単位を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-105",
@@ -2771,7 +2831,8 @@
       "review_note": "2装置の列間にあった矢印を各列の段間に移動。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-83",
@@ -2811,7 +2872,8 @@
       "review_note": "一律の片方向パスを示す矢印先端を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-84",
@@ -2861,7 +2923,8 @@
       "review_note": "データ移送と検索・分類・出力機能の関係を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-86",
@@ -2910,7 +2973,8 @@
       "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-85",
@@ -2946,7 +3010,8 @@
       "review_note": "FMのflex tile割当による検索分担例であり追加検索は常時ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-92",
@@ -2994,7 +3059,8 @@
       "review_note": "論理接続と公称帯域の集計単位を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-93",
@@ -3042,7 +3108,8 @@
       "review_note": "LC–FM–LCの論理Clos、異なるASIC間の経路とiEthハッシュ、全物理配線ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-101",
@@ -3088,7 +3155,8 @@
       "review_note": "データ経路と逆方向のクレジット制御を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-102",
@@ -3136,7 +3204,8 @@
       "review_note": "列間の不明瞭な線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-95",
@@ -3178,7 +3247,8 @@
       "review_note": "LEMと前面ポートの配置順を是正。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-96",
@@ -3226,7 +3296,8 @@
       "review_note": "HBMのスライス別論理割当と物理HBM数の区別、静的／動的閾値を明記。容量の原典照合は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-87",
@@ -3273,7 +3344,8 @@
       "review_note": "採用分類と設計継承を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-nexus-94",
@@ -3315,7 +3387,8 @@
       "review_note": "両FPGAから両イメージ領域への全結合を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-router7500-vip",
@@ -3356,7 +3429,8 @@
       "review_note": "分散検索と共有データ移送を区別しdCEFの適用範囲を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-router7200-pci",
@@ -3402,7 +3476,8 @@
       "review_note": "G1/G2のmb0/mb1/mb2とPA、Jacket Card選択構成を区別。旧NPE・PXF対応NSEへの外挿をしない既存本文・説明を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-70",
@@ -3447,7 +3522,8 @@
       "review_note": "CPUと暗号アクセラレータ双方からDDRへ接続する根拠未確認の配線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-71",
@@ -3486,7 +3562,8 @@
       "review_note": "機種・派生名の対応を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-72",
@@ -3527,7 +3604,8 @@
       "review_note": "MGF対応モジュール間L2通信とCPUポート・GE PHYの関係、1.25Gbps線路／1Gbps片方向ペイロード、非MGFモジュールPCIe省略の留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-73",
@@ -3567,7 +3645,8 @@
       "review_note": "DIMM/PVDM3/ISMと個別ASICの根拠未確認の接続線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-74",
@@ -3607,7 +3686,8 @@
       "review_note": "物理分離と機能対応を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-75",
@@ -3648,7 +3728,8 @@
       "review_note": "共有SoCの論理分離とShaper配置を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-77",
@@ -3693,7 +3774,8 @@
       "review_note": "通過パケットの経路にQAT処理委譲・復帰とIOSd punt/injectが側路として存在すること、物理配線ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-isr-76",
@@ -3742,7 +3824,8 @@
       "review_note": "DSPと基板の物理配線と読める線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-40",
@@ -3782,7 +3865,8 @@
       "review_note": "QFPとBQSの機能階層を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-asr-65",
@@ -3828,7 +3912,8 @@
       "review_note": "RPをESIの通常データ経路から分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-asr-66",
@@ -3871,7 +3956,8 @@
       "review_note": "機能統合とメモリ接続を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-asr-67",
@@ -3919,7 +4005,8 @@
       "review_note": "IOCPと転送経路を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-asr-68",
@@ -3970,7 +4057,8 @@
       "review_note": "本文のYODA世代呼称の不整合を図の説明にも反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-asr-69",
@@ -4013,7 +4101,8 @@
       "review_note": "外部暗号処理の委譲と世代比較を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-41",
@@ -4051,7 +4140,8 @@
       "review_note": "8500Lを対象外としBQSの内部機能を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-router10000-pxf",
@@ -4133,7 +4223,8 @@
       "review_note": "XCM種別の比較と共有配線を分離。uBRのRP/PXFメモリを仕様欄として分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-gsr-engine2",
@@ -4175,7 +4266,8 @@
       "review_note": "PSA例外のRawQとLC CPU、CSC調停を論理経路の説明に明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-crs-benes",
@@ -4215,7 +4307,8 @@
       "review_note": "1プレーン内のセル分散・複製と並列要素省略を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-crs-x-slices",
@@ -4270,7 +4363,8 @@
       "review_note": "PAT×2/INBAR×4、200G互換時の片slice停止、CDR箱は物理個数でないという既存記載を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-ncs-fe3600",
@@ -4317,7 +4411,8 @@
       "review_note": "転送ASICの能力とSFE接続帯域を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-ncs-fabric",
@@ -4353,7 +4448,8 @@
       "review_note": "FE3600とFE9600 (Ramon)の世代差、Ingress FAでのセル分散、同一FAの局所処理を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-ncs-macsec-lc",
@@ -4456,7 +4552,8 @@
       "review_note": "直列接続に見える線を削除しFAごとのMACsec機能分担を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-c8k-roc",
@@ -4496,7 +4593,8 @@
       "review_note": "RoCを全SKUのASIC数と混同しない。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-07",
@@ -4548,7 +4646,8 @@
       "review_note": "外部メモリをポート経路の側方資源に変更。制御接続とデータ側を区別。既存図の部品・ポート表記を保持。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-08",
@@ -4595,7 +4694,8 @@
       "review_note": "通常24ポート型2 NILEの総容量とASIC単位を分離、24CX除外。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-09",
@@ -4642,7 +4742,8 @@
       "review_note": "CPUからデータ経路への矢印を削除、Ethernet/TDM機能分類と配線未確定を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-10",
@@ -4690,7 +4791,8 @@
       "review_note": "製品/プラットフォーム名とASIC名の混在する系譜の矢印を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-11",
@@ -4737,7 +4839,8 @@
       "review_note": "世代間の接続線と内蔵機能への矢印を除去。外部資源と内蔵機能の比較に整理。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-12",
@@ -4760,7 +4863,7 @@
         "ref61": "not_checked",
         "ref62": "not_checked",
         "ref63": "not_checked",
-        "ref64": "not_checked"
+        "ref64": "accessible"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -4779,15 +4882,14 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 16,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "afcdb1444c7e4239564cee5acbfb4da035a2933bd5c81e0b7610d59e7336407f",
       "review_status": "edited_against_repository",
       "review_note": "列内の論理データパスと統合FIAを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-13",
@@ -4838,7 +4940,8 @@
       "review_note": "NPU単体とLC・実効pps・方向条件の区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "blocked_source_unavailable",
+      "quantitative_note": "本文世代表と一致。ref61およびref62のPDF取得は404。方向・処理条件・原典数値は未確認、代替資料を探す。"
     },
     {
       "id": "fig-14",
@@ -4883,7 +4986,8 @@
       "review_note": "メモリを最終処理段に見せる矢印を削除、論理処理順と並列処理を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-16",
@@ -4928,7 +5032,8 @@
       "review_note": "メモリ接続の下向き矢印を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-15",
@@ -4968,7 +5073,8 @@
       "review_note": "PHYから検索・VOQへ分岐する根拠未確認の経路を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-45",
@@ -5038,7 +5144,8 @@
       "review_note": "TCAMブロック配分とエントリ容量・物理アドレスを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-55",
@@ -5056,8 +5163,8 @@
         "ref174"
       ],
       "reference_status_from_metadata": {
-        "ref64": "not_checked",
-        "ref174": "not_checked"
+        "ref64": "accessible",
+        "ref174": "accessible"
       },
       "viewbox": "0 0 760 207",
       "labels": [
@@ -5086,7 +5193,6 @@
       ],
       "line_element_count": 4,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "a0b2e891142631f85a7eabfaaeb5317b3f6932d3b62f423d10213ce5048b11a0",
@@ -5094,7 +5200,8 @@
       "review_note": "RSP/SFCの実装位置とカード数の定義を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref64 Introduction/Fabric Overview, Tomahawk、ref174 Featuresで3段、9006/9010 RSP型、9912/9922専用最大7枚を確認。旧Typhoonは5枚、9906/9910専用5枚と区別。"
     },
     {
       "id": "fig-18",
@@ -5132,7 +5239,8 @@
       "review_note": "直接接続とBridge FPGA例外のスコープを明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-56",
@@ -5152,8 +5260,8 @@
       ],
       "reference_status_from_metadata": {
         "ref69": "not_checked",
-        "ref172": "not_checked",
-        "ref173": "not_checked"
+        "ref172": "accessible",
+        "ref173": "accessible"
       },
       "viewbox": "0 0 760 207",
       "labels": [
@@ -5178,7 +5286,6 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "b94d0880a36c253006a2c233b5bb3925016b67f612f55a73b295741b489b318d",
@@ -5186,7 +5293,8 @@
       "review_note": "サービス処理をXR CPU/HW Assistへの直列経路に見せる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref173 Table 2でアプリ用CPU2基＋XR用1基、ref172 Table 2でカード全体40物理コアを確認。個別CPU型番は未確認。"
     },
     {
       "id": "fig-17",
@@ -5231,7 +5339,8 @@
       "review_note": "主CPU制御、独立管理、ユーザデータ転送の関係を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-20",
@@ -5250,7 +5359,7 @@
         "ref76"
       ],
       "reference_status_from_metadata": {
-        "ref64": "not_checked",
+        "ref64": "accessible",
         "ref65": "accessible",
         "ref76": "not_checked"
       },
@@ -5273,7 +5382,8 @@
       "review_note": "PCIe管理接続とNPU/fabric間の高速データ経路を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-19",
@@ -5310,7 +5420,8 @@
       "review_note": "例外処理の経路と通常転送を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-57",
@@ -5366,7 +5477,8 @@
       "review_note": "ポート構成とFPD名称の製品別対照、接続関係でない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-58",
@@ -5424,7 +5536,8 @@
       "review_note": "FPD更新対象、インスタンス番号と物理個数の区別、代表例であることを明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-42",
@@ -5436,12 +5549,18 @@
         "asr9k-cpu"
       ],
       "title": "ASR9K-18　RSP/RP CPUの公称TDP（図33）",
-      "caption": "CPU単体の公称仕様。装置実測値ではない。CPU型番は認証資料。 [75]",
+      "caption": "Intel公称TDP（CPU単体の熱設計指標）。最大消費電力や装置実測値ではない。CPU型番は評価構成の認証資料、TDPはIntel製品仕様。 [75] [712] [713] [714]",
       "refs": [
-        "ref75"
+        "ref75",
+        "ref712",
+        "ref713",
+        "ref714"
       ],
       "reference_status_from_metadata": {
-        "ref75": "not_checked"
+        "ref75": "accessible",
+        "ref712": "accessible",
+        "ref713": "accessible",
+        "ref714": "accessible"
       },
       "viewbox": "0 0 760 168",
       "labels": [
@@ -5460,15 +5579,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "ae7bf58f1a9df872a22ea295293977eaf0a6bda77c5ead7bcdd10a949c58f2b3",
+      "sha256": "d1900ba1645dac58615bda2335416a04e7702522145efaf3526da45f481a8537",
       "review_status": "caption_reviewed_against_repository",
       "review_note": "CPU単体公称TDPと装置実測の区別、評価構成のCPU型番を確認。数値原典は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "NIAP ST v1.1 Table 4 pp.11–13原画像でCPU対応、Intel ref712–714 CPU Specificationsで70/54/45 W TDPを照合。CPU単体の熱設計指標。"
     },
     {
       "id": "fig-43",
@@ -5480,12 +5599,18 @@
         "asr9k-cpu"
       ],
       "title": "ASR9K-19　RSP/RP CPUベースクロック（図34）",
-      "caption": "CPU単体の公称仕様。実測性能ではない。 [75]",
+      "caption": "Intel公称ベースクロック（CPU単体）。Turbo周波数や実測処理性能ではない。CPU型番は評価構成の認証資料。 [75] [712] [713] [714]",
       "refs": [
-        "ref75"
+        "ref75",
+        "ref712",
+        "ref713",
+        "ref714"
       ],
       "reference_status_from_metadata": {
-        "ref75": "not_checked"
+        "ref75": "accessible",
+        "ref712": "accessible",
+        "ref713": "accessible",
+        "ref714": "accessible"
       },
       "viewbox": "0 0 760 168",
       "labels": [
@@ -5504,15 +5629,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "1c8572323fbf2487dd8694cae6ad4a960a889aad6932f4020076c49c42e002c5",
+      "sha256": "43ad65374bd31b8f91e05d93d895a31ebd99129db9db60b17a5163cf2f309392",
       "review_status": "caption_reviewed_against_repository",
       "review_note": "CPU単体ベースクロックと実効性能の区別、評価構成のCPU型番を確認。数値原典は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "NIAP ST Table 4 pp.11–13原画像＋Intel ref712–714 CPU Specificationsで2.00/2.70/2.10 GHzベースクロックを照合。Turbo/実測性能ではない。"
     },
     {
       "id": "fig-21",
@@ -5529,7 +5654,7 @@
         "ref75"
       ],
       "reference_status_from_metadata": {
-        "ref75": "not_checked"
+        "ref75": "accessible"
       },
       "viewbox": "0 0 760 341",
       "labels": [
@@ -5542,15 +5667,14 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "9269560c89f5c29c1e622ca7735618129e6eb32468226a45524a0311112d5880",
       "review_status": "edited_against_repository",
       "review_note": "Lightspeed PlusにFIA内蔵、受信側の論理経路とMACsec位置を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-22",
@@ -5562,14 +5686,16 @@
         "asr9k-cpu"
       ],
       "title": "ASR9K-16　ASR9903最大構成（帯域モデル）（図31）",
-      "caption": "最大構成の帯域モデル。線は冗長RP-F内蔵Fabricと固定基板・PECの機能関係を示し、RP CPUを経由するパケット経路ではない。固定1.6TbpsとPEC最大2.0Tbpsの合計3.6Tbpsは装置の公称値であり、冗長RPの帯域を加算する意味ではない。NPU数の推定は実装確認が別途必要。  [69] [75]",
+      "caption": "最大構成の帯域モデル。線は冗長RP-F内蔵Fabricと固定基板・PECの機能関係を示し、RP CPUを経由するパケット経路ではない。固定1.6TbpsとA9903-20HG-PEC最大2.0Tbpsの合計3.6Tbpsはデータシートの全二重容量（片方向のポート帯域を基準とする）であり、送受信合算7.2Tbpsとは区別する。A9903-8HG-PECの場合は最大800Gbps。冗長RPの帯域は加算しない。NPU数の推定は実装確認が別途必要。  [69] [75] [179]",
       "refs": [
         "ref69",
-        "ref75"
+        "ref75",
+        "ref179"
       ],
       "reference_status_from_metadata": {
         "ref69": "not_checked",
-        "ref75": "not_checked"
+        "ref75": "accessible",
+        "ref179": "accessible"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -5587,15 +5713,15 @@
       ],
       "line_element_count": 4,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "90e56dd126665725a0c6859d8d866959d9176ca9da5afdc7d1a5df1f7386276b",
+      "sha256": "e8d3a34dd0d7c87a8adddd2e3704eda3f8f6ff6cf384552be7f0d435bdd2737b",
       "review_status": "edited_against_repository",
       "review_note": "冗長RPとデータ系の関係、装置帯域の集計単位を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref179 機能と利点、英語版Features and benefitsで固定1.6T、20HG PEC 2T、8HG PEC 800Gを確認。装置3.6T全二重は片方向ポート帯域基準。"
     },
     {
       "id": "fig-23",
@@ -5639,7 +5765,8 @@
       "review_note": "STARKAD監視側からクロック供給への接続線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-39",
@@ -5689,7 +5816,8 @@
       "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-24",
@@ -5726,7 +5854,8 @@
       "review_note": "機能割当を一方向のデータ移送と見せる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-sec-4200-offload",
@@ -5772,7 +5901,8 @@
       "review_note": "内部リンクのレートとサービス実効性能を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-wlc-9800-hw",
@@ -5830,7 +5960,8 @@
       "review_note": "両端矢印のSVG marker方向と主経路・暗号支援の関係を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-wlc-9800-cpdp",
@@ -5879,7 +6010,8 @@
       "review_note": "両端矢印の方向と中央転送・ローカル転送の適用範囲を明確化。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-26",
@@ -5923,7 +6055,8 @@
       "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-27",
@@ -5966,7 +6099,8 @@
       "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-28",
@@ -6009,7 +6143,8 @@
       "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-29",
@@ -6047,7 +6182,8 @@
       "review_note": "スペクトル処理の確定していない直列経路を機能群に変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-30",
@@ -6090,7 +6226,8 @@
       "review_note": "特許に由来する機能一覧と実装済み信号経路を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-31",
@@ -6135,7 +6272,8 @@
       "review_note": "通信経路と独立監視系、AP制御の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-32",
@@ -6181,7 +6319,8 @@
       "review_note": "PoEと有線通信、監視無線と通信無線を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-33",
@@ -6219,7 +6358,8 @@
       "review_note": "制御分担とユーザデータの転送モデルを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-34",
@@ -6266,7 +6406,8 @@
       "review_note": "組織史とシリコン系譜を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-silicon-one-modes",
@@ -6309,7 +6450,8 @@
       "review_note": "共通アーキテクチャとモードの論理比較、全デバイス共通でない留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-silicon-one-buffer",
@@ -6359,7 +6501,8 @@
       "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-36",
@@ -6397,7 +6540,8 @@
       "review_note": "一般機能群を実パイプラインと誤認させる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-118",
@@ -6442,7 +6586,8 @@
       "review_note": "ASIC version、FPGA board ID、FPGA register、PCI VID:DIDの別名前空間、異なる装置の例示値という留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-121",
@@ -6484,7 +6629,8 @@
       "review_note": "既存の特許由来・簡略化の注記を維持し、aria-labelを追加。原特許照合は残件。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-122",
@@ -6521,7 +6667,8 @@
       "review_note": "既定プロファイルではなく特定CLI例の比較という留保を維持し、aria-labelを追加。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-114",
@@ -6563,7 +6710,8 @@
       "review_note": "IFCが直列の本体経路に見える既存図を、PBCへの本体経路とIFC側の参照・記述子の関係へ変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-cat9k-120",
@@ -6616,7 +6764,8 @@
       "review_note": "内部リンクとモジュール内L2転送の区別を追加。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-25",
@@ -6665,7 +6814,8 @@
       "review_note": "2方式を合流させず、内蔵方式をASIC内の包含として描画。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     },
     {
       "id": "fig-44",
@@ -6719,7 +6869,8 @@
       "review_note": "認証名の直接継承と読める恣意的な矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked"
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
     }
   ]
 }
