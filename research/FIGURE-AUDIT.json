@@ -3,17 +3,17 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 59,
+    "no_access_confirmed_reference_in_metadata": 56,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 25,
-    "edited_against_repository": 116
+    "caption_reviewed_against_repository": 24,
+    "edited_against_repository": 117
   },
   "quantitative_review_status": {
-    "not_applicable_identifier_only": 2,
-    "not_checked": 41,
-    "verified_primary_source": 22
+    "not_applicable_identifier_only": 3,
+    "not_checked": 36,
+    "verified_primary_source": 26
   },
   "figures": [
     {
@@ -993,7 +993,7 @@
         "ref702"
       ],
       "reference_status_from_metadata": {
-        "ref197": "unavailable",
+        "ref197": "accessible",
         "ref702": "accessible"
       },
       "viewbox": "0 0 760 205",
@@ -1033,7 +1033,7 @@
         "ref702"
       ],
       "reference_status_from_metadata": {
-        "ref197": "unavailable",
+        "ref197": "accessible",
         "ref702": "accessible"
       },
       "viewbox": "0 0 760 205",
@@ -1070,12 +1070,12 @@
         "4500"
       ],
       "title": "C45-04　初期4500のStub ASIC（図62）",
-      "caption": "Cisco Doc 45640。各行の実線はポート集約とSERDES・バックプレーンの機能上の接続を示す。ASTROとNiceR / LEMANSの例を区別し、全LCの物理配線やパッケージ個数を一般化しない。  [203]",
+      "caption": "Cisco Doc 45640。各行の実線はポート集約とSERDES・バックプレーンの機能上の接続を示す。ASTROは8×10/100を1Gbpsバックプレーン接続へ集約する（Doc 45640 Background Theory）。NiceRは4×1GE、LEMANSは8×10/100/1000を担当する。後者のバックプレーン帯域をASTROと同一とはみなさない。全LCの物理配線やパッケージ個数を一般化しない。  [203]",
       "refs": [
         "ref203"
       ],
       "reference_status_from_metadata": {
-        "ref203": "not_checked"
+        "ref203": "accessible"
       },
       "viewbox": "0 0 760 205",
       "labels": [
@@ -1097,16 +1097,15 @@
       ],
       "line_element_count": 6,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "031aa9248d584f779b2de26b6399b9f2ceb9031bc0ffd7772c2d0430f2e4b3a1",
+      "sha256": "77b3ecdb66d1b8864a8763599c2fc74230a63d03946cf5a407ffb705d6e6f2d9",
       "review_status": "edited_against_repository",
       "review_note": "ポート集約の接続線の意味を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref203 Cisco Doc45640転載PDF pp.2–3の原画像でASTRO 8×10/100・1G backplane、NiceR 4GE、LEMANS 8×10/100/1000を確認。管理トラフィックもSERDESを共有。Cisco旧URLは製品TechNotes一覧にリダイレクト。"
     },
     {
       "id": "fig-63",
@@ -1118,16 +1117,16 @@
         "4500"
       ],
       "title": "C45-05　47xxラインカードの集約（図63）",
-      "caption": "BRKARC-3445 pp.30–32。各行の実線は前面ポート群・Stub・バックプレーンの集約関係。4グループで各2×6G＝12Gbps、slot当たり48Gbps（片方向）。全前面ポートの同時線速を保証しない。  [197] [702] [201]",
+      "caption": "BRKARC-3445 pp.30–32。各行の実線は前面ポート群・Stub・バックプレーンの集約関係。4グループで各2×6G＝12Gbps、slot当たり48Gbps（片方向）。4748は48×1GEで公称1:1、4712は12×10GEで2.5:1（全ポート10GE時）。slide 30/32のノンブロッキング条件は256バイト超、4712では各グループ1×10GE＋2×1GE。4712は4507R-E/4510R-E非対応。  [197] [702] [201]",
       "refs": [
         "ref197",
         "ref702",
         "ref201"
       ],
       "reference_status_from_metadata": {
-        "ref197": "unavailable",
+        "ref197": "accessible",
         "ref702": "accessible",
-        "ref201": "not_checked"
+        "ref201": "accessible"
       },
       "viewbox": "0 0 760 205",
       "labels": [
@@ -1156,13 +1155,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "dceeb09f3eb8d7b1201288ac53d96cf2e8b8279fc06a1e8b2f71cab076669850",
+      "sha256": "63d94c909201b9eaf7e2a8f70582a5830f98af5aa25b8f97143d06ce061523bc",
       "review_status": "edited_against_repository",
       "review_note": "集約比・グループ単位・片方向の区別を既存本文に合わせた。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref197 BRKARC-3445 slide 30/31/32の転載PDF原画像で4 Stub MACsec、4×2×6G、48GE/12×SFP+を照合。ref201で48G/slot・12G/group・1:1/2.5:1、4712の筐体制約。非ブロッキング条件256B超（4712は1×10G+2×1G/group）。"
     },
     {
       "id": "fig-cat5000-bus",
@@ -1273,7 +1272,7 @@
         "ref456"
       ],
       "reference_status_from_metadata": {
-        "ref35": "not_checked",
+        "ref35": "accessible",
         "ref143": "accessible",
         "ref145": "accessible",
         "ref154": "not_checked",
@@ -1307,8 +1306,8 @@
       "review_note": "PFC製品世代と対応名称の比較、SUPERTYCHO二次資料・EARL4/5の留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "not_applicable_identifier_only",
+      "quantitative_note": "機械検出のSup2T/PFC4・Sup6T/PFC4-Eは製品/機能カード識別名のみ。定量仕様なし。世代同定はE01/E11で扱う。"
     },
     {
       "id": "fig-47",
@@ -1320,14 +1319,16 @@
         "6500"
       ],
       "title": "C65-03　WS-X6748：ポートグループとファブリック（図47）",
-      "caption": "WS-X6748の4つの12GEポート群とROHINI、JANUS、SSAの集約関係を示す論理接続。SSA 20G×2はカード側ファブリックの資料値であり、48ポート同時線速を保証しない。DFCによる検索経路・個別物理配線は省略。  [35] [148]",
+      "caption": "WS-X6748の4つの12GEポート群とROHINI、JANUS、SSAの集約関係を示す論理接続。ROHINI×4・JANUS×2・SSA×2は公開実機記録、2×20G＝40Gbpsと公称1.2:1は公式仕様。図は番号を指定しない集約モデルであり、公式ガイドのファブリック割当はSFP型が偶数／奇数、GE-TX型が25–48／1–24。48ポート同時線速を保証しない。DFCによる検索経路・個別物理配線は省略。  [35] [148] [620]",
       "refs": [
         "ref35",
-        "ref148"
+        "ref148",
+        "ref620"
       ],
       "reference_status_from_metadata": {
-        "ref35": "not_checked",
-        "ref148": "not_checked"
+        "ref35": "accessible",
+        "ref148": "accessible",
+        "ref620": "accessible"
       },
       "viewbox": "0 0 760 303",
       "labels": [
@@ -1354,16 +1355,15 @@
       ],
       "line_element_count": 10,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "25401480ad8754b327a16164abaabb9a1e57b172221db8a54cf02b0272cf7d73",
+      "sha256": "30ec7e5654fdcb76e67c6388e70a3a683cac8187904789a1b0a583844a641bb1",
       "review_status": "edited_against_repository",
       "review_note": "ポート群とfabric容量の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref620 Table 2-40/50で4×12GE、2×20Gbps、1.2:1。SFP型channel 1/2=偶数/奇数、GE-TX型=25–48/1–24。ROHINI4/JANUS2/SSA2はref35公開実機ログ、ref148コミュニティ報告で確認。物理ダイ数の独立確認は未実施。"
     },
     {
       "id": "fig-48",
@@ -1375,14 +1375,16 @@
         "6500"
       ],
       "title": "C65-04　WS-X6708：2ポート単位の集約（図48）",
-      "caption": "公開技術資料に基づく論理構成。全インスタンスの物理配線ではない。 [35] [141]",
+      "caption": "R2D2 2基をTIANGANGで集約する機能は公式CLIリファレンス、8 R2D2・4 TIANGANG・2 METRO_ARGOS・2 SSAは公開実機ログの報告値。公式仕様では8×10GEに対し2×20Gbps fabric（2:1）、channel 1は2/3/6/8、channel 2は1/4/5/7。図の左右はポート番号順ではなく、個別TIANGANGへの正確なポート割当・物理配線は未確認。 [35] [141] [620]",
       "refs": [
         "ref35",
-        "ref141"
+        "ref141",
+        "ref620"
       ],
       "reference_status_from_metadata": {
-        "ref35": "not_checked",
-        "ref141": "not_checked"
+        "ref35": "accessible",
+        "ref141": "accessible",
+        "ref620": "accessible"
       },
       "viewbox": "0 0 760 375",
       "labels": [
@@ -1415,16 +1417,15 @@
       ],
       "line_element_count": 14,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "ef8e517080cb532ae6a0dd8f56720698e1d62f37dbf993ce502cd7279dde33b5",
-      "review_status": "caption_reviewed_against_repository",
+      "sha256": "a0c3bda3d213e9ac082f6b79dbe981bb6d79a1c3ebb3dad2dc97e9756336225d",
+      "review_status": "edited_against_repository",
       "review_note": "2ポート群、R2D2・TIANGANG・METRO_ARGOS・SSAの集約例であり全物理配線ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref620 Table 2-56で8×10GE・2×20Gbps・2:1、channel 1=2/3/6/8, channel 2=1/4/5/7。ref141 VS-54原画像で2 R2D2/TIANGANG集約。ref35の公開show asic slotログでR2D2 8、TIANGANG 4、METRO_ARGOS 2、SSA 2。正確な物理配線・個体差・実機ログの独立検証は残る。"
     },
     {
       "id": "fig-49",

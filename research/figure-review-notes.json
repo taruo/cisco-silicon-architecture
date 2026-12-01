@@ -129,7 +129,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref203 Cisco Doc45640転載PDF pp.2–3の原画像でASTRO 8×10/100・1G backplane、NiceR 4GE、LEMANS 8×10/100/1000を確認。管理トラフィックもSERDESを共有。Cisco旧URLは製品TechNotes一覧にリダイレクト。"
+    "quantitative_note": "ref203 Cisco Doc45640転載PDF pp.2–3の原画像でASTRO 8×10/100・1G backplane、NiceR 4GE、LEMANS 8×10/100/1000を確認。管理トラフィックもSERDESを共有。Cisco旧URLは製品TechNotes一覧にリダイレクト。",
+    "sha256": "77b3ecdb66d1b8864a8763599c2fc74230a63d03946cf5a407ffb705d6e6f2d9"
   },
   "fig-63": {
     "review_status": "edited_against_repository",
@@ -137,7 +138,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref197 BRKARC-3445 slide 30/31/32の転載PDF原画像で4 Stub MACsec、4×2×6G、48GE/12×SFP+を照合。ref201で48G/slot・12G/group・1:1/2.5:1、4712の筐体制約。非ブロッキング条件256B超（4712は1×10G+2×1G/group）。"
+    "quantitative_note": "ref197 BRKARC-3445 slide 30/31/32の転載PDF原画像で4 Stub MACsec、4×2×6G、48GE/12×SFP+を照合。ref201で48G/slot・12G/group・1:1/2.5:1、4712の筐体制約。非ブロッキング条件256B超（4712は1×10G+2×1G/group）。",
+    "sha256": "63d94c909201b9eaf7e2a8f70582a5830f98af5aa25b8f97143d06ce061523bc"
   },
   "fig-50": {
     "review_status": "edited_against_repository",
@@ -586,7 +588,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref620 Table 2-40/50で4×12GE、2×20Gbps、1.2:1。SFP型channel 1/2=偶数/奇数、GE-TX型=25–48/1–24。ROHINI4/JANUS2/SSA2はref35公開実機ログ、ref148コミュニティ報告で確認。物理ダイ数の独立確認は未実施。"
+    "quantitative_note": "ref620 Table 2-40/50で4×12GE、2×20Gbps、1.2:1。SFP型channel 1/2=偶数/奇数、GE-TX型=25–48/1–24。ROHINI4/JANUS2/SSA2はref35公開実機ログ、ref148コミュニティ報告で確認。物理ダイ数の独立確認は未実施。",
+    "sha256": "30ec7e5654fdcb76e67c6388e70a3a683cac8187904789a1b0a583844a641bb1"
   },
   "fig-48": {
     "review_status": "edited_against_repository",
@@ -594,7 +597,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref620 Table 2-56で8×10GE・2×20Gbps・2:1、channel 1=2/3/6/8, channel 2=1/4/5/7。ref141 VS-54原画像で2 R2D2/TIANGANG集約。ref35の公開show asic slotログでR2D2 8、TIANGANG 4、METRO_ARGOS 2、SSA 2。正確な物理配線・個体差・実機ログの独立検証は残る。"
+    "quantitative_note": "ref620 Table 2-56で8×10GE・2×20Gbps・2:1、channel 1=2/3/6/8, channel 2=1/4/5/7。ref141 VS-54原画像で2 R2D2/TIANGANG集約。ref35の公開show asic slotログでR2D2 8、TIANGANG 4、METRO_ARGOS 2、SSA 2。正確な物理配線・個体差・実機ログの独立検証は残る。",
+    "sha256": "a0c3bda3d213e9ac082f6b79dbe981bb6d79a1c3ebb3dad2dc97e9756336225d"
   },
   "fig-49": {
     "review_status": "edited_against_repository",
