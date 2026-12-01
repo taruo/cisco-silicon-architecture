@@ -7,3 +7,5 @@
 ## E08-B 定量監査
 
 quantitative_review は数値候補の確認状態。verified_primary_source は対象図の数値候補について一次資料・本文・集計条件を照合した範囲、blocked_source_unavailable は原典に到達できず未確認の範囲、not_checked は未着手を表す。quantitative_note に個別根拠・資料箇所・留保を記録し、生成台帳の quantitative_review_status で候補図の進捗を集計する。数値候補フラグは検出結果であり、確認後も残る。図の全主張・原図・ブラウザ目視の確認とは別。
+
+`not_applicable_identifier_only` は数値候補がASIC名や製品名のみで、監査すべき定量仕様を含まないことを個別確認した状態。機械候補数は維持し、一次資料照合済みと別集計する。一次資料の抽出テキストで数値を確認した場合は原画像未取得を個別メモに残す。
