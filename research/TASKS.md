@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E05-A: 旧WANルータの章内構成点検。**
+**E05-B: ISR系列の章内構成点検。**
 
-E04-A〜Fはmain統合済み。旧WANルータの7000/7500→7200/7304の説明順、中央/分散転送、代表図と診断の位置を点検する。次はE05-B。
+E05-Aはmain統合済み。ISRの全体構成→転送経路→CPU型番、音声独立、8200/8300への導線を整理する。次はE05-C。
 
 ## 運用
 
@@ -28,7 +28,7 @@ E04-A〜Fはmain統合済み。旧WANルータの7000/7500→7200/7304の説明�
 | E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
 | E03 | P1 | DONE | SP入口・7詳細ページの主要章・概要・比較軸・導線の編集を完了。ASR9000補助章と全図・原典検証はE05-C/E08/E11に残す | E03-A〜E |
 | E04 | P1 | DONE | 共通技術の独立解説充実を定義範囲で完了。EARL、QFP/PXF/CPP、Cloud Scale/LSE、XGS/DNX、Silicon One/UADP、その他シリコン・暗号。未確定の物理同定と全図・原典検証はT系/E08/E11へ | E04-A〜F |
-| E05 | P1 | TODO | 章内の説明順と代表図、診断章の配置を点検 | E05-A〜D |
+| E05 | P1 | PARTIAL | 章内の説明順と代表図、診断章の配置を点検。旧WAN完了 | E05-A〜D |
 | E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
 | E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
 | E08 | P2 | TODO | 図面と定量仕様を全件監査 | E08-A〜C |
@@ -54,7 +54,7 @@ E04-A〜Fはmain統合済み。旧WANルータの7000/7500→7200/7304の説明�
 | E04-D | P1 | DONE | XGS/DNX独立技術章：MMU、PP/TM、VOQ/credit、外部bufferと検索資源、Jericho/Qumran/Ramon、製品採用と診断。既存URL・ID維持、生成ページ確認済み。[商用ASIC監査](TECH-AUDIT-20261201-MERCHANT.md) |
 | E04-E | P2 | DONE | Silicon One/UADP：SA/LC/FE、Rx/Tx NPU・VOQ・SMS/HBM、Argon/A100L/Krypton、C9350/C9610、UADP PBC/IQS/EQSとEM/LPM、派生比較。既存ID維持、生成ページ確認済み。[監査](TECH-AUDIT-20261201-SILICON-UADP.md) |
 | E04-F | P2 | DONE | K/STRIDER/SPP/NPU独立技術章、MACsec/IPsecの処理位置、PHY/内蔵IP、CAVP/CMVP/CCの証明範囲。既存ID維持、生成ページ確認済み。[監査](TECH-AUDIT-20261201-OTHER-CRYPTO.md) |
-| E05-A | P1 | TODO | 旧WANルータ：7000/7500→7200/7304の順序、中央/分散転送 |
+| E05-A | P1 | DONE | 7000/7500→7200/7304、中央/dCEF・MEMD・PCI帯域ポイント、NPE世代、PXF/RP性能、診断。代表図・索引順修正、生成ページ確認。[監査](PRODUCT-AUDIT-20261201-LEGACY-WAN.md) |
 | E05-B | P1 | TODO | ISR：全体構成→転送経路→CPU型番、音声独立、8200/8300への導線 |
 | E05-C | P1 | TODO | ASR9000：NPU→RSP/RP/SFC→LC→管理/CPU/PHYの説明順・補助章 |
 | E05-D | P1 | TODO | Nexus9000：主データパス→診断/EPLD、9500/9400の設計差 |
@@ -88,7 +88,7 @@ E04-A〜Fはmain統合済み。旧WANルータの7000/7500→7200/7304の説明�
 
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
-| V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号で未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
+| V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号・旧WANで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | TODO | 公開ページの代表ブラウザ表示、旧アンカー、検索、折りたたみ、印刷を確認。検証環境と未実施範囲を記録 |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
@@ -120,3 +120,5 @@ E04-A〜Fはmain統合済み。旧WANルータの7000/7500→7200/7304の説明�
 - 2026-12-01: E04-EをPR #9（3365ab5）でmain統合。Silicon One/UADP技術章補強、Argon/A100L/Krypton索引、出典685件。生成ページ確認。Q200 FE記載差、製品章のC9350/C9610独立節、個別CIログ・ブラウザ目視は残件。次回E04-F。
 
 - 2026-12-01: E04-FをPR #10（d960d88）でmain統合。その他シリコン・暗号技術章、出典688件、両生成ページ・逆リンク確認。個別CIログ・旧PDF原図・ブラウザ目視は残件。E04全6項目完了。次回E05-A。
+
+- 2026-12-01: E05-AをPR #11（16650af）でmain統合。旧WAN章再構成、出典691件、代表図・順序・生成ページ確認。旧ガイド全原本、個別CIログ、ブラウザ目視は残件。次回E05-B。
