@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E06-B: Nexus FEXの親スイッチとの分担を補強。**
+**E06-C: Catalyst 4500のSup7/8・K系列・FPGA区分を補強。**
 
-E06-Aはmain統合済み。FEXの転送・検索・ポート集約分担、親スイッチとの接続と障害ドメインを整理する。次はE06-C。
+E06-A/Bはmain統合済み。Sup7/8概要とfig-60の対応、K系列・FPGA区分を整理する。次はE06-D。
 
 ## 運用
 
@@ -29,7 +29,7 @@ E06-Aはmain統合済み。FEXの転送・検索・ポート集約分担、親�
 | E03 | P1 | DONE | SP入口・7詳細ページの主要章・概要・比較軸・導線の編集を完了。ASR9000補助章と全図・原典検証はE05-C/E08/E11に残す | E03-A〜E |
 | E04 | P1 | DONE | 共通技術の独立解説充実を定義範囲で完了。EARL、QFP/PXF/CPP、Cloud Scale/LSE、XGS/DNX、Silicon One/UADP、その他シリコン・暗号。未確定の物理同定と全図・原典検証はT系/E08/E11へ | E04-A〜F |
 | E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
-| E06 | P2 | PARTIAL | LAN/DC製品章の補強。Catalyst 5000完了 | E06-A〜E |
+| E06 | P2 | PARTIAL | LAN/DC製品章の補強。Catalyst 5000・Nexus FEX完了 | E06-A〜E |
 | E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
 | E08 | P2 | TODO | 図面と定量仕様を全件監査 | E08-A〜C |
 | E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
@@ -59,7 +59,7 @@ E06-Aはmain統合済み。FEXの転送・検索・ポート集約分担、親�
 | E05-C | P1 | DONE | ASR9000の5章再構成、既存図19点保持、混成ファブリック・SFC3・リンク帯域・punt診断・FPD依存、出典692–693追加、分類13件修正。main生成ページ確認、作業ブランチ検証成功。[監査](PRODUCT-AUDIT-20261201-ASR9K.md) |
 | E05-D | P1 | DONE | Nexus9000：8章再配置・12図維持、9500 FM帯域/冗長、9400集中型、CRC追跡、EPLD更新影響。既存出典4件再照合・メタデータ更新、生成ページ確認。[監査](PRODUCT-AUDIT-20261201-NEXUS9K.md) |
 | E06-A | P2 | DONE | Catalyst 5000/5500：共有バス・EARL・LTL/CBL、MLS/CEFと6500への変遷、6節追加、既存17記録・図1保持、公式資料4件追加。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT5000.md) |
-| E06-B | P2 | TODO | Nexus FEX：親スイッチとの転送/検索/ポート集約分担 |
+| E06-B | P2 | DONE | Nexus FEX：親検索・VN-Tag・ASIC/HI/NI・集約比・障害・診断の6節、原PDF結合セルのASIC対応3件訂正、既存10記録・図1保持、出典4件追加。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-FEX.md) |
 | E06-C | P2 | TODO | Catalyst 4500：Sup7/8概要とfig-60の対応、K系列・FPGA区分 |
 | E06-D | P2 | TODO | Catalyst 9000：SKU別実装とUADP技術章の役割分担・IE/Stack/PHY。C9350/C9610の独立製品節とポート割当を追加（E04-Eの共通章を参照） |
 | E06-E | P2 | TODO | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等の未確認説明順と薄い章を再監査 |
@@ -130,3 +130,5 @@ E06-Aはmain統合済み。FEXの転送・検索・ポート集約分担、親�
 - 2026-12-01: E05-DをPR #14（755438f）でmain統合。8章・既存図12点保持、出典693件のうち4件再照合・メタデータ更新。生成コミット0974c86、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46657670677) のbuild/validate/unittest/audit/build --checkと生成コミット成功。main生成ページの章順・新規アンカー確認済み。R2の物理同定、HBM記載差、全原図・実機・ブラウザ目視・main CIは残件。E05完了、次回E06-A。
 
 - 2026-12-01: E06-AをPR #15（250336f）でmain統合。既存17記録・図1維持、6節追加、出典694–697追加（累計697件）、既存4件再確認。生成コミットe5b93e4、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46660161565) のbuild/validate/unittest/audit/build --checkと生成コミット成功。main生成ページの新規アンカー確認済み。ref516のPID全件再照合、物理ASIC・原図・実機・ブラウザ目視・main CIは残件。次回E06-B。
+
+- 2026-12-01: E06-BをPR #16（019d9e6）でmain統合。ref262 PDF p.3原画像と日本語HTMLで2248TP=Portola、2232PP=Woodside、2248TP-E=Princetonへ訂正。既存10記録・図1維持、6節追加、出典698–701追加（累計701件）。生成コミット7532dc5、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46661641852) のbuild/validate/unittest/audit/build --checkと生成コミット成功。main新規アンカー確認済み。物理ダイ・Belmont関係・全親/OS対応・全原図・ブラウザ目視・main CIは残件。次回E06-C。
