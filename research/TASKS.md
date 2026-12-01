@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E06-E: その他製品の説明順・薄い章を再監査。**
+**E07: 分野別概説・比較ガイド・目次・相互リンクを整理。**
 
-E06-A/B/C/Dはmain統合済み。初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等を再監査する。C9550独立製品節も追加調査候補とする。
+E06-A〜Eはmain統合済み。全6分野と技術入口、products.html、比較ガイド、目次の役割・重複・導線を確認する。次はE08。
 
 ## 運用
 
@@ -29,7 +29,7 @@ E06-A/B/C/Dはmain統合済み。初期固定LAN・Nexus固定型/7000・6500・
 | E03 | P1 | DONE | SP入口・7詳細ページの主要章・概要・比較軸・導線の編集を完了。ASR9000補助章と全図・原典検証はE05-C/E08/E11に残す | E03-A〜E |
 | E04 | P1 | DONE | 共通技術の独立解説充実を定義範囲で完了。EARL、QFP/PXF/CPP、Cloud Scale/LSE、XGS/DNX、Silicon One/UADP、その他シリコン・暗号。未確定の物理同定と全図・原典検証はT系/E08/E11へ | E04-A〜F |
 | E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
-| E06 | P2 | PARTIAL | LAN/DC製品章の補強。Catalyst 5000・Nexus FEX・Catalyst 4500・Catalyst 9000完了 | E06-A〜E |
+| E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
 | E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
 | E08 | P2 | TODO | 図面と定量仕様を全件監査 | E08-A〜C |
 | E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
@@ -62,7 +62,7 @@ E06-A/B/C/Dはmain統合済み。初期固定LAN・Nexus固定型/7000・6500・
 | E06-B | P2 | DONE | Nexus FEX：親検索・VN-Tag・ASIC/HI/NI・集約比・障害・診断の6節、原PDF結合セルのASIC対応3件訂正、既存10記録・図1保持、出典4件追加。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-FEX.md) |
 | E06-C | P2 | DONE | Catalyst 4500：集中転送、Sup7/7L/8比較、無線UADP、Stub、名称階層の5節、既存68記録・6図維持、分類11件・図60/61/63修正、出典6件追加。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT4500.md) |
 | E06-D | P2 | DONE | Catalyst 9000：既存7製品節のSKU/Stub/Stack/PHY/IE補強、C9350/C9610独立節と確認済みポート割当、LAN入口導線、出典2件追加。全SKU/全slot/slice未確定事項はT07とE06-Eへ。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT9000.md) |
-| E06-E | P2 | TODO | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等の未確認説明順と薄い章を再監査 |
+| E06-E | P2 | DONE | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等12節を編集監査、10節補強、C9550独立節追加。既存全カタログ・図マーカー保持。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-REMAINING.md) |
 | E08-A | P2 | PARTIAL | 全figureの目的・矢印・凡例・根拠・本文・視認性。名称監査で15図抽出・一部修正済み。現在数は最新版から取得（初期139、WLC後141） |
 | E08-B | P2 | TODO | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合 |
 | E08-C | P2 | TODO | 図面監査台帳をfigure ID単位で作成し、未確認・修正・検証状態を追跡 |
@@ -136,3 +136,5 @@ E06-A/B/C/Dはmain統合済み。初期固定LAN・Nexus固定型/7000・6500・
 - 2026-12-01: E06-CをPR #17（75bc1f6）でmain統合。既存68記録・6図維持、5節追加、分類11件・図3件修正、出典702–707追加（累計707件）。生成コミット9326e92、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46662567496) のbuild/validate/unittest/audit/build --checkと生成コミット成功。main新規アンカー確認済み。ref197は取得失敗、ref702はHTML転載、ref707は抽出テキストのみ（画像取得リダイレクト）。K命名・物理同定、CPU資料差、全原図・実機・ブラウザ目視・main CIは残件。次回E06-D。
 
 - 2026-12-01: E06-DをPR #18（870d39e）でmain統合。既存7製品節補強、C9350/C9610独立節追加、出典708–709（累計709件）、ref683–685/345再確認。生成コミット4fde655、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46664670360) のbuild/validate/unittest/audit/build --checkと生成コミット成功。main新規アンカー確認済み。C9350 PDF pp.24–26原画像確認、C9610 PDFはサイズ制限、図21取得失敗、図22画像と本文例で割当確認。全slot/slice・後発SKU・C9550・全IE原典・物理同定・ブラウザ目視・main CIは残件。次回E06-E。
+
+- 2026-12-01: E06-EをPR #19（46444e9）でmain統合。12節の説明順・粒度を監査、10節補強、C9550独立節追加、全208図/カタログマーカー維持。ref6公式Table 1再確認、ref710–711追加（累計711件）。その他は既存記録に基づく編集であり原本再照合未実施。生成コミット73eb958、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46666613725) のbuild/validate/unittest/audit/build --checkと生成コミット成功。mainの代表3ページのアンカー確認済み。C9550内部配線・PHY、全原典・物理同定・実機・ブラウザ目視・main CIは残件。E06完了、次回E07。
