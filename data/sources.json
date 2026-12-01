@@ -5512,12 +5512,12 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco — Catalyst 9300 StackWise System Architecture",
     "evidence_scope": "リング構成とスタック動作。",
-    "locator": null,
-    "updated_at": null
+    "locator": "Ring architecture; Table 4",
+    "updated_at": "2023-11-01"
   },
   {
     "id": "ref346",
@@ -10924,8 +10924,8 @@
     "access_status": "accessible",
     "reference_label": "Cisco C9350 Series Smart Switches Architecture",
     "evidence_scope": "Argon A100/L、単一slice、LPM/CEM/HCAM、StackWise 1.6T",
-    "locator": "Silicon One A100/L ASIC; Central databases; Packet walks",
-    "updated_at": null
+    "locator": "Figures 11,14,18–20,23–26; PDF pp.24–26 images checked",
+    "updated_at": "2025-11-20"
   },
   {
     "id": "ref684",
@@ -10940,8 +10940,8 @@
     "access_status": "accessible",
     "reference_label": "Cisco C9610 Series Smart Switches Architecture",
     "evidence_scope": "E100/K100×4、Q200L fabric、2 slice、SDM、転送経路",
-    "locator": "Supervisor 3/XL; Table 2; Packet walks",
-    "updated_at": null
+    "locator": "Figures 11–13,22 (HTML image),23–24; Table 2; Mapping ports to ASICs",
+    "updated_at": "2025-11-19"
   },
   {
     "id": "ref685",
@@ -10956,7 +10956,7 @@
     "access_status": "accessible",
     "reference_label": "Cisco C9610 Supervisor Install Note",
     "evidence_scope": "Krypton (K100) ASIC、C9610-SUP-3XL",
-    "locator": "C9610-SUP-3XL",
+    "locator": "Tables 1–2; C9610-SUP-3/3XL",
     "updated_at": "2026-02-06"
   },
   {
@@ -11309,6 +11309,38 @@
     "reference_label": "Cisco Doc 45640 — Stub ASIC timeouts",
     "evidence_scope": "Astro/NiceR/Lemans、SERDES内管理通信、timeout要因。PDF抽出テキストのみ、画像取得はリダイレクト",
     "locator": "Background Theory; Troubleshooting",
+    "updated_at": null
+  },
+  {
+    "id": "ref708",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/c9350-series-smart-switches/c9350-series-smart-switches-architecture-wp.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — C9350 architecture white paper (PDF)</a> — 原画像確認：24/48ポート・dual ASICのPHY/ポート配線",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/c9350-series-smart-switches/c9350-series-smart-switches-architecture-wp.pdf",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "white paper",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — C9350 architecture white paper (PDF)",
+    "evidence_scope": "原画像確認：24/48ポート・dual ASICのPHY/ポート配線",
+    "locator": "pp.24–26, Figs.18–20",
+    "updated_at": null
+  },
+  {
+    "id": "ref709",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/cisco9350/hig/c9350-smart-hig/product-overview-9350/switch-models-9350.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — C9350 Hardware Installation Guide, Switch models</a> — 後発SKUのポート仕様（ASIC割当は証明しない）",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/cisco9350/hig/c9350-smart-hig/product-overview-9350/switch-models-9350.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "installation guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — C9350 Hardware Installation Guide, Switch models",
+    "evidence_scope": "後発SKUのポート仕様（ASIC割当は証明しない）",
+    "locator": "Switch models",
     "updated_at": null
   }
 ]
