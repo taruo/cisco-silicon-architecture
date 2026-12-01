@@ -166,7 +166,7 @@
       "deployment": "ISR 4000",
       "description": "WAN/LAN/音声用のモジュール。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref245\">[245]</a>",
-      "index_category": "function",
+      "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
     },
