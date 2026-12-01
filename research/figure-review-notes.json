@@ -396,5 +396,68 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked"
+  },
+  "fig-26": {
+    "review_status": "edited_against_repository",
+    "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-27": {
+    "review_status": "edited_against_repository",
+    "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-28": {
+    "review_status": "edited_against_repository",
+    "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-29": {
+    "review_status": "edited_against_repository",
+    "review_note": "スペクトル処理の確定していない直列経路を機能群に変更。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-30": {
+    "review_status": "edited_against_repository",
+    "review_note": "特許に由来する機能一覧と実装済み信号経路を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-31": {
+    "review_status": "edited_against_repository",
+    "review_note": "通信経路と独立監視系、AP制御の区別を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-32": {
+    "review_status": "edited_against_repository",
+    "review_note": "PoEと有線通信、監視無線と通信無線を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-33": {
+    "review_status": "edited_against_repository",
+    "review_note": "制御分担とユーザデータの転送モデルを区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-34": {
+    "review_status": "edited_against_repository",
+    "review_note": "組織史とシリコン系譜を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
   }
 }
