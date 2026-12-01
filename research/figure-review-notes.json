@@ -84,104 +84,119 @@
     "review_note": "OCTOPUSとSANTA CRUZ等の上下を直列配線と読ませる線を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "dd67f6a098bd7ac75e2afc946fe7f1b7b981768188c3a41991e09c09675dea0d"
   },
   "fig-cross-108": {
     "review_status": "edited_against_repository",
     "review_note": "CRC観測位置と故障箇所を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "a0d914bac8eb8d3dc5cd9b82f6a07d1c05648bd0f4f20551fb70328b3d2ebebd"
   },
   "fig-02": {
     "review_status": "edited_against_repository",
     "review_note": "HFTM/HQATM等と各ASICの恣意的な一対一対応の矢印を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "e2c29b0f656480bc75e02880f38948717af46210f72209f27e3df4f8d140365a"
   },
   "fig-04": {
     "review_status": "edited_against_repository",
     "review_note": "不完全なFC→データパス・バッファ配線を撤去し、機能群の概観に限定。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "f5b8efcdbd482ccdcce10356439bac898c5252712a320d475c42a3ac5353ab00"
   },
   "fig-37": {
     "review_status": "edited_against_repository",
     "review_note": "集中検索と論理フローを明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "f55656b0846c889d82c6b3c3de2314f0d66e802b8be902bd5249d5ad79ea2973"
   },
   "fig-62": {
     "review_status": "edited_against_repository",
     "review_note": "ポート集約の接続線の意味を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "031aa9248d584f779b2de26b6399b9f2ceb9031bc0ffd7772c2d0430f2e4b3a1"
   },
   "fig-63": {
     "review_status": "edited_against_repository",
     "review_note": "集約比・グループ単位・片方向の区別を既存本文に合わせた。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "dceeb09f3eb8d7b1201288ac53d96cf2e8b8279fc06a1e8b2f71cab076669850"
   },
   "fig-50": {
     "review_status": "edited_against_repository",
     "review_note": "ヘッダ往復とペイロードの経路、FIRE二重表示の意味を明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "56d7df71f9ff4887bf36c137d7a5511ea0d09ca572baf09c9a4d846d39fbf094"
   },
   "fig-cat9k-111": {
     "review_status": "edited_against_repository",
     "review_note": "集中型転送の方向とStubの機能を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "03c1f3343776e9b9ad8d2c194750221f8684be4b5d13b4cec7bd8a26a73de31f"
   },
   "fig-cat9k-116": {
     "review_status": "edited_against_repository",
     "review_note": "SLI/OCIを独立した並列リンクに描き直した。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "80d2312104f1e593ec2e69aac52f5caef5c25d5ee360216b1e2db7f6bde30384"
   },
   "fig-cat9k-119": {
     "review_status": "edited_against_repository",
     "review_note": "暗号位置、送信経路、別構成の区別を明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "f5a585125f2022e20bf0cb06194c98f148777e37e4cdda4ef194d0eb5f874722"
   },
   "fig-36": {
     "review_status": "edited_against_repository",
     "review_note": "一般機能群を実パイプラインと誤認させる矢印を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "d13b17bb6567c47a504786db14180233b622d8e065e76c6bb577398ccd1af100"
   },
   "fig-cat9k-121": {
     "review_status": "edited_against_repository",
     "review_note": "既存の特許由来・簡略化の注記を維持し、aria-labelを追加。原特許照合は残件。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "c640d2be9161c8f8cf245184baa6b689b0dd6da4287d38df122e2b4d7dea6fbe"
   },
   "fig-cat9k-122": {
     "review_status": "edited_against_repository",
     "review_note": "既定プロファイルではなく特定CLI例の比較という留保を維持し、aria-labelを追加。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "f64ddb1833fd776408e406dca588bee9ae8974b96dd508665d9446a7468e18df"
   },
   "fig-44": {
     "review_status": "edited_against_repository",
     "review_note": "認証名の直接継承と読める恣意的な矢印を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "9810cbc71b771eee6b4e22d86881aea2a42865ea2cc90cfd2c7c78f6c6ebaaf8"
   }
 }

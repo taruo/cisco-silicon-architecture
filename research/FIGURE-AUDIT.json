@@ -2,16 +2,15 @@
   "scope": "Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
   "figure_count": 141,
   "flags": {
-    "generic_caption_candidate": 4,
-    "line_semantics_not_explicit_in_caption_candidate": 44,
-    "missing_aria_label": 2,
+    "generic_caption_candidate": 2,
+    "line_semantics_not_explicit_in_caption_candidate": 33,
     "no_access_confirmed_reference_in_metadata": 78,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
     "caption_reviewed_against_repository": 6,
-    "edited_against_repository": 4,
-    "pending": 131
+    "edited_against_repository": 19,
+    "pending": 116
   },
   "figures": [
     {
@@ -128,7 +127,7 @@
         "silicon-cross-family"
       ],
       "title": "HIST-01　ファブリックASIC識別名の製品横断比較（図106）",
-      "caption": "名称と機能が一致する組合せ。Nexusの製造プロセス・帯域および同一ダイは未証明。 [334] [335] [337]",
+      "caption": "上下の並びは製品群と共通識別名候補の対応を示す。物理接続・検索順序ではない。数値と製造プロセスはASR 9000側の公表値に限り、Nexusの数値・同一ダイは未証明。  [334] [335] [337]",
       "refs": [
         "ref334",
         "ref335",
@@ -164,15 +163,14 @@
         "60G / 220G（ASR9K公表値）",
         "65nm（ASR9K公表値）"
       ],
-      "line_element_count": 4,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "f4b831f40d04d67eaf8ef7cda6c19bff2710111d1da0aaafca23b135f21010a3",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "dd67f6a098bd7ac75e2afc946fe7f1b7b981768188c3a41991e09c09675dea0d",
+      "review_status": "edited_against_repository",
+      "review_note": "OCTOPUSとSANTA CRUZ等の上下を直列配線と読ませる線を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -255,7 +253,7 @@
         "silicon-cross-family"
       ],
       "title": "HIST-03　Nexus 7018 M1/Fab1：CRC検出位置（図108）",
-      "caption": "受信LCが検出したCRCは受信LCだけの故障を意味しない。3段を切り分ける。 [335]",
+      "caption": "実線は送信LC・中央FAB-1・受信LCの3段におけるセル転送の論理経路。受信LCで検出するCRCは受信LCだけの故障を意味しない。3段を切り分ける。  [335]",
       "refs": [
         "ref335"
       ],
@@ -282,12 +280,11 @@
       "line_element_count": 1,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "38feab4b2fca1e5f30f0b918ea0cb76d40b72551e9da7000e07de730a2785c87",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "a0d914bac8eb8d3dc5cd9b82f6a07d1c05648bd0f4f20551fb70328b3d2ebebd",
+      "review_status": "edited_against_repository",
+      "review_note": "CRC観測位置と故障箇所を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -432,7 +429,7 @@
         "hulc"
       ],
       "title": "C3K-03　HULCソフトウェア・ハードウェア階層（図3）",
-      "caption": "論理階層。各モジュールの物理APIは未公開。 [120] [121] [123]",
+      "caption": "ソフトウェア機能群とハードウェア機能群を示す論理階層。列位置は一対一のドライバ対応、物理API、パケット転送順序を表さない。各モジュールの物理APIは未公開。  [120] [121] [123]",
       "refs": [
         "ref120",
         "ref121",
@@ -460,14 +457,13 @@
         "Fabric"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 12,
+      "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "16780df16077e14675d65f3e35346869228403511a015895ddcd62530fd63b04",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "e2c29b0f656480bc75e02880f38948717af46210f72209f27e3df4f8d140365a",
+      "review_status": "edited_against_repository",
+      "review_note": "HFTM/HQATM等と各ASICの恣意的な一対一対応の矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -525,7 +521,7 @@
         "hulc"
       ],
       "title": "C3K-05　STRIDER88G内部構成（図5）",
-      "caption": "4データパスと2 FCを示す概念図。MICは2960-Sでは未使用。 [120]",
+      "caption": "STRIDER88Gに含まれる機能群の概念図。4データパスと2 FC、TX Packet Buffer、MADMAX Fabric等を列挙する。上下左右の配置は内部接続・処理順序・ポートとFCの固定割当を示さない。MICは2960-Sでは未使用。  [120]",
       "refs": [
         "ref120"
       ],
@@ -558,15 +554,14 @@
         "PCIe ×1",
         "2 MB"
       ],
-      "line_element_count": 16,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "70bd535caa962000ff9e2dd910012f122ea27e82f4ae500aa36ae5ea56ad70ed",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "f5b8efcdbd482ccdcce10356439bac898c5252712a320d475c42a3ac5353ab00",
+      "review_status": "edited_against_repository",
+      "review_note": "不完全なFC→データパス・バッファ配線を撤去し、機能群の概観に限定。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -892,7 +887,7 @@
         "4500"
       ],
       "title": "C45-01　Catalyst 4500 PPE / FFE（図9）",
-      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [2] [14]",
+      "caption": "入力ポートからSupervisorのPPE / FFEでパケット処理と検索を行い、出力側へ渡す集中転送の論理経路。矢印は概念上の処理関係で、PPEとFFE間の物理配線や固定された直列順序・個数は機種依存。  [2] [14]",
       "refs": [
         "ref2",
         "ref14"
@@ -911,12 +906,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "generic_caption_candidate"
-      ],
-      "sha256": "942ef15612877e87b8e808cf8c5f61da45a8401baade3333c243d641342e3dba",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "f55656b0846c889d82c6b3c3de2314f0d66e802b8be902bd5249d5ad79ea2973",
+      "review_status": "edited_against_repository",
+      "review_note": "集中検索と論理フローを明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1056,7 +1049,7 @@
         "4500"
       ],
       "title": "C45-04　初期4500のStub ASIC（図62）",
-      "caption": "Cisco Doc 45640。ポート集約の模式図。 [203]",
+      "caption": "Cisco Doc 45640。各行の実線はポート集約とSERDES・バックプレーンの機能上の接続を示す。ASTROとNiceR / LEMANSの例を区別し、全LCの物理配線やパッケージ個数を一般化しない。  [203]",
       "refs": [
         "ref203"
       ],
@@ -1084,12 +1077,11 @@
       "line_element_count": 6,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "3df768027e6ae3d323f3f58c0adca6c056a918892015a1ca95a3799e8d66ecad",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "031aa9248d584f779b2de26b6399b9f2ceb9031bc0ffd7772c2d0430f2e4b3a1",
+      "review_status": "edited_against_repository",
+      "review_note": "ポート集約の接続線の意味を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1104,7 +1096,7 @@
         "4500"
       ],
       "title": "C45-05　47xxラインカードの集約（図63）",
-      "caption": "BRKARC-3445 pp.30–32。グループごとの帯域は12Gbps、全ポート線速を意味しない。 [197] [702] [201]",
+      "caption": "BRKARC-3445 pp.30–32。各行の実線は前面ポート群・Stub・バックプレーンの集約関係。4グループで各2×6G＝12Gbps、slot当たり48Gbps（片方向）。全前面ポートの同時線速を保証しない。  [197] [702] [201]",
       "refs": [
         "ref197",
         "ref702",
@@ -1140,12 +1132,11 @@
       ],
       "line_element_count": 6,
       "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "5c428d0ddb7de6790704e59611f6b2b66855f6cc9e9d59c628f52f7fb3073806",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "dceeb09f3eb8d7b1201288ac53d96cf2e8b8279fc06a1e8b2f71cab076669850",
+      "review_status": "edited_against_repository",
+      "review_note": "集約比・グループ単位・片方向の区別を既存本文に合わせた。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1452,7 +1443,7 @@
         "6500"
       ],
       "title": "C65-06　Sup6T：FIREとPFC4-Eの分業（図50）",
-      "caption": "ヘッダ処理往復を時系列で示す概念図。ペイロードはFIREに保持。 [145]",
+      "caption": "接続線はヘッダ処理の往復を上から下へ時系列に示す。ペイロードはFIREに保持され、PFC4-Eへフレーム本体が直列に流れることを意味しない。FIREの2表示は同じ機能ブロックの処理前後。  [145]",
       "refs": [
         "ref145"
       ],
@@ -1470,12 +1461,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 5,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "60cf403ea4761a998960145f719af261c32cb13a6ed8e728d3f536ed2015a1e7",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "56d7df71f9ff4887bf36c137d7a5511ea0d09ca572baf09c9a4d846d39fbf094",
+      "review_status": "edited_against_repository",
+      "review_note": "ヘッダ往復とペイロードの経路、FIRE二重表示の意味を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1590,7 +1579,7 @@
         "cat9k-modular"
       ],
       "title": "C9K-03　9400の集中型転送（図111）",
-      "caption": "機能階層。Stubの物理型番は未確定。 [341]",
+      "caption": "矢印は前面ポートからStub・backplaneを経由してSupervisor上のUADPへ転送する論理経路の一方向例。戻り方向を省略。Stubはポート集約を担い主転送検索はSupervisor側。物理型番は未確定。  [341]",
       "refs": [
         "ref341"
       ],
@@ -1613,12 +1602,11 @@
       ],
       "line_element_count": 6,
       "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "f86ab9c722c6ac1e23a39b0f3e28f7ad9355052e6d217f25748c1b67eaa189fb",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "03c1f3343776e9b9ad8d2c194750221f8684be4b5d13b4cec7bd8a26a73de31f",
+      "review_status": "edited_against_repository",
+      "review_note": "集中型転送の方向とStubの機能を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1717,31 +1705,34 @@
         "cat9k-stub-path"
       ],
       "title": "C9K-06　C9400：データリンクと制御リンクの役割（図116）",
-      "caption": "機能関係の図でありSLIとOCIは直列ではない。 [349]",
+      "caption": "SLIの実線は双方向データリンク、OCIの破線は別系統のフロー制御通知を表す。両者は直列ではない。論理的な機能分担であり全チャネルの物理配線・個数は示さない。  [349]",
       "refs": [
         "ref349"
       ],
       "reference_status_from_metadata": {
         "ref349": "not_checked"
       },
-      "viewbox": "0 0 760 252",
+      "viewbox": "0 0 760 232",
       "labels": [
         "Line card Stub ASIC",
-        "ローカルキュー・ポート状態",
-        "SLI / OCI",
-        "データ経路と帯域外フロー制御を分離",
+        "ローカルキュー",
+        "ポート状態",
         "Supervisor UADP",
-        "転送判定・キュー・輻輳管理"
+        "転送判定・キュー",
+        "輻輳管理",
+        "SLI：データリンク",
+        "OCI：帯域外制御",
+        "フロー制御情報",
+        "論理リンクの比較。チャネル数・実配線は省略。"
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 2,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "3c77611c2c8669e2ea4bcb9d5883f9413b4fb9d1fa5238aedae3f934983b1c7c",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "80d2312104f1e593ec2e69aac52f5caef5c25d5ee360216b1e2db7f6bde30384",
+      "review_status": "edited_against_repository",
+      "review_note": "SLI/OCIを独立した並列リンクに描き直した。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1806,7 +1797,7 @@
         "cat9k-phy-crypto"
       ],
       "title": "C9K-08　C9600-LC-40YL4CD：Supervisor別の暗号処理（図119）",
-      "caption": "同じLCでも暗号処理担当が変化する。 [12]",
+      "caption": "左右は同じLCをSUP-1／SUP-2と組み合わせた比較。各列の矢印はSupervisorから前面ポートへの送信側の論理経路（受信方向は省略）。SUP-1ではCDR5Mの暗号機能をバイパスしUADPでLAN MACsec、SUP-2ではCDR5MでLAN/WAN MACsecを処理する。  [12]",
       "refs": [
         "ref12"
       ],
@@ -1830,12 +1821,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 8,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "c980347f24447eb8df7a8b01538fd8cb18b359797b1d37d6fea442eaa105aefb",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "f5a585125f2022e20bf0cb06194c98f148777e37e4cdda4ef194d0eb5f874722",
+      "review_status": "edited_against_repository",
+      "review_note": "暗号位置、送信経路、別構成の区別を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6395,7 +6384,7 @@
         "uadp"
       ],
       "title": "UADP-01　UADP転送パイプライン（図8）",
-      "caption": "機能分担を示す模式図。物理接続や個数は機種依存。 [11] [12] [13]",
+      "caption": "UADPの転送機能を俯瞰する図。L2/L3検索、ACL/QoS、rewrite、バッファ、egress/stackの機能群を示し、上下の配置はIFC/EFC・PBC・IQS/EQSの実際の処理順序や物理接続を示さない。詳細はUADP内部データパスの解説を参照。  [11] [12] [13]",
       "refs": [
         "ref11",
         "ref12",
@@ -6415,13 +6404,11 @@
         "Egress / Stack"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 10,
-      "mechanical_flags": [
-        "generic_caption_candidate"
-      ],
-      "sha256": "752ceacfd545b5bc00e2651be6e405a1f74996aeffd8944dc1d49affeb1380ea",
-      "review_status": "pending",
-      "review_note": "",
+      "line_element_count": 0,
+      "mechanical_flags": [],
+      "sha256": "d13b17bb6567c47a504786db14180233b622d8e065e76c6bb577398ccd1af100",
+      "review_status": "edited_against_repository",
+      "review_note": "一般機能群を実パイプラインと誤認させる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6504,12 +6491,11 @@
       "quantitative_label_candidates": [],
       "line_element_count": 10,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "missing_aria_label"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "2b5eca66d0adb357db621c0b8df460c5c7d1cb1c97c869872ad475f9e22043cc",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "c640d2be9161c8f8cf245184baa6b689b0dd6da4287d38df122e2b4d7dea6fbe",
+      "review_status": "edited_against_repository",
+      "review_note": "既存の特許由来・簡略化の注記を維持し、aria-labelを追加。原特許照合は残件。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6543,12 +6529,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "missing_aria_label"
-      ],
-      "sha256": "43259f954e772a81f471d5ffac19490a0ca3689e99d88a30f67cdc86aecdcdb3",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "f64ddb1833fd776408e406dca588bee9ae8974b96dd508665d9446a7468e18df",
+      "review_status": "edited_against_repository",
+      "review_note": "既定プロファイルではなく特定CLI例の比較という留保を維持し、aria-labelを追加。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6695,7 +6679,7 @@
         "crypto"
       ],
       "title": "CRYPTO-02　MACsec関連技術の認証時系列（図36）",
-      "caption": "初回認証時期の概略。回路の直接継承ではない。 [90] [91] [92] [93] [94] [95] [97] [98] [99]",
+      "caption": "各認証実装名の初回認証時期の概略。配置は認証年の比較であり、個々の認証実装間の物理回路・設計資産の直接継承を示さない。Silicon Oneは内蔵暗号処理の比較対象で、前段の認証名との継承関係を意味しない。  [90] [91] [92] [93] [94] [95] [97] [98] [99]",
       "refs": [
         "ref90",
         "ref91",
@@ -6731,13 +6715,11 @@
         "内蔵暗号処理"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 12,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "93a5f746c6c007820b9ef38e486beb1ba5bdc0e64dde798a51338106943eca06",
-      "review_status": "pending",
-      "review_note": "",
+      "line_element_count": 0,
+      "mechanical_flags": [],
+      "sha256": "9810cbc71b771eee6b4e22d86881aea2a42865ea2cc90cfd2c7c78f6c6ebaaf8",
+      "review_status": "edited_against_repository",
+      "review_note": "認証名の直接継承と読める恣意的な矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
