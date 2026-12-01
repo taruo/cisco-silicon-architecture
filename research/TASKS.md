@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E08-A: 図面監査台帳に沿って残り131図の個別レビューを進める。**
+**E08-A: DC・企業WAN・SP・無線の図面を続けてレビュー。**
 
-E08-Cは完了。research/FIGURE-AUDIT.json と figure-review-notes.json を読み、接続線の意味が不明瞭な候補44図・汎用キャプション4図・aria-label不足2図を優先する。章単位でレビューし、変更後のSHA256を手動メモへ記録して台帳を再生成する。次いでE08-Bの数値候補65図と本文定量仕様を照合。原本・ブラウザ・定量未確認を完了扱いしない。
+E08-C完了、E08-Aは25/141図個別レビュー済み（修正19、キャプション確認6）。残り116図。research/FIGURE-AUDIT.json と figure-review-notes.json に沿って、線意味候補33図（DC/WAN/SP/無線等）、汎用キャプション2図を優先。次はDCと企業WANをまとめて確認し、その後SP・無線、残る候補外の図へ。変更後SHA256を手動メモへ記録し台帳を再生成。E08-Bの数値候補65図、原本・ブラウザ・定量は未確認。
 
 ## 運用
 
@@ -31,7 +31,7 @@ E08-Cは完了。research/FIGURE-AUDIT.json と figure-review-notes.json を読�
 | E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
 | E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
 | E07 | P2 | DONE | 全6分野・技術入口・製品一覧・比較ガイド・目次・相互リンクの役割整理、C9350/C9550/C9610導線、4回帰テスト。全43ページ・旧アンカー・一括版維持。 | [監査](NAVIGATION-AUDIT-20261201.md) |
-| E08 | P2 | PARTIAL | 全141図の機械棚卸しと台帳作成完了、個別10図確認（4修正）、131図未レビュー。定量・原本・目視は残件 | E08-A〜C |
+| E08 | P2 | PARTIAL | 全141図の機械棚卸し・台帳完了、個別25図確認（19修正）、116図未レビュー。定量・原本・目視は残件 | E08-A〜C |
 | E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
 | E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
@@ -63,7 +63,7 @@ E08-Cは完了。research/FIGURE-AUDIT.json と figure-review-notes.json を読�
 | E06-C | P2 | DONE | Catalyst 4500：集中転送、Sup7/7L/8比較、無線UADP、Stub、名称階層の5節、既存68記録・6図維持、分類11件・図60/61/63修正、出典6件追加。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT4500.md) |
 | E06-D | P2 | DONE | Catalyst 9000：既存7製品節のSKU/Stub/Stack/PHY/IE補強、C9350/C9610独立節と確認済みポート割当、LAN入口導線、出典2件追加。全SKU/全slot/slice未確定事項はT07とE06-Eへ。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT9000.md) |
 | E06-E | P2 | DONE | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等12節を編集監査、10節補強、C9550独立節追加。既存全カタログ・図マーカー保持。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-REMAINING.md) |
-| E08-A | P2 | PARTIAL | 全141図機械点検、個別10図を既存資料記録に照合（4図修正・6図キャプション確認）。131図未レビュー。線意味候補44、汎用キャプション4、aria-label不足2、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
+| E08-A | P2 | PARTIAL | 全141図機械点検、個別25図を既存資料記録に照合（19図修正・6図キャプション確認）。116図未レビュー。線意味候補33、汎用キャプション2、aria-label不足0、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
 | E08-B | P2 | TODO | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合。図面の数値候補65図を抽出済み、本文・原典照合は未実施 |
 | E08-C | P2 | DONE | 全141図のID・配置・出典・SVG・数値候補・個別状態・SHA256付き台帳を生成、回帰テスト成功。[運用](FIGURE-AUDIT-README.md) |
 
@@ -142,3 +142,5 @@ E08-Cは完了。research/FIGURE-AUDIT.json と figure-review-notes.json を読�
 - 2026-12-01: E07をPR #20（1f81c0c）でmain統合。トップは探索方法、products.htmlは全6分野の詳細ページ一覧、分野入口は設計概要・比較軸、詳細ページは章内目次、技術章は採用製品への導線に整理。比較系列図と関連ページは開閉式。新規4回帰テスト追加。生成コミット304bee5、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46668948169) のbuild/validate/unittest/audit/build --check・生成コミット成功。full.html・旧アンカーJS・sitemapのblob SHA不変を確認。main代表ページ確認済み。ブラウザ・モバイル目視・main CIは残件。次回E08-C/A。
 
 - 2026-12-01: E08-C/AをPR #21（5d7b33f）でmain統合。全141図台帳生成、4図修正（07/35/38/110）、6図キャプション確認、131図未レビュー。機械フラグは線意味44、汎用キャプション4、aria-label不足2、出典アクセス確認メタデータなし78、定量ラベル候補65（重複あり）。出典ID不明0、直接出典なし0。生成コミットb041b6d、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46671640888) build/validate/unittest/audit/build --check成功、main台帳再読込確認。原本、視覚、定量の独立検証未実施。次回E08-A、章単位レビュー。図変更時はメモと台帳再生成、将来ステータス更新時に回帰テスト条件も見直す。
+
+- 2026-12-01: E08-A第2回をPR #22（67796b4）でmain統合。LAN・技術総論・共通技術15図修正（SLI/OCI並列リンク、恣意的な継承・一対一対応の矢印撤去、aria-label 2件補完等）。個別25/141図、残116、線意味候補44→33、汎用キャプション4→2、aria-label不足2→0。数値候補65、出典アクセス確認記録なし78は不変。生成コミット052c24c、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46673367806) figure_audit --check・build/validate/unittest/audit/build --check成功。main台帳確認済み。原本・定量・目視の独立検証は未実施。次回DC・企業WAN優先。[監査](FIGURE-AUDIT-BATCH-20261201-LAN.md)
