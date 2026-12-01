@@ -5,7 +5,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref129/130 表6・製品構成、ref718 PDF p.25原画像で24GE/2×10GEを照合。NILE別ポート割当はref127/128の第三者報告であり、原典配線は未確認。"
+    "quantitative_note": "ref129/130 表6・製品構成、ref718 PDF p.25原画像で24GE/2×10GEを照合。NILE別ポート割当はref127/128の第三者報告であり、原典配線は未確認。",
+    "sha256": "035ec460c4fd42a8cdfb6730b68358633da0b629c8744f3f748a9338c5a6bb7d"
   },
   "fig-35": {
     "review_status": "edited_against_repository",
@@ -333,7 +334,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref377 Figure 7前後およびTable 4でNCS-55A1-36H-S/-SE-Sの4×900G Jericho+とFE3600×1、装置3.6T、3340 MPPSを確認。SerDesリンク帯域ではない。"
+    "quantitative_note": "ref377 Figure 7前後およびTable 4でNCS-55A1-36H-S/-SE-Sの4×900G Jericho+とFE3600×1、装置3.6T、3340 MPPSを確認。SerDesリンク帯域ではない。",
+    "sha256": "71525232ea89598c9ffdecdfa4f66cacf73a7e297d45d9bf735ca7c5f0a0599d"
   },
   "fig-c8k-roc": {
     "review_status": "edited_against_repository",
@@ -967,7 +969,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref537/538 Cisco障害解析文書転載テキストのPRE1/2 FP節でBackplane Interface ASIC各1、PXF 2/4基。ref634 pp.2,4,5,10原画像でESR-PRE2 RM7000 500 MHz、RP ECC DRAM 1 GB、128 MB/column、総1 GB（8列は除算）、packet buffer 256 MB、uBR10012 WAN 6.4G・RF slot 3.2G full duplexを確認。ESRスロット仕様ではない。"
+    "quantitative_note": "ref537/538 Cisco障害解析文書転載テキストのPRE1/2 FP節でBackplane Interface ASIC各1、PXF 2/4基。ref634 pp.2,4,5,10原画像でESR-PRE2 RM7000 500 MHz、RP ECC DRAM 1 GB、128 MB/column、総1 GB（8列は除算）、packet buffer 256 MB、uBR10012 WAN 6.4G・RF slot 3.2G full duplexを確認。ESRスロット仕様ではない。",
+    "sha256": "51daee5c9ecf03567384e0b319ef6a0f1cd844e52bb4368b57e3551d1ed80c76"
   },
   "fig-gsr-engine2": {
     "review_status": "edited_against_repository",
@@ -999,7 +1002,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref378 Figure 30直前の本文で6 forwarding ASIC×3 MACsec ASIC×2 100GE（18 MACsec ASIC・36ポート）、ref608 Table 2で6 forwarding ASIC・36×100GE line-rate MACsec確認。白書の直後Table 17は別PID NC55-36X100-A-SEの4 ASIC記載で矛盾を明示。"
+    "quantitative_note": "ref378 Figure 30直前の本文で6 forwarding ASIC×3 MACsec ASIC×2 100GE（18 MACsec ASIC・36ポート）、ref608 Table 2で6 forwarding ASIC・36×100GE line-rate MACsec確認。白書の直後Table 17は別PID NC55-36X100-A-SEの4 ASIC記載で矛盾を明示。",
+    "sha256": "ee07bfd1c735374931bc2b37028fc5a94256d191113cb11e5e77a6bdee4ba57a"
   },
   "fig-crs-x-slices": {
     "review_status": "edited_against_repository",
@@ -1007,7 +1011,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref599 slide 76/78/81原画像でPAT×2・INBAR×4、PAT 200 Gbps、400G 2 active slices / 200G 1 active sliceを確認。SerDes合算とは別。"
+    "quantitative_note": "ref599 slide 76/78/81原画像でPAT×2・INBAR×4、PAT 200 Gbps、400G 2 active slices / 200G 1 active sliceを確認。SerDes合算とは別。",
+    "sha256": "7c0ac0a27f603a81ade8edc3304f6f5e5cf4b44277909e8e349963ef0e295e0a"
   },
   "fig-08": {
     "review_status": "edited_against_repository",
@@ -1015,7 +1020,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref120 slide 57原画像のS88G共有UPB 2 MB、ref129/130 表6の装置44/352 MB、ref718 p.25原画像の24CX 44 MBを照合。2 NILE配分22/176 MBとECC後18/146 MBはref127/128第三者報告のまま。"
+    "quantitative_note": "ref120 slide 57原画像のS88G共有UPB 2 MB、ref129/130 表6の装置44/352 MB、ref718 p.25原画像の24CX 44 MBを照合。2 NILE配分22/176 MBとECC後18/146 MBはref127/128第三者報告のまま。",
+    "sha256": "1d3c13bb519d21b41eb1cc8aa2d4e3cb8a366c837b599bf6d9a40e529044be5d"
   },
   "fig-09": {
     "review_status": "edited_against_repository",
@@ -1023,7 +1029,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref718 p.23/25原画像でGE/10GE、24GE＋2×10GE、16GE＋3×10GE、8GE＋4×10GEを確認。ref131 slide 23抽出テキストでTDM構成を参照。個別配線は未確定。"
+    "quantitative_note": "ref718 p.23/25原画像でGE/10GE、24GE＋2×10GE、16GE＋3×10GE、8GE＋4×10GEを確認。ref131 slide 23抽出テキストでTDM構成を参照。個別配線は未確定。",
+    "sha256": "396e6693f2a9805bf5ca7edba0f20eb5f3d0e36d16dd6070e8a26e4408486cd4"
   },
   "fig-11": {
     "review_status": "edited_against_repository",
@@ -1031,7 +1038,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref719 p.2原画像でASR920装置総バッファ12 MB、1GE/10GEデフォルトqueue buffer 48/120 KBを確認。ref134のCYLON内部構成は第三者報告。全CYLON製品のASIC単体容量ではない。"
+    "quantitative_note": "ref719 p.2原画像でASR920装置総バッファ12 MB、1GE/10GEデフォルトqueue buffer 48/120 KBを確認。ref134のCYLON内部構成は第三者報告。全CYLON製品のASIC単体容量ではない。",
+    "sha256": "bd44367fe51011c120ecb7f12b93e177fd907999646020404b4548db3506be2c"
   },
   "fig-13": {
     "review_status": "edited_against_repository",

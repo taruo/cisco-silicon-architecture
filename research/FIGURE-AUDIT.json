@@ -3,16 +3,16 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 68,
+    "no_access_confirmed_reference_in_metadata": 63,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 27,
-    "edited_against_repository": 114
+    "caption_reviewed_against_repository": 26,
+    "edited_against_repository": 115
   },
   "quantitative_review_status": {
-    "not_checked": 57,
-    "verified_primary_source": 8
+    "not_checked": 49,
+    "verified_primary_source": 16
   },
   "figures": [
     {
@@ -444,7 +444,7 @@
         "ref123"
       ],
       "reference_status_from_metadata": {
-        "ref120": "not_checked",
+        "ref120": "accessible",
         "ref121": "not_checked",
         "ref123": "not_checked"
       },
@@ -466,9 +466,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "e2c29b0f656480bc75e02880f38948717af46210f72209f27e3df4f8d140365a",
       "review_status": "edited_against_repository",
       "review_note": "HFTM/HQATM等と各ASICの恣意的な一対一対応の矢印を削除。",
@@ -492,7 +490,7 @@
         "ref120"
       ],
       "reference_status_from_metadata": {
-        "ref120": "not_checked"
+        "ref120": "accessible"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -511,7 +509,6 @@
       ],
       "line_element_count": 9,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "eda164ebce2363307b98bc3c4bd0f17534237b0723c7ad6be5802e9b74e1f833",
@@ -537,7 +534,7 @@
         "ref120"
       ],
       "reference_status_from_metadata": {
-        "ref120": "not_checked"
+        "ref120": "accessible"
       },
       "viewbox": "0 0 760 426",
       "labels": [
@@ -567,7 +564,6 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "f5b8efcdbd482ccdcce10356439bac898c5252712a320d475c42a3ac5353ab00",
@@ -610,7 +606,7 @@
         "ref416": "accessible",
         "ref417": "accessible",
         "ref56": "accessible",
-        "ref120": "not_checked",
+        "ref120": "accessible",
         "ref402": "accessible",
         "ref403": "accessible",
         "ref404": "accessible",
@@ -662,7 +658,7 @@
         "ref120"
       ],
       "reference_status_from_metadata": {
-        "ref120": "not_checked"
+        "ref120": "accessible"
       },
       "viewbox": "0 0 760 120",
       "labels": [
@@ -678,7 +674,6 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "c9fdc1ee2d0519ea18b167bbf015baaa77f8cfddf3cedf163aacc726c0f42006",
@@ -4152,7 +4147,7 @@
         "router10000"
       ],
       "title": "R10K-01　PRE1 / PRE2のFP基板ASIC数",
-      "caption": "ASIC個数と外部メモリ種別の比較。上段からToasterへの線は機能上の関係。下段は外部列メモリの種別を比較する欄で、各ASICに接続するXCMを一つの共有メモリとして描いたものではない。Toasterの実際の直列・並列配線はこの図から推定しない。 [537] [538]",
+      "caption": "ASIC個数と外部メモリ種別の比較。上段からToasterへの線は機能上の関係。下段は外部列メモリの種別を比較する欄で、各ASICに接続するXCMを一つの共有メモリとして描いたものではない。Toasterの実際の直列・並列配線はこの図から推定しない。PRE1/2のASIC数はCisco 10000 ESRの障害解析資料、CPU・メモリ・WAN/RF帯域の数値はuBR10012用ESR-PRE2仕様（同じPRE2の対応製品にCisco 10000も含む）。列メモリ1 GB（128 MB×8列）と256 MBパケットバッファは別資源。RFスロットの帯域をESRのスロット帯域に外挿しない。 [537] [538] [634]",
       "refs": [
         "ref537",
         "ref538",
@@ -4217,13 +4212,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "3c839eb88ffcd48ab95b560fae971408e9ed5aeb2545f08e27b0f67246ee6339",
+      "sha256": "51daee5c9ecf03567384e0b319ef6a0f1cd844e52bb4368b57e3551d1ed80c76",
       "review_status": "edited_against_repository",
       "review_note": "XCM種別の比較と共有配線を分離。uBRのRP/PXFメモリを仕様欄として分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref537/538 Cisco障害解析文書転載テキストのPRE1/2 FP節でBackplane Interface ASIC各1、PXF 2/4基。ref634 pp.2,4,5,10原画像でESR-PRE2 RM7000 500 MHz、RP ECC DRAM 1 GB、128 MB/column、総1 GB（8列は除算）、packet buffer 256 MB、uBR10012 WAN 6.4G・RF slot 3.2G full duplexを確認。ESRスロット仕様ではない。"
     },
     {
       "id": "fig-gsr-engine2",
@@ -4319,7 +4314,7 @@
         "crs"
       ],
       "title": "CRS-02　400Gカードの2スライス構成",
-      "caption": "slide 76/81でPAT×2・INBAR×4を確認。legacy 200G modeでは1sliceを停止。CDRの箱は論理接続であり物理個数ではない。 [599]",
+      "caption": "slide 76/81でPAT×2・INBAR×4を確認。PAT単体200 Gbps（slide 78）。400G modeは2 slice、legacy 200G modeは1 sliceのみ稼働し、CDR MUXでfabric接続を維持する。SerDes総ビットレートとは別。CDRの箱は論理接続であり物理個数ではない。 [599]",
       "refs": [
         "ref599"
       ],
@@ -4357,13 +4352,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "c31666ac81b4ffdb9377c43cbff445fb5f88d3578428c84c2c0a49de273c0637",
-      "review_status": "caption_reviewed_against_repository",
+      "sha256": "7c0ac0a27f603a81ade8edc3304f6f5e5cf4b44277909e8e349963ef0e295e0a",
+      "review_status": "edited_against_repository",
       "review_note": "PAT×2/INBAR×4、200G互換時の片slice停止、CDR箱は物理個数でないという既存記載を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref599 slide 76/78/81原画像でPAT×2・INBAR×4、PAT 200 Gbps、400G 2 active slices / 200G 1 active sliceを確認。SerDes合算とは別。"
     },
     {
       "id": "fig-ncs-fe3600",
@@ -4375,7 +4370,7 @@
         "ncs55"
       ],
       "title": "NCS-01　55A1-36Hの4転送ASICとFE3600",
-      "caption": "55A1-36Hの4転送ASICとFE3600の機能接続。実線は各Jericho+から中央SFEへの論理ファブリック接続を示す。3.6Tbpsは装置の公称値、900Gは各転送ASICの資料値であり、接続線1本当たりのSerDes帯域や全物理配線を示さない。  [377]",
+      "caption": "55A1-36Hの4転送ASICとFE3600の機能接続。実線は各Jericho+から中央SFEへの論理ファブリック接続を示す。-S/-SE-Sとも3.6Tbpsは装置の公称転送帯域（36×100GE）、900Gは各転送ASICの公称転送帯域であり、接続線1本当たりのSerDes帯域や全物理配線を示さない。  [377]",
       "refs": [
         "ref377"
       ],
@@ -4405,13 +4400,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "2c5d948fa57222f7dd61399ac6cd4c68f17cb82752b6d097306ea900b6e281c2",
+      "sha256": "71525232ea89598c9ffdecdfa4f66cacf73a7e297d45d9bf735ca7c5f0a0599d",
       "review_status": "edited_against_repository",
       "review_note": "転送ASICの能力とSFE接続帯域を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref377 Figure 7前後およびTable 4でNCS-55A1-36H-S/-SE-Sの4×900G Jericho+とFE3600×1、装置3.6T、3340 MPPSを確認。SerDesリンク帯域ではない。"
     },
     {
       "id": "fig-ncs-fabric",
@@ -4460,7 +4455,7 @@
         "ncs55"
       ],
       "title": "NCS-03　NC55-36X100G-SのMACsec分担",
-      "caption": "6列は各forwarding ASICが担当するMACsec ASIC 3基（各2ポート）の機能分担。縦方向の箱は列内の対応を示すもので、MACsec ASICの直列接続を意味しない。内部物理配線・暗号ASIC型番は未確認。 [378] [608] [609]",
+      "caption": "6列は各forwarding ASICが担当するMACsec ASIC 3基（各2ポート）の機能分担。縦方向の箱は列内の対応を示すもので、MACsec ASICの直列接続を意味しない。計6×3＝18 MACsec ASIC、36×100GE。白書の直後にあるTable 17は別PID NC55-36X100-A-SEの4 ASIC仕様であり、当該NC55-36X100G-Sの専用データシートTable 2は6 forwarding ASICを明記する。内部物理配線・暗号ASIC型番は未確認。 [378] [608] [609]",
       "refs": [
         "ref378",
         "ref608",
@@ -4546,13 +4541,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "68466548f9717a2af2728ddc2e12e75b6051039eb05ff1a9b0a5a6bb7f244f4c",
+      "sha256": "ee07bfd1c735374931bc2b37028fc5a94256d191113cb11e5e77a6bdee4ba57a",
       "review_status": "edited_against_repository",
       "review_note": "直列接続に見える線を削除しFAごとのMACsec機能分担を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref378 Figure 30直前の本文で6 forwarding ASIC×3 MACsec ASIC×2 100GE（18 MACsec ASIC・36ポート）、ref608 Table 2で6 forwarding ASIC・36×100GE line-rate MACsec確認。白書の直後Table 17は別PID NC55-36X100-A-SEの4 ASIC記載で矛盾を明示。"
     },
     {
       "id": "fig-c8k-roc",
@@ -4605,16 +4600,20 @@
         "whales"
       ],
       "title": "SPACC-01　ME3600X / ME3800X：2 NILE構成（図15）",
-      "caption": "24TS/24FSの機能構成。外部メモリは各NILEに付随する資源で、ポートへの直列転送段ではない。実線は機能上の接続、破線は制御系。内部物理配線・メモリ個数を確定する図ではない。 [127] [128] [131]",
+      "caption": "24TS/24FSの機能構成。外部メモリは各NILEに付随する資源で、ポートへの直列転送段ではない。実線は機能上の接続、破線は制御系。24×1GEと2×10GEの公称ポート数は製品仕様、NILE別割当は第三者資料の報告。内部物理配線・メモリ個数を確定する図ではない。 [127] [128] [131] [129] [130]",
       "refs": [
         "ref127",
         "ref128",
-        "ref131"
+        "ref131",
+        "ref129",
+        "ref130"
       ],
       "reference_status_from_metadata": {
         "ref127": "accessible",
         "ref128": "accessible",
-        "ref131": "not_checked"
+        "ref131": "accessible",
+        "ref129": "accessible",
+        "ref130": "accessible"
       },
       "viewbox": "0 0 760 300",
       "labels": [
@@ -4640,13 +4639,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "0a16d0fdd8166e820a12d0c81cfcfee1059a79f14ef58aedf14a97127221256d",
+      "sha256": "035ec460c4fd42a8cdfb6730b68358633da0b629c8744f3f748a9338c5a6bb7d",
       "review_status": "edited_against_repository",
       "review_note": "外部メモリをポート経路の側方資源に変更。制御接続とデータ側を区別。既存図の部品・ポート表記を保持。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref129/130 表6・製品構成、ref718 PDF p.25原画像で24GE/2×10GEを照合。NILE別ポート割当はref127/128の第三者報告であり、原典配線は未確認。"
     },
     {
       "id": "fig-08",
@@ -4658,16 +4657,22 @@
         "whales"
       ],
       "title": "SPACC-02　アクセス・キャリアEthernetバッファ容量（図16）",
-      "caption": "公称値の比較。ME3600X/ME3800Xは通常24ポート型の2 NILE合計（各22/176 MB）で、24CXは対象外。ASIC間で自由に共用できる容量ではない。バッファ配置・ECC・利用可能量は異なる。 [120] [127] [128]",
+      "caption": "公称総容量の比較。2960-Sの2 MBはS88G全データパス共有UPB。ME3600X/ME3800Xの44/352 MBは公式仕様の装置値、2 NILEへの各22/176 MB配分は第三者報告。24CXも公称44 MBだが別構成のため図のASIC別配分対象外。ASIC間で自由に共用できる容量ではない。バッファ配置・ECC・利用可能量は異なる。 [120] [127] [128] [129] [130] [718]",
       "refs": [
         "ref120",
         "ref127",
-        "ref128"
+        "ref128",
+        "ref129",
+        "ref130",
+        "ref718"
       ],
       "reference_status_from_metadata": {
-        "ref120": "not_checked",
+        "ref120": "accessible",
         "ref127": "accessible",
-        "ref128": "accessible"
+        "ref128": "accessible",
+        "ref129": "accessible",
+        "ref130": "accessible",
+        "ref718": "accessible"
       },
       "viewbox": "0 0 760 168",
       "labels": [
@@ -4688,13 +4693,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "d51bcf3826fb18aad8b8d3c873e415129cf3bde5b52af57e98210e5bffd2f2e0",
+      "sha256": "1d3c13bb519d21b41eb1cc8aa2d4e3cb8a366c837b599bf6d9a40e529044be5d",
       "review_status": "edited_against_repository",
       "review_note": "通常24ポート型2 NILEの総容量とASIC単位を分離、24CX除外。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref120 slide 57原画像のS88G共有UPB 2 MB、ref129/130 表6の装置44/352 MB、ref718 p.25原画像の24CX 44 MBを照合。2 NILE配分22/176 MBとECC後18/146 MBはref127/128第三者報告のまま。"
     },
     {
       "id": "fig-09",
@@ -4706,12 +4711,14 @@
         "whales"
       ],
       "title": "SPACC-03　ME3600X-24CX：TDM処理系統（図17）",
-      "caption": "左右はEthernet系・TDM系の機能分類。上段のCPUは制御・管理用で通過パケットの直列経路ではない。矢印は各系の概略の機能関係で、転送方向・個別バス・MUX配線・系間接続は確定していない。 [131]",
+      "caption": "左右はEthernet系・TDM系の機能分類。上段のCPUは制御・管理用で通過パケットの直列経路ではない。矢印は各系の概略の機能関係で、転送方向・個別バス・MUX配線・系間接続は確定していない。24CXの物理Ethernetポートは24GE（8 combo＋16 SFP）と4×10GE XFP。同時使用例は24GE＋2×10GE、16GE＋3×10GE、8GE＋4×10GEで、全物理ポートを同時に使えるわけではない。 [131] [718]",
       "refs": [
-        "ref131"
+        "ref131",
+        "ref718"
       ],
       "reference_status_from_metadata": {
-        "ref131": "not_checked"
+        "ref131": "accessible",
+        "ref718": "accessible"
       },
       "viewbox": "0 0 760 341",
       "labels": [
@@ -4733,16 +4740,15 @@
       ],
       "line_element_count": 8,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "4f66a2f745c0f0d27bb8a31acf60566eaae93068ba52eae40f3ff1d764a8afcf",
+      "sha256": "396e6693f2a9805bf5ca7edba0f20eb5f3d0e36d16dd6070e8a26e4408486cd4",
       "review_status": "edited_against_repository",
       "review_note": "CPUからデータ経路への矢印を削除、Ethernet/TDM機能分類と配線未確定を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref718 p.23/25原画像でGE/10GE、24GE＋2×10GE、16GE＋3×10GE、8GE＋4×10GEを確認。ref131 slide 23抽出テキストでTDM構成を参照。個別配線は未確定。"
     },
     {
       "id": "fig-10",
@@ -4803,14 +4809,16 @@
         "uea"
       ],
       "title": "SPACC-05　NILEとCYLONのメモリ統合（図19）",
-      "caption": "上半分はNILEと外部検索・バッファ資源（線は機能関係）、下半分はCYLONの内蔵機能を列挙。世代間の接続や直接のダイ継承を示さない。RLDRAMにはFIB用領域もあり、CPUやFPGAの外部メモリは転送メモリとは別。 [127] [134]",
+      "caption": "上半分はNILEと外部検索・バッファ資源（線は機能関係）、下半分はCYLONの内蔵機能を列挙。世代間の接続や直接のダイ継承を示さない。RLDRAMにはFIB用領域もあり、CPUやFPGAの外部メモリは転送メモリとは別。12 MBはCiscoのASR920装置総バッファ公称値であり、全CYLON搭載製品のASIC単体容量を保証しない。 [127] [134] [719]",
       "refs": [
         "ref127",
-        "ref134"
+        "ref134",
+        "ref719"
       ],
       "reference_status_from_metadata": {
         "ref127": "accessible",
-        "ref134": "accessible"
+        "ref134": "accessible",
+        "ref719": "accessible"
       },
       "viewbox": "0 0 760 341",
       "labels": [
@@ -4823,23 +4831,23 @@
         "統合型ASIC",
         "内蔵TCAM",
         "共有バッファ",
-        "12 MB（報告値）",
+        "12 MB（装置値）",
         "OAM機能"
       ],
       "quantitative_label_candidates": [
-        "12 MB（報告値）"
+        "12 MB（装置値）"
       ],
       "line_element_count": 3,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "32c735620491aa2568cd9804f80edcc39e1d428817253c937caa72364e464cbe",
+      "sha256": "bd44367fe51011c120ecb7f12b93e177fd907999646020404b4548db3506be2c",
       "review_status": "edited_against_repository",
       "review_note": "世代間の接続線と内蔵機能への矢印を除去。外部資源と内蔵機能の比較に整理。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref719 p.2原画像でASR920装置総バッファ12 MB、1GE/10GEデフォルトqueue buffer 48/120 KBを確認。ref134のCYLON内部構成は第三者報告。全CYLON製品のASIC単体容量ではない。"
     },
     {
       "id": "fig-12",
