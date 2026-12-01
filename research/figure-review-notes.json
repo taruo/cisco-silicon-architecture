@@ -45,16 +45,18 @@
     "review_note": "HULCとNG3Kの名称層、直接継承の留保を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "bbe0c3b1a0187aea0f44a869c616f360ff4f9ae58a7d15f60920ae622eec249d"
+    "quantitative_review": "not_applicable_identifier_only",
+    "sha256": "bbe0c3b1a0187aea0f44a869c616f360ff4f9ae58a7d15f60920ae622eec249d",
+    "quantitative_note": "検出ラベルSTRIDER88Gは固有ASIC名のみ。図の定量仕様値なし。名称の独立同定・系譜はE01/E11の範囲。ref120 slide 53はS88Gと2960-S初採用を確認。"
   },
   "fig-51": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "横縦矢印の意味が明示されていることを確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "160cda1d461dcfe4427bc511bbcdc98d0439956f1663242927ad2fc516dfcd29"
+    "quantitative_review": "not_applicable_identifier_only",
+    "sha256": "160cda1d461dcfe4427bc511bbcdc98d0439956f1663242927ad2fc516dfcd29",
+    "quantitative_note": "検出ラベル3560G / 3750Gは製品系列名のみ。図の定量仕様値なし。名称と採用系譜の原典独立照合はE01/E11の範囲。"
   },
   "fig-60": {
     "review_status": "caption_reviewed_against_repository",
@@ -109,8 +111,8 @@
     "review_note": "不完全なFC→データパス・バッファ配線を撤去し、機能群の概観に限定。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "f5b8efcdbd482ccdcce10356439bac898c5252712a320d475c42a3ac5353ab00"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref120 slide 53/54/55/57原画像。QSGMII 12、XGXS 4、PCIe 1、共有2 MB、4 DP・2 FC。slide 55のslice＝DPとslide 57のslice 2組は粒度が異なる。全ASICのIF数であり各slice数ではない。"
   },
   "fig-37": {
     "review_status": "edited_against_repository",
@@ -512,40 +514,40 @@
     "review_note": "統合前の接続と設計比較を分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "eda164ebce2363307b98bc3c4bd0f17534237b0723c7ad6be5802e9b74e1f833"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref120 slide 52/53原画像。比較設計48×GE＋4×10GE、STRIDER×4＋MADMAX×1→S88G×1、90→25W。ASIC名中の88Gは名称だがキャプションの実数も照合。"
   },
   "fig-06": {
-    "review_status": "caption_reviewed_against_repository",
+    "review_status": "edited_against_repository",
     "review_note": "90W対25Wの棒の比率は25/90、48G＋4XG比較で装置電力ではない旨を確認。資料値そのものは未照合。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "c9fdc1ee2d0519ea18b167bbf015baaa77f8cfddf3cedf163aacc726c0f42006"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref120 slide 52原画像で90/25W、比較設計48×GE＋4×10GE。65W差、約72.2%低減は算術。装置電力や実測条件は非対象。"
   },
   "fig-52": {
     "review_status": "edited_against_repository",
     "review_note": "CPUのメモリと管理系を通常転送と区別し方向を外した。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "07f1157decb75e88ffdeb2f29499dff0d07f2a137530cf93a8ce5a399115fe6d"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref156 Table 5 pp.14–15原画像でCN6230/MIPS64、ref160転載CPU Complexで800 MHz・4 core・4 GB DDR3 ECC・2 GB Flash。ref158 p.117抽出テキストで24×1GE＋2 uplink/ASIC、48ポート2 ASIC・24ポート1 ASIC、ref618 slide 22原画像で6×40G=240G・空間再利用480G。ref158原画像取得はサイズ制限で失敗。"
   },
   "fig-53": {
     "review_status": "edited_against_repository",
     "review_note": "SQS→EQS→EFC→再投入を通常転送の必須直列段と読める矢印を撤去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "33c1b40846a4bb4aea51b9f730d5228a874a78ab753092e18713e5ed474658a8"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref158 p.118とp.133 Table 7の抽出テキストで6 MB/ASIC確認。ref618 slide 16原画像で初期48ポート版総12MBと整合。ref158原画像取得はサイズ制限で失敗。"
   },
   "fig-54": {
     "review_status": "edited_against_repository",
     "review_note": "コア包含に方向付き矢印を使用しない。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "26b458e284df77e43a6994ba70ca845d28f8b99b499808d3e2443670f8085e38"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref159 印刷頁64–65（PDF pp.67–68）原画像。1.0単一コア56 Gbps、1.1 2コア/パッケージ最大160 Gbps（80/core）。公称aggregate、物理ダイ構成・測定条件は未確定。"
   },
   "fig-64": {
     "review_status": "caption_reviewed_against_repository",
