@@ -1012,84 +1012,96 @@
     "review_note": "通常24ポート型2 NILEの総容量とASIC単位を分離、24CX除外。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "d51bcf3826fb18aad8b8d3c873e415129cf3bde5b52af57e98210e5bffd2f2e0"
   },
   "fig-09": {
     "review_status": "edited_against_repository",
     "review_note": "CPUからデータ経路への矢印を削除、Ethernet/TDM機能分類と配線未確定を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "4f66a2f745c0f0d27bb8a31acf60566eaae93068ba52eae40f3ff1d764a8afcf"
   },
   "fig-11": {
     "review_status": "edited_against_repository",
     "review_note": "世代間の接続線と内蔵機能への矢印を除去。外部資源と内蔵機能の比較に整理。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "32c735620491aa2568cd9804f80edcc39e1d428817253c937caa72364e464cbe"
   },
   "fig-13": {
     "review_status": "edited_against_repository",
     "review_note": "NPU単体とLC・実効pps・方向条件の区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "d239e569813b04b394ccdf9d4d0b6f392ee1731ab50b045190e44322d249e214"
   },
   "fig-14": {
     "review_status": "edited_against_repository",
     "review_note": "メモリを最終処理段に見せる矢印を削除、論理処理順と並列処理を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "7db3187ec99000e6fb74720dcb398676258256cb269aa828ae05a1c2122404ba"
   },
   "fig-45": {
     "review_status": "edited_against_repository",
     "review_note": "TCAMブロック配分とエントリ容量・物理アドレスを区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "58e799010238dac8e4e2ed1d8192fa98998e17f8b3ab3562bda79b9e02ca3ef2"
   },
   "fig-56": {
     "review_status": "edited_against_repository",
     "review_note": "サービス処理をXR CPU/HW Assistへの直列経路に見せる矢印を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "b94d0880a36c253006a2c233b5bb3925016b67f612f55a73b295741b489b318d"
   },
   "fig-17": {
     "review_status": "edited_against_repository",
     "review_note": "主CPU制御、独立管理、ユーザデータ転送の関係を分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "b841fa085b2aef1bf4c905496233facbc677ad1ebcd98e5e6ff418f46edf64e1"
   },
   "fig-20": {
     "review_status": "edited_against_repository",
     "review_note": "PCIe管理接続とNPU/fabric間の高速データ経路を分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "466de47c56dd6be69c3677e1d1b1614da2effece597d28ba2e2074c06b0426be"
   },
   "fig-58": {
     "review_status": "edited_against_repository",
     "review_note": "FPD更新対象、インスタンス番号と物理個数の区別、代表例であることを明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "28f5e1094d7d177fb13e8ef5b8fcf2926529623844f33b6a9879be1db38568b8"
   },
   "fig-21": {
     "review_status": "edited_against_repository",
     "review_note": "Lightspeed PlusにFIA内蔵、受信側の論理経路とMACsec位置を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "9269560c89f5c29c1e622ca7735618129e6eb32468226a45524a0311112d5880"
   },
   "fig-23": {
     "review_status": "edited_against_repository",
     "review_note": "STARKAD監視側からクロック供給への接続線を除去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked"
+    "quantitative_review": "not_checked",
+    "sha256": "575e6b6f6393911080f2eba24a085f0f296fc4024a2de736c6a2eaf25365c360"
   },
   "fig-57": {
     "review_status": "caption_reviewed_against_repository",
