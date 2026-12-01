@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E03-D: ME / ASR900/920 の製品章再構成。**
+**E03-E: SP入口および6詳細ページの再点検。**
 
-WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応を既存記録・原典に基づき比較する。E03-Cはmain統合済み。次はE03-E。
+E03-A〜Dはmain統合済み。SP入口と6詳細ページの概説、比較軸、説明順、相互リンク、Engine 0〜5の説明不足を確認する。次はE04-A。
 
 ## 運用
 
@@ -26,7 +26,7 @@ WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応を既存�
 | E00 | P1 | DONE | 初回の全体構造棚卸し（全43分割ページ）。技術的全件検証とは別 | [全体監査](EDITORIAL-AUDIT-20261130.md) |
 | E01 | P0 | PARTIAL | 重点名称の編集監査は一巡。全記録の主張・分類・原本照合はE11と連携して継続 | [第3回名称監査](NAME-AUDIT-20261201-P3.md) |
 | E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
-| E03 | P1 | PARTIAL | SP薄い6ページの説明補強。5ページとASR9000主要章に比較追加済み | E03-A〜E |
+| E03 | P1 | PARTIAL | SP薄い6ページの説明補強。6詳細ページの主要章を補強済み。入口・説明順・導線の横断点検が残件 | E03-A〜E |
 | E04 | P1 | TODO | 共通技術の独立解説を充実。製品固有仕様は主掲載先に残す | E04-A〜F |
 | E05 | P1 | TODO | 章内の説明順と代表図、診断章の配置を点検 | E05-A〜D |
 | E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
@@ -46,7 +46,7 @@ WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応を既存�
 | E03-A | P1 | DONE | GSR/CRS/NCS/Cisco8000の主要章の既存根拠による比較・転送解説追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。物理同定・全SKUはT04 |
 | E03-B | P1 | DONE | ASR9000主要章のVOQ/fabric/EOBC比較追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。補助章の再構成はE05-C |
 | E03-C | P1 | DONE | Cisco 10000 / uBR10012：PRE/PXF/Toaster世代、転送、メモリ、SIP-600、CMTS、診断を再構成。Nickel 10G同定。既存図・記録ID維持、生成ページ確認済み。 [PXF監査](PRODUCT-AUDIT-20261201-PXF.md) |
-| E03-D | P1 | TODO | ME / ASR900/920：WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応 |
+| E03-D | P1 | DONE | ME / ASR900/920：WHALES/UEA、NILE/CYLON/ARAD、外部メモリ、H-QoS/VOQ、RSP公称仕様、ASR920 CPU・基板識別を補強。既存図5点・ID維持、生成ページ確認済み。[アクセス監査](PRODUCT-AUDIT-20261201-ACCESS.md) |
 | E03-E | P1 | TODO | SP入口および6詳細ページの概説・説明順・関連章導線を再点検。E03-C/Dの後、Engine 0〜5比較等の残る説明不足を確認 |
 | E04-A | P1 | TODO | EARL/PFC/DFC：集中・分散検索、検索資源、世代比較 |
 | E04-B | P1 | TODO | QFP/PXF/CPP：プログラム性、物理・論理実装、サービス処理 |
@@ -88,7 +88,7 @@ WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応を既存�
 
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
-| V01 | P1 | TODO | WLC・名称監査・Security・SP・APで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
+| V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセスで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | TODO | 公開ページの代表ブラウザ表示、旧アンカー、検索、折りたたみ、印刷を確認。検証環境と未実施範囲を記録 |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
@@ -104,3 +104,5 @@ WHALES/UEA、NILE/CYLON/ARAD、H-QoS、外部メモリ、機種対応を既存�
 - 2026-12-01: E02-Cの生成コミット確認、PR #1を80feac5でmainへ統合。無線LAN分割ページと出典660件を確認。個別ジョブログ・ブラウザ目視は残件。次回E03-C。
 
 - 2026-12-01: E03-CをPR #2（7c9b467）でmain統合。出典662件、分割ページ確認。個別CIログ・ブラウザ目視は残件。次回E03-D。
+
+- 2026-12-01: E03-DをPR #3（eed81f1）でmain統合。出典666件、分割ページ確認。個別CIログ・ブラウザ目視・実機検証は残件。次回E03-E。
