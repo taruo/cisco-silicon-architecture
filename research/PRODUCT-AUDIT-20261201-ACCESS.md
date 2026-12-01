@@ -7,3 +7,5 @@
 - ASR920の実機例のCPUとSTRIKER_Cのsysfs識別を反映。PEGASUS/CRETEの全PID対応や全リビジョンは未確定。
 - 未完：ARAD正確なBCM型番・バッファ、NILE/CYLON物理部品番号、UEA展開、FPGA DDR用途、24CXの詳細配線、図5点の全原典照合、実機CLI、ブラウザ目視。T03/T04/E08/E11/V01/V02へ継続。
 - 生成・検証結果は別途追記する。
+
+検証追記：専用Actionsのbuild/validate/unittest/audit/build --checkを前段とする生成コミットを確認。PR #3（eed81f1）でmain統合。mainの分割ページの追加見出し、STRIKER_C、240 Gb/s、出典相対リンク、出典666件を再確認。個別ジョブログ・公開ブラウザ目視・実機検証は未実施。既存図5点のラベルと凡例を確認したが、原典との全件照合は未完。
