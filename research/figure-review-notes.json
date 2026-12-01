@@ -862,5 +862,89 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "sha256": "6cea13755d01f78048fee8cb8b641f4365c322bb3ed1a8375af22d46f9d35aa4"
+  },
+  "fig-router7500-vip": {
+    "review_status": "edited_against_repository",
+    "review_note": "分散検索と共有データ移送を区別しdCEFの適用範囲を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-router7200-pci": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "G1/G2のmb0/mb1/mb2とPA、Jacket Card選択構成を区別。旧NPE・PXF対応NSEへの外挿をしない既存本文・説明を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-isr-70": {
+    "review_status": "edited_against_repository",
+    "review_note": "CPUと暗号アクセラレータ双方からDDRへ接続する根拠未確認の配線を除去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-isr-72": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "MGF対応モジュール間L2通信とCPUポート・GE PHYの関係、1.25Gbps線路／1Gbps片方向ペイロード、非MGFモジュールPCIe省略の留保を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-isr-73": {
+    "review_status": "edited_against_repository",
+    "review_note": "DIMM/PVDM3/ISMと個別ASICの根拠未確認の接続線を除去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-isr-77": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "通過パケットの経路にQAT処理委譲・復帰とIOSd punt/injectが側路として存在すること、物理配線ではない旨を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-asr-68": {
+    "review_status": "edited_against_repository",
+    "review_note": "本文のYODA世代呼称の不整合を図の説明にも反映。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-39": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-24": {
+    "review_status": "edited_against_repository",
+    "review_note": "機能割当を一方向のデータ移送と見せる矢印を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-sec-4200-offload": {
+    "review_status": "edited_against_repository",
+    "review_note": "内部リンクのレートとサービス実効性能を分離。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-wlc-9800-hw": {
+    "review_status": "edited_against_repository",
+    "review_note": "両端矢印のSVG marker方向と主経路・暗号支援の関係を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-wlc-9800-cpdp": {
+    "review_status": "edited_against_repository",
+    "review_note": "両端矢印の方向と中央転送・ローカル転送の適用範囲を明確化。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
   }
 }
