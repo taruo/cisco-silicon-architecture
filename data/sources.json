@@ -4456,11 +4456,11 @@
     "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-29",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco — Cloud Scale classification TCAM white paper",
     "evidence_scope": "ダイ・チップレット・スライス、分類TCAM。",
-    "locator": null,
+    "locator": "Table 2; Classification TCAM Architecture; Slice-aware programming; Atomic ACL Programming",
     "updated_at": "2023-08-25"
   },
   {
@@ -4472,11 +4472,11 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco — Flexible forwarding table",
     "evidence_scope": "転送用TCAMとflex tile。",
-    "locator": null,
+    "locator": "Table 2–4; Forwarding",
     "updated_at": null
   },
   {
@@ -4488,11 +4488,11 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco — Nexus 9500 Cloud Scale line cards and fabric modules",
     "evidence_scope": "iETH、LC/FM検索分担、egress shared buffer。",
-    "locator": null,
+    "locator": "Fabric modules; Table 7; Packet forwarding; Multiple-stage replication",
     "updated_at": null
   },
   {
@@ -4824,11 +4824,11 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco — Nexus 9000 TAHUSD Buffer Syslog",
     "evidence_scope": "9336C-FX2の物理ASIC・slice。",
-    "locator": null,
+    "locator": "Understand Cisco Nexus 9000 Cloud Scale ASIC Buffering Architecture",
     "updated_at": null
   },
   {
@@ -4904,11 +4904,11 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco — Nexus 9300-H Series White Paper",
     "evidence_scope": "H2R/H2/H1、HBM管理。",
-    "locator": null,
+    "locator": "Forwarding path; On-die packet buffer; HBM Packet Buffer; Packet Recirculation",
     "updated_at": null
   },
   {
@@ -10782,5 +10782,21 @@
     "evidence_scope": "専用QFP、Cavium Octeon、Intel CPU上の転送機能を区別",
     "locator": "Architecture; CPU Usage by Traffic",
     "updated_at": "2023-06-09"
+  },
+  {
+    "id": "ref675",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-738488.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Intelligent Buffer Management on Nexus 9000</a> — AFD、ETRAP、DPPの役割",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/white-paper-c11-738488.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco Intelligent Buffer Management on Nexus 9000",
+    "evidence_scope": "AFD、ETRAP、DPPの役割",
+    "locator": "Cisco Intelligent Buffer Management",
+    "updated_at": null
   }
 ]
