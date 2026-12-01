@@ -1039,7 +1039,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref715 PDF第7ページ原画像で15/60/240/400/400 Gbps・90/55/28/16/7 nmと初期FIA帯域を確認。方向・フレーム長・計測条件は資料に明示なし。ref61/62の取得阻害は残す。2020年資料の初代スロット容量40Gと既存の120G級最大LC値は同一指標としない。"
+    "quantitative_note": "ref715 PDF第7ページ原画像で15/60/240/400/400 Gbps・90/55/28/16/7 nmと初期FIA帯域を確認。方向・フレーム長・計測条件は資料に明示なし。ref61/62の取得阻害は残す。2020年資料の初代スロット容量40Gと既存の120G級最大LC値は同一指標としない。",
+    "sha256": "86700b0321854a0b7b96057755829ac9b10caa147a9a25c3911b7293f192c696"
   },
   "fig-14": {
     "review_status": "edited_against_repository",
@@ -1088,7 +1089,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref170 Firmware Support/FPD package のA99-10X400GE-X-CM/SE/TR、A9K/A99-4HG-FLEX、ASR-9903-LCの該当行で識別名を照合。ref717でSE/TRの10×400GE、4T級を確認。ref74のAkido対応・TAMFW依存を確認。FPD番号はチップ数ではない。"
+    "quantitative_note": "ref170 Firmware Support/FPD package のA99-10X400GE-X-CM/SE/TR、A9K/A99-4HG-FLEX、ASR-9903-LCの該当行で識別名を照合。ref717でSE/TRの10×400GE、4T級を確認。ref74のAkido対応・TAMFW依存を確認。FPD番号はチップ数ではない。",
+    "sha256": "6f1bd3e3f6b54a25ecff6cf8fdbc471209cf51937c434dc48937a0af10e8cc98"
   },
   "fig-21": {
     "review_status": "edited_against_repository",
@@ -1112,7 +1114,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref169 FPD package のMPA各PID行、ref716 Ordering informationで20×1GE、2/4×10GE、8×10GE、20×10GE、2×40GE、2×100GEを照合。公称物理ポート数でありLCの対応・保証帯域とは別。"
+    "quantitative_note": "ref169 FPD package のMPA各PID行、ref716 Ordering informationで20×1GE、2/4×10GE、8×10GE、20×10GE、2×40GE、2×100GEを照合。公称物理ポート数でありLCの対応・保証帯域とは別。",
+    "sha256": "67e05725eab61102510714d607936f72ee0ca0bc6b41740c98d5d74929fdea5e"
   },
   "fig-42": {
     "review_status": "caption_reviewed_against_repository",

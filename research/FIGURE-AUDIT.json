@@ -3,17 +3,16 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 71,
+    "no_access_confirmed_reference_in_metadata": 68,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 28,
-    "edited_against_repository": 113
+    "caption_reviewed_against_repository": 27,
+    "edited_against_repository": 114
   },
   "quantitative_review_status": {
-    "blocked_source_unavailable": 1,
-    "not_checked": 59,
-    "verified_primary_source": 5
+    "not_checked": 57,
+    "verified_primary_source": 8
   },
   "figures": [
     {
@@ -4901,14 +4900,16 @@
         "asr9k"
       ],
       "title": "ASR9K-02　ASR9K NPU公称帯域（図21）",
-      "caption": "NPU単体の公称帯域を比較。ラインカード全体の帯域・実効pps・フレーム長別性能ではない。方向と集計条件は各資料の定義に従う。 [61] [62]",
+      "caption": "NPU単体の公称帯域を比較。ラインカード全体の帯域・実効pps・フレーム長別性能ではない。2020年Cisco資料のNPU欄に記載された値。帯域方向・フレーム長・計測条件は同欄に明示されない。 [61] [62] [715]",
       "refs": [
         "ref61",
-        "ref62"
+        "ref62",
+        "ref715"
       ],
       "reference_status_from_metadata": {
         "ref61": "not_checked",
-        "ref62": "not_checked"
+        "ref62": "not_checked",
+        "ref715": "accessible"
       },
       "viewbox": "0 0 760 264",
       "labels": [
@@ -4932,16 +4933,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "d239e569813b04b394ccdf9d4d0b6f392ee1731ab50b045190e44322d249e214",
+      "sha256": "86700b0321854a0b7b96057755829ac9b10caa147a9a25c3911b7293f192c696",
       "review_status": "edited_against_repository",
       "review_note": "NPU単体とLC・実効pps・方向条件の区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "blocked_source_unavailable",
-      "quantitative_note": "本文世代表と一致。ref61およびref62のPDF取得は404。方向・処理条件・原典数値は未確認、代替資料を探す。"
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref715 PDF第7ページ原画像で15/60/240/400/400 Gbps・90/55/28/16/7 nmと初期FIA帯域を確認。方向・フレーム長・計測条件は資料に明示なし。ref61/62の取得阻害は残す。2020年資料の初代スロット容量40Gと既存の120G級最大LC値は同一指標としない。"
     },
     {
       "id": "fig-14",
@@ -5433,12 +5433,14 @@
         "asr9k-fpd"
       ],
       "title": "ASR9K-13　MPAのFPD識別名とポート構成（図57）",
-      "caption": "横並びは製品別対照であり、接続関係を示さない。 [169]",
+      "caption": "横並びは製品別対照であり、接続関係を示さない。FPD名はIOS XR 6.5.1の更新対象、ポート数は各MPAの公称物理ポート構成。ホストLC・IOS XR版による対応制約があり、同時使用時の保証帯域ではない。 [169] [716]",
       "refs": [
-        "ref169"
+        "ref169",
+        "ref716"
       ],
       "reference_status_from_metadata": {
-        "ref169": "not_checked"
+        "ref169": "accessible",
+        "ref716": "accessible"
       },
       "viewbox": "0 0 760 207",
       "labels": [
@@ -5469,16 +5471,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "6525f27352c710f2eff432952a6ffa18d2731eeb69f0ee0b510aa29b0233f3ff",
-      "review_status": "caption_reviewed_against_repository",
+      "sha256": "67e05725eab61102510714d607936f72ee0ca0bc6b41740c98d5d74929fdea5e",
+      "review_status": "edited_against_repository",
       "review_note": "ポート構成とFPD名称の製品別対照、接続関係でない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref169 FPD package のMPA各PID行、ref716 Ordering informationで20×1GE、2/4×10GE、8×10GE、20×10GE、2×40GE、2×100GEを照合。公称物理ポート数でありLCの対応・保証帯域とは別。"
     },
     {
       "id": "fig-58",
@@ -5490,14 +5491,16 @@
         "asr9k-fpd"
       ],
       "title": "ASR9K-14　Lightspeed Plus世代の代表基板とFPD（図58）",
-      "caption": "基板別の代表FPD更新対象名の比較（全件一覧ではない）。-0/1は更新インスタンス識別で、物理チップ個数を示さない。Sunstreaker等の更新依存関係は本文参照。 [170] [74]",
+      "caption": "基板別の代表FPD更新対象名の比較（全件一覧ではない）。-0/1は更新インスタンス識別で、物理チップ個数を示さない。A99-10X400GE-X-SE/TRは10ポート400GE（4T級）の第5世代LC。FPD対応はIOS XR 7.10.2の掲載例であり、ポート数とFPD個数は別。Sunstreaker等の更新依存関係は本文参照。 [170] [74] [717]",
       "refs": [
         "ref170",
-        "ref74"
+        "ref74",
+        "ref717"
       ],
       "reference_status_from_metadata": {
-        "ref170": "not_checked",
-        "ref74": "not_checked"
+        "ref170": "accessible",
+        "ref74": "accessible",
+        "ref717": "accessible"
       },
       "viewbox": "0 0 760 293",
       "labels": [
@@ -5528,16 +5531,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "28f5e1094d7d177fb13e8ef5b8fcf2926529623844f33b6a9879be1db38568b8",
+      "sha256": "6f1bd3e3f6b54a25ecff6cf8fdbc471209cf51937c434dc48937a0af10e8cc98",
       "review_status": "edited_against_repository",
       "review_note": "FPD更新対象、インスタンス番号と物理個数の区別、代表例であることを明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref170 Firmware Support/FPD package のA99-10X400GE-X-CM/SE/TR、A9K/A99-4HG-FLEX、ASR-9903-LCの該当行で識別名を照合。ref717でSE/TRの10×400GE、4T級を確認。ref74のAkido対応・TAMFW依存を確認。FPD番号はチップ数ではない。"
     },
     {
       "id": "fig-42",
