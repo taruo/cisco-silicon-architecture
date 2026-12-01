@@ -128,16 +128,16 @@
     "review_note": "ポート集約の接続線の意味を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "031aa9248d584f779b2de26b6399b9f2ceb9031bc0ffd7772c2d0430f2e4b3a1"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref203 Cisco Doc45640転載PDF pp.2–3の原画像でASTRO 8×10/100・1G backplane、NiceR 4GE、LEMANS 8×10/100/1000を確認。管理トラフィックもSERDESを共有。Cisco旧URLは製品TechNotes一覧にリダイレクト。"
   },
   "fig-63": {
     "review_status": "edited_against_repository",
     "review_note": "集約比・グループ単位・片方向の区別を既存本文に合わせた。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "dceeb09f3eb8d7b1201288ac53d96cf2e8b8279fc06a1e8b2f71cab076669850"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref197 BRKARC-3445 slide 30/31/32の転載PDF原画像で4 Stub MACsec、4×2×6G、48GE/12×SFP+を照合。ref201で48G/slot・12G/group・1:1/2.5:1、4712の筐体制約。非ブロッキング条件256B超（4712は1×10G+2×1G/group）。"
   },
   "fig-50": {
     "review_status": "edited_against_repository",
@@ -576,24 +576,25 @@
     "review_note": "PFC製品世代と対応名称の比較、SUPERTYCHO二次資料・EARL4/5の留保を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "98b875b68e69cb526592e057557bd0c697044bd73bd22358ee2549127f98b91c"
+    "quantitative_review": "not_applicable_identifier_only",
+    "sha256": "98b875b68e69cb526592e057557bd0c697044bd73bd22358ee2549127f98b91c",
+    "quantitative_note": "機械検出のSup2T/PFC4・Sup6T/PFC4-Eは製品/機能カード識別名のみ。定量仕様なし。世代同定はE01/E11で扱う。"
   },
   "fig-47": {
     "review_status": "edited_against_repository",
     "review_note": "ポート群とfabric容量の区別を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "25401480ad8754b327a16164abaabb9a1e57b172221db8a54cf02b0272cf7d73"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref620 Table 2-40/50で4×12GE、2×20Gbps、1.2:1。SFP型channel 1/2=偶数/奇数、GE-TX型=25–48/1–24。ROHINI4/JANUS2/SSA2はref35公開実機ログ、ref148コミュニティ報告で確認。物理ダイ数の独立確認は未実施。"
   },
   "fig-48": {
-    "review_status": "caption_reviewed_against_repository",
+    "review_status": "edited_against_repository",
     "review_note": "2ポート群、R2D2・TIANGANG・METRO_ARGOS・SSAの集約例であり全物理配線ではない旨を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "ef8e517080cb532ae6a0dd8f56720698e1d62f37dbf993ce502cd7279dde33b5"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref620 Table 2-56で8×10GE・2×20Gbps・2:1、channel 1=2/3/6/8, channel 2=1/4/5/7。ref141 VS-54原画像で2 R2D2/TIANGANG集約。ref35の公開show asic slotログでR2D2 8、TIANGANG 4、METRO_ARGOS 2、SSA 2。正確な物理配線・個体差・実機ログの独立検証は残る。"
   },
   "fig-49": {
     "review_status": "edited_against_repository",
