@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E03-E: SP入口および6詳細ページの再点検。**
+**E04-A: EARL / PFC / DFC の共通技術章充実。**
 
-E03-A〜Dはmain統合済み。SP入口と6詳細ページの概説、比較軸、説明順、相互リンク、Engine 0〜5の説明不足を確認する。次はE04-A。
+E03-A〜Eはmain統合済み。EARL、PFC、DFCの集中・分散検索、検索資源、世代比較を既存の製品章と一次資料に基づき整理する。次はE04-B。
 
 ## 運用
 
@@ -26,7 +26,7 @@ E03-A〜Dはmain統合済み。SP入口と6詳細ページの概説、比較軸�
 | E00 | P1 | DONE | 初回の全体構造棚卸し（全43分割ページ）。技術的全件検証とは別 | [全体監査](EDITORIAL-AUDIT-20261130.md) |
 | E01 | P0 | PARTIAL | 重点名称の編集監査は一巡。全記録の主張・分類・原本照合はE11と連携して継続 | [第3回名称監査](NAME-AUDIT-20261201-P3.md) |
 | E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
-| E03 | P1 | PARTIAL | SP薄い6ページの説明補強。6詳細ページの主要章を補強済み。入口・説明順・導線の横断点検が残件 | E03-A〜E |
+| E03 | P1 | DONE | SP入口・7詳細ページの主要章・概要・比較軸・導線の編集を完了。ASR9000補助章と全図・原典検証はE05-C/E08/E11に残す | E03-A〜E |
 | E04 | P1 | TODO | 共通技術の独立解説を充実。製品固有仕様は主掲載先に残す | E04-A〜F |
 | E05 | P1 | TODO | 章内の説明順と代表図、診断章の配置を点検 | E05-A〜D |
 | E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
@@ -47,7 +47,7 @@ E03-A〜Dはmain統合済み。SP入口と6詳細ページの概説、比較軸�
 | E03-B | P1 | DONE | ASR9000主要章のVOQ/fabric/EOBC比較追加。 [SP監査](PRODUCT-AUDIT-20261201-SP.md)。補助章の再構成はE05-C |
 | E03-C | P1 | DONE | Cisco 10000 / uBR10012：PRE/PXF/Toaster世代、転送、メモリ、SIP-600、CMTS、診断を再構成。Nickel 10G同定。既存図・記録ID維持、生成ページ確認済み。 [PXF監査](PRODUCT-AUDIT-20261201-PXF.md) |
 | E03-D | P1 | DONE | ME / ASR900/920：WHALES/UEA、NILE/CYLON/ARAD、外部メモリ、H-QoS/VOQ、RSP公称仕様、ASR920 CPU・基板識別を補強。既存図5点・ID維持、生成ページ確認済み。[アクセス監査](PRODUCT-AUDIT-20261201-ACCESS.md) |
-| E03-E | P1 | TODO | SP入口および6詳細ページの概説・説明順・関連章導線を再点検。E03-C/Dの後、Engine 0〜5比較等の残る説明不足を確認 |
+| E03-E | P1 | DONE | SP入口＋7詳細ページの横断点検、6概要追加、比較軸の重複解消、GSR Engine 0〜6・ACL・SIP比較を補強。既存ID維持、新規節アンカー15件、生成ページ確認済み。[横断監査](PRODUCT-AUDIT-20261201-SP-CROSS.md) |
 | E04-A | P1 | TODO | EARL/PFC/DFC：集中・分散検索、検索資源、世代比較 |
 | E04-B | P1 | TODO | QFP/PXF/CPP：プログラム性、物理・論理実装、サービス処理 |
 | E04-C | P1 | TODO | Cloud Scale/LSE：スライス、検索、キュー、メモリ、ASIC実装 |
@@ -74,7 +74,7 @@ E03-A〜Dはmain統合済み。SP入口と6詳細ページの概説、比較軸�
 | T01 | P1 | PARTIAL | FWSM/ASA/Firepower：NP/CPUの物理型番、CRUZ等の刻印、CRYPEN製品対応、内部バス、全SKU条件 |
 | T02 | P1 | PARTIAL | WLC/Aironet：NP5c/ASTRO/YODAの物理実装、QFP complexとダイ、CW9800M/H/L、CPU個別SKU、AP部品と基板対応 |
 | T03 | P1 | PARTIAL | 初期Catalyst/HULC：SASQUATCH派生、YETI、STRIDER、LOTR/MIRAGE/PIXAR、ME採用関係 |
-| T04 | P1 | PARTIAL | GSR Engine 3–5、CRS-X、NCS5700 SKU、Cisco8000の物理型番・ダイ・帯域・診断 |
+| T04 | P1 | PARTIAL | GSR Engine 3–6、CRS-X、NCS5700 SKU、Cisco8000の物理型番・ダイ・帯域・診断 |
 | T05 | P2 | PARTIAL | Catalyst4500/6500：K6〜K9とK命名由来、パッケージ、LCポート割当、FPGA、EARL関連 |
 | T06 | P2 | PARTIAL | ASR9000：FPD名と物理部品、LC/NPU/fabric世代、Skytrainのフレーム長別性能 |
 | T07 | P2 | PARTIAL | Silicon One/Nexus/Catalyst9000：同名別ダイ、SKUと物理部品、名称派生 |
@@ -88,7 +88,7 @@ E03-A〜Dはmain統合済み。SP入口と6詳細ページの概説、比較軸�
 
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
-| V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセスで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
+| V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検で未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | TODO | 公開ページの代表ブラウザ表示、旧アンカー、検索、折りたたみ、印刷を確認。検証環境と未実施範囲を記録 |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
@@ -106,3 +106,5 @@ E03-A〜Dはmain統合済み。SP入口と6詳細ページの概説、比較軸�
 - 2026-12-01: E03-CをPR #2（7c9b467）でmain統合。出典662件、分割ページ確認。個別CIログ・ブラウザ目視は残件。次回E03-D。
 
 - 2026-12-01: E03-DをPR #3（eed81f1）でmain統合。出典666件、分割ページ確認。個別CIログ・ブラウザ目視・実機検証は残件。次回E03-E。
+
+- 2026-12-01: E03-EをPR #4（dfac24b）でmain統合。SP詳細ページ数を7へ訂正、GSR Engine 6追加、出典668件。入口＋7詳細ページ確認。個別CIログ・ブラウザ目視は残件。次回E04-A。
