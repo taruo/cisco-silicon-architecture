@@ -2,14 +2,13 @@
   "scope": "Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
   "figure_count": 141,
   "flags": {
-    "line_semantics_not_explicit_in_caption_candidate": 19,
     "no_access_confirmed_reference_in_metadata": 78,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
     "caption_reviewed_against_repository": 6,
-    "edited_against_repository": 35,
-    "pending": 100
+    "edited_against_repository": 54,
+    "pending": 81
   },
   "figures": [
     {
@@ -4262,7 +4261,7 @@
         "ncs55"
       ],
       "title": "NCS-01　55A1-36Hの4転送ASICとFE3600",
-      "caption": "3.6Tbps固定型の概念図。 [377]",
+      "caption": "55A1-36Hの4転送ASICとFE3600の機能接続。実線は各Jericho+から中央SFEへの論理ファブリック接続を示す。3.6Tbpsは装置の公称値、900Gは各転送ASICの資料値であり、接続線1本当たりのSerDes帯域や全物理配線を示さない。  [377]",
       "refs": [
         "ref377"
       ],
@@ -4290,12 +4289,11 @@
       ],
       "line_element_count": 4,
       "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "d9e9ddfef5c90921f633f5aa76275488095a06833110e9302b75c76d892ff9c3",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "2c5d948fa57222f7dd61399ac6cd4c68f17cb82752b6d097306ea900b6e281c2",
+      "review_status": "edited_against_repository",
+      "review_note": "転送ASICの能力とSFE接続帯域を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4449,7 +4447,7 @@
         "cisco8000"
       ],
       "title": "C8K-01　固定型RoCと8800分散型の比較",
-      "caption": "同一アーキテクチャの異なる実装。ASIC個数は推定しない。。 [382]",
+      "caption": "固定型RoCと8800モジュラー型は同一アーキテクチャの別構成例。下段の実線はLCとFCの論理ファブリック接続であり、全物理配線・ASIC個数を表さない。上段の単一RoCは設計概念で、全8100/8200のSKUが単一ASICとは限らない。  [382]",
       "refs": [
         "ref382"
       ],
@@ -4471,12 +4469,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 2,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "fbb0343067a0035c596e18a5e120d4a674f4422fd952e7beaf8adfd4e71b438b",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "d9dd18ba96b9ead0decd930550b0ec7875a855aae25cf12e40bc9203f7d632a4",
+      "review_status": "edited_against_repository",
+      "review_note": "RoCを全SKUのASIC数と混同しない。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4637,7 +4633,7 @@
         "uea"
       ],
       "title": "SPACC-04　Carrier Ethernetシリコンの採用系譜（図18）",
-      "caption": "製品の採用系譜であり、ARADへの回路継承を意味しない。 [127] [133] [134] [136] [137]",
+      "caption": "採用例の比較。NILEはME3600X/3800Xの転送ASIC、WHALESとUEAは製品・プラットフォーム識別、CYLONとARADは転送シリコンの識別であり、同一階層の世代名ではない。上下位置は物理ダイの継承・派生や内部接続を意味しない。ARADの正確な型番は未確定。  [127] [133] [134] [136] [137]",
       "refs": [
         "ref127",
         "ref133",
@@ -4666,13 +4662,11 @@
         "RSP3"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 10,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "594f6e863a7d6baccd213764252b6cbb8057a36489613d5a99bf6af638c9dc32",
-      "review_status": "pending",
-      "review_note": "",
+      "line_element_count": 0,
+      "mechanical_flags": [],
+      "sha256": "f555b5398cbd08e3d6356b157a42b2d4328291e91ee203ed43d605ade5cd00ca",
+      "review_status": "edited_against_repository",
+      "review_note": "製品/プラットフォーム名とASIC名の混在する系譜の矢印を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4734,7 +4728,7 @@
         "asr9k"
       ],
       "title": "ASR9K-01　ASR 9000 世代別転送パス（図20）",
-      "caption": "各列は世代別の代表的なNPU・FIA・クロスバー。LC/中央Fabricの実装位置は機種依存。 [61] [62] [63] [64]",
+      "caption": "各列は世代別の代表的なNPU・FIA機能・クロスバーの組合せ。矢印はファブリック方向への論理転送経路であり、同一物理ASIC内のFIA機能と外付けFIAを区別する。LC/中央Fabricの実装位置・組合せは機種依存。世代間のダイ継承を示さない。  [61] [62] [63] [64]",
       "refs": [
         "ref61",
         "ref62",
@@ -4765,12 +4759,11 @@
       "quantitative_label_candidates": [],
       "line_element_count": 16,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "1e45dd8c72507a6dd19c5aa0a2bee76b07752fae0c13944875c7bde3b56cd644",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "afcdb1444c7e4239564cee5acbfb4da035a2933bd5c81e0b7610d59e7336407f",
+      "review_status": "edited_against_repository",
+      "review_note": "列内の論理データパスと統合FIAを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4881,7 +4874,7 @@
         "asr9k"
       ],
       "title": "ASR9K-05　NPU外部メモリの機能分担（図24）",
-      "caption": "メモリ用途の概念図。世代・LCで構成が異なる。 [63] [69] [77]",
+      "caption": "線はTrident / Typhoon NPUの外部メモリ資源と用途の対応を示す。RLDRAM・QDR SRAM・TCAM・Frame Memoryは機能別の付随資源であり、フレームの直列処理経路ではない。実装、メモリ種別・個数・接続は世代・LCで異なる。  [63] [69] [77]",
       "refs": [
         "ref63",
         "ref69",
@@ -4905,14 +4898,13 @@
         "Packet buffer"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 8,
+      "line_element_count": 4,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "b9ba35f2823f89824f2b3cd5510506bf85244e020b94747283048d4228434b4c",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "f390f227a0a44c9985e7717e63678bb3b1ec3b6042362af937e6ea446d99218b",
+      "review_status": "edited_against_repository",
+      "review_note": "メモリ接続の下向き矢印を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -4927,7 +4919,7 @@
         "asr9k"
       ],
       "title": "ASR9K-04　Lightspeed Plus 統合NPU（図23）",
-      "caption": "4-in-1の機能統合を示す概念。コア数・内部配置は非公開。 [61] [62] [65]",
+      "caption": "Lightspeed Plusの4-in-1機能統合を説明するための機能群の概念図。PHY/MAC/SerDes、プログラマブル処理、専用検索・書換、Traffic Manager、FIA等の位置は論理的な分類であり、実際の内部接続・処理順序、外部PHYの内蔵、コア数を確定しない。  [61] [62] [65]",
       "refs": [
         "ref61",
         "ref62",
@@ -4948,13 +4940,11 @@
         "Switch Fabric"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 12,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "c885427a94c60e0861e466dd09955f09eff6fefcce467ce353a5d0e68d5debe3",
-      "review_status": "pending",
-      "review_note": "",
+      "line_element_count": 0,
+      "mechanical_flags": [],
+      "sha256": "d2fc5785ff9c9a976570865a052514b954eb3a1910422f98a34f80d7631e2918",
+      "review_status": "edited_against_repository",
+      "review_note": "PHYから検索・VOQへ分岐する根拠未確認の経路を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5039,7 +5029,7 @@
         "asr9k-rsp"
       ],
       "title": "ASR9K-08　3段ファブリック：RSP型とRP＋SFC型（図55）",
-      "caption": "中央Fabricの実装位置の違い。RPは中央調停等を担う。9906/9910のRSP内蔵2面＋専用SFC最大5面の混成型は本文参照。 [64] [174]",
+      "caption": "矢印は入力LC（第1段）から中央Fabric（第2段）、出力LC（第3段）へ至るセルの論理転送経路。RSP型とRP＋SFC型は別構成であり、RPの中央調停等はデータ経路と区別する。最大7枚は対応シャーシのSFCカード数で、ASIC数ではない。9906/9910のRSP内蔵2面＋専用SFC最大5面の混成型は本文参照。  [64] [174]",
       "refs": [
         "ref64",
         "ref174"
@@ -5076,12 +5066,11 @@
       "line_element_count": 4,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "3a05db06bdbfb257c4f3949e18325433484ec6ffd0e5a5f10f62faffd9653b40",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "a0b2e891142631f85a7eabfaaeb5317b3f6932d3b62f423d10213ce5048b11a0",
+      "review_status": "edited_against_repository",
+      "review_note": "RSP/SFCの実装位置とカード数の定義を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5096,7 +5085,7 @@
         "asr9k-lc"
       ],
       "title": "ASR9K-10　Bridge3とFIA接続（図27）",
-      "caption": "Typhoon 100GE LCなどはBridge FPGAを持つ例外がある。 [63] [65]",
+      "caption": "各列の矢印はNPUからFIAへの論理データ経路の比較。TridentではBridge3 FPGAを介する構成例、一般的なTyphoon LCではSkytrainへ直接接続する例を示す。Typhoon 100GE LCなどはBridge FPGAを持つ例外がある。全LCの物理配線を示さない。  [63] [65]",
       "refs": [
         "ref63",
         "ref65"
@@ -5116,12 +5105,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 8,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "99bc15e6b2425efbf2f85e2a8df99eaa9f5d74efed77ac0f78966a01c2eb9b32",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "af6b639aecf73aa104e8aee69b6d88bf6135c20969536ca73e7db5bdc1969e24",
+      "review_status": "edited_against_repository",
+      "review_note": "直接接続とBridge FPGA例外のスコープを明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5277,7 +5264,7 @@
         "asr9k-fpd"
       ],
       "title": "ASR9K-11　RSPパントパス（図28）",
-      "caption": "初期RSPの論理パス。世代によって実装は変わる。 [63] [65]",
+      "caption": "矢印は初期RSPにおけるFabric InterfaceからPUNT FPGAを経由してRP CPUへ渡すパントの論理経路。通常の通過パケットの経路ではない。世代によって実装は変わる。  [63] [65]",
       "refs": [
         "ref63",
         "ref65"
@@ -5296,12 +5283,10 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "line_semantics_not_explicit_in_caption_candidate"
-      ],
-      "sha256": "455ad6c4fd3397d155c1c274d8a06133eb310fce5a04e4ae1657792d674124c9",
-      "review_status": "pending",
-      "review_note": "",
+      "mechanical_flags": [],
+      "sha256": "9076c0ac64677c438477e0e6292ea443856f177d7fe03143e5d62728013030e3",
+      "review_status": "edited_against_repository",
+      "review_note": "例外処理の経路と通常転送を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5556,7 +5541,7 @@
         "asr9k-cpu"
       ],
       "title": "ASR9K-16　ASR9903最大構成（帯域モデル）（図31）",
-      "caption": "合計3.6Tbps。NPU個数を帯域から推定する場合は実装確認が別途必要。 [69] [75]",
+      "caption": "最大構成の帯域モデル。線は冗長RP-F内蔵Fabricと固定基板・PECの機能関係を示し、RP CPUを経由するパケット経路ではない。固定1.6TbpsとPEC最大2.0Tbpsの合計3.6Tbpsは装置の公称値であり、冗長RPの帯域を加算する意味ではない。NPU数の推定は実装確認が別途必要。  [69] [75]",
       "refs": [
         "ref69",
         "ref75"
@@ -5579,15 +5564,14 @@
         "1.6 Tbps",
         "最大2.0 Tbps"
       ],
-      "line_element_count": 8,
+      "line_element_count": 4,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "d028f2d502cf1a8c59cd77079bc7b56eab9270354dba487d20644c5449f20ad7",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "90e56dd126665725a0c6859d8d866959d9176ca9da5afdc7d1a5df1f7386276b",
+      "review_status": "edited_against_repository",
+      "review_note": "冗長RPとデータ系の関係、装置帯域の集計単位を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5885,7 +5869,7 @@
         "aironet"
       ],
       "title": "WLAN-01　Aironet 3502E 無線構成（図37）",
-      "caption": "部品調査に基づく概念図。 [102]",
+      "caption": "Aironet 3502Eの部品調査に基づく機能構成。線は有線PHY、CPU、2.4/5GHz MAC/BBPとRFトランシーバの論理接続を示し、単方向の通信・実際のバス配線・部品の全リビジョン共通性を示さない。  [102]",
       "refs": [
         "ref102"
       ],
@@ -5908,15 +5892,14 @@
         "2.4GHz MAC/BBP",
         "5GHz MAC/BBP"
       ],
-      "line_element_count": 10,
+      "line_element_count": 5,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "d2ae2c64ca4807d056cfac7e20dd07c26c63897f1f04d94ea1ce44b2291c4cd6",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "c5ba33951f73f0d19fdb9ca2c00415798123b627417fd66edd7d8fc510221f0e",
+      "review_status": "edited_against_repository",
+      "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5930,7 +5913,7 @@
         "aironet"
       ],
       "title": "WLAN-02　Aironet 3702 無線構成（図38）",
-      "caption": "実機ログに基づく構成報告。個別ログへの直接参照は未特定。 [100] [101]",
+      "caption": "Aironet 3702の実機ログに基づく構成報告。CPUと2.4/5GHz無線チップの機能対応を比較する図であり、物理バスや信号経路を確定しない。個別ログへの直接参照は未特定。  [100] [101]",
       "refs": [
         "ref100",
         "ref101"
@@ -5952,15 +5935,14 @@
         "2.4GHz",
         "5GHz"
       ],
-      "line_element_count": 4,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "5fb7d5c104c6acf0c751394c521071122450387732ce2a2767f825da9fb2d9e5",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "286d48af5fba9ef53dfee2dfaad0b739531ca33ccaefc74eccfe6496590e199b",
+      "review_status": "edited_against_repository",
+      "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5974,7 +5956,7 @@
         "aironet"
       ],
       "title": "WLAN-03　Aironet 4800 Analytics Radio（図39）",
-      "caption": "機能構成。物理ICの型番は未特定。 [114]",
+      "caption": "Aironet 4800の機能群を比較。Flexible RadioとDedicated Radioはクライアント通信、Analytics RadioはRF監視・位置測定、BLEは別機能を担う。各ブロックの位置はCPUからのパケット転送経路や物理接続を示さない。物理ICの型番は未特定。  [114]",
       "refs": [
         "ref114"
       ],
@@ -5996,15 +5978,14 @@
         "2.4 / 5 GHz",
         "5 GHz"
       ],
-      "line_element_count": 8,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "bf706d264d63f739d9a363352b0b74287bf84f0911d1b7fc1ce3691c6c1a9aec",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "95f0213a8dcc91d3ea23c7ba8f075279b19dfcac3ef4f938a852325441c4f41d",
+      "review_status": "edited_against_repository",
+      "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6018,7 +5999,7 @@
         "rf"
       ],
       "title": "WLAN-04　SAgE・DAvE スペクトル処理（図40）",
-      "caption": "公式ガイドの機能ブロックを整理。 [109]",
+      "caption": "公式ガイドで説明されるスペクトル解析機能群。RF/I-Qサンプル、256点FFT、Pulse Engine、Statistics Engine、DAvE、干渉源分類の論理的な役割を示す。配置は必ずFFTを通過するなどの内部処理順序や物理接続を確定しない。通信フレームの転送経路ではない。  [109]",
       "refs": [
         "ref109"
       ],
@@ -6036,14 +6017,13 @@
         "干渉源分類 / CleanAir"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 12,
+      "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "c3093ccb3219c22c48cf455a5ced2b1e304f74e4391ac639dcd39507d51f12bd",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "891cee818ba5256e5e88178963464b63086d18fcf088f5308a492c26375bfaca",
+      "review_status": "edited_against_repository",
+      "review_note": "スペクトル処理の確定していない直列経路を機能群に変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6057,7 +6037,7 @@
         "rf"
       ],
       "title": "WLAN-05　Cognio特許：SAgE詳細機能（図41）",
-      "caption": "US7254191B2の機能構成。すべての機能が製品実装されたとは限らない。 [110]",
+      "caption": "US7254191B2が開示するSAgE関連機能群の整理。SA、SD、SB、USS/UCM、DPR、Host CPU/MACの配置は特許の実際の信号接続や処理順序を再現するものではない。特許記載機能のすべてが製品実装されたとは限らない。  [110]",
       "refs": [
         "ref110"
       ],
@@ -6080,14 +6060,13 @@
         "Host CPU / MAC"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 14,
+      "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "93a1041d4f722437b359660afeee263f7d7512422ea07de27322115e968ec9a2",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "3340b4a72a6c8c8aea87cde3d1f6b6ec1047e74016a3d022dc8822818dedad0f",
+      "review_status": "edited_against_repository",
+      "review_note": "特許に由来する機能一覧と実装済み信号経路を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6101,7 +6080,7 @@
         "rf"
       ],
       "title": "WLAN-06　CHILLWAVE 専用RF解析系統（図42）",
-      "caption": "専用解析系の独立性。CHILLWAVEが単一チップかサブシステム名かは未確定。 [111] [112] [113]",
+      "caption": "左右は通信無線系と補助RF解析系の別々の機能例。矢印は各機能の論理的な情報の流れ、通信系の破線はAP制御との機能関係を示す。通常のユーザデータが解析系やAP制御を直列に通る意味ではない。CHILLWAVEが単一チップかサブシステム名かは未確定で、2個のRF ASICの個別名・実配線も未確定。  [111] [112] [113]",
       "refs": [
         "ref111",
         "ref112",
@@ -6126,14 +6105,13 @@
         "CleanAir / DFS補助"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 12,
+      "line_element_count": 11,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "1d30296d2b1b78ccbfe8a5f6ddf7b93171dd8f1e1238d365e5964c7005f5de2a",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "f1d881cbd73fced808b5f1f45bf4731bb3f7ccbd58685a5a1937e2a2eb5755cd",
+      "review_status": "edited_against_repository",
+      "review_note": "通信経路と独立監視系、AP制御の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6147,7 +6125,7 @@
         "meraki"
       ],
       "title": "WLAN-07　Meraki MR32 ESPRESSO（図43）",
-      "caption": "Linux DTSによる論理構成。 [117]",
+      "caption": "MR32のLinux DTSに基づく機能構成。線はSoCと有線・通信無線・Air Marshal・BLEの論理関係を示す。PoEは給電、Air MarshalとBLEは別機能であり、すべてのユーザデータの経路ではない。DTSは公式BOMや物理バス全配線・全リビジョンの保証ではない。  [117]",
       "refs": [
         "ref117"
       ],
@@ -6172,15 +6150,14 @@
         "2.4GHz",
         "5GHz"
       ],
-      "line_element_count": 10,
+      "line_element_count": 5,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "f74ffcaee83002e04a166ecdfafe6815c67c5de0f07997e5babcfdd5d2ea3b6c",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "ad34d36cc6bb97fa73f0b84e270ef064817bf0112ea5cbcde274e7f359177a7f",
+      "review_status": "edited_against_repository",
+      "review_note": "PoEと有線通信、監視無線と通信無線を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6194,7 +6171,7 @@
         "meraki"
       ],
       "title": "WLAN-08　Airespace Split MAC（図44）",
-      "caption": "処理分担の概念図。製品世代によって異なる。 [118] [119]",
+      "caption": "Split MACの機能分担。線はAP側のPHY/MAC・リアルタイムMAC処理と、LWAPPを用いたWLC側の認証・鍵管理・RRM等の論理関係を示す。APとWLCの物理ASIC間接続ではなく、全ユーザデータが常にWLCを経由することも意味しない。製品世代・転送方式によって異なる。  [118] [119]",
       "refs": [
         "ref118",
         "ref119"
@@ -6212,14 +6189,13 @@
         "WLC：RRM / 集中管理"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 8,
+      "line_element_count": 4,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "85d35d3c0a146629c52438efb98209989aa4c55e70c889d50c42d767cd21e64e",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "9e6aea345d7a7c4d3dbbb842e58faa578c847e663fcc798d713590b4488761bb",
+      "review_status": "edited_against_repository",
+      "review_note": "制御分担とユーザデータの転送モデルを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6233,7 +6209,7 @@
         "meraki"
       ],
       "title": "WLAN-09　Cisco無線技術の系譜（図45）",
-      "caption": "買収による技術資産の統合。各技術が単一ASICへ統合されたという意味ではない。 [109] [110] [118] [119]",
+      "caption": "矢印は各社の技術・製品群がCiscoの無線事業に加わった組織・製品史上の関係を示す。各技術が単一ASICへ統合されたことや、直接の回路・RTL・物理ダイ継承を意味しない。  [109] [110] [118] [119]",
       "refs": [
         "ref109",
         "ref110",
@@ -6262,12 +6238,11 @@
       "quantitative_label_candidates": [],
       "line_element_count": 8,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
-        "line_semantics_not_explicit_in_caption_candidate"
+        "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "faafa6154471fe1905c66e67ac393ff8fc4d5cc3a5dd923d8e4c2695b9aa9eaa",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "0499c6046c181485c25509d3b7ae479aa14367142a6de67af0c3bc290771bc55",
+      "review_status": "edited_against_repository",
+      "review_note": "組織史とシリコン系譜を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
