@@ -958,5 +958,53 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "sha256": "e592d6fa3a232979f31e64575aa5e2dc6f754debf411b87e2325e3d04ea5fad9"
+  },
+  "fig-router10000-pxf": {
+    "review_status": "edited_against_repository",
+    "review_note": "XCM種別の比較と共有配線を分離。uBRのRP/PXFメモリを仕様欄として分離。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "3c839eb88ffcd48ab95b560fae971408e9ed5aeb2545f08e27b0f67246ee6339"
+  },
+  "fig-gsr-engine2": {
+    "review_status": "edited_against_repository",
+    "review_note": "PSA例外のRawQとLC CPU、CSC調停を論理経路の説明に明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "444210cf59a3c73cbb77f6df6dc3941dbedd1cf1cd40c31fe28bb3ed3472db13"
+  },
+  "fig-crs-benes": {
+    "review_status": "edited_against_repository",
+    "review_note": "1プレーン内のセル分散・複製と並列要素省略を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "23d6138d4709b6fdf38d56befafe499019db669c571bfdda17496a787162acc8"
+  },
+  "fig-ncs-fabric": {
+    "review_status": "edited_against_repository",
+    "review_note": "FE3600とFE9600 (Ramon)の世代差、Ingress FAでのセル分散、同一FAの局所処理を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "11bd57ede965f5ce5807991b827813b0919fbd9b9a6e347fc32d0dbfa33e540e"
+  },
+  "fig-ncs-macsec-lc": {
+    "review_status": "edited_against_repository",
+    "review_note": "直列接続に見える線を削除しFAごとのMACsec機能分担を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "68466548f9717a2af2728ddc2e12e75b6051039eb05ff1a9b0a5a6bb7f244f4c"
+  },
+  "fig-crs-x-slices": {
+    "review_status": "caption_checked",
+    "review_note": "PAT×2/INBAR×4、200G互換時の片slice停止、CDR箱は物理個数でないという既存記載を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "c31666ac81b4ffdb9377c43cbff445fb5f88d3578428c84c2c0a49de273c0637"
   }
 }
