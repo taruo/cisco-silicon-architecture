@@ -478,5 +478,89 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "sha256": "0499c6046c181485c25509d3b7ae479aa14367142a6de67af0c3bc290771bc55"
+  },
+  "fig-history-spinin": {
+    "review_status": "edited_against_repository",
+    "review_note": "組織と製品の線を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cross-107": {
+    "review_status": "edited_against_repository",
+    "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat-fixed-notify": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "通知リングの破線と共有メモリ側の実線、satellite数は模式例という留保を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-03": {
+    "review_status": "edited_against_repository",
+    "review_note": "統合前の接続と設計比較を分離。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-06": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "90W対25Wの棒の比率は25/90、48G＋4XG比較で装置電力ではない旨を確認。資料値そのものは未照合。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-52": {
+    "review_status": "edited_against_repository",
+    "review_note": "CPUのメモリと管理系を通常転送と区別し方向を外した。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-53": {
+    "review_status": "edited_against_repository",
+    "review_note": "SQS→EQS→EFC→再投入を通常転送の必須直列段と読める矢印を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-54": {
+    "review_status": "edited_against_repository",
+    "review_note": "コア包含に方向付き矢印を使用しない。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-64": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "IPP/VFEの機能群を別枠に列挙し物理接続を主張しない構成を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat5000-bus": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "ヘッダ、共有バス、検索結果配布が分離され、LCの送出/破棄は例示であることを確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-46": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "PFC製品世代と対応名称の比較、SUPERTYCHO二次資料・EARL4/5の留保を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-47": {
+    "review_status": "edited_against_repository",
+    "review_note": "ポート群とfabric容量の区別を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
   }
 }
