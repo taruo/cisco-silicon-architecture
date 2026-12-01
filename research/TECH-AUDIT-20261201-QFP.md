@@ -7,3 +7,5 @@
 - 初期ToasterとToaster 2、QFP 3.0のPPE・FIA・GPM・BQS、Software CPP・worker/creditの概念を比較。CPP=Control Plane Processorという別用法にも注意。10720の製品別BOMは未調査。QFPの機能・実行モデルを回路の直接継承としない。
 - 未完：QFP固有ダイ・メッシュ状態同期・ASICごとの記憶資源詳細、全製品/OSの診断照合、既存PDF原図の再照合、全図監査、ブラウザと実機検証。T02/E05/E08/E11/V01/V02に残す。本文の論理経路はSVG図索引に追加しない。
 - 生成・検証結果は別途追記する。
+
+検証追記：専用Actionsのbuild/validate/unittest/audit/build --checkを前段に置いた生成コミットを確認。PR #6（01b0ae9）でmain統合。mainのQFPページ、製品章からの逆リンク（ASR1000/8500、ISR、10000、WLC）、技術入口、出典674件を再確認。個別ジョブログ・ブラウザ目視・実機確認は未実施。
