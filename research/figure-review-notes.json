@@ -1006,5 +1006,113 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "sha256": "c31666ac81b4ffdb9377c43cbff445fb5f88d3578428c84c2c0a49de273c0637"
+  },
+  "fig-08": {
+    "review_status": "edited_against_repository",
+    "review_note": "通常24ポート型2 NILEの総容量とASIC単位を分離、24CX除外。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-09": {
+    "review_status": "edited_against_repository",
+    "review_note": "CPUからデータ経路への矢印を削除、Ethernet/TDM機能分類と配線未確定を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-11": {
+    "review_status": "edited_against_repository",
+    "review_note": "世代間の接続線と内蔵機能への矢印を除去。外部資源と内蔵機能の比較に整理。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-13": {
+    "review_status": "edited_against_repository",
+    "review_note": "NPU単体とLC・実効pps・方向条件の区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-14": {
+    "review_status": "edited_against_repository",
+    "review_note": "メモリを最終処理段に見せる矢印を削除、論理処理順と並列処理を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-45": {
+    "review_status": "edited_against_repository",
+    "review_note": "TCAMブロック配分とエントリ容量・物理アドレスを区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-56": {
+    "review_status": "edited_against_repository",
+    "review_note": "サービス処理をXR CPU/HW Assistへの直列経路に見せる矢印を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-17": {
+    "review_status": "edited_against_repository",
+    "review_note": "主CPU制御、独立管理、ユーザデータ転送の関係を分離。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-20": {
+    "review_status": "edited_against_repository",
+    "review_note": "PCIe管理接続とNPU/fabric間の高速データ経路を分離。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-58": {
+    "review_status": "edited_against_repository",
+    "review_note": "FPD更新対象、インスタンス番号と物理個数の区別、代表例であることを明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-21": {
+    "review_status": "edited_against_repository",
+    "review_note": "Lightspeed PlusにFIA内蔵、受信側の論理経路とMACsec位置を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-23": {
+    "review_status": "edited_against_repository",
+    "review_note": "STARKAD監視側からクロック供給への接続線を除去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-57": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "ポート構成とFPD名称の製品別対照、接続関係でない旨を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "6525f27352c710f2eff432952a6ffa18d2731eeb69f0ee0b510aa29b0233f3ff"
+  },
+  "fig-42": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "CPU単体公称TDPと装置実測の区別、評価構成のCPU型番を確認。数値原典は別工程。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "ae7bf58f1a9df872a22ea295293977eaf0a6bda77c5ead7bcdd10a949c58f2b3"
+  },
+  "fig-43": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "CPU単体ベースクロックと実効性能の区別、評価構成のCPU型番を確認。数値原典は別工程。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "1c8572323fbf2487dd8694cae6ad4a960a889aad6932f4020076c49c42e002c5"
   }
 }
