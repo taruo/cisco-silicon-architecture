@@ -2,13 +2,14 @@
   "scope": "Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
   "figure_count": 141,
   "flags": {
+    "line_semantics_not_explicit_in_caption_candidate": 1,
     "no_access_confirmed_reference_in_metadata": 78,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 6,
-    "edited_against_repository": 54,
-    "pending": 81
+    "caption_reviewed_against_repository": 14,
+    "edited_against_repository": 70,
+    "pending": 57
   },
   "figures": [
     {
@@ -20,7 +21,7 @@
         "development-lineage"
       ],
       "title": "HIST-04　Spin-inとCiscoのデータセンター製品史",
-      "caption": "組織と製品の対応。Nexus 7000はCiscoの社内開発と別に明記される。個々のASICの直接継承を示さない。 [557] [558] [559] [560] [561] [562] [563]",
+      "caption": "破線はCiscoに関連する人・組織の関係、実線は各spin-inと製品の対応。3社が同じMPLSチームから直接分割されたことを意味しない。Nexus 7000はCiscoの社内開発として別に扱う。個々のASICの直接継承ではない。  [557] [558] [559] [560] [561] [562] [563]",
       "refs": [
         "ref557",
         "ref558",
@@ -59,9 +60,9 @@
       "quantitative_label_candidates": [],
       "line_element_count": 6,
       "mechanical_flags": [],
-      "sha256": "f3d0ec054c9aa62a82995bb8ac5e79518f42629382f83509d7ac6de939ea898f",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "e677412843af770301cd866f4201f6d97f4b26633b8c415b7b36974dba4bb1f8",
+      "review_status": "edited_against_repository",
+      "review_note": "組織と製品の線を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -180,7 +181,7 @@
         "silicon-cross-family"
       ],
       "title": "HIST-02　N7K-M224XP-23L：ポート群と内部デバイスの対応（図107）",
-      "caption": "公式dev-port-mapの論理グループを可視化。矢印はグループ関係で、検索エンジン間やSerDesの実配線ではない。 [334] [336]",
+      "caption": "公式dev-port-mapの論理グループを可視化。破線はポート群と内部識別子の対応で、GARUDA→VALKYRIE→検索エンジンといった処理順序やSerDes実配線を示さない。GARUDAのMAC/Linksec対応は候補、物理チップ個数・型番は未確定。  [334] [336]",
       "refs": [
         "ref334",
         "ref336"
@@ -233,9 +234,9 @@
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "4e4b8bd7985ddf47bd8496ab36f25720d12f2cd5b2670cfef01fab1d4f652d9c",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "6104da6fc37e1373a6aeb7e5b9bf3a5bbbf4937e3f11281c9d041e6baf46bd0a",
+      "review_status": "edited_against_repository",
+      "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -318,8 +319,8 @@
       "line_element_count": 6,
       "mechanical_flags": [],
       "sha256": "26f9dcfb7591fce271237501f045e3987be8b27333987b1748eda9a47651bf88",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "通知リングの破線と共有メモリ側の実線、satellite数は模式例という留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -474,7 +475,7 @@
         "hulc"
       ],
       "title": "C3K-04　STRIDERとMADMAXの統合（図4）",
-      "caption": "48G＋4XG比較設計では5個から1個へ統合。ASIC消費電力90W→25W。 [120]",
+      "caption": "上段はSTRIDER×4と分離型MADMAXの機能接続、下段への破線はSTRIDER88Gへの機能統合の比較であって直列接続ではない。48G＋4XG比較設計では5個から1個へ統合、ASIC消費電力90W→25W。装置全体の電力ではない。  [120]",
       "refs": [
         "ref120"
       ],
@@ -483,6 +484,7 @@
       },
       "viewbox": "0 0 760 256",
       "labels": [
+        "統合設計との比較",
         "STRIDER 0",
         "STRIDER 1",
         "STRIDER 2",
@@ -495,14 +497,14 @@
       "quantitative_label_candidates": [
         "STRIDER88G"
       ],
-      "line_element_count": 10,
+      "line_element_count": 9,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "b45930bdccf365021a5f472c84bcd06e89333e20055441249b72d7b46c37cba1",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "eda164ebce2363307b98bc3c4bd0f17534237b0723c7ad6be5802e9b74e1f833",
+      "review_status": "edited_against_repository",
+      "review_note": "統合前の接続と設計比較を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -665,8 +667,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "c9fdc1ee2d0519ea18b167bbf015baaa77f8cfddf3cedf163aacc726c0f42006",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "90W対25Wの棒の比率は25/90、48G＋4XG比較で装置電力ではない旨を確認。資料値そのものは未照合。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -734,7 +736,7 @@
         "cat3k-detail"
       ],
       "title": "C3K-09　初期3850-48のCPU・ASIC構成（図52）",
-      "caption": "初期48ポートモデルの論理構成。24ポート版は原則1 ASIC。PCIe接続・スタック接続を簡略化。 [156] [158] [160]",
+      "caption": "初期3850-48の論理構成。破線はCPUのメモリ・PCIe管理制御系、実線はASICとStack Interfaceの機能接続。CPUは通常の通過パケットの経路ではない。24ポート版は原則1 ASIC。物理配線・スタック構成は簡略化。  [156] [158] [160]",
       "refs": [
         "ref156",
         "ref158",
@@ -769,9 +771,9 @@
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "c66d662a9a4edaf049c5f75c1e85b9fb4b6137712d2e789a45d62dcdfa44c2e2",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "07f1157decb75e88ffdeb2f29499dff0d07f2a137530cf93a8ce5a399115fe6d",
+      "review_status": "edited_against_repository",
+      "review_note": "CPUのメモリと管理系を通常転送と区別し方向を外した。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -786,42 +788,44 @@
         "cat3k-detail"
       ],
       "title": "C3K-10　UADP 1.0 内部パケット処理（図53）",
-      "caption": "機能ブロックの論理図。IFC/EFCは物理的に同じASIC内。再投入経路やスタック経路は簡略化。 [158]",
+      "caption": "IFCは検索・分類を担い、Packet Bufferは受信パケット保持を担う。上段実線は受信データ保持、破線は検索の機能関係を表す。下段はSQS、EQS/AQM、Stack Interface、EFC、Recirculationの機能群で、固定された直列順序や全再投入経路を示さない。IFC/EFCは同一ASIC内の論理機能。6 MBは資料記載値。  [158]",
       "refs": [
         "ref158"
       ],
       "reference_status_from_metadata": {
         "ref158": "not_checked"
       },
-      "viewbox": "0 0 760 335",
+      "viewbox": "0 0 760 342",
       "labels": [
         "Network IF / Ingress FIFO",
+        "受信データ",
         "IFC",
         "Lookup / ACL / QoS",
         "Packet Buffer",
-        "6 MB",
+        "6 MB（資料値）",
         "SQS",
         "Stack Queue Scheduler",
-        "EQS / AQM",
-        "Queue / Replication",
         "Stack Interface",
         "Remote switching",
+        "EQS / AQM",
+        "Queue / Replication",
+        "Recirculation",
+        "DTLS / Reassembly",
         "EFC / Rewrite",
         "Egress processing",
-        "Recirculation",
-        "DTLS / Reassembly"
+        "受信・検索の機能関係（実線：データ、破線：参照）"
       ],
       "quantitative_label_candidates": [
-        "6 MB"
+        "6 MB（資料値）"
       ],
-      "line_element_count": 10,
+      "line_element_count": 2,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "a8e0d05e6ad4cd71b1d7500bdbca2c27ac02845dab05ccbbc0e0dc0207b12de1",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "33c1b40846a4bb4aea51b9f730d5228a874a78ab753092e18713e5ed474658a8",
+      "review_status": "edited_against_repository",
+      "review_note": "SQS→EQS→EFC→再投入を通常転送の必須直列段と読める矢印を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -836,7 +840,7 @@
         "cat3k-detail"
       ],
       "title": "C3K-11　UADP 1.0 と 1.1 の物理ASIC・コア比較（図54）",
-      "caption": "コア数と物理ASIC数を分離。数値はCisco eBookの同一資料内比較。 [159]",
+      "caption": "線は物理ASICと内蔵コアの包含関係を示す。UADP 1.0と1.1の数値はCisco eBookの同一資料内の公称値で、全製品の実効帯域・ポート容量を意味しない。  [159]",
       "refs": [
         "ref159"
       ],
@@ -864,11 +868,12 @@
       "line_element_count": 4,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
+        "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "13c7e84e5caa863e2e08a6d4753ed04bc1fdb95b03e49ece99a97f8d41c88cf4",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "26b458e284df77e43a6994ba70ca845d28f8b99b499808d3e2443670f8085e38",
+      "review_status": "edited_against_repository",
+      "review_note": "コア包含に方向付き矢印を使用しない。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -948,8 +953,8 @@
       "line_element_count": 0,
       "mechanical_flags": [],
       "sha256": "22f028015205d50713f8713a363d9d870ac3b317cf9e3bee637ce435916f7521",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "IPP/VFEの機能群を別枠に列挙し物理接続を主張しない構成を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1177,8 +1182,8 @@
       "line_element_count": 8,
       "mechanical_flags": [],
       "sha256": "b61900ae32c263a058eca07ad0c411ed5ab5808ce5f29d10ca0c179a3d8268b9",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "ヘッダ、共有バス、検索結果配布が分離され、LCの送出/破棄は例示であることを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1274,8 +1279,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "98b875b68e69cb526592e057557bd0c697044bd73bd22358ee2549127f98b91c",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "PFC製品世代と対応名称の比較、SUPERTYCHO二次資料・EARL4/5の留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1290,7 +1295,7 @@
         "6500"
       ],
       "title": "C65-03　WS-X6748：ポートグループとファブリック（図47）",
-      "caption": "代表的な6748の機能接続。DFCによる検索経路は省略。 [35] [148]",
+      "caption": "WS-X6748の4つの12GEポート群とROHINI、JANUS、SSAの集約関係を示す論理接続。SSA 20G×2はカード側ファブリックの資料値であり、48ポート同時線速を保証しない。DFCによる検索経路・個別物理配線は省略。  [35] [148]",
       "refs": [
         "ref35",
         "ref148"
@@ -1327,9 +1332,9 @@
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "70dfc25de899ce7d57a90378eb85e64059f1a1cfcaf7042a0971c9bc24c9c441",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "25401480ad8754b327a16164abaabb9a1e57b172221db8a54cf02b0272cf7d73",
+      "review_status": "edited_against_repository",
+      "review_note": "ポート群とfabric容量の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1388,8 +1393,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "ef8e517080cb532ae6a0dd8f56720698e1d62f37dbf993ce502cd7279dde33b5",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "2ポート群、R2D2・TIANGANG・METRO_ARGOS・SSAの集約例であり全物理配線ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1404,7 +1409,7 @@
         "6500"
       ],
       "title": "C65-05　Sup2T：DBUS・RBUSとL2/L3検索（図49）",
-      "caption": "ELAMの観測点と機能関係。実配線を示さない。 [4]",
+      "caption": "DBUS入力ヘッダとEUREKA/LAMIRAの検索、RBUSの結果を比較するELAMの論理観測点。破線はヘッダ・検索結果の機能関係で、両検索の正確な実行順・物理配線・パケット本体の経路を示さない。  [4]",
       "refs": [
         "ref4"
       ],
@@ -1422,9 +1427,9 @@
       "quantitative_label_candidates": [],
       "line_element_count": 4,
       "mechanical_flags": [],
-      "sha256": "77a6a6e442b269aa1db8537d3841e1f6eb6335e23092741d50e44928151475ee",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "ba05f9b31296698de7ad6c3f9f94ee61905345a7783c9855e3c7e8c6b11637a3",
+      "review_status": "edited_against_repository",
+      "review_note": "LAMIRA側の入力関係が欠落していたため検索の機能関係として分岐を追加。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1475,7 +1480,7 @@
         "cat9k-access"
       ],
       "title": "C9K-01　9200L-48PXG-4XのASIC割当（図109）",
-      "caption": "論理グループ図。実配線ではない。 [183]",
+      "caption": "C9200L-48PXG-4Xの白書に基づくポート群とASIC/Core割当。線は各列の対応および内部Stack IFへの機能接続。40Gリング2本は筐体内ASIC間接続であり、筐体間StackWiseの公称帯域とは別。物理型番や配線は示さない。  [183]",
       "refs": [
         "ref183"
       ],
@@ -1500,14 +1505,14 @@
         "Core0 / uplink×2",
         "40Gリング×2"
       ],
-      "line_element_count": 4,
+      "line_element_count": 1,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "3c9ad26ca27a7866d0602b3bfbce22cdef49f5d31ff1b4785917f6461650f01e",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "67ed29b9e2e6738c5344ff192222f3ac782d4be9051259c64a4f11c999711e95",
+      "review_status": "edited_against_repository",
+      "review_note": "列間の誤った矢印を対応する左右の線へ変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1617,7 +1622,7 @@
         "cat9k-modular"
       ],
       "title": "C9K-04　9400 Supervisor世代比較（図112）",
-      "caption": "比較図。帯域の方向定義に注意。 [341]",
+      "caption": "SUP-1とSUP-2の独立した比較列。SUP-1の6×60G＝360Gはリングの片方向相当、720Gは双方向合算の本文表記。SUP-2の1.6Tは資料のDPP公称値であり、同一方向定義での比率・slot帯域を示さない。  [341]",
       "refs": [
         "ref341"
       ],
@@ -1631,22 +1636,22 @@
         "SUP-2系列",
         "UADP 3.0sec ×3",
         "リング",
-        "6×60G / 360G",
+        "6×60G = 360G（720G合算）",
         "直接P2P",
-        "1.6T公称"
+        "1.6T公称（DPP）"
       ],
       "quantitative_label_candidates": [
         "UADP 2.0 XL ×3",
         "UADP 3.0sec ×3",
-        "6×60G / 360G"
+        "6×60G = 360G（720G合算）"
       ],
-      "line_element_count": 2,
+      "line_element_count": 0,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "ebcb2eec5c087e990df439e6c48ac771f7f9609e522cdfade407d706623228d6",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "d5f7f4a043d0e188e6e4c77adfa40831c9951f7a385e16055cc89873fa31a298",
+      "review_status": "edited_against_repository",
+      "review_note": "比較列の境界の矢印を削除し、720Gとの表記差を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1685,8 +1690,8 @@
         "no_access_confirmed_reference_in_metadata"
       ],
       "sha256": "c9652d0d719359b984eb827e730d2d6b1bfef34f526ccc726858988a592b7022",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "TACのGig1/0/13個別例としてStub ASIC0、NIF MAC23、SLI MAC9、SUP ASIC1/core0を区別。逆方向・OCIの留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1743,7 +1748,7 @@
         "cat9k-core"
       ],
       "title": "C9K-07　9600 Supervisorの構成変化（図113）",
-      "caption": "比較図。Q200の6スライスは白書の性能記載。 [12]",
+      "caption": "左右はC9600-SUP-1とC9600X-SUP-2の独立した比較。3物理UADP ASIC/6コアと1物理Q200 ASIC/6スライスを区別する。容量は片方向相当4.8T/12.8Tと双方向合算9.6T/25.6Tの対応であり、個別ポート・スロット帯域とは異なる。  [12]",
       "refs": [
         "ref12"
       ],
@@ -1760,25 +1765,25 @@
         "ASIC間接続",
         "6スライス",
         "内蔵クロスバー / VOQ",
-        "4.8T",
+        "4.8T（9.6T合算）",
         "片方向相当",
-        "12.8T",
+        "12.8T（25.6T合算）",
         "片方向相当"
       ],
       "quantitative_label_candidates": [
         "3 × UADP 3.0",
         "1 × Q200",
         "6コア",
-        "4.8T",
-        "12.8T"
+        "4.8T（9.6T合算）",
+        "12.8T（25.6T合算）"
       ],
-      "line_element_count": 4,
+      "line_element_count": 0,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "474870cbcbba4ca19bca708838b50dc97e6ccc794922a364dcee55ca9f15f8d6",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "d7a2a8786527938ba391e7b7d3be9b8f7700169148ef2fe2b048902d20181b53",
+      "review_status": "edited_against_repository",
+      "review_note": "比較列間の矢印を削除し片方向相当・合算の両方を表示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -1835,7 +1840,7 @@
         "cat9k-ring-ie"
       ],
       "title": "C9K-09　StackWiseのレジスタ観測点（図117）",
-      "caption": "診断観測点の階層。物理回路の直列接続を示すものではない。 [350]",
+      "caption": "StackWiseのSIF/RAC、PBC-SIF、SerDes HSS/PMA、CRC関連の診断観測点を列挙。配置は故障切り分けの固定順や物理回路の直列接続ではない。カウンタ観測位置と障害発生箇所を区別する。  [350]",
       "refs": [
         "ref350"
       ],
@@ -1854,13 +1859,13 @@
         "データ／書換関連の異常"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 3,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "efd0928b3db0182da3cc07033bd73cee8a201d265a712b2af284abb0ac3eec1d",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "344033d1db66c4c79ac9ad8541036a32074d2bb52b87d93d987c5e1ada694ec1",
+      "review_status": "edited_against_repository",
+      "review_note": "観測点を直列経路に見せる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6299,7 +6304,7 @@
         "silicon-one"
       ],
       "title": "S1-02　G300とP200の転送・バッファ比較",
-      "caption": "データシートの主要機能の比較。パイプライン順序やチップレット実装を確定する図ではない。 [508] [510]",
+      "caption": "左右はG300とP200の別デバイスの公称帯域・SerDes・処理方式・バッファ機能の比較。上段から下段は分類であり、パケットの直列処理順序やチップレットの物理実装ではない。SA/LCは動作モード別の値で、SerDesの公称レートの合計と同義ではない。  [508] [510]",
       "refs": [
         "ref508",
         "ref510"
@@ -6329,13 +6334,13 @@
         "P200　51.2T SA / 25.6T LC",
         "512×112G SerDes"
       ],
-      "line_element_count": 4,
+      "line_element_count": 0,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "fb42f5c908f87eb796525173845334c6699d18abc943d6ce6c85f10f2a557b57",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "17098c1c25fa3f61386b865257c70fea2ce544f8ca672c89efb049f49ec86228",
+      "review_status": "edited_against_repository",
+      "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6417,8 +6422,8 @@
         "no_access_confirmed_reference_in_metadata"
       ],
       "sha256": "06c450de95b6dd65f85e15d3c70fc71a340e89e6c77bd00bae4c4c38a22ab762",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "ASIC version、FPGA board ID、FPGA register、PCI VID:DIDの別名前空間、異なる装置の例示値という留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6511,32 +6516,35 @@
         "cat9k-diagnostics"
       ],
       "title": "UADP-05　UADP miniの入口処理（図114）",
-      "caption": "機能の論理順序。IFCはPBCへのデータ流を監視しdescriptorを生成するため、直列の実配線ではない。 [183]",
+      "caption": "PHY→NIF→PBCの実線はパケット本体の論理経路。IFCはPBCへのデータ流を監視し検索・descriptor生成を行うため、破線で機能関係を分離する。IFCをパケット本体が直列に通過する実配線ではない。実際のdescriptor伝送・保持位置の詳細は省略。  [183]",
       "refs": [
         "ref183"
       ],
       "reference_status_from_metadata": {
         "ref183": "not_checked"
       },
-      "viewbox": "0 0 760 360",
+      "viewbox": "0 0 760 232",
       "labels": [
         "PHY",
         "受信ビット列",
         "NIF / MACsec",
         "256B chunk",
+        "PBC",
+        "パケット保持 / QoS",
         "IFC",
         "検索・descriptor",
-        "PBC",
-        "パケット保持 / QoS"
+        "データ流を監視",
+        "descriptorの機能関係",
+        "実線：受信データ　破線：検索・記述子（論理関係）"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 6,
+      "line_element_count": 4,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "e42726a1a29b31a03f25dbd6998ef84ad53e62c9e08b93868d89241ff0b24559",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "9386b238465ec3065a5fa0cbcdf88af036d3250f3458ad13280934e287742b06",
+      "review_status": "edited_against_repository",
+      "review_note": "IFCが直列の本体経路に見える既存図を、PBCへの本体経路とIFC側の参照・記述子の関係へ変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6550,7 +6558,7 @@
         "cat9k-doppler-reuse"
       ],
       "title": "UADP-06　EtherSwitchモジュール：ルータとの機能分担（図120）",
-      "caption": "機能ブロック図。実配線・ASIC搭載数は示さない。 [362]",
+      "caption": "左右はホストルータと別SKUのEtherSwitchモジュールの構成例。線は内部リンクとモジュール側ポートの機能接続。モジュール内で完結するL2転送は通常ホストルータの転送処理を経由しない。2×10Gは内部リンク表記であり全前面ポートの同時線速を保証しない。実配線・ASIC搭載数は示さない。  [362]",
       "refs": [
         "ref362"
       ],
@@ -6582,14 +6590,14 @@
         "2 × 10G",
         "40×1G + 8×mGig + 2×10G"
       ],
-      "line_element_count": 12,
+      "line_element_count": 6,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "2dacf37c2e2c4ed7908b20d723e56669fe0a40c1ecf9d0ae855acbf6e2ba976c",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "c07cbdb2798ed9500c15a0abba6328b4ab726b66444b4847542199bb3225e242",
+      "review_status": "edited_against_repository",
+      "review_note": "内部リンクとモジュール内L2転送の区別を追加。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -6603,7 +6611,7 @@
         "crypto"
       ],
       "title": "CRYPTO-01　MACsecの外付け方式・内蔵方式（図35）",
-      "caption": "方式比較。MSCとSECが同一ダイに共存するとは限らない。 [86] [87] [97] [98]",
+      "caption": "左右は外付け方式と内蔵方式の独立した比較。線はEthernet保護境界と転送ASICの機能関係であり固定処理順序・配線を示さない。右の枠は暗号機能が主転送ASIC内にある方式を表す。MSCとSECが同一ダイに共存するとは限らず、製品別のMACsec位置は個別資料で確認する。  [86] [87] [97] [98]",
       "refs": [
         "ref86",
         "ref87",
@@ -6616,21 +6624,29 @@
         "ref97": "not_checked",
         "ref98": "accessible"
       },
-      "viewbox": "0 0 760 256",
+      "viewbox": "0 0 760 266",
       "labels": [
+        "外付け方式",
+        "内蔵方式",
+        "Ethernet port",
+        "外部リンク",
+        "Ethernet port",
+        "外部リンク",
         "外付けMACsec ASIC / PHY",
+        "暗号処理",
         "UADP MSC / SEC",
         "内蔵IP",
-        "主転送ASIC",
         "転送パイプライン",
-        "Ethernet / Fabric"
+        "主転送ASIC",
+        "主転送ASIC",
+        "Ethernet / Fabric側"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 8,
+      "line_element_count": 1,
       "mechanical_flags": [],
-      "sha256": "f3d994bdb7592f33dc1be04820b413466fdd18fa5ff968d5d4cf29940906c69e",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "f1fc92f946cc93f55a4e7ec1c5d9064ccdc615a4f79d7b570d027006bfccf8f7",
+      "review_status": "edited_against_repository",
+      "review_note": "2方式を合流させず、内蔵方式をASIC内の包含として描画。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
