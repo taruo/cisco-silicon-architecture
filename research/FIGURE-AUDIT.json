@@ -3,16 +3,17 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 63,
+    "no_access_confirmed_reference_in_metadata": 59,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 26,
-    "edited_against_repository": 115
+    "caption_reviewed_against_repository": 25,
+    "edited_against_repository": 116
   },
   "quantitative_review_status": {
-    "not_checked": 49,
-    "verified_primary_source": 16
+    "not_applicable_identifier_only": 2,
+    "not_checked": 41,
+    "verified_primary_source": 22
   },
   "figures": [
     {
@@ -485,7 +486,7 @@
         "hulc"
       ],
       "title": "C3K-04　STRIDERとMADMAXの統合（図4）",
-      "caption": "上段はSTRIDER×4と分離型MADMAXの機能接続、下段への破線はSTRIDER88Gへの機能統合の比較であって直列接続ではない。48G＋4XG比較設計では5個から1個へ統合、ASIC消費電力90W→25W。装置全体の電力ではない。  [120]",
+      "caption": "上段はSTRIDER×4と分離型MADMAXの機能接続、下段への破線はSTRIDER88Gへの機能統合の比較であって直列接続ではない。Cisco資料slide 52の48×GE＋4×10GE相当の比較設計では5個から1個へ統合、ASIC消費電力90W→25W。実製品の全SKUのポート構成を示すものではない。装置全体の電力ではない。  [120]",
       "refs": [
         "ref120"
       ],
@@ -511,13 +512,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "eda164ebce2363307b98bc3c4bd0f17534237b0723c7ad6be5802e9b74e1f833",
+      "sha256": "d16590957a5ec10845f19f35a715e2e03b7e3983b13ef459426b51508bcc6a47",
       "review_status": "edited_against_repository",
       "review_note": "統合前の接続と設計比較を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref120 slide 52/53原画像。比較設計48×GE＋4×10GE、STRIDER×4＋MADMAX×1→S88G×1、90→25W。ASIC名中の88Gは名称だがキャプションの実数も照合。"
     },
     {
       "id": "fig-04",
@@ -529,7 +530,7 @@
         "hulc"
       ],
       "title": "C3K-05　STRIDER88G内部構成（図5）",
-      "caption": "STRIDER88Gに含まれる機能群の概念図。4データパスと2 FC、TX Packet Buffer、MADMAX Fabric等を列挙する。上下左右の配置は内部接続・処理順序・ポートとFCの固定割当を示さない。MICは2960-Sでは未使用。  [120]",
+      "caption": "STRIDER88Gに含まれる機能群の概念図。ASIC全体でQSGMII 12、XGXS 4、PCIe 1、4データパス、2 FC、共有TX Packet Buffer 2 MBを備える（slide 53/54/57）。slide 55では4 sliceをdata pathと呼ぶ一方、slide 57は2 sliceに各2 data pathを描くためsliceの数を独立の物理コア数とみなさない。上下左右の配置は内部接続・処理順序・ポートとFCの固定割当を示さない。MICは2960-Sでは未使用。  [120]",
       "refs": [
         "ref120"
       ],
@@ -566,13 +567,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "f5b8efcdbd482ccdcce10356439bac898c5252712a320d475c42a3ac5353ab00",
+      "sha256": "21361d3ac4edfc0df8a563c798c24e49044caeefde11ac80505eb645d8572798",
       "review_status": "edited_against_repository",
       "review_note": "不完全なFC→データパス・バッファ配線を撤去し、機能群の概観に限定。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref120 slide 53/54/55/57原画像。QSGMII 12、XGXS 4、PCIe 1、共有2 MB、4 DP・2 FC。slide 55のslice＝DPとslide 57のslice 2組は粒度が異なる。全ASICのIF数であり各slice数ではない。"
     },
     {
       "id": "fig-05",
@@ -610,7 +611,7 @@
         "ref402": "accessible",
         "ref403": "accessible",
         "ref404": "accessible",
-        "ref160": "not_checked",
+        "ref160": "accessible",
         "ref347": "not_checked"
       },
       "viewbox": "0 0 760 285",
@@ -640,8 +641,8 @@
       "review_note": "HULCとNG3Kの名称層、直接継承の留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "not_applicable_identifier_only",
+      "quantitative_note": "検出ラベルSTRIDER88Gは固有ASIC名のみ。図の定量仕様値なし。名称の独立同定・系譜はE01/E11の範囲。ref120 slide 53はS88Gと2960-S初採用を確認。"
     },
     {
       "id": "fig-06",
@@ -653,7 +654,7 @@
         "hulc"
       ],
       "title": "C3K-07　ASIC統合による電力比較（図7）",
-      "caption": "48G＋4XGの比較条件。装置全体の電力ではない。 [120]",
+      "caption": "slide 52の48×GE＋4×10GE相当の設計比較。90 Wと25 WはASIC群の消費電力で、差65 W（約72%減）。装置全体の電力・実測条件を示す値ではない。 [120]",
       "refs": [
         "ref120"
       ],
@@ -676,13 +677,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "c9fdc1ee2d0519ea18b167bbf015baaa77f8cfddf3cedf163aacc726c0f42006",
-      "review_status": "caption_reviewed_against_repository",
+      "sha256": "9a055db849d7aca21706b861ac4085df960acdb273b92c2373f61f9a7d45254d",
+      "review_status": "edited_against_repository",
       "review_note": "90W対25Wの棒の比率は25/90、48G＋4XG比較で装置電力ではない旨を確認。資料値そのものは未照合。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref120 slide 52原画像で90/25W、比較設計48×GE＋4×10GE。65W差、約72.2%低減は算術。装置電力や実測条件は非対象。"
     },
     {
       "id": "fig-51",
@@ -704,7 +705,7 @@
       "reference_status_from_metadata": {
         "ref347": "not_checked",
         "ref157": "not_checked",
-        "ref160": "not_checked",
+        "ref160": "accessible",
         "ref168": "not_checked"
       },
       "viewbox": "0 0 760 180",
@@ -727,7 +728,6 @@
       ],
       "line_element_count": 6,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "160cda1d461dcfe4427bc511bbcdc98d0439956f1663242927ad2fc516dfcd29",
@@ -735,8 +735,8 @@
       "review_note": "横縦矢印の意味が明示されていることを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "not_applicable_identifier_only",
+      "quantitative_note": "検出ラベル3560G / 3750Gは製品系列名のみ。図の定量仕様値なし。名称と採用系譜の原典独立照合はE01/E11の範囲。"
     },
     {
       "id": "fig-52",
@@ -748,16 +748,18 @@
         "cat3k-detail"
       ],
       "title": "C3K-09　初期3850-48のCPU・ASIC構成（図52）",
-      "caption": "初期3850-48の論理構成。破線はCPUのメモリ・PCIe管理制御系、実線はASICとStack Interfaceの機能接続。CPUは通常の通過パケットの経路ではない。24ポート版は原則1 ASIC。物理配線・スタック構成は簡略化。  [156] [158] [160]",
+      "caption": "初期3850-48の論理構成。破線はCPUのメモリ・PCIe管理制御系、実線はASICとStack Interfaceの機能接続。CPUは通常の通過パケットの経路ではない。2013年資料p.117の初期1GE銅線48ポート版は2 ASIC（各24 downlink＋2 uplink）、24ポート版は1 ASICで4×10GE uplinkモジュール非対応。4 GB DDR3 ECCと2 GB FlashはCPU側の資源。StackWise-480は6×40G＝240Gに空間再利用を加味した公称値。物理配線・スタック構成は簡略化。  [156] [158] [160] [618]",
       "refs": [
         "ref156",
         "ref158",
-        "ref160"
+        "ref160",
+        "ref618"
       ],
       "reference_status_from_metadata": {
-        "ref156": "not_checked",
-        "ref158": "not_checked",
-        "ref160": "not_checked"
+        "ref156": "accessible",
+        "ref158": "accessible",
+        "ref160": "accessible",
+        "ref618": "accessible"
       },
       "viewbox": "0 0 760 280",
       "labels": [
@@ -780,16 +782,15 @@
       ],
       "line_element_count": 6,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "07f1157decb75e88ffdeb2f29499dff0d07f2a137530cf93a8ce5a399115fe6d",
+      "sha256": "13a3a72eeeca420f0a030e632f3c7ec7d1d6d274e54fa4aab0520caf0ab0c05f",
       "review_status": "edited_against_repository",
       "review_note": "CPUのメモリと管理系を通常転送と区別し方向を外した。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref156 Table 5 pp.14–15原画像でCN6230/MIPS64、ref160転載CPU Complexで800 MHz・4 core・4 GB DDR3 ECC・2 GB Flash。ref158 p.117抽出テキストで24×1GE＋2 uplink/ASIC、48ポート2 ASIC・24ポート1 ASIC、ref618 slide 22原画像で6×40G=240G・空間再利用480G。ref158原画像取得はサイズ制限で失敗。"
     },
     {
       "id": "fig-53",
@@ -801,12 +802,14 @@
         "cat3k-detail"
       ],
       "title": "C3K-10　UADP 1.0 内部パケット処理（図53）",
-      "caption": "IFCは検索・分類を担い、Packet Bufferは受信パケット保持を担う。上段実線は受信データ保持、破線は検索の機能関係を表す。下段はSQS、EQS/AQM、Stack Interface、EFC、Recirculationの機能群で、固定された直列順序や全再投入経路を示さない。IFC/EFCは同一ASIC内の論理機能。6 MBは資料記載値。  [158]",
+      "caption": "IFCは検索・分類を担い、Packet Bufferは受信パケット保持を担う。上段実線は受信データ保持、破線は検索の機能関係を表す。下段はSQS、EQS/AQM、Stack Interface、EFC、Recirculationの機能群で、固定された直列順序や全再投入経路を示さない。IFC/EFCは同一ASIC内の論理機能。6 MBはUADP 1.0のASIC単位のバッファ容量（2013年資料Table 7）。初期48ポート版は2 ASICで総12 MBだが、装置全体で単一の共有プールとはみなさない。  [158] [618]",
       "refs": [
-        "ref158"
+        "ref158",
+        "ref618"
       ],
       "reference_status_from_metadata": {
-        "ref158": "not_checked"
+        "ref158": "accessible",
+        "ref618": "accessible"
       },
       "viewbox": "0 0 760 342",
       "labels": [
@@ -815,7 +818,7 @@
         "IFC",
         "Lookup / ACL / QoS",
         "Packet Buffer",
-        "6 MB（資料値）",
+        "6 MB / ASIC",
         "SQS",
         "Stack Queue Scheduler",
         "Stack Interface",
@@ -829,20 +832,19 @@
         "受信・検索の機能関係（実線：データ、破線：参照）"
       ],
       "quantitative_label_candidates": [
-        "6 MB（資料値）"
+        "6 MB / ASIC"
       ],
       "line_element_count": 2,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "33c1b40846a4bb4aea51b9f730d5228a874a78ab753092e18713e5ed474658a8",
+      "sha256": "65c281e1947f06260b20fac0b3fccc8e2b9b5c3d1488180c9f7337d2280b902b",
       "review_status": "edited_against_repository",
       "review_note": "SQS→EQS→EFC→再投入を通常転送の必須直列段と読める矢印を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref158 p.118とp.133 Table 7の抽出テキストで6 MB/ASIC確認。ref618 slide 16原画像で初期48ポート版総12MBと整合。ref158原画像取得はサイズ制限で失敗。"
     },
     {
       "id": "fig-54",
@@ -854,12 +856,12 @@
         "cat3k-detail"
       ],
       "title": "C3K-11　UADP 1.0 と 1.1 の物理ASIC・コア比較（図54）",
-      "caption": "線は物理ASICと内蔵コアの包含関係を示す。UADP 1.0と1.1の数値はCisco eBookの同一資料内の公称値で、全製品の実効帯域・ポート容量を意味しない。  [159]",
+      "caption": "線は物理ASICと内蔵コアの包含関係を示す。Cisco eBook印刷頁64–65の公称aggregate bandwidthはUADP 1.0が56 Gbps/ASIC、1.1が最大160 Gbps/ASIC（80 Gbps/core）。1.1は1パッケージ内2コアであり、個別ダイ構成は未確認。スタック容量・装置全二重容量・全製品の実効帯域とは別。  [159]",
       "refs": [
         "ref159"
       ],
       "reference_status_from_metadata": {
-        "ref159": "not_checked"
+        "ref159": "accessible"
       },
       "viewbox": "0 0 760 192",
       "labels": [
@@ -881,17 +883,16 @@
       ],
       "line_element_count": 4,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "line_semantics_not_explicit_in_caption_candidate",
         "quantitative_labels_review_required"
       ],
-      "sha256": "26b458e284df77e43a6994ba70ca845d28f8b99b499808d3e2443670f8085e38",
+      "sha256": "3d93e4c5fab88b165976f9e1b2bd6eefae3943e062dce5fed2e6b316bec15dcf",
       "review_status": "edited_against_repository",
       "review_note": "コア包含に方向付き矢印を使用しない。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref159 印刷頁64–65（PDF pp.67–68）原画像。1.0単一コア56 Gbps、1.1 2コア/パッケージ最大160 Gbps（80/core）。公称aggregate、物理ダイ構成・測定条件は未確定。"
     },
     {
       "id": "fig-37",

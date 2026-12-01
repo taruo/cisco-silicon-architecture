@@ -112,7 +112,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref120 slide 53/54/55/57原画像。QSGMII 12、XGXS 4、PCIe 1、共有2 MB、4 DP・2 FC。slide 55のslice＝DPとslide 57のslice 2組は粒度が異なる。全ASICのIF数であり各slice数ではない。"
+    "quantitative_note": "ref120 slide 53/54/55/57原画像。QSGMII 12、XGXS 4、PCIe 1、共有2 MB、4 DP・2 FC。slide 55のslice＝DPとslide 57のslice 2組は粒度が異なる。全ASICのIF数であり各slice数ではない。",
+    "sha256": "21361d3ac4edfc0df8a563c798c24e49044caeefde11ac80505eb645d8572798"
   },
   "fig-37": {
     "review_status": "edited_against_repository",
@@ -515,7 +516,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref120 slide 52/53原画像。比較設計48×GE＋4×10GE、STRIDER×4＋MADMAX×1→S88G×1、90→25W。ASIC名中の88Gは名称だがキャプションの実数も照合。"
+    "quantitative_note": "ref120 slide 52/53原画像。比較設計48×GE＋4×10GE、STRIDER×4＋MADMAX×1→S88G×1、90→25W。ASIC名中の88Gは名称だがキャプションの実数も照合。",
+    "sha256": "d16590957a5ec10845f19f35a715e2e03b7e3983b13ef459426b51508bcc6a47"
   },
   "fig-06": {
     "review_status": "edited_against_repository",
@@ -523,7 +525,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref120 slide 52原画像で90/25W、比較設計48×GE＋4×10GE。65W差、約72.2%低減は算術。装置電力や実測条件は非対象。"
+    "quantitative_note": "ref120 slide 52原画像で90/25W、比較設計48×GE＋4×10GE。65W差、約72.2%低減は算術。装置電力や実測条件は非対象。",
+    "sha256": "9a055db849d7aca21706b861ac4085df960acdb273b92c2373f61f9a7d45254d"
   },
   "fig-52": {
     "review_status": "edited_against_repository",
@@ -531,7 +534,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref156 Table 5 pp.14–15原画像でCN6230/MIPS64、ref160転載CPU Complexで800 MHz・4 core・4 GB DDR3 ECC・2 GB Flash。ref158 p.117抽出テキストで24×1GE＋2 uplink/ASIC、48ポート2 ASIC・24ポート1 ASIC、ref618 slide 22原画像で6×40G=240G・空間再利用480G。ref158原画像取得はサイズ制限で失敗。"
+    "quantitative_note": "ref156 Table 5 pp.14–15原画像でCN6230/MIPS64、ref160転載CPU Complexで800 MHz・4 core・4 GB DDR3 ECC・2 GB Flash。ref158 p.117抽出テキストで24×1GE＋2 uplink/ASIC、48ポート2 ASIC・24ポート1 ASIC、ref618 slide 22原画像で6×40G=240G・空間再利用480G。ref158原画像取得はサイズ制限で失敗。",
+    "sha256": "13a3a72eeeca420f0a030e632f3c7ec7d1d6d274e54fa4aab0520caf0ab0c05f"
   },
   "fig-53": {
     "review_status": "edited_against_repository",
@@ -539,7 +543,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref158 p.118とp.133 Table 7の抽出テキストで6 MB/ASIC確認。ref618 slide 16原画像で初期48ポート版総12MBと整合。ref158原画像取得はサイズ制限で失敗。"
+    "quantitative_note": "ref158 p.118とp.133 Table 7の抽出テキストで6 MB/ASIC確認。ref618 slide 16原画像で初期48ポート版総12MBと整合。ref158原画像取得はサイズ制限で失敗。",
+    "sha256": "65c281e1947f06260b20fac0b3fccc8e2b9b5c3d1488180c9f7337d2280b902b"
   },
   "fig-54": {
     "review_status": "edited_against_repository",
@@ -547,7 +552,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref159 印刷頁64–65（PDF pp.67–68）原画像。1.0単一コア56 Gbps、1.1 2コア/パッケージ最大160 Gbps（80/core）。公称aggregate、物理ダイ構成・測定条件は未確定。"
+    "quantitative_note": "ref159 印刷頁64–65（PDF pp.67–68）原画像。1.0単一コア56 Gbps、1.1 2コア/パッケージ最大160 Gbps（80/core）。公称aggregate、物理ダイ構成・測定条件は未確定。",
+    "sha256": "3d93e4c5fab88b165976f9e1b2bd6eefae3943e062dce5fed2e6b316bec15dcf"
   },
   "fig-64": {
     "review_status": "caption_reviewed_against_repository",
