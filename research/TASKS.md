@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E05-D: Nexus9000の章内構成点検。**
+**E06-A: Catalyst 5000の共有バス・EARLの補強。**
 
-E05-A/B/Cはmain統合済み。主データパス→診断/EPLD、9500/9400の設計差を整理する。次はE06-A。
+E05-A〜Dはmain統合済み。E06のLAN/DC製品章補強に着手し、共有バス・EARL結果配布と6500への導入を整理する。次はE06-B。
 
 ## 運用
 
@@ -28,7 +28,7 @@ E05-A/B/Cはmain統合済み。主データパス→診断/EPLD、9500/9400の�
 | E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
 | E03 | P1 | DONE | SP入口・7詳細ページの主要章・概要・比較軸・導線の編集を完了。ASR9000補助章と全図・原典検証はE05-C/E08/E11に残す | E03-A〜E |
 | E04 | P1 | DONE | 共通技術の独立解説充実を定義範囲で完了。EARL、QFP/PXF/CPP、Cloud Scale/LSE、XGS/DNX、Silicon One/UADP、その他シリコン・暗号。未確定の物理同定と全図・原典検証はT系/E08/E11へ | E04-A〜F |
-| E05 | P1 | PARTIAL | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000完了 | E05-A〜D |
+| E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
 | E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
 | E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
 | E08 | P2 | TODO | 図面と定量仕様を全件監査 | E08-A〜C |
@@ -57,7 +57,7 @@ E05-A/B/Cはmain統合済み。主データパス→診断/EPLD、9500/9400の�
 | E05-A | P1 | DONE | 7000/7500→7200/7304、中央/dCEF・MEMD・PCI帯域ポイント、NPE世代、PXF/RP性能、診断。代表図・索引順修正、生成ページ確認。[監査](PRODUCT-AUDIT-20261201-LEGACY-WAN.md) |
 | E05-B | P1 | DONE | ISR：6章再構成、MGF/PCIe・PPE/送信shaper・C8Kコア配分・音声DSP、図72/77と索引分類修正。既存ID維持、main生成ページ確認、作業ブランチbuild/validate/unittest/audit/build --check成功。[監査](PRODUCT-AUDIT-20261201-ISR.md) |
 | E05-C | P1 | DONE | ASR9000の5章再構成、既存図19点保持、混成ファブリック・SFC3・リンク帯域・punt診断・FPD依存、出典692–693追加、分類13件修正。main生成ページ確認、作業ブランチ検証成功。[監査](PRODUCT-AUDIT-20261201-ASR9K.md) |
-| E05-D | P1 | TODO | Nexus9000：主データパス→診断/EPLD、9500/9400の設計差 |
+| E05-D | P1 | DONE | Nexus9000：8章再配置・12図維持、9500 FM帯域/冗長、9400集中型、CRC追跡、EPLD更新影響。既存出典4件再照合・メタデータ更新、生成ページ確認。[監査](PRODUCT-AUDIT-20261201-NEXUS9K.md) |
 | E06-A | P2 | TODO | Catalyst 5000：共有バス・EARL結果配布、6500への導入 |
 | E06-B | P2 | TODO | Nexus FEX：親スイッチとの転送/検索/ポート集約分担 |
 | E06-C | P2 | TODO | Catalyst 4500：Sup7/8概要とfig-60の対応、K系列・FPGA区分 |
@@ -126,3 +126,5 @@ E05-A/B/Cはmain統合済み。主データパス→診断/EPLD、9500/9400の�
 - 2026-12-01: E05-BをPR #12（32161ed）でmain統合。ISR 6章・既存図8点を維持、2図・7分類修正。生成コミット1f62763、[作業ブランチ検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46649049273) のbuild/validate/unittest/audit/build --checkおよび生成コミットのステップ成功。main生成ページの新規アンカー確認済み。旧資料全原本・ブラウザ目視・main CIは未確認。次回E05-C。
 
 - 2026-12-01: E05-CをPR #13（8a32624）でmain統合。出典693件、既存図19点・5章保持、生成コミット7db4a11。初回CIはaccess_statusのenum違反で失敗、修正後[再検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46656808612)のbuild/validate/unittest/audit/build --checkと生成コミット成功。main生成ページの章順・新規アンカー確認。全資料原図・実機・ブラウザ目視・main CIは未確認。次回E05-D。
+
+- 2026-12-01: E05-DをPR #14（755438f）でmain統合。8章・既存図12点保持、出典693件のうち4件再照合・メタデータ更新。生成コミット0974c86、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46657670677) のbuild/validate/unittest/audit/build --checkと生成コミット成功。main生成ページの章順・新規アンカー確認済み。R2の物理同定、HBM記載差、全原図・実機・ブラウザ目視・main CIは残件。E05完了、次回E06-A。
