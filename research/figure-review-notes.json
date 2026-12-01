@@ -30,7 +30,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref182 Fig.34/35前後の本文およびUADP ASIC節（48HX 2 ASIC、24HX 1 ASIC、各24 mGig、最大4/2×100G）。UADP 2.0sec単コア。対応NM条件、48HXの1–24/25–48の割当を確認。"
+    "quantitative_note": "ref182 Fig.34/35前後の本文およびUADP ASIC節（48HX 2 ASIC、24HX 1 ASIC、各24 mGig、最大4/2×100G）。UADP 2.0sec単コア。対応NM条件、48HXの1–24/25–48の割当を確認。",
+    "sha256": "6130a719607ac0a48c90eea4ea8c1cee39f9d5279ebc16dc630c7647cfb6563d"
   },
   "fig-01": {
     "review_status": "caption_reviewed_against_repository",
@@ -155,7 +156,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref341 ASIC interconnect Fig.21/22前後の本文でSUP-1系3×UADP 2.0 XL、SUP-2系3×UADP 3.0sec。LC節Fig.27–40前後の本文でStubのPHY集約と非転送検索を確認。個別物理型番は未確定。"
+    "quantitative_note": "ref341 ASIC interconnect Fig.21/22前後の本文でSUP-1系3×UADP 2.0 XL、SUP-2系3×UADP 3.0sec。LC節Fig.27–40前後の本文でStubのPHY集約と非転送検索を確認。個別物理型番は未確定。",
+    "sha256": "a9cecf201c6a41c90f5c25504272a2e353f326922b6e741e7f3bc9adbfb23f92"
   },
   "fig-cat9k-116": {
     "review_status": "edited_against_repository",
@@ -614,7 +616,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref183 ASIC interconnect Fig.8本文（40G×2、80G、累積160G）、Fig.14本文（1–40 ASIC1、41–48 ASIC0、各uplink2本）。筐体間StackWiseと区別。図画像自体は未確認。"
+    "quantitative_note": "ref183 ASIC interconnect Fig.8本文（40G×2、80G、累積160G）、Fig.14本文（1–40 ASIC1、41–48 ASIC0、各uplink2本）。筐体間StackWiseと区別。図画像自体は未確認。",
+    "sha256": "caf747c50c42985b775432eb7538f8e05a30d7dd7d4bcbf8d4e12a189ad00b49"
   },
   "fig-cat9k-112": {
     "review_status": "edited_against_repository",
@@ -622,7 +625,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref341 ASIC interconnect節とUADP ASIC節。SUP-1系3 ASIC、各core interconnect 360G（6×60G）、effective bandwidth 720G、SUP-2系3 ASICと1.6T DPP。従来の片方向/双方向断定を除去、方向定義は同一と断定しない。"
+    "quantitative_note": "ref341 ASIC interconnect節とUADP ASIC節。SUP-1系3 ASIC、各core interconnect 360G（6×60G）、effective bandwidth 720G、SUP-2系3 ASICと1.6T DPP。従来の片方向/双方向断定を除去、方向定義は同一と断定しない。",
+    "sha256": "4bf025824aecaf388026ad2b2b51cbda418843c8c6ef217351419749d14571b1"
   },
   "fig-cat9k-115": {
     "review_status": "caption_reviewed_against_repository",
@@ -638,7 +642,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref12 Supervisor 1/2節、UADP ASIC/Q200節、Chassis節。3 UADP×2 core（1.6T/800G per core）と1 Q200×6 slice、9606R 4 LC slotsの片方向1.2/3.2T per slot、装置9.6/25.6T送受信合算。図画像未確認、冗長Sup非加算。"
+    "quantitative_note": "ref12 Supervisor 1/2節、UADP ASIC/Q200節、Chassis節。3 UADP×2 core（1.6T/800G per core）と1 Q200×6 slice、9606R 4 LC slotsの片方向1.2/3.2T per slot、装置9.6/25.6T送受信合算。図画像未確認、冗長Sup非加算。",
+    "sha256": "f4f66ddab0d47f085ac65fa075ec10e6abe1e5b0827552c0d1b4af716307bce7"
   },
   "fig-cat9k-117": {
     "review_status": "edited_against_repository",

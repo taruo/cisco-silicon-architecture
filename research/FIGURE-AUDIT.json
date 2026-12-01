@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 56,
+    "no_access_confirmed_reference_in_metadata": 54,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -12,8 +12,8 @@
   },
   "quantitative_review_status": {
     "not_applicable_identifier_only": 3,
-    "not_checked": 36,
-    "verified_primary_source": 26
+    "not_checked": 31,
+    "verified_primary_source": 31
   },
   "figures": [
     {
@@ -1510,12 +1510,12 @@
         "cat9k-access"
       ],
       "title": "C9K-01　9200L-48PXG-4XのASIC割当（図109）",
-      "caption": "C9200L-48PXG-4Xの白書に基づくポート群とASIC/Core割当。線は各列の対応および内部Stack IFへの機能接続。40Gリング2本は筐体内ASIC間接続であり、筐体間StackWiseの公称帯域とは別。物理型番や配線は示さない。  [183]",
+      "caption": "C9200L-48PXG-4Xの白書に基づくポート群とASIC/Core割当。線は各列の対応および内部Stack IFへの機能接続。40Gリング2本は筐体内ASIC間接続（白書Fig.8の本文では80Gbps、累積160Gbpsと表記）。筐体間StackWiseの公称帯域とは別。12 mGigポートのうち37–40はASIC1、41–48はASIC0、1–36は1GE。物理型番や配線は示さない。  [183]",
       "refs": [
         "ref183"
       ],
       "reference_status_from_metadata": {
-        "ref183": "not_checked"
+        "ref183": "accessible"
       },
       "viewbox": "0 0 760 280",
       "labels": [
@@ -1537,16 +1537,15 @@
       ],
       "line_element_count": 1,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "67ed29b9e2e6738c5344ff192222f3ac782d4be9051259c64a4f11c999711e95",
+      "sha256": "caf747c50c42985b775432eb7538f8e05a30d7dd7d4bcbf8d4e12a189ad00b49",
       "review_status": "edited_against_repository",
       "review_note": "列間の誤った矢印を対応する左右の線へ変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref183 ASIC interconnect Fig.8本文（40G×2、80G、累積160G）、Fig.14本文（1–40 ASIC1、41–48 ASIC0、各uplink2本）。筐体間StackWiseと区別。図画像自体は未確認。"
     },
     {
       "id": "fig-cat9k-110",
@@ -1558,7 +1557,7 @@
         "cat9k-stack"
       ],
       "title": "C9K-02　9300X-48HXと24HXの構成差（図110）",
-      "caption": "機種比較図。左列は48HX、右列は24HX。各列のポート数・ASIC数・uplink割当の対応を示し、物理接続・パケット転送順序ではない。 [182]",
+      "caption": "機種比較図。左列は48HX、右列は24HX。各列のポート数・ASIC数・uplink割当の対応を示し、物理接続・パケット転送順序ではない。48HXは1–24がASIC0、25–48がASIC1、24HXは全ポートが単一ASIC/Core。10GはmGigの最大速度、100G uplinkは対応モジュール装着時の上限（白書Fig.34–35）。 [182]",
       "refs": [
         "ref182"
       ],
@@ -1594,13 +1593,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "d6bafc177d477d78c80ff029825fb5f580c3d780359c0abdc220726cad3bb03d",
+      "sha256": "6130a719607ac0a48c90eea4ea8c1cee39f9d5279ebc16dc630c7647cfb6563d",
       "review_status": "edited_against_repository",
       "review_note": "左右の列の境界に描かれていた無意味な矢印を削除、比較の対応を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref182 Fig.34/35前後の本文およびUADP ASIC節（48HX 2 ASIC、24HX 1 ASIC、各24 mGig、最大4/2×100G）。UADP 2.0sec単コア。対応NM条件、48HXの1–24/25–48の割当を確認。"
     },
     {
       "id": "fig-cat9k-111",
@@ -1612,7 +1611,7 @@
         "cat9k-modular"
       ],
       "title": "C9K-03　9400の集中型転送（図111）",
-      "caption": "矢印は前面ポートからStub・backplaneを経由してSupervisor上のUADPへ転送する論理経路の一方向例。戻り方向を省略。Stubはポート集約を担い主転送検索はSupervisor側。物理型番は未確定。  [341]",
+      "caption": "矢印は前面ポートからStub・backplaneを経由してSupervisor上のUADPへ転送する論理経路の一方向例。戻り方向を省略。Stubはポート集約を担い主転送検索はSupervisor側。SUP-1/1XL/1XL-YはUADP 2.0 XL 3基、SUP-2/2XLはUADP 3.0sec 3基（白書Fig.21–22）。Stubの物理型番は未確定。  [341]",
       "refs": [
         "ref341"
       ],
@@ -1637,13 +1636,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "03c1f3343776e9b9ad8d2c194750221f8684be4b5d13b4cec7bd8a26a73de31f",
+      "sha256": "a9cecf201c6a41c90f5c25504272a2e353f326922b6e741e7f3bc9adbfb23f92",
       "review_status": "edited_against_repository",
       "review_note": "集中型転送の方向とStubの機能を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref341 ASIC interconnect Fig.21/22前後の本文でSUP-1系3×UADP 2.0 XL、SUP-2系3×UADP 3.0sec。LC節Fig.27–40前後の本文でStubのPHY集約と非転送検索を確認。個別物理型番は未確定。"
     },
     {
       "id": "fig-cat9k-112",
@@ -1655,7 +1654,7 @@
         "cat9k-modular"
       ],
       "title": "C9K-04　9400 Supervisor世代比較（図112）",
-      "caption": "SUP-1とSUP-2の独立した比較列。SUP-1の6×60G＝360Gはリングの片方向相当、720Gは双方向合算の本文表記。SUP-2の1.6Tは資料のDPP公称値であり、同一方向定義での比率・slot帯域を示さない。  [341]",
+      "caption": "SUP-1とSUP-2の独立した比較列。SUP-1系列の白書は各core interconnect 360Gbps（6×60G）、ASICのeffective bandwidth 720Gbps（2×360G）と記す。方向・コア単位の合算を同一視しない。SUP-2の1.6Tは資料のDPP公称値であり、同一方向定義での比率・slot帯域を示さない。  [341]",
       "refs": [
         "ref341"
       ],
@@ -1669,26 +1668,26 @@
         "SUP-2系列",
         "UADP 3.0sec ×3",
         "リング",
-        "6×60G = 360G（720G合算）",
+        "360G/core（720G effective）",
         "直接P2P",
         "1.6T公称（DPP）"
       ],
       "quantitative_label_candidates": [
         "UADP 2.0 XL ×3",
         "UADP 3.0sec ×3",
-        "6×60G = 360G（720G合算）"
+        "360G/core（720G effective）"
       ],
       "line_element_count": 0,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "d5f7f4a043d0e188e6e4c77adfa40831c9951f7a385e16055cc89873fa31a298",
+      "sha256": "4bf025824aecaf388026ad2b2b51cbda418843c8c6ef217351419749d14571b1",
       "review_status": "edited_against_repository",
       "review_note": "比較列の境界の矢印を削除し、720Gとの表記差を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref341 ASIC interconnect節とUADP ASIC節。SUP-1系3 ASIC、各core interconnect 360G（6×60G）、effective bandwidth 720G、SUP-2系3 ASICと1.6T DPP。従来の片方向/双方向断定を除去、方向定義は同一と断定しない。"
     },
     {
       "id": "fig-cat9k-115",
@@ -1784,7 +1783,7 @@
         "cat9k-core"
       ],
       "title": "C9K-07　9600 Supervisorの構成変化（図113）",
-      "caption": "左右はC9600-SUP-1とC9600X-SUP-2の独立した比較。3物理UADP ASIC/6コアと1物理Q200 ASIC/6スライスを区別する。容量は片方向相当4.8T/12.8Tと双方向合算9.6T/25.6Tの対応であり、個別ポート・スロット帯域とは異なる。  [12]",
+      "caption": "左右はC9600-SUP-1とC9600X-SUP-2の独立した比較。3物理UADP ASIC/6コアと1物理Q200 ASIC/6スライスを区別する。容量は9606Rの4 LCスロット合計で、各slot 1.2T/3.2T送信＋同受信、計4.8T/12.8T片方向相当・9.6T/25.6T送受信合算。冗長Supervisorの容量を加算しない。  [12]",
       "refs": [
         "ref12"
       ],
@@ -1817,13 +1816,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "d7a2a8786527938ba391e7b7d3be9b8f7700169148ef2fe2b048902d20181b53",
+      "sha256": "f4f66ddab0d47f085ac65fa075ec10e6abe1e5b0827552c0d1b4af716307bce7",
       "review_status": "edited_against_repository",
       "review_note": "比較列間の矢印を削除し片方向相当・合算の両方を表示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref12 Supervisor 1/2節、UADP ASIC/Q200節、Chassis節。3 UADP×2 core（1.6T/800G per core）と1 Q200×6 slice、9606R 4 LC slotsの片方向1.2/3.2T per slot、装置9.6/25.6T送受信合算。図画像未確認、冗長Sup非加算。"
     },
     {
       "id": "fig-cat9k-119",
@@ -6696,7 +6695,7 @@
         "ref183"
       ],
       "reference_status_from_metadata": {
-        "ref183": "not_checked"
+        "ref183": "accessible"
       },
       "viewbox": "0 0 760 232",
       "labels": [
@@ -6714,9 +6713,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "9386b238465ec3065a5fa0cbcdf88af036d3250f3458ad13280934e287742b06",
       "review_status": "edited_against_repository",
       "review_note": "IFCが直列の本体経路に見える既存図を、PBCへの本体経路とIFC側の参照・記述子の関係へ変更。",
