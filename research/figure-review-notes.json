@@ -1000,7 +1000,7 @@
     "sha256": "68466548f9717a2af2728ddc2e12e75b6051039eb05ff1a9b0a5a6bb7f244f4c"
   },
   "fig-crs-x-slices": {
-    "review_status": "caption_checked",
+    "review_status": "caption_reviewed_against_repository",
     "review_note": "PAT×2/INBAR×4、200G互換時の片slice停止、CDR箱は物理個数でないという既存記載を確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
