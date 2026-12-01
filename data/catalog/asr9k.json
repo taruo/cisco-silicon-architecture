@@ -22,7 +22,7 @@
       "deployment": "Trident LC",
       "description": "130 nm、60 Gbps。ファブリック接続",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref63\">[63]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "carrier",
       "caveat": false
     },
@@ -34,7 +34,7 @@
       "deployment": "第1世代",
       "description": "130 nm、90 Gbps",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref63\">[63]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "carrier",
       "caveat": false
     },
@@ -58,7 +58,7 @@
       "deployment": "Typhoon LC",
       "description": "65 nm、60 Gbps Typhoon/XMEN LCのFIAで、Punt Bridge機能を統合。Typhoon NPUとSacramento XBARとは別ASIC。60GbpsはFIAの公称帯域で、NPUの45Mppsやフレームサイズ別実測値ではない。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref63\">[63]</a> <a class=\"ref\" href=\"#ref622\">[622]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "carrier",
       "caveat": false
     },
@@ -70,7 +70,7 @@
       "deployment": "第2世代",
       "description": "65 nm、220 Gbps",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref62\">[62]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "carrier",
       "caveat": false
     },
@@ -94,7 +94,7 @@
       "deployment": "Tomahawk LC",
       "description": "28 nm、200 Gbps",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref62\">[62]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "carrier",
       "caveat": false
     },
@@ -106,7 +106,7 @@
       "deployment": "第3世代",
       "description": "28 nm、1.2 Tbps。名称の展開は未特定",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref62\">[62]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "carrier",
       "caveat": true
     },
@@ -142,7 +142,7 @@
       "deployment": "第4・5世代",
       "description": "16 nm、3.6 Tbps級。7 nm派生実装と世代対応は要確認",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref61\">[61]</a> <a class=\"ref\" href=\"#ref62\">[62]</a> <a class=\"ref\" href=\"#ref64\">[64]</a>",
-      "index_category": "function",
+      "index_category": "silicon",
       "index_group": "carrier",
       "caveat": false
     },
