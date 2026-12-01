@@ -326,5 +326,75 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "sha256": "129e3ce686b3e7352a60f34484bdcbc685930bb197a2f27ff72037133fd962fa"
+  },
+  "fig-ncs-fe3600": {
+    "review_status": "edited_against_repository",
+    "review_note": "転送ASICの能力とSFE接続帯域を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-c8k-roc": {
+    "review_status": "edited_against_repository",
+    "review_note": "RoCを全SKUのASIC数と混同しない。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-10": {
+    "review_status": "edited_against_repository",
+    "review_note": "製品/プラットフォーム名とASIC名の混在する系譜の矢印を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-12": {
+    "review_status": "edited_against_repository",
+    "review_note": "列内の論理データパスと統合FIAを区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-16": {
+    "review_status": "edited_against_repository",
+    "review_note": "メモリ接続の下向き矢印を除去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-15": {
+    "review_status": "edited_against_repository",
+    "review_note": "PHYから検索・VOQへ分岐する根拠未確認の経路を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-55": {
+    "review_status": "edited_against_repository",
+    "review_note": "RSP/SFCの実装位置とカード数の定義を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-18": {
+    "review_status": "edited_against_repository",
+    "review_note": "直接接続とBridge FPGA例外のスコープを明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-19": {
+    "review_status": "edited_against_repository",
+    "review_note": "例外処理の経路と通常転送を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-22": {
+    "review_status": "edited_against_repository",
+    "review_note": "冗長RPとデータ系の関係、装置帯域の集計単位を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
   }
 }
