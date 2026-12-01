@@ -11054,5 +11054,37 @@
     "evidence_scope": "NSE-150のRP/PXF、NPE-G100との実装差",
     "locator": "System Board—NSE-150; System Board—NPE-G100",
     "updated_at": null
+  },
+  {
+    "id": "ref692",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-741129.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — ASR 9900 Third Generation Switch Fabric Card 3 Data Sheet</a> — SFC3/S/T、対応シャーシ、専用・混成構成、XR条件",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/routers/asr-9000-series-aggregation-services-routers/datasheet-c78-741129.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "data sheet",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — ASR 9900 Third Generation Switch Fabric Card 3 Data Sheet",
+    "evidence_scope": "SFC3/S/T、対応シャーシ、専用・混成構成、XR条件",
+    "locator": "Features and benefits; Tables 2, 4",
+    "updated_at": null
+  },
+  {
+    "id": "ref693",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/116727-troubleshoot-punt-00.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Troubleshoot ASR 9000 Series Punt Fabric Data Path Failures</a> — 世代別NP/FIA接続、RP診断経路、共通故障点",
+    "url": "https://www.cisco.com/c/en/us/support/docs/routers/asr-9000-series-aggregation-services-routers/116727-troubleshoot-punt-00.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "technical note",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Troubleshoot ASR 9000 Series Punt Fabric Data Path Failures",
+    "evidence_scope": "世代別NP/FIA接続、RP診断経路、共通故障点",
+    "locator": "Punt Fabric Diagnostic Packet Path; Analyze Faults",
+    "updated_at": null
   }
 ]
