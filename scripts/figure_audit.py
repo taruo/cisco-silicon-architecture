@@ -93,10 +93,12 @@ def report():
             "review_note":review.get("review_note",""),
             "external_source_review":review.get("external_source_review","not_checked"),
             "visual_review":review.get("visual_review","not_checked"),
-            "quantitative_review":review.get("quantitative_review","not_checked")})
+            "quantitative_review":review.get("quantitative_review","not_checked"),
+            "quantitative_note":review.get("quantitative_note","")})
     return {"scope":"Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
         "figure_count":len(rows),"flags":dict(sorted(Counter(f for r in rows for f in r["mechanical_flags"]).items())),
-        "review_status":dict(sorted(Counter(r["review_status"] for r in rows).items())),"figures":rows}
+        "review_status":dict(sorted(Counter(r["review_status"] for r in rows).items())),
+        "quantitative_review_status":dict(sorted(Counter(r["quantitative_review"] for r in rows if r["quantitative_label_candidates"]).items())), "figures":rows}
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
