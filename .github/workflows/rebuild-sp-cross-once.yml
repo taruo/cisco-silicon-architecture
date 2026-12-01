@@ -33,3 +33,5 @@ jobs:
             git commit -m 'Regenerate SP cross-page documentation'
             git push origin HEAD:research/sp-cross-audit-20261201
           fi
+
+# Rebuild after synchronizing the GSR TOC labels.
