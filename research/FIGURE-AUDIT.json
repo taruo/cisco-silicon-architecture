@@ -7,9 +7,9 @@
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 20,
-    "edited_against_repository": 88,
-    "pending": 33
+    "caption_reviewed_against_repository": 24,
+    "edited_against_repository": 96,
+    "pending": 21
   },
   "figures": [
     {
@@ -3328,7 +3328,7 @@
         "router7500"
       ],
       "title": "R75-01　7500の分散転送判断と共有バス",
-      "caption": "RSPとVIPの分業を示す論理図。個別筐体のバス接続・VIP個数は異なる。 [532] [535]",
+      "caption": "実線はRSP・VIPとCyBus/共有MEMDの論理接続。dCEFではRSPから配布されたFIB/adjacencyでVIPが対応フローの転送判断を行うが、VIP間のパケット移送は共有データパスの制約を受ける。集中CEFや初期VIPのサービス処理とは区別する。個別筐体のバス接続・VIP個数は異なる。  [532] [535]",
       "refs": [
         "ref532",
         "ref535"
@@ -3343,18 +3343,18 @@
         "Routing / QA / MEMD",
         "CyBus / shared MEMD data path",
         "VIP + PA",
-        "local forwarding",
+        "dCEF：対応フローの転送判断",
         "VIP + PA",
-        "local forwarding",
+        "dCEF：対応フローの転送判断",
         "VIP + PA",
-        "local forwarding"
+        "dCEF：対応フローの転送判断"
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
       "mechanical_flags": [],
-      "sha256": "874418817ecb83519edd65ab459990c752e56e9ed8d20fc78b07d48957d7f4e2",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "25ccf384b86f062e2071350daacbdb3349db6e6e39276c23ca0cb8af8ddbe99a",
+      "review_status": "edited_against_repository",
+      "review_note": "分散検索と共有データ移送を区別しdCEFの適用範囲を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3399,8 +3399,8 @@
       "line_element_count": 6,
       "mechanical_flags": [],
       "sha256": "37ffedf6d1069e20e87e13e9fa478addcb7ac36836e34bfefd6b1c1b800b4673",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "G1/G2のmb0/mb1/mb2とPA、Jacket Card選択構成を区別。旧NPE・PXF対応NSEへの外挿をしない既存本文・説明を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3415,30 +3415,37 @@
         "isr-g1"
       ],
       "title": "ISR-01　ISR G1：CPU中心の転送とI/O集約（図70）",
-      "caption": "機能分担の概念図。FIOの物理配線は未確認。 [236]",
+      "caption": "2800の機能分担の概念図。実線は前面I/O・拡張モジュール・CPU側の機能関係。暗号回路とDDR/ECCは付随資源として別表示し、FIOからの全物理配線や暗号回路のメモリ接続を確定しない。FIOを独立ルーティングNPUとみなさない。  [236]",
       "refs": [
         "ref236"
       ],
       "reference_status_from_metadata": {
         "ref236": "not_checked"
       },
-      "viewbox": "0 0 760 390",
+      "viewbox": "0 0 760 262",
       "labels": [
         "WAN/LAN",
-        "HWIC/NM",
+        "インターフェース",
+        "HWIC / NM",
+        "拡張モジュール",
         "FIO / I/O集約",
+        "代表的な2800の機能構成",
         "MIPS CPU",
+        "IP転送判断",
         "暗号アクセラレータ",
-        "DDR / ECC"
+        "付随機能",
+        "DDR / ECC",
+        "メモリ",
+        "論理関係。暗号回路・メモリの実接続は省略。"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 6,
+      "line_element_count": 1,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "a91e2dbb5795045a7560301f214ab9391c003b3e274b54df3e7ef36cb90cbd90",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "a675e85bd744eb16ecf0de3e8c675042a88e1cb6e743985c4b3b56a54e405591",
+      "review_status": "edited_against_repository",
+      "review_note": "CPUと暗号アクセラレータ双方からDDRへ接続する根拠未確認の配線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3517,8 +3524,8 @@
         "no_access_confirmed_reference_in_metadata"
       ],
       "sha256": "20b0973162c05c59101aa81545abd6c57110d53a857dd4a7513d60e35d211da3",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "MGF対応モジュール間L2通信とCPUポート・GE PHYの関係、1.25Gbps線路／1Gbps片方向ペイロード、非MGFモジュールPCIe省略の留保を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3533,7 +3540,7 @@
         "isr-g2"
       ],
       "title": "ISR-04　TRIPOD：基板上の独立部品（図73）",
-      "caption": "基板写真で確認した部品分類。矢印は基板構成の分類であって配線ではない。 [235]",
+      "caption": "2901/2911 TRIPODの基板写真で確認したCPU、I/O Controller、MGF、I/O FPGA、DIMM、PVDM3、ISMの分類。上下配置は実装位置・信号配線・接続先・処理順序を示さない。個別型番や他機種への適用は別の証拠を要する。  [235]",
       "refs": [
         "ref235"
       ],
@@ -3552,13 +3559,13 @@
         "ISM"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 8,
+      "line_element_count": 0,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "a5e35af6c63ecc332d8595040787ab61ec604436770cd292687a7d892e6a8ebc",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "5fb9918a822d7cb336afee00eab4e668a86cef052c8b9e0ccf9719b8a7531d21",
+      "review_status": "edited_against_repository",
+      "review_note": "DIMM/PVDM3/ISMと個別ASICの根拠未確認の接続線を除去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3683,8 +3690,8 @@
         "no_access_confirmed_reference_in_metadata"
       ],
       "sha256": "df0ed94db55efe294c7b61f4e577915388b5083633297bf82db963dcddddc634",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "通過パケットの経路にQAT処理委譲・復帰とIOSd punt/injectが側路として存在すること、物理配線ではない旨を確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -3925,7 +3932,7 @@
         "asr"
       ],
       "title": "ASR1K-05　ESP100/200 と ESP100-X/200-X の物理QFP数（図68）",
-      "caption": "旧型はYODA複数基、新型は第3世代QFPを使用。異なる世代の帯域を単純比較しない。 [22] [220]",
+      "caption": "ESP100のYODA×2、ESP200のYODA×4、ESP100-XのGen3×1、ESP200-XのGen3×2を資料上の構成として比較。YODAの内部世代呼称と市場向けQFP世代は一致するとは限らない。物理QFP数とコア数、ESP帯域、暗号性能は別の指標。  [22] [220]",
       "refs": [
         "ref22",
         "ref220"
@@ -3959,9 +3966,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "3e8af4f90f5ab6e26d4cb67549f9dd5f1d6886feab12a29fbed478b21fb8d581",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "2aaf71c1927cbf2d361d45182385417b5301b0e50c773ec6d1ecfc4fbad55612",
+      "review_status": "edited_against_repository",
+      "review_note": "本文のYODA世代呼称の不整合を図の説明にも反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5679,8 +5686,8 @@
         "quantitative_labels_review_required"
       ],
       "sha256": "cfe937c327cec3859d80f155ad8822809ed096bcb2b1b9b381e36d23595f2ab7",
-      "review_status": "pending",
-      "review_note": "",
+      "review_status": "caption_reviewed_against_repository",
+      "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5694,7 +5701,7 @@
         "asa"
       ],
       "title": "SEC-02　Firepower 2100 異種CPU構成（図12）",
-      "caption": "機能分担。バス配線は省略。 [81]",
+      "caption": "Firepower 2100の異種CPU構成と担当機能の比較。実線はXeon DとOCTEON IIIの機能対応を示し、パケットの固定経路・暗号処理の全数委譲・バス接続を示さない。  [81]",
       "refs": [
         "ref81"
       ],
@@ -5711,13 +5718,13 @@
         "暗号処理"
       ],
       "quantitative_label_candidates": [],
-      "line_element_count": 4,
+      "line_element_count": 2,
       "mechanical_flags": [
         "no_access_confirmed_reference_in_metadata"
       ],
-      "sha256": "eb226e053ce26ac1a7f5fa9e7a449e98e893b23bdee939b40b276b6fff82fb53",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "fd35f267d86f9a8f377170300f250ae26a55864c9ee717702b597b28a6e78e12",
+      "review_status": "edited_against_repository",
+      "review_note": "機能割当を一方向のデータ移送と見せる矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5731,7 +5738,7 @@
         "secure-fw-modern"
       ],
       "title": "SEC-03　4200のCPU・FPGA・暗号エンジン",
-      "caption": "2025年Cisco Live slide 9の機能・リンク関係を簡略化。物理配線・ASIC個数を確定する図ではない。 [592] [594]",
+      "caption": "2025年Cisco Live slide 9の4215/4225/4245の機能・リンク関係を簡略化。FPGA側へ適格フローをオフロードし、暗号処理はNitrox V等の機能を利用する。実線と50/100/200G、100/2×100Gの表記は資料上の内部リンク関係であり、装置全体のFW/IPS/IPsec実効性能・個別物理配線・全フローの処理経路ではない。  [592] [594]",
       "refs": [
         "ref592",
         "ref594"
@@ -5761,9 +5768,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "a74e118943ba6f4d0abd21e134f735bd0579a36df119500326cca9ec6bc867e5",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "2bd9fbbaf4142d082324c9f5953563a9571b648fa255f4f1ed143301e4068620",
+      "review_status": "edited_against_repository",
+      "review_note": "内部リンクのレートとサービス実効性能を分離。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5777,7 +5784,7 @@
         "wlc"
       ],
       "title": "WLAN-10　Catalyst 9800-40 / 80：ハードウェア転送構成",
-      "caption": "BRKEWN-3013のLife of a PacketとCisco Press Chapter 2の資料記載に基づく機能配置。暗号チップとASTROの接続は既存資料の記述、CPUとの破線は制御・転送間の論理関係。QFP complex数は物理パッケージ数を証明しない。個別バス、バッファ容量、配線は未確認。 [19] [462] [463] [464]",
+      "caption": "BRKEWN-3013とCisco Press Chapter 2の機能配置。実線は前面ポート・NP5c・ASTRO・QFP間の双方向の主経路とASTROの暗号支援接続。破線はCPUとの制御連携。C9800-40/80のQFP complex数は物理パッケージ数を証明しない。個別バス、バッファ容量、配線は未確認。  [19] [462] [463] [464]",
       "refs": [
         "ref19",
         "ref462",
@@ -5819,9 +5826,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "01adfa8cf3eea9ed61d0011d79b02081a55f237b54a52dcdf4a3f8e5f35aee4d",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "7a32bd15bfe8db9318ccf9ab9629b47f1c57e7152928cabbc63a9bdbccbd4bcf",
+      "review_status": "edited_against_repository",
+      "review_note": "両端矢印のSVG marker方向と主経路・暗号支援の関係を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
@@ -5835,7 +5842,7 @@
         "wlc"
       ],
       "title": "WLAN-11　Catalyst 9800：制御プレーンとデータプレーン",
-      "caption": "中央転送時の機能モデル。AP参加・クライアント参加などの制御トラフィックはCPU側へ渡り、応答は転送側へ戻される。確立したデータフローはデータプレーンで処理する。図は論理関係であり、CPUとASIC間の物理接続を示さない。旧9800の実装区分をCW9800新世代へ外挿しない。 [19] [462] [464] [478]",
+      "caption": "中央転送時の機能モデル。実線はパケット経路、punt/injectはCPU側制御処理との選択的な往復、破線は転送状態のプログラミング。確立済みデータフローはデータプレーンで処理する。両側のネットワーク表示は入出力の概念であり、ローカルスイッチング時にユーザデータが必ずWLCを通る意味ではない。旧9800の実装区分をCW9800へ外挿しない。  [19] [462] [464] [478]",
       "refs": [
         "ref19",
         "ref462",
@@ -5868,9 +5875,9 @@
       "quantitative_label_candidates": [],
       "line_element_count": 7,
       "mechanical_flags": [],
-      "sha256": "9b00c763de4280dc9c6238be9b88241ade2ffe32e2cc6e491caf7407881722f3",
-      "review_status": "pending",
-      "review_note": "",
+      "sha256": "e592d6fa3a232979f31e64575aa5e2dc6f754debf411b87e2325e3d04ea5fad9",
+      "review_status": "edited_against_repository",
+      "review_note": "両端矢印の方向と中央転送・ローカル転送の適用範囲を明確化。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked"
