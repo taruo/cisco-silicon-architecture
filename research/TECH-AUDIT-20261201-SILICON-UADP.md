@@ -5,3 +5,5 @@
 - UADP: C9300のIFC/EFC/PBC/IQS/EQS/RWEの役割、局所・別ASIC転送、UADP2/3のEM/LPM/TCAMの実機例、mini/XL/secを整理。既存Doppler対応の留保を維持。
 - 残件: C9350/C9610の製品別独立節、全SKUポートマッピング・ASIC刻印、Q200 FE記載差、A100/Lの物理同一性、既存PDF原図、実機、ブラウザ。E06-D/T07/E08/E11/V01/V02に残す。HTML本文を用い、PDF原図の再照合は実施していない。
 - 生成・検証結果は別途追記。
+
+検証追記：専用Actionsのbuild/validate/unittest/audit/build --checkを前段に置いた最終生成コミットを確認。PR #9（3365ab5）でmain統合。mainの両技術ページ、Argon/A100L/Krypton、2:1 oversubscription、UADPのEM/LPM例、出典685件を再確認。個別ジョブログ・ブラウザ目視・実機は未実施。
