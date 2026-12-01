@@ -326,5 +326,157 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "sha256": "129e3ce686b3e7352a60f34484bdcbc685930bb197a2f27ff72037133fd962fa"
+  },
+  "fig-ncs-fe3600": {
+    "review_status": "edited_against_repository",
+    "review_note": "転送ASICの能力とSFE接続帯域を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "2c5d948fa57222f7dd61399ac6cd4c68f17cb82752b6d097306ea900b6e281c2"
+  },
+  "fig-c8k-roc": {
+    "review_status": "edited_against_repository",
+    "review_note": "RoCを全SKUのASIC数と混同しない。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "d9dd18ba96b9ead0decd930550b0ec7875a855aae25cf12e40bc9203f7d632a4"
+  },
+  "fig-10": {
+    "review_status": "edited_against_repository",
+    "review_note": "製品/プラットフォーム名とASIC名の混在する系譜の矢印を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "f555b5398cbd08e3d6356b157a42b2d4328291e91ee203ed43d605ade5cd00ca"
+  },
+  "fig-12": {
+    "review_status": "edited_against_repository",
+    "review_note": "列内の論理データパスと統合FIAを区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "afcdb1444c7e4239564cee5acbfb4da035a2933bd5c81e0b7610d59e7336407f"
+  },
+  "fig-16": {
+    "review_status": "edited_against_repository",
+    "review_note": "メモリ接続の下向き矢印を除去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "f390f227a0a44c9985e7717e63678bb3b1ec3b6042362af937e6ea446d99218b"
+  },
+  "fig-15": {
+    "review_status": "edited_against_repository",
+    "review_note": "PHYから検索・VOQへ分岐する根拠未確認の経路を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "d2fc5785ff9c9a976570865a052514b954eb3a1910422f98a34f80d7631e2918"
+  },
+  "fig-55": {
+    "review_status": "edited_against_repository",
+    "review_note": "RSP/SFCの実装位置とカード数の定義を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "a0b2e891142631f85a7eabfaaeb5317b3f6932d3b62f423d10213ce5048b11a0"
+  },
+  "fig-18": {
+    "review_status": "edited_against_repository",
+    "review_note": "直接接続とBridge FPGA例外のスコープを明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "af6b639aecf73aa104e8aee69b6d88bf6135c20969536ca73e7db5bdc1969e24"
+  },
+  "fig-19": {
+    "review_status": "edited_against_repository",
+    "review_note": "例外処理の経路と通常転送を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "9076c0ac64677c438477e0e6292ea443856f177d7fe03143e5d62728013030e3"
+  },
+  "fig-22": {
+    "review_status": "edited_against_repository",
+    "review_note": "冗長RPとデータ系の関係、装置帯域の集計単位を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "90e56dd126665725a0c6859d8d866959d9176ca9da5afdc7d1a5df1f7386276b"
+  },
+  "fig-26": {
+    "review_status": "edited_against_repository",
+    "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "c5ba33951f73f0d19fdb9ca2c00415798123b627417fd66edd7d8fc510221f0e"
+  },
+  "fig-27": {
+    "review_status": "edited_against_repository",
+    "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "286d48af5fba9ef53dfee2dfaad0b739531ca33ccaefc74eccfe6496590e199b"
+  },
+  "fig-28": {
+    "review_status": "edited_against_repository",
+    "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "95f0213a8dcc91d3ea23c7ba8f075279b19dfcac3ef4f938a852325441c4f41d"
+  },
+  "fig-29": {
+    "review_status": "edited_against_repository",
+    "review_note": "スペクトル処理の確定していない直列経路を機能群に変更。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "891cee818ba5256e5e88178963464b63086d18fcf088f5308a492c26375bfaca"
+  },
+  "fig-30": {
+    "review_status": "edited_against_repository",
+    "review_note": "特許に由来する機能一覧と実装済み信号経路を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "3340b4a72a6c8c8aea87cde3d1f6b6ec1047e74016a3d022dc8822818dedad0f"
+  },
+  "fig-31": {
+    "review_status": "edited_against_repository",
+    "review_note": "通信経路と独立監視系、AP制御の区別を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "f1d881cbd73fced808b5f1f45bf4731bb3f7ccbd58685a5a1937e2a2eb5755cd"
+  },
+  "fig-32": {
+    "review_status": "edited_against_repository",
+    "review_note": "PoEと有線通信、監視無線と通信無線を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "ad34d36cc6bb97fa73f0b84e270ef064817bf0112ea5cbcde274e7f359177a7f"
+  },
+  "fig-33": {
+    "review_status": "edited_against_repository",
+    "review_note": "制御分担とユーザデータの転送モデルを区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "9e6aea345d7a7c4d3dbbb842e58faa578c847e663fcc798d713590b4488761bb"
+  },
+  "fig-34": {
+    "review_status": "edited_against_repository",
+    "review_note": "組織史とシリコン系譜を区別。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "sha256": "0499c6046c181485c25509d3b7ae479aa14367142a6de67af0c3bc290771bc55"
   }
 }
