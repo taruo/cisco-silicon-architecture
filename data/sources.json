@@ -2904,12 +2904,12 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco Catalyst 9300 Architecture White Paper",
     "evidence_scope": "UADP 2.0 / XL / secの帯域、バッファ、ASIC個数、暗号エンジン。",
-    "locator": null,
-    "updated_at": null
+    "locator": "Packet walks; Figures 41–42",
+    "updated_at": "2023-03-01"
   },
   {
     "id": "ref183",
@@ -5880,12 +5880,12 @@
     "document_type": null,
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
     "reference_label": "Cisco — Understand Hardware Resources on Catalyst 9000 Switches",
     "evidence_scope": "UADP 2.0/3.0のEM・LPM・TCAMの差と実機出力。",
-    "locator": null,
-    "updated_at": null
+    "locator": "ASIC Version Information (UADP 2.0 versus 3.0)",
+    "updated_at": "2026-08-17"
   },
   {
     "id": "ref369",
@@ -6792,12 +6792,12 @@
     "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco Silicon One QoS White Paper",
     "evidence_scope": "9500X/9600X Q200のVOQとUADP QoSの差。",
-    "locator": "VOQ architecture",
-    "updated_at": null
+    "locator": "Supported platforms; VoQ forwarding model; Buffer behavior",
+    "updated_at": "2026-04-17"
   },
   {
     "id": "ref426",
@@ -8076,7 +8076,7 @@
     "access_status": "accessible",
     "reference_label": "Cisco Silicon One Product Family White Paper",
     "evidence_scope": "世代・Ethernet帯域・SerDes・プロセス・外部バッファ・動作モード",
-    "locator": "Tables 1–5 / One architecture; One architecture; Scheduled or unscheduled fabric; Table 6",
+    "locator": "Tables 1–5; One architecture – multiple devices",
     "updated_at": "2025-04-02"
   },
   {
@@ -10894,5 +10894,69 @@
     "evidence_scope": "入口dropと出口輻輳の相関、VOQ・credit",
     "locator": "Steps 3–7",
     "updated_at": null
+  },
+  {
+    "id": "ref682",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/solutions/collateral/silicon-one/datasheet-c78-744312.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Silicon One Q200 and Q200L Processors Data Sheet</a> — RTC、P4、SA/LC/FEの製品別仕様",
+    "url": "https://www.cisco.com/c/en/us/solutions/collateral/silicon-one/datasheet-c78-744312.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "datasheet",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco Silicon One Q200 and Q200L Processors Data Sheet",
+    "evidence_scope": "RTC、P4、SA/LC/FEの製品別仕様",
+    "locator": "Product overview; Table 1",
+    "updated_at": null
+  },
+  {
+    "id": "ref683",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/c9350-series-smart-switches/c9350-series-smart-switches-architecture-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco C9350 Series Smart Switches Architecture</a> — Argon A100/L、単一slice、LPM/CEM/HCAM、StackWise 1.6T",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/c9350-series-smart-switches/c9350-series-smart-switches-architecture-wp.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco C9350 Series Smart Switches Architecture",
+    "evidence_scope": "Argon A100/L、単一slice、LPM/CEM/HCAM、StackWise 1.6T",
+    "locator": "Silicon One A100/L ASIC; Central databases; Packet walks",
+    "updated_at": null
+  },
+  {
+    "id": "ref684",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/networking/switches/c9610-series-smart-switches/c9610-series-smart-switches-architecture-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco C9610 Series Smart Switches Architecture</a> — E100/K100×4、Q200L fabric、2 slice、SDM、転送経路",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/networking/switches/c9610-series-smart-switches/c9610-series-smart-switches-architecture-wp.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco C9610 Series Smart Switches Architecture",
+    "evidence_scope": "E100/K100×4、Q200L fabric、2 slice、SDM、転送経路",
+    "locator": "Supervisor 3/XL; Table 2; Packet walks",
+    "updated_at": null
+  },
+  {
+    "id": "ref685",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/switches/lan/cisco9610/installation/cisco-c9610-supervisor-install-note/c9610-series-supervisor-engine-installation-note/overview-of-9610-supervisors.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco C9610 Supervisor Install Note</a> — C9610-SUP-3XLのKrypton（K100）識別。",
+    "url": "https://www.cisco.com/c/en/us/td/docs/switches/lan/cisco9610/installation/cisco-c9610-supervisor-install-note/c9610-series-supervisor-engine-installation-note/overview-of-9610-supervisors.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "installation_guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco C9610 Supervisor Install Note",
+    "evidence_scope": "Krypton (K100) ASIC、C9610-SUP-3XL",
+    "locator": "C9610-SUP-3XL",
+    "updated_at": "2026-02-06"
   }
 ]
