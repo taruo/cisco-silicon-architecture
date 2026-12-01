@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E05-B: ISR系列の章内構成点検。**
+**E05-C: ASR9000の章内構成・補助章点検。**
 
-E05-Aはmain統合済み。ISRの全体構成→転送経路→CPU型番、音声独立、8200/8300への導線を整理する。次はE05-C。
+E05-A/Bはmain統合済み。NPU→RSP/RP/SFC→LC→管理/CPU/PHYの説明順と代表図・補助章を整理する。次はE05-D。
 
 ## 運用
 
@@ -28,7 +28,7 @@ E05-Aはmain統合済み。ISRの全体構成→転送経路→CPU型番、音�
 | E02 | P1 | DONE | WLC・Security・無線APの重点再構成を反映済み。子項目の定義範囲は完了 | E02-A〜C |
 | E03 | P1 | DONE | SP入口・7詳細ページの主要章・概要・比較軸・導線の編集を完了。ASR9000補助章と全図・原典検証はE05-C/E08/E11に残す | E03-A〜E |
 | E04 | P1 | DONE | 共通技術の独立解説充実を定義範囲で完了。EARL、QFP/PXF/CPP、Cloud Scale/LSE、XGS/DNX、Silicon One/UADP、その他シリコン・暗号。未確定の物理同定と全図・原典検証はT系/E08/E11へ | E04-A〜F |
-| E05 | P1 | PARTIAL | 章内の説明順と代表図、診断章の配置を点検。旧WAN完了 | E05-A〜D |
+| E05 | P1 | PARTIAL | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR完了 | E05-A〜D |
 | E06 | P2 | TODO | LAN/DC製品章の補強 | E06-A〜E |
 | E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
 | E08 | P2 | TODO | 図面と定量仕様を全件監査 | E08-A〜C |
@@ -55,7 +55,7 @@ E05-Aはmain統合済み。ISRの全体構成→転送経路→CPU型番、音�
 | E04-E | P2 | DONE | Silicon One/UADP：SA/LC/FE、Rx/Tx NPU・VOQ・SMS/HBM、Argon/A100L/Krypton、C9350/C9610、UADP PBC/IQS/EQSとEM/LPM、派生比較。既存ID維持、生成ページ確認済み。[監査](TECH-AUDIT-20261201-SILICON-UADP.md) |
 | E04-F | P2 | DONE | K/STRIDER/SPP/NPU独立技術章、MACsec/IPsecの処理位置、PHY/内蔵IP、CAVP/CMVP/CCの証明範囲。既存ID維持、生成ページ確認済み。[監査](TECH-AUDIT-20261201-OTHER-CRYPTO.md) |
 | E05-A | P1 | DONE | 7000/7500→7200/7304、中央/dCEF・MEMD・PCI帯域ポイント、NPE世代、PXF/RP性能、診断。代表図・索引順修正、生成ページ確認。[監査](PRODUCT-AUDIT-20261201-LEGACY-WAN.md) |
-| E05-B | P1 | TODO | ISR：全体構成→転送経路→CPU型番、音声独立、8200/8300への導線 |
+| E05-B | P1 | DONE | ISR：6章再構成、MGF/PCIe・PPE/送信shaper・C8Kコア配分・音声DSP、図72/77と索引分類修正。既存ID維持、main生成ページ確認、作業ブランチbuild/validate/unittest/audit/build --check成功。[監査](PRODUCT-AUDIT-20261201-ISR.md) |
 | E05-C | P1 | TODO | ASR9000：NPU→RSP/RP/SFC→LC→管理/CPU/PHYの説明順・補助章 |
 | E05-D | P1 | TODO | Nexus9000：主データパス→診断/EPLD、9500/9400の設計差 |
 | E06-A | P2 | TODO | Catalyst 5000：共有バス・EARL結果配布、6500への導入 |
@@ -122,3 +122,5 @@ E05-Aはmain統合済み。ISRの全体構成→転送経路→CPU型番、音�
 - 2026-12-01: E04-FをPR #10（d960d88）でmain統合。その他シリコン・暗号技術章、出典688件、両生成ページ・逆リンク確認。個別CIログ・旧PDF原図・ブラウザ目視は残件。E04全6項目完了。次回E05-A。
 
 - 2026-12-01: E05-AをPR #11（16650af）でmain統合。旧WAN章再構成、出典691件、代表図・順序・生成ページ確認。旧ガイド全原本、個別CIログ、ブラウザ目視は残件。次回E05-B。
+
+- 2026-12-01: E05-BをPR #12（32161ed）でmain統合。ISR 6章・既存図8点を維持、2図・7分類修正。生成コミット1f62763、[作業ブランチ検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46649049273) のbuild/validate/unittest/audit/build --checkおよび生成コミットのステップ成功。main生成ページの新規アンカー確認済み。旧資料全原本・ブラウザ目視・main CIは未確認。次回E05-C。
