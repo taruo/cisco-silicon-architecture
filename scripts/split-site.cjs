@@ -37,6 +37,7 @@ function generate(full) {
  ["silicon/merchant.html","商用シリコン：XGS・DNX","tech-merchant"],
  ["silicon/silicon-one.html","Silicon One","tech-silicon-one"],
  ["silicon/uadp.html","UADP・DOPPLER","tech-uadp"],
+ ["silicon/other.html","その他の主要転送シリコン","tech-other"],
  ["silicon/crypto.html","暗号・MACsec","tech-crypto"],
  ["reference/components.html","機種・内部部品の関係台帳","part-index"],
  ["reference/codenames.html","開発コード名・型番の横断検索","index-panel"],
@@ -74,7 +75,7 @@ function generate(full) {
    for(const id of ids(raw)){assert(!owners.has(id),"duplicate ID "+id);owners.set(id,path)}
    pieces[path]=a.stack.map(x=>x.tag.replace(/\s+id="[^"]+"/,"")).join("")+raw+b.stack.slice().reverse().map(x=>"</"+x.name+">").join("");
  }
- const extra=[["silicon/other.html","その他の主要転送シリコン",null]];
+ const extra=[];
  for(const spec of extra){plan.push(spec);pieces[spec[0]]="";}
  const originalIds=ids(body);
  assert(owners.size===originalIds.length,"ID inventory mismatch");
@@ -94,6 +95,9 @@ function generate(full) {
  delete guides["silicon/merchant.html"];
  overviewData["silicon/silicon-one.html"]=["Silicon Oneの実装と処理モデル","用途・動作モード、Rx/Tx NPU、VOQ、SMS/HBM、キャンパス向けの派生を比較する。",[["系列","用途ごとのデバイス。","s1-families"],["動作モード","SA/LC/FEの仕様差。","s1-mode-detail"],["転送経路","NPU、descriptor、VOQ。","s1-packet-walk"],["メモリ","SMS/HBMと輻輳制御。","s1-buffer-control"],["キャンパス","C9350/C9610と検索資源。","s1-campus"]]];
  overviewData["silicon/uadp.html"]=["UADPの転送構造","世代・派生、PBCと検索・キュー、FIB資源、Doppler識別を区別する。",[["世代","UADP 1.x/2.x/3.x。","uadp-generations"],["データパス","IFC/EFC、PBC、IQS/EQS。","uadp-packet-walk"],["検索","EM/LPM/TCAMの差。","uadp-lookup"],["派生","mini/XL/secとDoppler。","uadp-variants"]]];
+ overviewData["silicon/other.html"]=["転送シリコンの分割と統合","K、STRIDER、SPP、ASR9000 NPUの処理とメモリ・ファブリックの配置を比較する。",[["K系列","集中転送とPPE/FFE。","other-k"],["STRIDER","アクセスASICの統合。","other-strider"],["SPP","RISC並列とセルfabric。","other-spp"],["NPU","FIA分離・統合。","other-npu"]]];
+ delete guides["silicon/other.html"];
+ overviewData["silicon/crypto.html"]=["暗号機能と物理実装","MACsec/IPsecの処理位置、外付け/統合型、認証実装名を比較する。",[["実装位置","PHY、独立ASIC、内蔵IP。","crypto-placement"],["プロトコル","L2/L3、鍵とデータプレーン。","crypto-protocol"],["認証","CAVP/CMVP/CCの証明範囲。","crypto-validation"]]];
  const guide=path=>{const g=guides[path];if(!g)return "";const [heading,lanes,notes]=g;return '<section class="panel designguide"><h2>'+esc(heading)+'</h2>'+(lanes.length?'<div class="designlanes" role="group" aria-label="設計系列の比較図">'+lanes.map(([label,nodes])=>'<div class="designlane"><h3>'+esc(label)+'</h3><div class="designnodes">'+nodes.map(([name,id])=>'<a href="#'+esc(id)+'">'+esc(name)+'</a>').join("")+'</div></div>').join("")+'</div><p class="sub">並びは製品の展開または設計上の比較を示す。物理ダイの直接継承を示す図ではない。</p>':"")+'<h3>処理方式と実装の比較</h3><dl class="designnotes">'+notes.map(([label,desc,id])=>'<dt>'+esc(label)+'</dt><dd>'+esc(desc)+' <a href="#'+esc(id)+'">詳細</a></dd>').join("")+'</dl></section>';};
  const overview=path=>{const data=overviewData[path];if(!data)return "";const [title,intro,rows]=data;return '<section class="panel overview"><h2>'+esc(title)+'</h2><p>'+esc(intro)+'</p><div class="overviewgrid">'+rows.map(([label,desc,id])=>'<div class="overviewitem"><h3><a href="#'+esc(id)+'">'+esc(label)+'</a></h3><p>'+esc(desc)+'</p></div>').join("")+'</div><p class="sub">各項目から詳細章や構成図を参照できる。製品や設計の比較であり、物理ダイの継承を示すものではない。</p></section>';};
 
