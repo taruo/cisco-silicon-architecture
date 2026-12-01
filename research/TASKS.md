@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E07: 分野別概説・比較ガイド・目次・相互リンクを整理。**
+**E08-C/A: 図面監査台帳を作成し、全figureの構造・根拠・本文整合性を監査。**
 
-E06-A〜Eはmain統合済み。全6分野と技術入口、products.html、比較ガイド、目次の役割・重複・導線を確認する。次はE08。
+E07はmain統合済み。E08-Cの台帳を先に作成し、最新版のfigure全件を列挙、E08-Aの図面点検・E08-Bの定量仕様監査を記録する。未実施の原本照合・ブラウザ目視を完了扱いしない。
 
 ## 運用
 
@@ -30,7 +30,7 @@ E06-A〜Eはmain統合済み。全6分野と技術入口、products.html、比�
 | E04 | P1 | DONE | 共通技術の独立解説充実を定義範囲で完了。EARL、QFP/PXF/CPP、Cloud Scale/LSE、XGS/DNX、Silicon One/UADP、その他シリコン・暗号。未確定の物理同定と全図・原典検証はT系/E08/E11へ | E04-A〜F |
 | E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
 | E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
-| E07 | P2 | TODO | 分野別概説・比較ガイド・products.html・目次・相互リンクの重複と役割整理 | 全6分野と技術入口を確認 |
+| E07 | P2 | DONE | 全6分野・技術入口・製品一覧・比較ガイド・目次・相互リンクの役割整理、C9350/C9550/C9610導線、4回帰テスト。全43ページ・旧アンカー・一括版維持。 | [監査](NAVIGATION-AUDIT-20261201.md) |
 | E08 | P2 | TODO | 図面と定量仕様を全件監査 | E08-A〜C |
 | E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
@@ -138,3 +138,5 @@ E06-A〜Eはmain統合済み。全6分野と技術入口、products.html、比�
 - 2026-12-01: E06-DをPR #18（870d39e）でmain統合。既存7製品節補強、C9350/C9610独立節追加、出典708–709（累計709件）、ref683–685/345再確認。生成コミット4fde655、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46664670360) のbuild/validate/unittest/audit/build --checkと生成コミット成功。main新規アンカー確認済み。C9350 PDF pp.24–26原画像確認、C9610 PDFはサイズ制限、図21取得失敗、図22画像と本文例で割当確認。全slot/slice・後発SKU・C9550・全IE原典・物理同定・ブラウザ目視・main CIは残件。次回E06-E。
 
 - 2026-12-01: E06-EをPR #19（46444e9）でmain統合。12節の説明順・粒度を監査、10節補強、C9550独立節追加、全208図/カタログマーカー維持。ref6公式Table 1再確認、ref710–711追加（累計711件）。その他は既存記録に基づく編集であり原本再照合未実施。生成コミット73eb958、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46666613725) のbuild/validate/unittest/audit/build --checkと生成コミット成功。mainの代表3ページのアンカー確認済み。C9550内部配線・PHY、全原典・物理同定・実機・ブラウザ目視・main CIは残件。E06完了、次回E07。
+
+- 2026-12-01: E07をPR #20（1f81c0c）でmain統合。トップは探索方法、products.htmlは全6分野の詳細ページ一覧、分野入口は設計概要・比較軸、詳細ページは章内目次、技術章は採用製品への導線に整理。比較系列図と関連ページは開閉式。新規4回帰テスト追加。生成コミット304bee5、[検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46668948169) のbuild/validate/unittest/audit/build --check・生成コミット成功。full.html・旧アンカーJS・sitemapのblob SHA不変を確認。main代表ページ確認済み。ブラウザ・モバイル目視・main CIは残件。次回E08-C/A。
