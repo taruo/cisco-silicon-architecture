@@ -8456,11 +8456,11 @@
     "document_type": "installation_guide",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco 7200 Port Adapter Installation Requirements",
     "evidence_scope": "PCI mb0/1/2、帯域配分",
-    "locator": "PCI Buses and Port Adapter and I/O Controller Architecture",
+    "locator": "Requirements Summary; bandwidth calculations; diagnostic examples",
     "updated_at": null
   },
   {
@@ -8712,11 +8712,11 @@
     "document_type": "datasheet",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-11-30",
+    "verified_at": "2026-12-01",
     "access_status": "accessible",
     "reference_label": "Cisco 7304 NSE-150 Data Sheet",
     "evidence_scope": "NSE-100/150とNPE-G100の機能比較",
-    "locator": "機能比較",
+    "locator": "Table 2; NSE-150 comparison",
     "updated_at": null
   },
   {
@@ -11005,6 +11005,54 @@
     "reference_label": "Cisco Catalyst 4500 Installation Guide: Product Overview",
     "evidence_scope": "Supervisorの制御・転送機能、ラインカード構成",
     "locator": "Supervisor engine support",
+    "updated_at": null
+  },
+  {
+    "id": "ref689",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/td/docs/ios/ipswitch/configuration/guide/convert/ips_cef/cef_basic_config.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco IOS CEF Basic Configuration</a> — central/dCEF、FIBとadjacencyの配布、VIPとSPの定義",
+    "url": "https://www.cisco.com/c/en/us/td/docs/ios/ipswitch/configuration/guide/convert/ips_cef/cef_basic_config.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "configuration_guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco IOS CEF Basic Configuration",
+    "evidence_scope": "central/dCEF、FIBとadjacencyの配布、VIPとSPの定義",
+    "locator": "Information About Cisco Express Forwarding",
+    "updated_at": null
+  },
+  {
+    "id": "ref690",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/support/docs/routers/7200-series-routers/6345-crashes-pmpe.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Processor Memory Parity Errors</a> — MEMD parityとCyBus complex再起動",
+    "url": "https://www.cisco.com/c/en/us/support/docs/routers/7200-series-routers/6345-crashes-pmpe.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "technote",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco Processor Memory Parity Errors",
+    "evidence_scope": "MEMD parityとCyBus complex再起動",
+    "locator": "Cisco 7500 series",
+    "updated_at": null
+  },
+  {
+    "id": "ref691",
+    "html": "<a href=\"https://www.cisco.com/en/US/docs/routers/7300/install_and_upgrade/7304/7304_install_and_config_guide/13279ov.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco 7304 Installation Guide Overview</a> — NSE-150のRP/PXF、NPE-G100との実装差",
+    "url": "https://www.cisco.com/en/US/docs/routers/7300/install_and_upgrade/7304/7304_install_and_config_guide/13279ov.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "configuration_guide",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-01",
+    "access_status": "accessible",
+    "reference_label": "Cisco 7304 Installation Guide Overview",
+    "evidence_scope": "NSE-150のRP/PXF、NPE-G100との実装差",
+    "locator": "System Board—NSE-150; System Board—NPE-G100",
     "updated_at": null
   }
 ]
