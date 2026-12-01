@@ -1,0 +1,72 @@
+{
+  "fig-07": {
+    "review_status": "edited_against_repository",
+    "review_note": "外部メモリをポート経路の側方資源に変更。制御接続とデータ側を区別。既存図の部品・ポート表記を保持。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-35": {
+    "review_status": "edited_against_repository",
+    "review_note": "CPUを通常転送経路から区別するため破線と注記を追加。下向き矢印を機能接続線に変更。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-38": {
+    "review_status": "edited_against_repository",
+    "review_note": "未確定のPinnacle→Superman/Tycho→Hyperion/Mistralの配線・処理順と読める矢印を削除。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-cat9k-110": {
+    "review_status": "edited_against_repository",
+    "review_note": "左右の列の境界に描かれていた無意味な矢印を削除、比較の対応を明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-01": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "名称監査済みのHULC比較範囲と破線の定義を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-05": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "HULCとNG3Kの名称層、直接継承の留保を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-51": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "横縦矢印の意味が明示されていることを確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-60": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "NetFlowを直列経路とみなさないキャプションを確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-61": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "有線と無線/制御の独立機能群として矢印がないことを確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  },
+  "fig-silicon-one-modes": {
+    "review_status": "caption_reviewed_against_repository",
+    "review_note": "共通アーキテクチャとモードの論理比較、全デバイス共通でない留保を確認。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked"
+  }
+}
