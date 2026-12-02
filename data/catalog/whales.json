@@ -76,12 +76,12 @@
     },
     {
       "id": "entry-0233",
-      "evidence": "pending",
+      "evidence": "other",
       "name": "TCAM2CR",
-      "classification": "検索回路識別候補",
+      "classification": "構成図の検索回路識別",
       "deployment": "ME3x",
-      "description": "外部検索メモリ関連の可能性。具体的な型番未確定。",
-      "citations": "出典未特定・未確認（検索用候補）",
+      "description": "公開転載された2010年Cisco ME3800X/3600X技術スライド10の構成図抽出テキストにTCAM2CRが現れる。外部検索回路候補。図の原本・具体的な型番・接続・全SKU対応は未確認。",
+      "citations": "実機・公開資料 <a class=\"ref\" href=\"#ref131\">[131]</a>",
       "index_category": "other",
       "index_group": "carrier",
       "caveat": true
