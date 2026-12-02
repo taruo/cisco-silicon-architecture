@@ -5,7 +5,7 @@
 
 ## 次回着手
 
-**E09: 大型索引（codenames/components/diagrams/sources）のDOM生成・検索性能を実測し、必要な改善を行う。E08-Dの第9～13回編集反映は一巡。全原典・物理同定・ブラウザ目視はE11/T系/V02に残す。**
+**E09: 作業ブランチ `research/e09-index-performance-20261202` の比較実測 [run 46823511175](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46823511175) を確認する。成功時は生成コミットとBASELINE/OPTIMIZED JSONを確認し、一時workflowを削除、PR/CI/main統合、台帳再読込。その後full.htmlの描画負荷の追加改善を判断。E08-D完了。**
 
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし30図。図全体の原典・ブラウザ目視は別工程。
 
@@ -33,7 +33,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
 | E07 | P2 | DONE | 全6分野・技術入口・製品一覧・比較ガイド・目次・相互リンクの役割整理、C9350/C9550/C9610導線、4回帰テスト。全43ページ・旧アンカー・一括版維持。 | [監査](NAVIGATION-AUDIT-20261201.md) |
 | E08 | P2 | PARTIAL | 全141図の機械棚卸し・個別レビュー、定量候補65件の処理完了。第9～13回の編集反映完了、全原本・目視は残件 | E08-A〜D、E11/V02 |
-| E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
+| E09 | P2 | PARTIAL | 改善前Chromium実測完了、検索キー/DOM参照キャッシュ・差分更新を作業ブランチに実装、build/validate/unittest/audit成功。比較実測・生成コミット・PR/main統合未確認。全章一括版の描画負荷も要評価 | [基準実測](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46823286454)・[比較実測](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46823511175) |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
 | E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
 
@@ -192,3 +192,5 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: E08-D第2回、ASR1000・Securityの図4点、本文4箇所、出典ref722–726追加・既存6件メタデータ補強。SIP40半高条件、YODA 62/64 PPEと暗号性能差、FWSMのリンク容量と公称性能、4200の内部リンク・試験条件・単一トンネル性能・資料間差を反映。生成コミットcc9ecf7、[再生成・検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46814419801)成功。定量監査62件維持。物理同定・原画像未取得資料・公開目視は残件。[編集記録](QUANTITATIVE-REFLECTION-20261202-ASR-SECURITY.md)。次回WLAN/Silicon One/UADP。
 
 - 2026-12-02: E08-D第3回、WLAN・Silicon One/UADP図7点・本文7箇所、ref727–732追加、既存10件補強。WLC80の1GEポート表記差、Aironet 3702Eログ、4800受信専用無線、MR32のDTSとパッチ、G300/P200の信号レート、EtherSwitch前面・ホスト帯域の区別を反映。生成コミット76f993b、[再生成・検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46816207129)成功。定量監査62件維持。原画像未取得資料・物理同定・公開目視は別管理。[編集記録](QUANTITATIVE-REFLECTION-20261202-WLAN-S1-UADP.md)。次回E09。
+
+- 2026-12-02: E09第1回。基準main efad1fb、PR #45統合確認。Chrome 158.0.8127.36、390×844、CPU 4倍スロットリング、5回中央値。codenames 17,111要素/1,523記録/1,443名称、DCL 451.7ms/load 615.1ms、DOPPLER検索同期15.1ms/2フレーム71ms。components 9,290要素、DCL 430.6ms、diagrams 255要素、DCL 41.9ms、sources 732件/1,535要素、DCL 51.1ms。full.html 52,447要素、DCL 3075.5ms/load 3369.6ms、DOPPLER 14.4/217.1ms。初回計測サーバー404処理不具合は修正、[再実測成功](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46823286454)。作業ブランチに検索キャッシュ・差分更新と任意実行ベンチマークを実装（0cdaad6）。[比較run](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46823511175)のbuild/validate等は成功、ブラウザ前後比較と生成コミットは未確認。mainには作業状況のみ記録し、検索コードは未統合。
