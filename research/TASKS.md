@@ -5,7 +5,7 @@
 
 ## 次回着手
 
-**E11第1回（最新版棚卸し）: 全カタログ・出典・関係・図の機械監査を更新（V03連携）、根拠未到達・直接出典なし・留保不一致候補を抽出し、優先する主張群を定義して原本照合へ進む。機械監査は事実検証と区別。V02公開46/46一致・代表操作・印刷53頁確認済み、Safari実機・画面全章目視等はE10前の残件。**
+**E11第1回続き: 作業ブランチ `research/e11-caveat-audit-20261202` の [再生成run 46834709248](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46834709248) と `research/EVIDENCE-INVENTORY-20261202.json` を確認。留保フラグ11件修正・候補0件・件数維持・生成物確認後、一時workflow削除、PR/main統合、V03完了判断。続いて直接出典なし23記録の原本照合（4500 NFL、8500部品番号、Aironet、ASA FPGA、ASR9K FPD等）。機械監査は事実検証ではない。**
 
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし30図。図全体の原典・ブラウザ目視は別工程。
 
@@ -35,7 +35,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | E08 | P2 | PARTIAL | 全141図の機械棚卸し・個別レビュー、定量候補65件の処理完了。第9～13回の編集反映完了、全原本・目視は残件 | E08-A〜D、E11/V02 |
 | E09 | P2 | DONE | 索引性能のChrome実測、検索キャッシュ・差分更新をPR #46統合。描画遅延2案を比較し必須互換性未達で不採用。全データ保持。ref732同一ページ内hash失敗の原因切り分けをV02へ | [検索比較](INDEX-PERFORMANCE-20261202.md)・[描画試験・採否](FULL-RENDER-20261202.md) |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
-| E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
+| E11 | P2 | PARTIAL | 最新機械監査1523記録/732出典/141図、直接出典なし23・アクセス確認済み出典なし581・留保不一致11。11件の本文照合とフラグ修正を試験ブランチに実装。原本照合は残件 | [再生成・監査run](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46834709248) |
 
 ### 製品章・技術章の実行単位
 
@@ -92,7 +92,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 |---|---|---|---|
 | V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号・旧WANで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | PARTIAL | PR #47統合、回帰42/42。公開46/46 HTTP200・SHA一致、代表操作5/5、印刷3章53頁生成・縮小目視・抽出・折りたたみ復元成功。実機Safari、代表画面全章横断目視、紙実物等は未検証 | [公開・印刷記録](PUBLIC-PRINT-20261202.md)・[診断記録](BROWSER-NAVIGATION-20261202.md) |
-| V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
+| V03 | P2 | PARTIAL | PR #47の最新版相当監査artifact取得済み、機械棚卸し確認。留保フラグ修正後の監査JSONを生成中、保存・統合未確認 | [再生成・監査run](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46834709248) |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
 
 ## 直近の作業履歴
@@ -212,3 +212,5 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: V02第2回続き。PR #47最終CI 46833784961成功、main squash 88f6544、main台帳確認。第3回用branch `research/v02-public-print-20261202` にscripts/verify-public-print.cjs (f360a5e) を作成。sitemap全URL・full/2 assetsのHTTP status/SHA256、代表公開アンカー/検索・カタログ展開、ローカル分割版3ページのPDF生成・pdfinfo/pdftotext/折りたたみ復元・先頭ページPNGを試験。run 46833963388開始済み、結果未確認。PDF/PNGはCI artifact、JSONのみ記録。目視・実機Safariは未確認、印刷テストは紙実物ではない。mainの表示コード追加変更なし。
 
 - 2026-12-02: V02第3回、公開・印刷run 46833963388成功、結果5248c13。公開46/46 HTTP200・SHA256完全一致、旧URL/代表アンカー4/4、DOPPLER検索・entry-1075展開成功、JSエラー0。UADP14頁/ASR1K12頁/出典27頁PDF（全53頁）、折りたたみ復元、縮小レンダリング目視、ページ外文字bbox0、白紙0、出典番号1〜732抽出成功。目視は縮小全頁確認で細部校正ではない。実機Safari・全章画面目視・紙印刷は未確認としてV02 PARTIAL維持。記録・生データ・再現コードをmain保存。次回E11/V03。
+
+- 2026-12-02: E11第1回/V03連携。PR #47最終CI 46833784961のartifact 15581671035を取得し、1523記録・67カタログ・732出典・141図、official1262/other201/pending60、留保586、出典直接なし23、確認済み出典なし581、留保不一致11、出典accessible409/redirected5/not_checked316/unavailable2、関係70件を確認。11件（ROHINI/JANUS/STRIDER-MADMAX/C9500 8 SKU）descriptionを確認しフラグtrueのみ修正（2e46def）。E11第1回報告・原本照合優先順を作業ブランチ保存。run 46834709248開始、生成・候補0・統合未確認。技術主張の新規原本照合なし。次回CI確認後23記録の原本照合。
