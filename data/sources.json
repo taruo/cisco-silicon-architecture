@@ -4545,19 +4545,19 @@
   },
   {
     "id": "ref285",
-    "html": "<a href=\"https://team-development.cisco.com/c/en/us/products/collateral/networking/cloud-networking-switches/nexus-9000-switches/nexus-9000-ai-networking-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9000 AI networking white paper</a> — G200、51.2T、9364E-SG2。",
-    "url": "https://team-development.cisco.com/c/en/us/products/collateral/networking/cloud-networking-switches/nexus-9000-switches/nexus-9000-ai-networking-wp.html",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/networking/cloud-networking-switches/nexus-9000-switches/nexus-9000-ai-networking-wp.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Nexus 9000 AI networking white paper</a> — 9364E-SG2が「custom Silicon One G200 ASIC」搭載と記載（Figure 4・Switching platforms節）。",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/networking/cloud-networking-switches/nexus-9000-switches/nexus-9000-ai-networking-wp.html",
     "alias_of": null,
-    "publisher": null,
-    "document_type": null,
+    "publisher": "Cisco",
+    "document_type": "white_paper",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-03",
+    "access_status": "accessible",
     "reference_label": "Cisco — Nexus 9000 AI networking white paper",
-    "evidence_scope": "G200、51.2T、9364E-SG2。",
-    "locator": null,
-    "updated_at": null
+    "evidence_scope": "9364E-SG2=custom Silicon One G200 ASIC（ASIC family表では「High radix, shared buffer」）。旧URLのteam-development.cisco.comは応答なしのため公開www.cisco.comへ訂正（同一パス、2026-12-03 HTTP 200）。51.2Tの数値は本文抽出では未照合。",
+    "locator": "Silicon節 Figure 4／Nexus 9364E-SG2 series switches節（Updated: July 25, 2025）",
+    "updated_at": "2025-07-25"
   },
   {
     "id": "ref286",
@@ -12542,5 +12542,37 @@
     "evidence_scope": "Table 1：8102-64H-O 6.4T、8101-32FH-O 12.8T、8122-64EH-O（QSFP-DD800）・8122x-64EF-O（OSFP800）51.2T、8501-SYS-MT 51.2T 4RU（SONiC非対応・FBOSS）、8102-28FH-DPU-O。Q200/G200はHBMなし。8501-SYS-MTのASIC型番は本文に明示なし。",
     "locator": "Overview・Table 1・Ordering information（Updated: October 19, 2026）",
     "updated_at": "2026-10-19"
+  },
+  {
+    "id": "ref785",
+    "html": "<a href=\"https://blogs.cisco.com/news/cisco-silicon-one-g200-ai-ml-chip-powers-new-systems-for-hyperscalers-and-enterprises\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Blogs — Cisco Silicon One G200 AI/ML chip powers new systems for hyperscalers and enterprises</a> — Meta計画のOCP-inspired Cisco 8501とSilicon One G200の関係、8122-64EH/EHF・Nexus 9364E-SG2の発表。",
+    "url": "https://blogs.cisco.com/news/cisco-silicon-one-g200-ai-ml-chip-powers-new-systems-for-hyperscalers-and-enterprises",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "blog_post",
+    "publication_date": "2024-10-16",
+    "archive_url": null,
+    "verified_at": "2026-12-03",
+    "access_status": "accessible",
+    "reference_label": "Cisco Blogs — Cisco Silicon One G200 AI/ML chip powers new systems (Martin Lund, 2024-10-16)",
+    "evidence_scope": "Meta announced at OCP Global Summit that they plan to deploy the OCP-inspired Cisco 8501, which combines Cisco Silicon One G200 and a Cisco-designed and validated hardware system。8122-64EH/EHFおよびNexus 9364E-SG2もG200系として記載。8501-SYS-MTのPID個別・出荷実績・FBOSS詳細は本文に記載なし。",
+    "locator": "本文第3〜4段落（Published: October 16, 2024）",
+    "updated_at": "2024-10-16"
+  },
+  {
+    "id": "ref786",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/nexus-9364e-sg2-switch-ds.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco — Cisco Nexus N9364E-SG2 Switches Data Sheet</a> — N9364E-SG2-Q/-O のSKU差（CPU）・電力・バッファ・PID。",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/nexus-9364e-sg2-switch-ds.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "data_sheet",
+    "publication_date": null,
+    "archive_url": null,
+    "verified_at": "2026-12-03",
+    "access_status": "accessible",
+    "reference_label": "Cisco — Cisco Nexus N9364E-SG2 Switches Data Sheet",
+    "evidence_scope": "Overview（Silicon One technology、102.4 Tbps of switch bandwidth、256MB on-die packet buffer）・Table 2（-Q: Intel Broadwell 4-core 2.4GHz、-O: Broadwell 8-core 2GHz、32GB→64GB、典型995W/最大2270W）・Table 4（重量表はN9364E-SGE2表記）・Table 5。本文に「G200」の語は無い（G200はref285/ref785）。",
+    "locator": "Overview・Table 2・Table 4・Table 5（Updated: July 31, 2026）",
+    "updated_at": "2026-07-31"
   }
 ]

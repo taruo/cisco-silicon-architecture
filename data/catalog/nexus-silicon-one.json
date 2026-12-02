@@ -44,11 +44,11 @@
       "name": "G200",
       "classification": "Silicon One ASIC",
       "deployment": "Nexus 9364E-SG2",
-      "description": "51.2T、64×800G固定型。",
-      "citations": "公式・一次資料 <a href=\"#ref285\">[285]</a>",
+      "description": "51.2T、64×800G固定型。ref285（Cisco AI networking白書）で9364E-SG2が「custom Silicon One G200 ASIC」搭載と確認。データシート（ref786）は「102.4 Tbps of switch bandwidth」と表記し、51.2T（片方向）との差は双方向換算の可能性があるが定義は本文にない。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref285\">[285]</a>  <a class=\"ref\" href=\"#ref786\">[786]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-0761",
@@ -166,6 +166,18 @@
       "deployment": "Nexus 9808",
       "description": "N9K-X9836E-SP2R-O（800G LC）対応の第2世代8スロットファブリックモジュール（FM-B）およびSupervisor（SUP-B）。N9808筐体で7枚構成（7+1冗長）によりスロットあたり28.8Tbps・筐体最大230.4Tbpsを実現。DM-A/900CD-Aとも互換。内部ファブリックASIC型番はデータシート非公開のため留保。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref775\">[775]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2556",
+      "evidence": "official",
+      "name": "N9364E-SG2-Q / N9364E-SG2-O（データシートTable 2/5）",
+      "classification": "Nexus 9300 64×800G固定型（製品PID層。ASIC層ではない）",
+      "deployment": "Nexus 9300（NX-OS）",
+      "description": "Cisco公式データシート（Updated: July 31, 2026, ref786）：2RU・64×800G・QSFP-DD版（-Q）とOSFP版（-O）・256MB on-die packet buffer fully shared・2x400/8x100ブレークアウト。ホストCPUはSKU別で、-QがIntel Broadwell 4-core 2.4GHz、-OがIntel Broadwell 8-core 2GHz。システムメモリ32GB（64GBへ拡張可）・SSD 240GB・3000W HVAC/HVDC PSU×2（1+1）・FAN-PI-V4×4（3+1）・典型995W/最大2270W。ポート形状とCPUがPID別に異なる点は、同一ASIC系でも制御プレーンが別構成であることを示す（ASIC同一性の根拠にはしない）。データシートは「Silicon One technology」とのみ記載し「G200」の語は無いため、ASIC名はref285/ref785で補う。重量表のみN9364E-SGE2表記で、PID表記ゆれとして保持。同スイッチの旧記録entry-2507（N9364E-SG2X、G200_X表記）とは別PID層。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref786\">[786]</a> 補助 <a class=\"ref\" href=\"#ref285\">[285]</a>",
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true

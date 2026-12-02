@@ -5,6 +5,8 @@
 
 ## 次回着手
 
+**自動調査第14回（2026-12-03 JST）: T20の8501-SYS-MT ASICをCiscoブログref785で部分解消（entry-2557）、新規調査としてN9364E-SG2データシートref786（entry-2556：-Q/-O別CPU・電力・バッファ、102.4T表記）を追加、ref285を公開www.cisco.comへ訂正し白書本文でG200記載を確認（accessible）。新規課題T25〜T27登録。1,577記録・786出典・143図。DOPPLER A/B/C/FとT12 HOLDは維持。**
+
 **E11第9回: PR #55（E11 P8, b41efbc）・PR #56（ローカル調査統合, 4f6bc46）・PR #57（Acacia光DSP / 基板周辺LSI独立章, 8705488）をすべてmainへ統合済み（1,569記録・69カテゴリ・45分割ページ・772出典・141図）。本PRでref752〜ref771のURL実アクセス確認（2026-12-03: 19件accessible / 1件redirected）およびproducts.html等のCisco C9350/C9550/C9610シリーズ表記統一を反映。次はref87/157/236/252/313等を照合。DOPPLER A/B/C/FおよびMDS/UCS独立章HOLDは維持。**
 
 **E11第10回（自動調査・小規模）: ref87/157/236/252/313のURL実アクセス確認（2026-12-03、curl.exe -sIL）。ref87・ref157はNIST FIPS PDF本文（#2116 p.1/3/18、#2341 p.3/5）の抽出テキストで根拠を確認しpublisher/document_type/locatorを記録、ref252・ref313はHTTP 200のみ（本文未照合）、ref236は403でunavailable（迂回せず）。access_status内訳: accessible 487 / not_checked 276 / redirected 6 / unavailable 3（計772）。新規課題T13〜T15登録。新規出典追加なし。DOPPLER A/B/C/FとT12 HOLDは維持。**
@@ -100,11 +102,14 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T17 | P2 | TODO | Cisco C9550（ref711：AMD 4C 3.8GHz / 8C 3.3GHz x86詳細発注SKU・外付けPHY/MACsec位置・PQC実装境界）およびCisco 8200（ref777：8201〜8223の個別Intel/AMD CPU SKU・8212-48FH-M採用Silicon One世代）の一次資料照合 |
 | T18 | P2 | TODO | N9100 NS4（ref776 slide 10のNVIDIA Spectrum 4採用系列）の正式データシート・PID一覧・NX-OS/SONiC構成・Spectrum-X関連SKU境界、およびCisco L800G OSFP LPO（ref776 slide 12）の対応製品互換マトリクス確認 |
 | T19 | P2 | TODO | 2026-12-03：ref782のGET=HTTP 200を再確認（HEADは404、検索ページがJS描画のため証明詳細は本文から未取得）。 CAVP AES 2057（Cat4K ASIC）・AES 1589（Broadcom Radian）の証明詳細ページ（対応モード、Operating Environment、証明日）を取得し、FIPS #2116・Sup2T/6800系FIPS文書が引くCAVP番号と照合。ref782/783は検索結果一覧のみで、同番号の他社登録を除外した確認に留まる。Cat4K ASICとXGStubの名称層（CAVP実装名 vs FIPS Hardware欄 vs 環境モニタ名）の対応表を作成（物理ダイ同一性は断定しない） |
-| T20 | P2 | PARTIAL | 2026-12-03：ref784再取得で8122-64EH-O/8122x-64EF-OのG200・112G SerDes・HBMなし（Table 5）と公式PID表記を確認、PID別ホストCPU/DRAM/代表電力をentry-2555へ追加。8501-SYS-MTとDPU機のASIC型番は本文に明示なく未解決。残件：Cisco 8100 Series（ref784）：8501-SYS-MT（51.2T 4RU・FBOSS・SONiC非対応）の搭載ASIC型番、8102-28FH-DPU-O のDPU部品と接続、8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）のASIC世代G200/G200X表記差、8102-64H-O/8101-32FH-OのQ200/Q100対応を一次資料で確定。二次要約に8122-64EHF-O表記が混在するため公式PID表記を優先して正規化 |
+| T20 | P2 | PARTIAL | 2026-12-03（自動調査第14回）：8501-SYS-MTのASIC世代はCiscoブログref785（2024-10-16）の「OCP-inspired Cisco 8501 … Silicon One G200」記載で部分解消（entry-2557）。データシート本文にASIC名が無い点は不変。 2026-12-03：ref784再取得で8122-64EH-O/8122x-64EF-OのG200・112G SerDes・HBMなし（Table 5）と公式PID表記を確認、PID別ホストCPU/DRAM/代表電力をentry-2555へ追加。8501-SYS-MTとDPU機のASIC型番は本文に明示なく未解決。残件：Cisco 8100 Series（ref784）：8501-SYS-MT（51.2T 4RU・FBOSS・SONiC非対応）の搭載ASIC型番、8102-28FH-DPU-O のDPU部品と接続、8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）のASIC世代G200/G200X表記差、8102-64H-O/8101-32FH-OのQ200/Q100対応を一次資料で確定。二次要約に8122-64EHF-O表記が混在するため公式PID表記を優先して正規化 |
 | T21 | P3 | TODO | 2026-12-03：ref781はcurl.exe -sILで200を再確認。ブラウザ偽装UAのGETはAkamaiが403相当のAccess Deniedを返したため迂回せず本文取得は未達（データシート本文は引き続き未取得）。 N9164E-NS4-O：データシート本文（ref781は設置ガイド目次のみ確認）の直接取得、ポート・SerDes・電源・OS（NX-OS/SONiC/Hyperfabric）の記載差、Cisco Live 2026のQ2CY26予定と実出荷時期の突合。検索要約由来の記述（160MB buffer等）は一次資料で再確認するまで本文反映しない |
 | T22 | P2 | TODO | Cisco 8100 Series 8122-64EH-O（Intel 4-core 2.4GHz・64GB）と8122x-64EF-O（AMD 8-core・32GB DDR5）で同じG200系51.2T PIDのホストCPUが異なる理由・世代境界、およびTable 3の代表電力TBD（8122-64EH-O）の更新版データシート・設置ガイドでの確定（entry-2555、ref784）。CPU SKUとスイッチASIC同一性は分離して扱う |
 | T23 | P3 | TODO | 公式CiscoドキュメントはHTTP HEAD/無UA取得は成功する一方、ブラウザUAではAkamai Access Deniedとなる場合がある。取得方針（HEADのみ確認／本文は取得可能なURLのみ照合）を台帳化し、access_status=restricted/unavailableの基準をEVIDENCE監査へ追記。アクセス制御は迂回しない |
 | T24 | P3 | TODO | NIST CSRC CAVP検索ページ（ref782/783）がJS描画のためHEAD=404/GET=200となり本文に検証詳細が含まれない。公式の静的証明書ページ・CSVまたはPDFの所在を探索し、T19の確認手段を確定 |
+| T25 | P2 | TODO | Cisco 8501-SYS-MT（entry-2557, ref784/785）：G200とG200_Xの区別、ダイ個数、基板コード、SCM（System Control Module）CPU SKU、FBOSS/SAI構成、OCP契約仕様書の所在を一次資料で確認。ブログはPID末尾（-SYS-MT）を明示せず、OCP資料は未取得。8122-64EH/EHF（ブログ表記）と8122-64EH-O/8122x-64EF-O（データシート表記）の呼称対応も照合
+| T26 | P2 | TODO | N9364E-SG2-Q/-O（entry-2556, ref786）：データシートの「102.4 Tbps of switch bandwidth」（双方向換算か）とASIC 51.2T表記の定義差、-Q=Broadwell 4-core 2.4GHz／-O=Broadwell 8-core 2GHzの設計理由、重量表のN9364E-SGE2表記ゆれ、N9364E-SG2X（entry-2507, G200_X）とのマスク/基板差を一次資料で確認。同ASIC名と同一ダイは断定しない
+| T27 | P3 | TODO | data/sources.jsonにnon-publicホスト（team-development.cisco.com）URLが残る5件（ref25/271/328/391/437、ref285は今回www.cisco.comへ訂正済み）。同一パスの公開URLがHTTP 200か確認し、本文照合の上でURL/html/access_statusを更新。応答のないホストを accessible にしない。パス不一致は削除せず alias/メモで保持
 
 ## C. 検証残件
 
