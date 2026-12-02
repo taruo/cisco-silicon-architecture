@@ -3,17 +3,17 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 48,
+    "no_access_confirmed_reference_in_metadata": 40,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
-    "caption_reviewed_against_repository": 24,
-    "edited_against_repository": 117
+    "caption_reviewed_against_repository": 22,
+    "edited_against_repository": 119
   },
   "quantitative_review_status": {
     "not_applicable_identifier_only": 3,
-    "not_checked": 24,
-    "verified_primary_source": 38
+    "not_checked": 18,
+    "verified_primary_source": 44
   },
   "figures": [
     {
@@ -2329,7 +2329,7 @@
         "ref191": "not_checked",
         "ref192": "not_checked",
         "ref194": "not_checked",
-        "ref193": "not_checked"
+        "ref193": "accessible"
       },
       "viewbox": "0 0 760 258",
       "labels": [
@@ -2372,7 +2372,7 @@
         "ref277"
       ],
       "reference_status_from_metadata": {
-        "ref276": "not_checked",
+        "ref276": "accessible",
         "ref277": "not_checked"
       },
       "viewbox": "0 0 760 435",
@@ -2386,9 +2386,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "195bdec47f633135b5f000eac96631500265f3ec3317326b388ff07bc656507b",
       "review_status": "edited_against_repository",
       "review_note": "根拠未確認の複製・検索並列パスを撤去。",
@@ -2407,12 +2405,12 @@
         "nexus67"
       ],
       "title": "N7K-03　Nexus 7000：ファブリック世代とLC上限（図82）",
-      "caption": "上段はLCごとの公称fabric側上限、下段はFab1/Fab2の1モジュール当たりの公称帯域と5枚構成の比較。LC側制約があり、Fab2交換のみでM1が高速化するわけではない。組合せの互換性や全帯域利用を保証する図ではない。  [276]",
+      "caption": "上段はLCごとの公称fabric側上限、下段はFab1/Fab2の1モジュール当たりの公称帯域と5枚構成の比較。2013年BRKARC-3470 slide 35–38ではFab1 46G×5＝230G、Fab2 110G×5＝550G/slot。80G M1、240G M2、480G F2/F2eはLC側上限で、Fab1/Fab2混在時のリンク速度は最低共通速度に依存する。Fab2交換のみでM1が高速化するわけではない。7004はFMを搭載しないため対象外。組合せの互換性や全帯域利用を保証する図ではない。  [276]",
       "refs": [
         "ref276"
       ],
       "reference_status_from_metadata": {
-        "ref276": "not_checked"
+        "ref276": "accessible"
       },
       "viewbox": "0 0 760 180",
       "labels": [
@@ -2436,16 +2434,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "0749e43a0905f13400864eabcbcf93de2bb97d88ac8ab5f3a9d11bbd1e96c7b0",
+      "sha256": "8090348ba1edbfc7d27dba0856a3f66e65a6894a7ef22a8b4f7d56733c2649c7",
       "review_status": "edited_against_repository",
       "review_note": "全LCから全FMへの矢印を除去し、互換表と誤認しない構成。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref276 2013 slide 35–38抽出テキストでM1 80G、M2 240G、F2/F2e 480G、Fab1 46G×5、Fab2 110G×5確認。slide 37/38画像取得はタイムアウト。7004はFMなし。"
     },
     {
       "id": "fig-nexus-88",
@@ -2457,14 +2454,14 @@
         "nexus67"
       ],
       "title": "N7K-04　M3カード：物理転送ASIC数（図88）",
-      "caption": "VDC資料に基づく。ELAM資料の48ポートカードにおける各12ポート表記は不一致。 [288] [193]",
+      "caption": "NX-OS 8.x VDCガイドのTable 18/20/22に基づく。M348XPは2 ASICで1–24/25–48、M324FQは4 ASICで6ポート連番群、N77-M312CQ-26Lは6 ASICで2ポート連番群。ELAM資料はN77-M348XP-23Lを2 F4 ASIC・各12ポートとするが48ポートを説明できず不一致。VDCガイドの24ポート/ASICを採用し、内部サブグループや物理配線は未確定。 [288] [193]",
       "refs": [
         "ref288",
         "ref193"
       ],
       "reference_status_from_metadata": {
-        "ref288": "not_checked",
-        "ref193": "not_checked"
+        "ref288": "accessible",
+        "ref193": "accessible"
       },
       "viewbox": "0 0 760 267",
       "labels": [
@@ -2503,16 +2500,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "260a49179adc0ce16679172fda9447be1206aecc09690f2d30757382166cf051",
-      "review_status": "caption_reviewed_against_repository",
+      "sha256": "26fb5bda270d1427d20a8cf6e9828e935f177b2c20222de07ef3dfbdff400581",
+      "review_status": "edited_against_repository",
       "review_note": "2×24、4×6、6×2のポート数と各SKUの表示が整合。M348XPのELAM資料との不一致留保を確認。原典の物理個数は再確認が必要。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref288 Interface Allocation、Tables 18/20/22、M3 guidelinesで2/4/6 ASICと24×10G/6×40G/2×100Gを確認。ref193はN77-M348XP-23Lを2 F4 ASIC各12ポートと記載、VDCガイドと不一致。後者の24ポート群を採用、物理ダイ対応未確定。"
     },
     {
       "id": "fig-nexus-89",
@@ -2524,12 +2520,12 @@
         "nexus67"
       ],
       "title": "N7K-05　F3カード：物理ASICのポート分担（図89）",
-      "caption": "各ブロックはVDC設定ガイド記載のASIC単位のポートグループを表す。ポート割当と物理パッケージ数の独立確認を区別し、全リビジョンの物理部品表とはしない。  [288]",
+      "caption": "各ブロックはVDC設定ガイド記載のASIC単位のポートグループを表す。Table 8/10/14でN77-F312CK-26の1×100G、N7K-F312FQ-25の連続2×40G、N77-F348XP-23の連続8×10Gを確認。ポート割当と物理パッケージ数の独立確認を区別し、全リビジョンの物理部品表とはしない。  [288]",
       "refs": [
         "ref288"
       ],
       "reference_status_from_metadata": {
-        "ref288": "not_checked"
+        "ref288": "accessible"
       },
       "viewbox": "0 0 760 267",
       "labels": [
@@ -2592,16 +2588,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "cdc74242aea904031b7e8e9896ef8dd4c46f01fad9f7ec2e1089e9b30ae4265e",
+      "sha256": "b343ec9cf60d673ac4c157d64ce12bf09fd02110f3368d2c63f9560399922969",
       "review_status": "edited_against_repository",
       "review_note": "VDC論理グループと物理実装の確度を区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref288 Interface Allocation, Tables 8/10/14でF312FQ 6×2×40G、F312CK 12×1×100G、F348XP 6×8×10G確認。全revisionの物理パッケージ数の独立検証は残る。"
     },
     {
       "id": "fig-nexus-90",
@@ -2613,14 +2608,14 @@
         "nexus67"
       ],
       "title": "N7K-06　SupervisorのCPU構成（図90）",
-      "caption": "物理CPUコアの比較。ボックスはCPUパッケージではない。 [289] [290]",
+      "caption": "Cisco機種比較表とSup2/2EデータシートTable 2に基づく1 Supervisor当たりのCPUコア数・DRAM容量・クロック。Sup2Eは4コアXeon×2、Sup3Eは8コアBroadwell DE。ボックスはCPUパッケージではなく、待機Supervisorの資源は合算しない。 [289] [290]",
       "refs": [
         "ref289",
         "ref290"
       ],
       "reference_status_from_metadata": {
-        "ref289": "not_checked",
-        "ref290": "not_checked"
+        "ref289": "accessible",
+        "ref290": "accessible"
       },
       "viewbox": "0 0 760 350",
       "labels": [
@@ -2659,16 +2654,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "74ec19a9291f788ea3795730bed2d47a4d54a1c39d2cd75ade99a83537f11e5d",
-      "review_status": "caption_reviewed_against_repository",
+      "sha256": "913b3a21f318b105a61d9da6d99544d15a5a2d258662cab7670991cadd9fc5b0",
+      "review_status": "edited_against_repository",
       "review_note": "CPUコア数とパッケージ数を区別しSup2Eの2ソケットを明示した比較。クロック・メモリ値の原典照合は別工程。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref289 Supervisors表でSup1 2 core/1.66GHz/8GB、Sup2 4/2.13/12、Sup2E 8（dual quad）/2.13/32、Sup3E 8 Broadwell DE/2.0/64。ref290 Table 2でSup2/2E確認。待機Supと合算しない。"
     },
     {
       "id": "fig-nexus-103",
@@ -2691,7 +2685,7 @@
         "ref323": "not_checked",
         "ref324": "not_checked",
         "ref194": "not_checked",
-        "ref326": "not_checked"
+        "ref326": "accessible"
       },
       "viewbox": "0 0 760 310",
       "labels": [
@@ -2716,9 +2710,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "e6755162da4baf3c19e190552cf5d0a25a74c5980621a8164c701428faef7a65",
       "review_status": "edited_against_repository",
       "review_note": "列境界の矢印を削除し機能分類へ。",
@@ -2737,13 +2729,13 @@
         "nexus7k-silicon"
       ],
       "title": "N7K-08　F2eとF3のSoC資源比較（図104）",
-      "caption": "左右はCLIPPER/F2eとFLANKER/F3のSoC単位の資料値の比較。MAC/FIB/CL TCAMは別資源で、IPv4/IPv6の最大値が同時に成立するとは限らない。FIBはSoC間で複製されるため、SoC数を乗じた値がカードの経路収容数とはならない。  [326] [329]",
+      "caption": "左右はCLIPPER/F2eとFLANKER/F3のSoC単位の資料値の比較。MAC/FIB/CL TCAMは別資源で、IPv4/IPv6の最大値が同時に成立するとは限らない。2014年BRKARC-3470 slide 33/34ではFIB TCAMのSoC単位とmodule単位が同値（F2e 32K/16K、F3 64K/32K）。MAC/CLのmodule合算値は特定設定条件付き。FIBはSoC間で複製されるため、SoC数を乗じた値がカードの経路収容数とはならない。F3のポート形態は8×10G、2×40Gまたは1×100G。  [326] [329]",
       "refs": [
         "ref326",
         "ref329"
       ],
       "reference_status_from_metadata": {
-        "ref326": "not_checked",
+        "ref326": "accessible",
         "ref329": "not_checked"
       },
       "viewbox": "0 0 760 238",
@@ -2767,16 +2759,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "cb2b5452bdda2f499ba903822fa621b73c42af57eab1f16d6fe950ebcf23122c",
+      "sha256": "6aa99c5278e089c3e96df79f66d7d40159f040d9ea4b1fcbd70c6db7e5612adf",
       "review_status": "edited_against_repository",
       "review_note": "比較列間の矢印を撤去。資源の集計単位を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref326 slide 33/34原画像でF2e/F3の60/148Mpps（L2とL3個別）、4×10G/8×10G・2×40G・1×100G、MAC 16K/64K、FIB 32K/16Kと64K/32K、CL 16K/16Kを確認。module FIB同値、MAC/CL合算は特定設定。ref329取得タイムアウト、代替一次資料ref326。コード名自体の独立同定は別工程。"
     },
     {
       "id": "fig-nexus-105",
@@ -2788,12 +2779,12 @@
         "nexus7k-silicon"
       ],
       "title": "N7K-09　Nexus 7000と7700の3段クロスバー（図105）",
-      "caption": "左右は7000と7700の独立した構成例。各列の矢印は入力LC（第1段）・FM（第2段）・出力LC（第3段）の論理セル転送経路を示す。FM帯域はslot当たりの資料値で、実効帯域はLC世代・FM構成の制約を受ける。  [326]",
+      "caption": "左右は7000と7700の独立した構成例。各列の矢印は入力LC（第1段）・FM（第2段）・出力LC（第3段）の論理セル転送経路を示す。2014年BRKARC-3470 slide 37/38のFabric 2構成。7009/7010/7018では1 FM当たり110G/slot（2×55G）、最大5 FMで550G。7706/7710/7718では1 FM当たり220G/slot（2組の110G）、最大6 FMで1.32T。図示例ではFM上にも7000は1基、7700は2基のFabric ASICがある。実効帯域はLC世代・FM構成の制約を受ける。7004は対象外。  [326]",
       "refs": [
         "ref326"
       ],
       "reference_status_from_metadata": {
-        "ref326": "not_checked"
+        "ref326": "accessible"
       },
       "viewbox": "0 0 760 238",
       "labels": [
@@ -2820,16 +2811,15 @@
       ],
       "line_element_count": 4,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "2a5bfd410771adef3492fe618699a88f10e703130c5559f9451310b1a11304c8",
+      "sha256": "1ab835e29819704439b2181c5e33c83dad398edde30a1782765480f49c25c5b1",
       "review_status": "edited_against_repository",
       "review_note": "2装置の列間にあった矢印を各列の段間に移動。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref326 slide 37/38原画像で7000 110G×5、7700 220G×6（550G/1.32T per slot）、3-stage crossbar、図示LC/FM ASIC 1/2基。7700の110Gは2×55Gの1組、FM当たり2組。7004対象外、実効帯域はLCとFM依存。"
     },
     {
       "id": "fig-nexus-83",

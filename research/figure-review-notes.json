@@ -239,7 +239,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref326 slide 37/38原画像で7000 110G×5、7700 220G×6（550G/1.32T per slot）、3-stage crossbar、図示LC/FM ASIC 1/2基。7700の110Gは2×55Gの1組、FM当たり2組。7004対象外、実効帯域はLCとFM依存。"
+    "quantitative_note": "ref326 slide 37/38原画像で7000 110G×5、7700 220G×6（550G/1.32T per slot）、3-stage crossbar、図示LC/FM ASIC 1/2基。7700の110Gは2×55Gの1組、FM当たり2組。7004対象外、実効帯域はLCとFM依存。",
+    "sha256": "1ab835e29819704439b2181c5e33c83dad398edde30a1782765480f49c25c5b1"
   },
   "fig-nexus-101": {
     "review_status": "edited_against_repository",
@@ -770,7 +771,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref276 2013 slide 35–38抽出テキストでM1 80G、M2 240G、F2/F2e 480G、Fab1 46G×5、Fab2 110G×5確認。slide 37/38画像取得はタイムアウト。7004はFMなし。"
+    "quantitative_note": "ref276 2013 slide 35–38抽出テキストでM1 80G、M2 240G、F2/F2e 480G、Fab1 46G×5、Fab2 110G×5確認。slide 37/38画像取得はタイムアウト。7004はFMなし。",
+    "sha256": "8090348ba1edbfc7d27dba0856a3f66e65a6894a7ef22a8b4f7d56733c2649c7"
   },
   "fig-nexus-88": {
     "review_status": "edited_against_repository",
@@ -778,7 +780,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref288 Interface Allocation、Tables 18/20/22、M3 guidelinesで2/4/6 ASICと24×10G/6×40G/2×100Gを確認。ref193はN77-M348XP-23Lを2 F4 ASIC各12ポートと記載、VDCガイドと不一致。後者の24ポート群を採用、物理ダイ対応未確定。"
+    "quantitative_note": "ref288 Interface Allocation、Tables 18/20/22、M3 guidelinesで2/4/6 ASICと24×10G/6×40G/2×100Gを確認。ref193はN77-M348XP-23Lを2 F4 ASIC各12ポートと記載、VDCガイドと不一致。後者の24ポート群を採用、物理ダイ対応未確定。",
+    "sha256": "26fb5bda270d1427d20a8cf6e9828e935f177b2c20222de07ef3dfbdff400581"
   },
   "fig-nexus-89": {
     "review_status": "edited_against_repository",
@@ -786,7 +789,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref288 Interface Allocation, Tables 8/10/14でF312FQ 6×2×40G、F312CK 12×1×100G、F348XP 6×8×10G確認。全revisionの物理パッケージ数の独立検証は残る。"
+    "quantitative_note": "ref288 Interface Allocation, Tables 8/10/14でF312FQ 6×2×40G、F312CK 12×1×100G、F348XP 6×8×10G確認。全revisionの物理パッケージ数の独立検証は残る。",
+    "sha256": "b343ec9cf60d673ac4c157d64ce12bf09fd02110f3368d2c63f9560399922969"
   },
   "fig-nexus-90": {
     "review_status": "edited_against_repository",
@@ -794,7 +798,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref289 Supervisors表でSup1 2 core/1.66GHz/8GB、Sup2 4/2.13/12、Sup2E 8（dual quad）/2.13/32、Sup3E 8 Broadwell DE/2.0/64。ref290 Table 2でSup2/2E確認。待機Supと合算しない。"
+    "quantitative_note": "ref289 Supervisors表でSup1 2 core/1.66GHz/8GB、Sup2 4/2.13/12、Sup2E 8（dual quad）/2.13/32、Sup3E 8 Broadwell DE/2.0/64。ref290 Table 2でSup2/2E確認。待機Supと合算しない。",
+    "sha256": "913b3a21f318b105a61d9da6d99544d15a5a2d258662cab7670991cadd9fc5b0"
   },
   "fig-nexus-103": {
     "review_status": "edited_against_repository",
@@ -810,7 +815,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref326 slide 33/34原画像でF2e/F3の60/148Mpps（L2とL3個別）、4×10G/8×10G・2×40G・1×100G、MAC 16K/64K、FIB 32K/16Kと64K/32K、CL 16K/16Kを確認。module FIB同値、MAC/CL合算は特定設定。ref329取得タイムアウト、代替一次資料ref326。コード名自体の独立同定は別工程。"
+    "quantitative_note": "ref326 slide 33/34原画像でF2e/F3の60/148Mpps（L2とL3個別）、4×10G/8×10G・2×40G・1×100G、MAC 16K/64K、FIB 32K/16Kと64K/32K、CL 16K/16Kを確認。module FIB同値、MAC/CL合算は特定設定。ref329取得タイムアウト、代替一次資料ref326。コード名自体の独立同定は別工程。",
+    "sha256": "6aa99c5278e089c3e96df79f66d7d40159f040d9ea4b1fcbd70c6db7e5612adf"
   },
   "fig-nexus-83": {
     "review_status": "edited_against_repository",
