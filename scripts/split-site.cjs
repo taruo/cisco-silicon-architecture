@@ -6,30 +6,30 @@ function generate(full) {
  ["history/index.html","技術史・転送アーキテクチャ","part-history"],
  ["products.html","製品別ハードウェアアーキテクチャ","part-products"],
  ["lan-switching/index.html","キャンパス／LANスイッチ","campus"],
- ["lan-switching/classic.html","初期固定型・Catalyst 2000 / 3000・HULC","cat-legacy"],
+ ["lan-switching/classic.html","Catalyst 2000 / 3000（初期固定型）","cat-legacy"],
  ["lan-switching/4500.html","Catalyst 4000 / 4500","cat4500"],
  ["lan-switching/5000.html","Catalyst 5000 / 5500","cat5000-series"],
  ["lan-switching/6500.html","Catalyst 6500 / 7600","cat6500"],
- ["lan-switching/9000.html","Catalyst 9000 スイッチ","cat9000"],
+ ["lan-switching/9000.html","Catalyst 9000（9200〜9600・IE）","cat9000"],
  ["data-center/index.html","データセンタースイッチ","datacenter"],
  ["data-center/fex.html","Nexus 2000 FEX","dc-fex"],
  ["data-center/fixed.html","Nexus 3000 / 5000 / 5600 / 6000","dc-fixed"],
  ["data-center/7000.html","Nexus 7000 / 7700","dc7k"],
  ["data-center/9000.html","Nexus 9000 / 9800","dc9k"],
  ["enterprise-wan/index.html","企業向けWANルータ","enterprise"],
- ["enterprise-wan/legacy.html","Cisco 7000 / 7500 / 7200 / 7304","ent-legacy"],
+ ["enterprise-wan/legacy.html","Cisco 7000 / 7200 / 7304 / 7500","ent-legacy"],
  ["enterprise-wan/isr.html","ISR G1 / G2 / 4000・Catalyst 8200 / 8300","ent-isr"],
- ["enterprise-wan/asr1000.html","ASR 1000・Catalyst 8500","ent-asr"],
+ ["enterprise-wan/asr1000.html","ASR 1000・Catalyst 8500・8000 Secure Routers","ent-asr"],
  ["service-provider/index.html","通信事業者向けルータ","carrier"],
  ["service-provider/10000.html","Cisco 10000 / uBR10012","sp-pxf"],
  ["service-provider/gsr.html","Cisco 12000 / GSR","sp-core"],
  ["service-provider/crs.html","Cisco CRS","crs"],
- ["service-provider/ncs.html","NCS 5500 / 5700","ncs55"],
+ ["service-provider/ncs.html","Cisco NCS 5500 / 5700","ncs55"],
  ["service-provider/cisco8000.html","Cisco 8000","cisco8000"],
- ["service-provider/access.html","ME / ASR 900 / 920","sp-access"],
- ["service-provider/asr9000.html","ASR 9000","sp-asr9k"],
- ["security/index.html","セキュリティ製品：FWSM / ASA / Firepower","security"],
- ["wireless/index.html","無線LAN：WLC / Aironet / Meraki","wireless"],
+ ["service-provider/access.html","Cisco ME / ASR 900 / 920","sp-access"],
+ ["service-provider/asr9000.html","Cisco ASR 9000","sp-asr9k"],
+ ["security/index.html","セキュリティアプライアンス","security"],
+ ["wireless/index.html","無線LAN（WLC / AP）","wireless"],
  ["silicon/index.html","共通シリコン技術","part-technology"],
  ["silicon/earl.html","EARL・PFC・DFC","tech-earl"],
  ["silicon/qfp.html","QFP・CPP・PXF","tech-qfp"],
@@ -116,7 +116,7 @@ function generate(full) {
  const fieldDescriptions=["固定型・集中型・分散型、UADPとSilicon One。","FEX、低遅延・深いバッファ、Cloud Scale・ファブリック。","CPU転送、PXF・QFP、暗号・サービス処理。","アクセス・サービスエッジ・大容量コア。","状態管理、フロー検査、暗号・オフロード。","APのMAC/PHY、WLC、RF監視・クラウド管理。"];
  const pageLinks=(path,rows)=>rows.map(([p,t])=>link(path,p,t)).join("");
  const anchorLink=(path,id,label)=>{assert(owners.has(id),"navigation anchor "+id);const dest=owners.get(id);return '<a href="'+(dest===path?"":relative(path,dest))+'#'+esc(id)+'">'+esc(label)+'</a>'};
- const directory=path=>'<section class="panel productdirectory"><h2>用途別の製品一覧</h2><p>各分野の入口で設計の全体像を、個別ページで機種・ASIC・基板の詳細を確認できます。ブランドではなく用途で分類しています。</p><div class="portalgrid">'+fieldDirs.map((dir,i)=>{const pp=plan.filter(x=>x[0].startsWith(dir+"/"));const first=pp[0];const sections=dir==="security"?[["FWSM","fwsm"],["ASA / Firepower","asa"],["Secure Firewall","secure-fw-modern"]]:dir==="wireless"?[["WLC","wlc"],["Aironet","aironet"],["CleanAir / Catalyst AP","rf"],["Meraki / Airespace","meraki"]]:dir==="lan-switching"?[["Cisco C9350 シリーズ","c9350-product"],["Cisco C9550 シリーズ","c9550-product"],["Cisco C9610 シリーズ","c9610-product"]]:[];return '<div class="portalcard"><h3>'+link(path,first[0],first[1])+'</h3><p>'+esc(fieldDescriptions[i])+'</p>'+pageLinks(path,pp.slice(1))+sections.map(([name,id])=>anchorLink(path,id,name)).join("")+'</div>'}).join("")+'</div></section>';
+ const directory=path=>'<section class="panel productdirectory"><h2>用途別の製品一覧</h2><p>各分野の入口で設計の全体像を、個別ページで機種・ASIC・基板の詳細を確認できます。ブランドではなく用途で分類しています。</p><div class="portalgrid">'+fieldDirs.map((dir,i)=>{const pp=plan.filter(x=>x[0].startsWith(dir+"/"));const first=pp[0];const spOrder=["service-provider/access.html","service-provider/10000.html","service-provider/asr9000.html","service-provider/gsr.html","service-provider/crs.html","service-provider/ncs.html","service-provider/cisco8000.html"];const children=dir==="service-provider"?pp.slice(1).sort((a,b)=>spOrder.indexOf(a[0])-spOrder.indexOf(b[0])):pp.slice(1);const sections=dir==="security"?[["FWSM","fwsm"],["ASA / Firepower","asa"],["Secure Firewall","secure-fw-modern"]]:dir==="wireless"?[["WLC","wlc"],["Aironet AP","aironet"],["Catalyst / Cisco Wireless AP","rf"],["Meraki","meraki"]]:dir==="lan-switching"?[["Cisco C9350 シリーズ","c9350-product"],["Cisco C9550 シリーズ","c9550-product"],["Cisco C9610 シリーズ","c9610-product"]]:[];return '<div class="portalcard"><h3>'+link(path,first[0],first[1])+'</h3><p>'+esc(fieldDescriptions[i])+'</p>'+pageLinks(path,children)+sections.map(([name,id])=>anchorLink(path,id,name)).join("")+'</div>'}).join("")+'</div></section>';
  const portal=path=>'<section class="panel"><h2>調べたい内容から選ぶ</h2><div class="portalgrid">'+[["products.html","製品から探す","全6分野の製品一覧。"],["history/index.html","転送の仕組み・技術史","基本構造、年表、アーキテクチャ比較。"],["silicon/index.html","シリコン技術から探す","共通ASICアーキテクチャ、検索・バッファ。"],["reference/codenames.html","開発コード・型番から探す","名称・機種・キーワードの横断検索。"],["reference/components.html","機種と内部部品の関係","採用関係・根拠の台帳。"],["reference/diagrams.html","図から探す","構成図・比較グラフの索引。"]].map(([url,title,desc])=>'<div class="portalcard"><h3>'+link(path,url,title)+'</h3><p>'+esc(desc)+'</p></div>').join("")+'</div></section><section class="panel"><h2>製品分野</h2><nav aria-label="製品分野">'+fieldDirs.map(dir=>{const p=plan.find(x=>x[0]===dir+"/index.html");return link(path,p[0],p[1])}).join("")+'</nav><p>'+link(path,"products.html","全製品ページの一覧")+'</p></section><section class="panel"><h2>資料の利用</h2><p>'+link(path,"about.html","調査方法・根拠の読み方")+' ／ '+link(path,"reference/coverage.html","収録範囲")+' ／ '+link(path,"reference/sources.html","参照資料")+' ／ '+link(path,"full.html","全章一括版（オフライン閲覧用）")+'</p></section>';
  const pageToc=(path,raw)=>{const found=[...raw.matchAll(/<section\b[^>]*id="([^"]+)"[^>]*>\s*<h5[^>]*>([\s\S]*?)<\/h5>/g)].filter(m=>owners.get(m[1])===path);if(found.length<2)return "";return '<details class="panel localtoc"><summary>このページの目次（'+found.length+'節）</summary><ul>'+found.map(m=>'<li>'+anchorLink(path,m[1],m[2].replace(/<[^>]+>/g,"").replace(/&amp;/g,"&"))+'</li>').join("")+'</ul></details>'};
  const techLinks={"lan-switching/index.html":[["EARL・PFC・DFC","earl-architecture"],["K系列","other-k"],["UADP","uadp"],["Silicon One","silicon-one"]],"data-center/index.html":[["Cloud Scale","cloud-scale-architecture"],["XGS / DNX","merchant-architecture"],["Silicon One","silicon-one"]],"enterprise-wan/index.html":[["PXF / QFP / CPP","qfp-architecture"],["暗号","crypto-placement"]],"service-provider/index.html":[["SPP","other-spp"],["商用DNX","merchant-dnx"],["Silicon One","silicon-one"]],"security/index.html":[["暗号・認証","crypto-validation"]],"wireless/index.html":[["QFP / CPP","qfp-architecture"],["暗号処理","crypto-placement"]],"silicon/earl.html":[["Catalyst 5000","cat5000"],["Catalyst 6500","6500"]],"silicon/uadp.html":[["Catalyst 9200","cat9k-access"],["Catalyst 9300","cat9k-stack"],["Catalyst 9400","cat9k-modular"]],"silicon/silicon-one.html":[["Cisco C9350 シリーズ","c9350-product"],["Cisco C9550 シリーズ","c9550-product"],["Cisco C9610 シリーズ","c9610-product"],["Nexus","nexus-silicon-one"],["Cisco 8000","cisco8000"]],"silicon/qfp.html":[["ASR1000","asr"],["Catalyst 8500","8500"],["Cisco 10000","router10000"],["WLC","wlc"]],"silicon/cloud-scale.html":[["Nexus 9000","nexus"],["Nexus 9500 LC/FM","nexus95-lc"]],"silicon/merchant.html":[["Nexus 3000","nexus3k-xgs"],["Nexus 3600","nexus3k-deep"],["NCS","ncs55"]],"silicon/other.html":[["Catalyst 4500","4500"],["HULC","hulc"],["CRS","crs"],["ASR 9000","asr9k"]],"silicon/crypto.html":[["セキュリティ","secure-fw-modern"],["Catalyst PHY","cat9k-phy-crypto"]],"silicon/optical.html":[["Cisco 8000","cisco8000"],["Silicon One","silicon-one"],["買収系譜","development-lineage"]],"silicon/peripherals.html":[["暗号・MACsec","crypto"],["ASR 9000 FPD","asr9k-fpd"],["Nexus 9000 EPLD","nexus9-epld"]]};
