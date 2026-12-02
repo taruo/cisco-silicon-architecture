@@ -1,0 +1,150 @@
+{
+  "section": "acacia-optical",
+  "title": "Acacia 光コヒーレントDSP・光トランシーバ",
+  "records": [
+    {
+      "id": "entry-2528",
+      "evidence": "official",
+      "name": "Acacia Meru (7nm)",
+      "classification": "400G コヒーレント光DSP ASIC",
+      "deployment": "400G QSFP-DD ZR / Bright 400G ZR+（RON）",
+      "description": "7nm CMOSの低消費電力コヒーレントDSP。OSFP / QSFP-DDプラガブルに収まり、ルータからDWDMへ直接収容するRouted Optical Networking（RON）を牽引。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref767\">[767]</a> <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-optical",
+      "caveat": false
+    },
+    {
+      "id": "entry-2529",
+      "evidence": "official",
+      "name": "Acacia Pico",
+      "classification": "100G / 200G コヒーレント光DSP ASIC",
+      "deployment": "CFP2-DCO / メトロ・アクセス光伝送",
+      "description": "CFP2-DCO向けに最適化された低消費電力コヒーレントDSP。シリコンフォトニクスPICと組み合わせてメトロ・リージョナル網へ展開。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref767\">[767]</a> <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-optical",
+      "caveat": false
+    },
+    {
+      "id": "entry-2530",
+      "evidence": "official",
+      "name": "Acacia Greylock (7nm)",
+      "classification": "800G コヒーレント光DSP ASIC",
+      "deployment": "800G マルチホール / DCI・メトロコア",
+      "description": "7nmプロセス、最大800Gbps単一波長対応のコヒーレントDSP。高次変調と柔軟なボーレート制御により長距離・大容量伝送を両立。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref767\">[767]</a> <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-optical",
+      "caveat": false
+    },
+    {
+      "id": "entry-2531",
+      "evidence": "official",
+      "name": "Acacia Jannu (5nm)",
+      "classification": "1.2T 140Gbaud コヒーレント光DSP ASIC",
+      "deployment": "Cisco NCS 1014 / CIM 8（Coherent Interconnect Module 8）",
+      "description": "5nm CMOS・140 Gbaud級のフラッグシップコヒーレントDSP。単一波長最大1.2 Tbps・C+Lバンドマルチホール伝送を実現し、3DシリコンフォトニクスPICと統合。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref767\">[767]</a> <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-optical",
+      "caveat": false
+    },
+    {
+      "id": "entry-2532",
+      "evidence": "official",
+      "name": "Acacia Delphi (4nm)",
+      "classification": "第9世代 800G ZR/ZR+ ＆ 400G ULH コヒーレントDSP ASIC",
+      "deployment": "800G QSFP-DD・OSFP ZR/ZR+ / DP04QSDD-ULH-A1",
+      "description": "4nmプロセスの第9世代コヒーレントDSP。131 Gbaud・相互運用PCS対応により800G ZR/ZR+および400G Ultra Long Haul（ULH）をプラガブルフォームファクタで実現。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref768\">[768]</a> <a class=\"ref\" href=\"#ref769\">[769]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-optical",
+      "caveat": false
+    },
+    {
+      "id": "entry-2533",
+      "evidence": "official",
+      "name": "Acacia Kibo (3nm)",
+      "classification": "1.6T PAM4（200G/lane）クライアント光DSP ASIC",
+      "deployment": "1.6T OSFP / 200G/lane AIバックエンド光トランシーバ",
+      "description": "3nmプロセスを採用した1.6T（8×200G PAM4）向けクライアント光DSP。102.4T / 51.2T AIファブリック（G300 / G302等）の224G世代SerDes光接続向けに設計。量産搭載モジュールの個別PID一覧は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-optical",
+      "caveat": true
+    },
+    {
+      "id": "entry-2534",
+      "evidence": "official",
+      "name": "Acacia Bright QSFP28 100ZR",
+      "classification": "0 dBm高出力・低消費電力 100GコヒーレントQSFP28",
+      "deployment": "エッジ / メトロアクセス / ROADM網 100G IPoDWDM",
+      "description": "OFC 2026発表。標準QSFP28スロット・6W未満の低消費電力ながら0 dBm高送信出力を実現。IEEE 802.3ct・ITU-T G.709.2準拠QPSKで無増幅P2P 160km〜ROADM網500kmに対応。内蔵自社DSPの固有名は公開概要非明記のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "index_category": "board",
+      "index_group": "tech-optical",
+      "caveat": true
+    },
+    {
+      "id": "entry-2535",
+      "evidence": "official",
+      "name": "DP04QSDD-ULH-A1 / DP04QSDD-LLH-A1",
+      "classification": "400G QSFP-DD ULH / LLH コヒーレント光モジュール",
+      "deployment": "長距離DWDMバックボーン / RON",
+      "description": "Acacia Delphi DSPを搭載する400G QSFP-DD Ultra Long Haul / Long Haulコヒーレントモジュール。従来の専用トランスポンダ領域だった長距離光伝送をルータのQSFP-DDポートへ統合。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a> <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "index_category": "board",
+      "index_group": "tech-optical",
+      "caveat": false
+    },
+    {
+      "id": "entry-2536",
+      "evidence": "official",
+      "name": "DP08QSDD / DP08SFP8（800G ZR / ZR+）",
+      "classification": "800G QSFP-DD ＆ OSFP コヒーレント光モジュール群",
+      "deployment": "単一スパンDCI・リージョナルDWDM RON",
+      "description": "DP08QSDD-ZRA/ZRB/LRB-A2およびDP08SFP8-ZRA/ZRB/LRB-A2。C/Lバンド・デュプレックスLC、OIF 800ZR（75/120km）およびOpenROADM/OpenZR+ PCS（800G/600G/400G, >1,000km）対応。PID表上に個別DSPコード名の明記がないため物理DSP断定は留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a>",
+      "index_category": "board",
+      "index_group": "tech-optical",
+      "caveat": true
+    },
+    {
+      "id": "entry-2537",
+      "evidence": "official",
+      "name": "OSFPR-800G-DR8 (RHS) / OSFP-800G-DR8 (IHS)",
+      "classification": "800GBASE-DR8 クライアントPAM4光モジュール（RHS / IHS）",
+      "deployment": "AIバックエンド / 液冷・空冷800Gスイッチ・NIC",
+      "description": "液冷スイッチやAI NIC（ConnectX-7 / BlueField-3等）向けのフラットトップRiding Heat Sink（RHS: OSFPR-800G-DR8）と、空冷スイッチ向けフィン一体型Integrated Heat Sink（IHS: OSFP-800G-DR8）を区別。500m SMF・2×400G/4×200G/8×100G分岐対応。内蔵PAM4 DSP発注型番は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a>",
+      "index_category": "board",
+      "index_group": "tech-optical",
+      "caveat": true
+    },
+    {
+      "id": "entry-2538",
+      "evidence": "official",
+      "name": "USFP (Ultra-Dense Small Form Factor Pluggable)",
+      "classification": "400G/lane 次世代高密度オープン光仕様",
+      "deployment": "次世代AIファブリック（Cisco / NVIDIA共同提案）",
+      "description": "2026年10月OCP Global SummitでCiscoとNVIDIAが共同提案した次世代高密度プラガブル光仕様。400G/lane時代のフロントパネル密度・放熱制約への対応を目的とする。商用製品PIDは未展開のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a> <a class=\"ref\" href=\"#ref754\">[754]</a>",
+      "index_category": "architecture",
+      "index_group": "tech-optical",
+      "caveat": true
+    },
+    {
+      "id": "entry-2539",
+      "evidence": "official",
+      "name": "Cisco NCS 1014 / CIM 8",
+      "classification": "2RU モジュラー光トランスポンダ（1.2T/波長）",
+      "deployment": "長距離・メトロ・DCI DWDM伝送",
+      "description": "2RU筐体に最大4枚のCIM 8（Acacia Jannu 5nm 1.2T DSP搭載）を収容し、最大4.8 Tbps（2.4 Tbps×2系統）のC+Lバンド光伝送を実現。Silicon One転送ASICとは別系統の光伝送エンジン。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref767\">[767]</a>",
+      "index_category": "board",
+      "index_group": "tech-optical",
+      "caveat": false
+    }
+  ]
+}

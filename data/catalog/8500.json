@@ -109,6 +109,54 @@
       "index_category": "other",
       "index_group": "enterprise",
       "caveat": true
+    },
+    {
+      "id": "entry-2518",
+      "evidence": "official",
+      "name": "Cisco Secure Networking Processor (SNP)",
+      "classification": "WAN・暗号・AI/ML統合カスタムSoC",
+      "deployment": "Cisco 8100〜8400 Series Secure Routers (G2)",
+      "description": "Cisco自社設計SoC。インライン暗号化、耐量子暗号（PQC）レディ、AI/ML脅威応答アクセラレータ、DPI/NGFWオフロード、1G〜25G I/Oを統合。製造プロセスおよび内部ダイコード名は公式非公開のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref756\">[756]</a>",
+      "index_category": "silicon",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2519",
+      "evidence": "official",
+      "name": "C8100〜C8400 Series Secure Routers (G2)",
+      "classification": "SNP搭載 第2世代セキュアルータ群",
+      "deployment": "ブランチ・WANアグリゲーション（IOS XE / 一部MX OS）",
+      "description": "SNP搭載のC8130〜8161-G2、C8231・8235-E-G2（1×NIMモジュラー）、C8255-G2、C8335〜8375-E-G2、C8455・8475-G2（32/64GB DRAM・64GB M.2拡張可）。C-NIM-WAN-2X/4S（256-bit WAN MACsec）および一部-MX（Meraki管理）モデルを展開。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref756\">[756]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2520",
+      "evidence": "official",
+      "name": "C8550-G2 / C8570-G2",
+      "classification": "QFP 3.0搭載 1RU G2セキュアルータ",
+      "deployment": "Cisco 8500 Series Secure Routers（IOS XE）",
+      "description": "8100〜8400 G2（SNP搭載）と異なり第3世代QFP 3.0（1基）・32/64GB DRAM・480GB SSD・PQCレディを搭載。C8550-G2は12×10G（115G転送）、C8570-G2は12×10G＋2×40G＋2×40/100G（190G転送）。C8500無印とのQFP 3.0リビジョン同一性は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref758\">[758]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2521",
+      "evidence": "official",
+      "name": "C8650-G2",
+      "classification": "QFP 3.0搭載 3RU G2セキュアルータ",
+      "deployment": "Cisco 8600 Series Secure Routers（IOS XE）",
+      "description": "QFP 3.0搭載の3RU DC/エッジ向けセキュアルータ。20×1/10G SFP+＋6×40/100G QSFP28、64GB DRAM、480GB SSD、32GB eUSB bootflash、PQCレディ・ハードウェアMACsec統合。Silicon One Q200搭載のCisco 8608（IOS XR）とは別系統。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref757\">[757]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }

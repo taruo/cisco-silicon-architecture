@@ -373,6 +373,18 @@
       "index_category": "diagnostic",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2527",
+      "evidence": "official",
+      "name": "CW9800L / wncd インスタンス構成",
+      "classification": "ワイヤレスコントローラ・制御プロセス構成",
+      "deployment": "Catalyst CW9800L / CW9800M / CW9800H1・H2",
+      "description": "CW9800LはIntel Ice Lake-D LCC（8コア2GHz）・32GB DRAM・32GB pSLC eMMCを搭載。第5層制御プロセスwncdの稼働インスタンス数はC9800-L/CW9800L=1、CW9800M=5、CW9800H1/H2=8。CW9800H1/H2のfully programmable multicore network processor（80G/80Mb TCAM）のQFP世代名・物理ダイコードは非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref764\">[764]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }

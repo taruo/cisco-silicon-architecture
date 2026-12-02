@@ -1,0 +1,126 @@
+{
+  "section": "board-peripherals",
+  "title": "基板周辺LSI・補助チップ体系（TAm / IOFPGA / PHY / KBP / BMC / DPLL）",
+  "records": [
+    {
+      "id": "entry-2540",
+      "evidence": "official",
+      "name": "TAm / ACT2 (Trust Anchor Module)",
+      "classification": "ハードウェアセキュリティ・Root of Trustチップ",
+      "deployment": "Catalyst 9000 / Nexus 9000 / Cisco 8000 / Secure Firewall等",
+      "description": "IEEE 802.1AR SUDI（Secure Unique Device Identifier）鍵の改ざん防止格納、セキュアブート検証、および物理エントロピー源を担う専用セキュリティチップ。NIST ESV #E4でTAm 2.0上のCisco TRNG Core（CTC）が検証済み。ファウンドリ詳細は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref770\">[770]</a> <a class=\"ref\" href=\"#ref771\">[771]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-peripherals",
+      "caveat": true
+    },
+    {
+      "id": "entry-2541",
+      "evidence": "official",
+      "name": "IOFPGA / MIFPGA / CPLD",
+      "classification": "基板制御・メディアI/Fプログラマブルロジック",
+      "deployment": "Catalyst / Nexus / ASR / Cisco 8000 / Firewall全般",
+      "description": "電源シーケンス、OIR（活線挿抜）、トランシーバI2C/SFPケージ管理（MIFPGA）、Watchdog、LED・リセット制御を担う補助FPGA/CPLD群。NX-OSのEPLDやIOS XRのFPDとして版数管理される。各SKUの外販ベンダー発注型番は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref770\">[770]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-peripherals",
+      "caveat": true
+    },
+    {
+      "id": "entry-2542",
+      "evidence": "official",
+      "name": "External PHY / Retimer / Gearbox",
+      "classification": "物理層インターフェース・信号等化・速度変換LSI",
+      "deployment": "マルチギガ対応スイッチ / 100G・400G・800Gポート基板",
+      "description": "転送ASICのSerDesとフロントパネルポート間で速度変換（Gearbox）、長配線損失補償（Retimer）、銅線mGig変調、および一部外付けMACsec暗号化を実行。個別の商用ベンダー型番は機種・基板リビジョンごとに異なるため一括断定は留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a> <a class=\"ref\" href=\"#ref754\">[754]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-peripherals",
+      "caveat": true
+    },
+    {
+      "id": "entry-2543",
+      "evidence": "official",
+      "name": "KBP / External TCAM",
+      "classification": "外部高速検索コプロセッサ",
+      "deployment": "ASR 9000 (-SE) / NCS 5500・5700 (-SE) / ハイエンドルータ",
+      "description": "NPU/転送ASICの内蔵テーブルを超える大規模BGPフルルート（数M経路）や多段ACL/QoS分類を並列検索する外部Knowledge-Based Processor / eTCAM。個別ベンダー発注サフィックスは非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-peripherals",
+      "caveat": true
+    },
+    {
+      "id": "entry-2544",
+      "evidence": "official",
+      "name": "RLDRAM / QDR-IV SRAM / HBM2E・HBM3",
+      "classification": "外部テーブル・深層パケットバッファメモリ体系",
+      "deployment": "NPU搭載ルータ / Silicon One Q・P・K系列 / Cloud Scale H2R",
+      "description": "低遅延ランダムアクセス用のRLDRAM / QDR SRAM（統計・テーブル・パケット記述子）と、シリコンインターポーザ経由の超広帯域HBM2E/HBM3（VOQ深層パケットバッファ）を用途別に使い分ける外部メモリ階層。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a> <a class=\"ref\" href=\"#ref754\">[754]</a>",
+      "index_category": "function",
+      "index_group": "tech-peripherals",
+      "caveat": false
+    },
+    {
+      "id": "entry-2545",
+      "evidence": "official",
+      "name": "PoE+ / UPOE+ MCU（PSEコントローラ）",
+      "classification": "独立給電制御マイコン（IEEE 802.3at / 802.3bt）",
+      "deployment": "Catalyst 9200 / 9300 / 9400 / C9350 / IEスイッチ",
+      "description": "最大60W（UPOE）/ 90W（UPOE+）の給電ネゴシエーションと電力予算管理をメインCPUから独立して実行し、IOS XE再起動中も給電を維持するPerpetual PoEを支える専用PSEコントローラ。個別MCU型番は基板SKU依存のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref761\">[761]</a> <a class=\"ref\" href=\"#ref762\">[762]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-peripherals",
+      "caveat": true
+    },
+    {
+      "id": "entry-2546",
+      "evidence": "official",
+      "name": "BMC（ASPEED AST2500 / AST2600系）",
+      "classification": "帯域外管理コントローラ（CIMC / BMC）",
+      "deployment": "UCS / Secure Firewall / FMC x800 / 大型モジュラー機",
+      "description": "メインCPU停止時でも電源制御・温度/ファン監視・SEL（System Event Log）・Serial over LAN（SoL）を提供する独立管理SoC。機種ごとの個別AST世代・リビジョン対応は個別仕様確認を要するため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref760\">[760]</a> <a class=\"ref\" href=\"#ref759\">[759]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-peripherals",
+      "caveat": true
+    },
+    {
+      "id": "entry-2547",
+      "evidence": "official",
+      "name": "EOBC (Ethernet Out-of-Band Channel)",
+      "classification": "シャーシ内制御・IPC通信バス",
+      "deployment": "Catalyst 6500 / Nexus 7000・9500 / ASR 9000 / NCS 5500・5700",
+      "description": "データプレーンファブリックとは物理的に分離されたシャーシ内専用Ethernet制御バス。Supervisor/RPとラインカード間のルーティングテーブル配布、キープアライブ、統計・NetFlowエクスポート通信を担う。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a> <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "architecture",
+      "index_group": "tech-peripherals",
+      "caveat": false
+    },
+    {
+      "id": "entry-2548",
+      "evidence": "official",
+      "name": "DPLL / Timing IC（SyncE / IEEE 1588 PTP）",
+      "classification": "高精度周波数・時刻同期クロックLSI",
+      "deployment": "Cisco 8010 / 8800 / Nexus N93400LD-H1・N9332D-H2R / ASR 9000",
+      "description": "ITU-T G.8262 SyncEおよびG.8273.2 Class C IEEE 1588 PTPの高精度時刻同期を実現するため、BITS / 1PPS / 10MHz基準クロックのジッタ・ワンダを除去してSerDesへ供給する専用DPLL。外販ベンダー型番は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a> <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "silicon",
+      "index_group": "tech-peripherals",
+      "caveat": true
+    },
+    {
+      "id": "entry-2549",
+      "evidence": "official",
+      "name": "Fail-to-Wire (FTW) 物理バイパスリレー",
+      "classification": "ハードウェアフェイルオープン保護回路",
+      "deployment": "Secure Firewall 1000 / 3100 / 4200 / Firepowerインライン構成",
+      "description": "電源断やWatchdogタイムアウト検知時に物理的な電気/光リレーが即座に切り替わり、インラインペアポート間を直結して通信断を防ぐハードウェアバイパス機構。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref759\">[759]</a> <a class=\"ref\" href=\"#ref765\">[765]</a>",
+      "index_category": "function",
+      "index_group": "tech-peripherals",
+      "caveat": false
+    }
+  ]
+}

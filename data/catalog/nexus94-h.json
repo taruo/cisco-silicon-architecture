@@ -116,11 +116,35 @@
       "name": "N9332D-H2R",
       "classification": "固定型スイッチ",
       "deployment": "9300-H",
-      "description": "32×400G、12.8T、80MBオンチップ＋8GB HBM。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref307\">[307]</a>",
+      "description": "32×400G QSFP-DD、25.6 Tbps 双方向（12.8T FD / 4.98 Bpps）、80MBオンチップ＋8GB HBM。全32ポート128/256-bit AES MACsec、Class C IEEE 1588 PTP＋SyncE対応。CPUベンダーSKU・ダイパッケージサフィックスは非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref307\">[307]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
       "index_category": "board",
       "index_group": "datacenter",
-      "caveat": false
+      "caveat": true
+    },
+    {
+      "id": "entry-2504",
+      "evidence": "official",
+      "name": "N9K-C9364C-H1 / LS6400H1",
+      "classification": "固定型スイッチ・Cloud Scale H1 ASIC",
+      "deployment": "Nexus 9300-H1",
+      "description": "2RU・64×100G QSFP28（12.8 Tbps）。単一ダイ2スライス構成のCisco Cloud Scale LS6400H1を搭載（Silicon Oneではない）。40MBオンダイパケットバッファ（AFD/DPP/RoCEv2/ECN/PFC）、4コアCPU、末尾16ポート（49〜64）ワイヤレートMACsec対応。4コアCPUの個別ベンダー型番は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2505",
+      "evidence": "official",
+      "name": "N9K-C93400LD-H1",
+      "classification": "固定型スイッチ（Cloud Scale H1世代）",
+      "deployment": "Nexus 9300-H1",
+      "description": "1RU・48×50G SFP56＋4×400G QSFP-DD（全ポートMACsec）、最大8 Tbps（モードにより6.4T）、40MBオンダイバッファ、Nexus 9000固定スイッチ初のClass C IEEE 1588 PTP＋SyncE対応。Cisco Cloud Scale採用（Silicon Oneではない）。4コアCPU・32/64GB DRAM・128GB SSD。CPUベンダーSKUおよびダイサフィックスは非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
     }
   ]
 }

@@ -85,6 +85,66 @@
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": false
+    },
+    {
+      "id": "entry-2506",
+      "evidence": "official",
+      "name": "N9364F-SG3",
+      "classification": "102.4T 固定型AIスイッチ",
+      "deployment": "Nexus 9300（G300）",
+      "description": "Silicon One G300（102.4 Tbps）を単一搭載し64×1.6T OSFPを収容。2U直接液冷モデル（-L/-EA）と3U空冷モデル（-RL/-EB）を展開。UEC・共有バッファ・NX-OS/SONiC対応。NVIDIA Spectrum-4/6採用のN9100系列とは別系統。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref754\">[754]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-2507",
+      "evidence": "official",
+      "name": "N9364E-SG2X",
+      "classification": "64×800G LPO対応固定型スイッチ",
+      "deployment": "Nexus 9300（G200_X）",
+      "description": "5nm Silicon One G200系列（文書上G200_X NPU表記、51.2T FD / 256MBオンダイバッファ）を搭載する2RU 64×800Gスイッチ。800GbE OSFP Linear Pluggable Optics（LPO）に対応。G200無印とのマスク差詳細は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2508",
+      "evidence": "official",
+      "name": "N9300-SE1（N9336C / 9348Y12C / 9396Y12C / 9396T12C-SE1）",
+      "classification": "E100搭載 非DPU 固定型ToR系列",
+      "deployment": "Nexus 9300-SE1",
+      "description": "Silicon One E100搭載の非DPU ToRスイッチ群。N9336C-SE1（1RU 36×100G / 7.2T）、N9348Y12C-SE1（1RU 48×25/50G＋12×100G / 5.6T、公式概要でErbium-lite記載）、N9396Y12C-SE1（2RU 9.6T全ポートMACsec）、N9396T12C-SE1（2RU 96×10GBASE-T / 4.2T）。制御CPU詳細型番は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref753\">[753]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2509",
+      "evidence": "official",
+      "name": "N9324C-SE1U / N9348Y2C6D-SE1U",
+      "classification": "Smart Switch（E100 ＋ AMD Pensando DPU）",
+      "deployment": "Nexus 9300 Smart Switch",
+      "description": "Silicon One E100とAMD Pensando DPU（N9324C-SE1UはElba×4、N9348Y2C6D-SE1UはGiglio）を統合した1RU Smart Switch。L2/L3転送とステートフルセキュリティ・Hypershield処理を分離実行。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-2510",
+      "evidence": "official",
+      "name": "S1HAL",
+      "classification": "NX-OS Silicon One HALデーモン（診断・制御識別）",
+      "deployment": "Silicon One搭載Nexus 9000（NX-OS）",
+      "description": "Ciscoセキュリティアドバイザリ（CVE-2026-20212）等で確認されたNX-OS上のSilicon One Hardware Abstraction Layerプロセス。物理ASIC名ではなくソフトウェア層識別子。ACIモードおよび非Silicon One機は非該当。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "index_category": "diagnostic",
+      "index_group": "datacenter",
+      "caveat": false
     }
   ]
 }

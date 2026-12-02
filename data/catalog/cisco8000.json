@@ -253,6 +253,90 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
+    },
+    {
+      "id": "entry-2511",
+      "evidence": "official",
+      "name": "Cisco 8132 / 8133",
+      "classification": "102.4T 固定型AIスイッチ（G300）",
+      "deployment": "Cisco 8100（AIファブリック）",
+      "description": "Silicon One G300（102.4 Tbps FD）と64×1.6T OSFPを搭載する固定型AIスイッチ。8132は2RU直接液冷、8133は3RU空冷。NX-OS / SONiC対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref754\">[754]</a> <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-2512",
+      "evidence": "official",
+      "name": "Cisco 8223（8223-64E-M / 64EF-M / -MO）",
+      "classification": "51.2T 固定型Scale-Acrossルータ（P200）",
+      "deployment": "Cisco 8200（DCI / 分散AI）",
+      "description": "Silicon One P200（51.2 Tbps FD・HBMディープバッファ）と64×800G（QSFP-DD / OSFP）を搭載する3RU固定型ルータ。IOS XR（-M）とSONiC（-MO）に両対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-2513",
+      "evidence": "official",
+      "name": "Cisco 8404 / 8711-32FH-M / 8712-MOD-M",
+      "classification": "K100 / P100搭載エッジ・メトロルータ",
+      "deployment": "Cisco 8400 / 8700",
+      "description": "8404は奥行295mm前面アクセス4RU筐体にK100（4.8T NPU＋MPA各0.8T）を統合。8711-32FH-Mは1RU 12.8T（P100）、8712-MOD-Mは2RU 6.4T（K100＋4×1.6T MPAベイ）を搭載。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-2514",
+      "evidence": "official",
+      "name": "Cisco 8010 Series（8011-16G8X / 12G12X4Y / 4G24Y4H-I / 32Y8L2H2FH）",
+      "classification": "A100搭載 1RU固定型アクセス・CSGルータ",
+      "deployment": "Cisco 8010（IOS XR）",
+      "description": "Silicon One A100を搭載するSmall/Medium/Large Density 1RU固定型ルータ群。Class C PTP（G.8273.2）・ラインレートMACsec/IPsec・屋外キャビネット向けI-Tempモデルを展開。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-2515",
+      "evidence": "official",
+      "name": "Cisco 8608",
+      "classification": "Q200搭載 7RU集中型モジュラールータ",
+      "deployment": "Cisco 8600（IOS XR）",
+      "description": "Silicon One Q200（12.8T・HBMディープバッファ）ベースの冗長スイッチカードと最大8基のMPAを収容する7RU集中型モジュラールータ。QFP 3.0搭載のIOS XE機Cisco 8600 Series Secure Routers（C8650-G2）とは別系統。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref755\">[755]</a> <a class=\"ref\" href=\"#ref757\">[757]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
+    },
+    {
+      "id": "entry-2516",
+      "evidence": "official",
+      "name": "88-LC1-48Y8H-EM / 88-LC1-16H16F-EM",
+      "classification": "K100搭載 第3世代サービスエッジLC",
+      "deployment": "Cisco 8800（8800-RP2 + FC1）",
+      "description": "Silicon One K100ベースの4.8T（48×SFP28＋8×100G＋8×400G）および9.6T（16×400G＋8×200G＋16×100G）ラインカード。全ポートMACsec・Class C PTP対応。P100 LCと共存可、Q200 LCとは共存不可。カード内K100物理ダイ個数は公開サマリー未明記のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2517",
+      "evidence": "official",
+      "name": "8122X-64EF-O",
+      "classification": "G200 / G200X搭載 2RU 64×800G OSFP800スイッチ",
+      "deployment": "Cisco 8100（SONiC / IOS XR）",
+      "description": "5nm Silicon One G200/G200X（51.2 Tbps）と64×800G OSFP800ポートを搭載する2RU固定機。ブレークアウトで最大128×400G、オープンOS SONiCに対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref755\">[755]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": false
     }
   ]
 }
