@@ -5,7 +5,7 @@
 
 ## 次回着手
 
-**V02第1回: 代表公開ページ・旧アンカー・検索・折りたたみ・印刷・オフラインのブラウザ検証を進める。E09で現行版・保守案ともref732への同一ページ内hash移動が失敗した原因を優先切り分け（実クリック、初期URL、hashchange、scroll-behavior、最終位置、ブラウザ幅）。E09完了。E11の全主張根拠監査を継続し、E10はE11等の後。**
+**V02第1回: 作業ブランチ `research/v02-browser-check-20261202` の [診断run 46829828424](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46829828424) を確認。`research/BROWSER-NAVIGATION-20261202.json` のref732直接/同一ページhash/実クリック/scroll-behavior:auto、モバイル・デスクトップの位置履歴と旧URLリダイレクトを分析。原因判定後必要な場合のみ修正し、公開サイト・印刷実物等を別途確認。E09完了。E11継続、E10はE11等の後。**
 
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし30図。図全体の原典・ブラウザ目視は別工程。
 
@@ -91,7 +91,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
 | V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号・旧WANで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
-| V02 | P2 | PARTIAL | 代表ブラウザ・旧アンカー・検索・折りたたみ・印刷・オフラインを確認。E09の直接アンカー3/3、同一ページhash2/3、検索・印刷media・file://検査を継承。ref732の既存問題または試験不備を優先切り分け。実機Safari・目視・印刷実物は未検証 | [E09描画試験](FULL-RENDER-20261202.md) |
+| V02 | P2 | PARTIAL | 代表ブラウザ・旧アンカー・検索・折りたたみ・印刷・オフラインを確認。E09の直接アンカー3/3、同一ページhash2/3、検索・印刷media・file://検査を継承。ref732の既存問題または試験不備を優先切り分け。実機Safari・目視・印刷実物は未検証 | [E09描画試験](FULL-RENDER-20261202.md)・[診断run](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46829828424) |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
 
@@ -202,3 +202,5 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: E09第3回試験結果確認。Chrome 158.0.8127.88、390×844、4倍CPU throttle、交互5回。初回案はDCL 1537.3→580.9ms、load 2919.1→1046ms、FCP 268→200ms、DOM52,447・検索1,523記録維持。DOPPLER/QFP/解除2フレーム183.9/138.2/309.3→161.4/20.4/28ms。ただし入力欄可視性は未検証、性能値は条件付き。直接アンカーfig-cat9k-120/ref732失敗（fig-asr-67成功）、window.find代理/print media/file://成功。run 46825351368の失敗を確認し初回案は不採用、JSONは試験ブランチbf2b3f9に保存。保守案9648a5aは.familyだけ遅延・:target存在時無効、索引/出典を除外。比較スクリプトに入力欄可視性・hashchange・findProxy必須を追加。run 46828680569開始、結果未確認。試験CSSはmain未統合。
 
 - 2026-12-02: E09第4回。保守案run 46828680569、生成/静的検証成功、ブラウザ比較は必須hash検査で失敗。現行/試験両方でref732同一ページ内移動失敗、直接3/3・hash2/3、検索欄可視性・file://・印刷media・window.find代理成功。load 3692.8→1660.3ms。描画遅延は不採用、PR #46の現行版維持。試験生データと再現スクリプトをmain保存。[採否記録](FULL-RENDER-20261202.md)。E09定義範囲完了、原因切り分けとブラウザ検証をV02に移管。
+
+- 2026-12-02: V02第1回着手。E09採否記録main ea0774bを再読込し、`research/v02-browser-check-20261202` にscripts/verify-browser.cjsを作成（2dd54a6）。Chrome mobile 390×844/desktop1280×900、4倍CPU throttle、3アンカーの直接/hash/実リンククリック/hash-autoの最終位置履歴、旧index URLからの移動・検索クエリ展開を比較。[run 46829828424](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46829828424) は開始済み、結果未確認。公開サイト実URLではなくローカルHTTPの生成済みHTMLを対象。印刷実物・実機Safari・目視未確認。mainの表示コード未変更。
