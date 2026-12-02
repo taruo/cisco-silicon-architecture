@@ -5,7 +5,7 @@
 
 ## 次回着手
 
-**V02第3回: 作業ブランチ `research/v02-public-print-20261202` の [公開・印刷試験run 46833963388](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46833963388) と `research/PUBLIC-PRINT-20261202.json` を確認。公開sitemap全URL・full・assetsのHTTP/ハッシュ一致、代表アンカー・検索、分割3ページの実PDF生成・抽出確認・折りたたみ復元を評価。成果をmain保存し、残る目視・Safari実機を明示。E11継続、E10はE11等の後。**
+**E11第1回（最新版棚卸し）: 全カタログ・出典・関係・図の機械監査を更新（V03連携）、根拠未到達・直接出典なし・留保不一致候補を抽出し、優先する主張群を定義して原本照合へ進む。機械監査は事実検証と区別。V02公開46/46一致・代表操作・印刷53頁確認済み、Safari実機・画面全章目視等はE10前の残件。**
 
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし30図。図全体の原典・ブラウザ目視は別工程。
 
@@ -91,7 +91,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
 | V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号・旧WANで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
-| V02 | P2 | PARTIAL | PR #47統合済み。全章版smooth無効化・reduced-motion対応、修正後42/42成功。公開サイト全URL/代表操作・印刷PDF試験中。目視・実機Safari未検証 | [診断記録](BROWSER-NAVIGATION-20261202.md)・[修正検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46830300491)・[公開・印刷試験](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46833963388) |
+| V02 | P2 | PARTIAL | PR #47統合、回帰42/42。公開46/46 HTTP200・SHA一致、代表操作5/5、印刷3章53頁生成・縮小目視・抽出・折りたたみ復元成功。実機Safari、代表画面全章横断目視、紙実物等は未検証 | [公開・印刷記録](PUBLIC-PRINT-20261202.md)・[診断記録](BROWSER-NAVIGATION-20261202.md) |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
 
@@ -210,3 +210,5 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: V02第2回、修正検証run 46830300491全工程成功、生成コミットd8212ce。Chrome 158.0.8127.36、390×844/1280×900、4倍CPU throttle。fresh/direct/hash/link/hash-auto各3件、分割/旧URL4件、検索結果からentry-1075展開、file://ref732各1件、両幅42/42成功、pageerror0。全章版のsmooth無効化を採用し、分割版通常時smooth維持、reduced-motion対応。公開サイト・印刷実物・目視・Safari実機はV02残件。
 
 - 2026-12-02: V02第2回続き。PR #47最終CI 46833784961成功、main squash 88f6544、main台帳確認。第3回用branch `research/v02-public-print-20261202` にscripts/verify-public-print.cjs (f360a5e) を作成。sitemap全URL・full/2 assetsのHTTP status/SHA256、代表公開アンカー/検索・カタログ展開、ローカル分割版3ページのPDF生成・pdfinfo/pdftotext/折りたたみ復元・先頭ページPNGを試験。run 46833963388開始済み、結果未確認。PDF/PNGはCI artifact、JSONのみ記録。目視・実機Safariは未確認、印刷テストは紙実物ではない。mainの表示コード追加変更なし。
+
+- 2026-12-02: V02第3回、公開・印刷run 46833963388成功、結果5248c13。公開46/46 HTTP200・SHA256完全一致、旧URL/代表アンカー4/4、DOPPLER検索・entry-1075展開成功、JSエラー0。UADP14頁/ASR1K12頁/出典27頁PDF（全53頁）、折りたたみ復元、縮小レンダリング目視、ページ外文字bbox0、白紙0、出典番号1〜732抽出成功。目視は縮小全頁確認で細部校正ではない。実機Safari・全章画面目視・紙印刷は未確認としてV02 PARTIAL維持。記録・生データ・再現コードをmain保存。次回E11/V03。
