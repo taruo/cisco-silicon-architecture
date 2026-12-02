@@ -6872,11 +6872,11 @@
     "document_type": "open_source_disclosure",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": null,
-    "access_status": "not_checked",
+    "verified_at": "2026-12-03",
+    "access_status": "accessible",
     "reference_label": "Cisco — Open Source Used In cBR-8 17.12.1z2",
     "evidence_scope": "mem_table.txt の IOSD セクション。筐体・別名・RPBOARDTYPE・RAM・IOSdメモリ割当。Cisco公開PDFの抽出テキスト確認、画像取得は404。実装コードの列挙であり出荷PIDの全対応を保証しない。",
-    "locator": "印刷頁3179–3180（列定義）、3200–3208（8500、MACALLAN、NGWC、STARFLEET等）",
+    "locator": "印刷pp.3179–3180（列定義）、3200–3202（C8500）、3204（MACALLAN/NGMOD-JURA）、3207–3208（NGWC、STARFLEET）。ページ指定URL #page=3179 / #page=3208 経由の抽出本文を確認。PDF画像取得は失敗、直接ダウンロード未確認。",
     "updated_at": null
   },
   {
@@ -12013,6 +12013,22 @@
     "reference_label": "Cisco Catalyst 9800 Series Wireless Controllers and Access Points 17.6 Security Target v1.7",
     "evidence_scope": "C9115AXI/EのCPU BCM49408を認証資料で確認。",
     "locator": "p.19, physical scope of TOE",
+    "updated_at": null
+  },
+  {
+    "id": "ref752",
+    "html": "<a href=\"https://www.slideshare.net/slideshow/iosxe-asr1k-isr4400/47466490\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Russia — Inside IOS XE architecture, ASR1K and ISR4400 (2015)</a> — 公開転載のslides 12–14, 19の抽出本文。MCP、Scooby、Marmot、HT-DP、CPP10/10+、Yoda/Luke、ESP世代。",
+    "url": "https://www.slideshare.net/slideshow/iosxe-asr1k-isr4400/47466490",
+    "alias_of": null,
+    "publisher": "Cisco Russia / Oleg Tipisov",
+    "document_type": "conference_slides_external_mirror",
+    "publication_date": "2015-04-22",
+    "archive_url": null,
+    "verified_at": "2026-12-03",
+    "access_status": "accessible",
+    "reference_label": "Cisco Russia — Inside IOS XE architecture, ASR1K and ISR4400 (2015)",
+    "evidence_scope": "公開転載のslides 12–14, 19の抽出本文。MCP、Scooby、Marmot、HT-DP、CPP10/10+、Yoda/Luke、ESP世代。",
+    "locator": "slides 12–14, 19（公開転載HTML抽出本文、原PDF未取得。表紙Cisco Public、各スライドCisco Confidential表記あり）",
     "updated_at": null
   }
 ]
