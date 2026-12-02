@@ -2,14 +2,14 @@
   "records": 1523,
   "catalogs": 67,
   "figures": 141,
-  "sources": 739,
+  "sources": 747,
   "evidence": {
-    "official": 1263,
-    "other": 205,
-    "pending": 55
+    "official": 1265,
+    "other": 208,
+    "pending": 50
   },
   "caveats": 597,
-  "without_direct_source": 16,
+  "without_direct_source": 9,
   "sections": {
     "3750": {
       "records": 7,
@@ -46,18 +46,18 @@
     "aironet": {
       "records": 21,
       "official": 8,
-      "other": 10,
-      "pending": 3,
+      "other": 11,
+      "pending": 2,
       "caveats": 8,
-      "without_direct_source": 1
+      "without_direct_source": 0
     },
     "asa": {
       "records": 33,
-      "official": 22,
+      "official": 24,
       "other": 7,
-      "pending": 4,
+      "pending": 2,
       "caveats": 16,
-      "without_direct_source": 3
+      "without_direct_source": 0
     },
     "asr": {
       "records": 70,
@@ -105,7 +105,7 @@
       "other": 9,
       "pending": 2,
       "caveats": 5,
-      "without_direct_source": 1
+      "without_direct_source": 0
     },
     "cat-fixed-early": {
       "records": 14,
@@ -278,10 +278,10 @@
     "hulc": {
       "records": 23,
       "official": 11,
-      "other": 9,
-      "pending": 3,
+      "other": 10,
+      "pending": 2,
       "caveats": 11,
-      "without_direct_source": 1
+      "without_direct_source": 0
     },
     "isr-c8k": {
       "records": 8,
@@ -334,10 +334,10 @@
     "meraki": {
       "records": 18,
       "official": 1,
-      "other": 14,
-      "pending": 3,
+      "other": 15,
+      "pending": 2,
       "caveats": 7,
-      "without_direct_source": 1
+      "without_direct_source": 0
     },
     "ncs55": {
       "records": 30,
@@ -550,19 +550,19 @@
   },
   "source_access_status": {
     "not_checked": 316,
-    "accessible": 416,
+    "accessible": 424,
     "unavailable": 2,
     "redirected": 5
   },
   "source_metadata_coverage": {
-    "reference_label": 739,
-    "evidence_scope": 739,
-    "publisher": 445,
-    "document_type": 441,
+    "reference_label": 747,
+    "evidence_scope": 747,
+    "publisher": 451,
+    "document_type": 449,
     "publication_date": 80,
     "updated_at": 85,
-    "locator": 397,
-    "verified_at": 421,
+    "locator": 405,
+    "verified_at": 429,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -597,6 +597,10 @@
     "https://www.cisco.com/c/en/us/support/docs/switches/catalyst-4500-series-switches/200082-Getting-Started-with-SUP8E-4500-Wireless.html": [
       "ref185",
       "ref205"
+    ],
+    "https://www.cisco.com/c/en/us/td/docs/dcn/nx-os/nexus9000/106x/epld/nxos-n9k-epld-1064M.html": [
+      "ref304",
+      "ref743"
     ],
     "https://www.cisco.com/c/en/us/td/docs/dcn/whitepapers/acl-tcam-in-cisco-cloud-scale-asics-for-nexus-9000-series-switches-white-paper.html": [
       "ref18",
@@ -1561,9 +1565,11 @@
       "id": "entry-0442",
       "section": "aironet",
       "name": "PRISM / PRISM II",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref744"
+      ]
     },
     {
       "id": "entry-0147",
@@ -1591,9 +1597,11 @@
       "id": "entry-0150",
       "section": "asa",
       "name": "NPU FPGA",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref740"
+      ]
     },
     {
       "id": "entry-0151",
@@ -1601,15 +1609,20 @@
       "name": "TAM FPGA",
       "evidence": "pending",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref743"
+      ]
     },
     {
       "id": "entry-0152",
       "section": "asa",
       "name": "EPM FPGA",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref741",
+        "ref742"
+      ]
     },
     {
       "id": "entry-0153",
@@ -2532,7 +2545,9 @@
       "name": "NL11K / NL12000",
       "evidence": "pending",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref747"
+      ]
     },
     {
       "id": "entry-0280",
@@ -4817,9 +4832,11 @@
       "id": "entry-0026",
       "section": "hulc",
       "name": "HULC running config / DAI / DHCP Snooping",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref745"
+      ]
     },
     {
       "id": "entry-0027",
@@ -5071,9 +5088,11 @@
       "id": "entry-0469",
       "section": "meraki",
       "name": "TOPAZ",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref746"
+      ]
     },
     {
       "id": "entry-0472",
@@ -7074,7 +7093,7 @@
     "covered_entry_ids": 48
   },
   "deployment_index": {
-    "distinct_original_labels": 942,
+    "distinct_original_labels": 943,
     "records": 1523
   },
   "repeated_names_casefold": {
@@ -7389,7 +7408,7 @@
   ],
   "mechanical_review_flags": {
     "no_access_confirmed_source": 581,
-    "no_direct_source": 16
+    "no_direct_source": 9
   },
   "mechanical_review_records": [
     {
@@ -7932,14 +7951,6 @@
       ]
     },
     {
-      "id": "entry-0442",
-      "name": "PRISM / PRISM II",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
       "id": "entry-0142",
       "name": "SALEEN",
       "flags": [
@@ -8001,30 +8012,6 @@
       "sources": [
         "ref43"
       ]
-    },
-    {
-      "id": "entry-0150",
-      "name": "NPU FPGA",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0151",
-      "name": "TAM FPGA",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0152",
-      "name": "EPM FPGA",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
     },
     {
       "id": "entry-0154",
@@ -9347,14 +9334,6 @@
       ]
     },
     {
-      "id": "entry-0278",
-      "name": "NL11K / NL12000",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
       "id": "entry-0279",
       "name": "RLDRAM / QDR SRAM / TCAM",
       "flags": [
@@ -10346,14 +10325,6 @@
       "sources": [
         "ref123"
       ]
-    },
-    {
-      "id": "entry-0026",
-      "name": "HULC running config / DAI / DHCP Snooping",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
     },
     {
       "id": "entry-0658",
@@ -11354,14 +11325,6 @@
       "sources": [
         "ref115"
       ]
-    },
-    {
-      "id": "entry-0469",
-      "name": "TOPAZ",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
     },
     {
       "id": "entry-0473",
@@ -17134,6 +17097,20 @@
       "status": "not_checked",
       "missing": [
         "verified_at"
+      ]
+    },
+    {
+      "id": "ref744",
+      "status": "accessible",
+      "missing": [
+        "publisher"
+      ]
+    },
+    {
+      "id": "ref745",
+      "status": "accessible",
+      "missing": [
+        "publisher"
       ]
     }
   ],
