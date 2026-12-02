@@ -536,8 +536,8 @@
       "name": "RADIAN",
       "classification": "Broadcom MACsec ASIC",
       "deployment": "Sup2T世代 / 69xx",
-      "description": "FIPS対象構成に登場。個々の基板とBCM型番の対応は未確定。",
-      "citations": "実機・二次資料 <a href=\"#ref92\">[92]</a> <a href=\"#ref86\">[86]</a> <a href=\"#ref87\">[87]</a><div class=\"related\">同名項目：<a href=\"#entry-0414\">MACsec・暗号ASIC / IP</a></div>",
+      "description": "FIPS対象構成に登場。個々の基板とBCM型番の対応は未確定。 NIST CAVP検索（ref783）ではAES 1589の「Radian-MACSec10G/40G-AES」登録者は Broadcom Corporation（2011-03-08）で、Cisco名義ではない。FIPS #2116 p.18のRadian ASIC=CAVP 1589対応に依拠するため、Cisco基板上BCM型番との対応は未確定のまま。",
+      "citations": "実機・二次資料 <a href=\"#ref92\">[92]</a> <a href=\"#ref86\">[86]</a> <a href=\"#ref87\">[87]</a> <a href=\"#ref783\">[783]</a><div class=\"related\">同名項目：<a href=\"#entry-0414\">MACsec・暗号ASIC / IP</a></div>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": true

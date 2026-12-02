@@ -44,8 +44,8 @@
       "name": "RADIAN",
       "classification": "Broadcom MACsec ASIC",
       "deployment": "Catalyst 4500 / 6500",
-      "description": "10G/40G関連。BCM SKU未特定",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref92\">[92]</a> <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref86\">[86]</a><div class=\"related\">同名項目：<a href=\"#entry-0138\">Catalyst 6500 / 7600</a></div>",
+      "description": "10G/40G関連。BCM SKU未特定 NIST CAVP検索（ref783）ではAES 1589の「Radian-MACSec10G/40G-AES」登録者は Broadcom Corporation（2011-03-08）で、Cisco名義ではない。FIPS #2116 p.18のRadian ASIC=CAVP 1589対応に依拠するため、Cisco基板上BCM型番との対応は未確定のまま。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref92\">[92]</a> <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref86\">[86]</a> <a class=\"ref\" href=\"#ref783\">[783]</a><div class=\"related\">同名項目：<a href=\"#entry-0138\">Catalyst 6500 / 7600</a></div>",
       "index_category": "silicon",
       "index_group": "tech-crypto",
       "caveat": true
@@ -56,8 +56,8 @@
       "name": "XGSTUB",
       "classification": "Cisco暗号実装",
       "deployment": "Catalyst 4500",
-      "description": "MACsec関連",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref93\">[93]</a> <a class=\"ref\" href=\"#ref87\">[87]</a>",
+      "description": "MACsec関連 NIST CAVP検索（ref782）ではAES 2057の登録名は Cisco Systems, Inc. の「Cat4K ASIC Algorithm Implementation」（2012-06-13）で、名称は“XGStub”ではなく“Cat4K ASIC”。FIPS #2116 p.18がXGStub ASICにCAVP 2057を対応付ける記述に依存するため、CAVP名・FIPS Hardware欄名・環境モニタ名の同一物理ダイ性は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref93\">[93]</a> <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref782\">[782]</a>",
       "index_category": "other",
       "index_group": "tech-crypto",
       "caveat": false
