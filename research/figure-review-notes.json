@@ -88,16 +88,18 @@
     "review_note": "OCTOPUSとSANTA CRUZ等の上下を直列配線と読ませる線を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "dd67f6a098bd7ac75e2afc946fe7f1b7b981768188c3a41991e09c09675dea0d"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "dd67f6a098bd7ac75e2afc946fe7f1b7b981768188c3a41991e09c09675dea0d",
+    "quantitative_note": "ref337 Cisco Open Class ASR9000 (2015) p.31抽出テキストでOctopus 130nm/60Gbps、Santa Cruz 130nm/90Gbps、Skytrain 65nm/60Gbps、Sacramento 65nm/220Gbpsを照合。PDF原画像取得はサイズ制限で失敗。方向・試験条件は未記載。ref334/335でNexus側識別名を確認、物理ダイ・Nexus側帯域の同一性は未証明。"
   },
   "fig-cross-108": {
     "review_status": "edited_against_repository",
     "review_note": "CRC観測位置と故障箇所を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "a0d914bac8eb8d3dc5cd9b82f6a07d1c05648bd0f4f20551fb70328b3d2ebebd"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "a0d914bac8eb8d3dc5cd9b82f6a07d1c05648bd0f4f20551fb70328b3d2ebebd",
+    "quantitative_note": "ref335 Fabric CRC Detection Overview本文で7018 M1、1枚のXBARにSanta Cruz 2 instances、3-stage fabric、ingress/egress Octopusを確認。S3 CRCはS1/S2起因もあり得る。複数FMを含む装置全体の物理配線・原図画像は未確認。"
   },
   "fig-02": {
     "review_status": "edited_against_repository",
@@ -506,8 +508,9 @@
     "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "6104da6fc37e1373a6aeb7e5b9bf3a5bbbf4937e3f11281c9d041e6baf46bd0a"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "6104da6fc37e1373a6aeb7e5b9bf3a5bbbf4937e3f11281c9d041e6baf46bd0a",
+    "quantitative_note": "ref334 N7K-M224XP-23L dev-port-map全24ポートとnum_inst欄を照合：PHYS 6（4ポートごと、左右各3）、MAC_0 2、RWR_0 4、L2LKP 2、L3LKP 2、QUEUE 4、SWICHF 1。前面1–12/13–24で対応群が切り替わる。表示は論理インスタンス、物理チップ数・Linksec対応・L4検索範囲は未証明。ref336は別途SKT–SAC障害例。"
   },
   "fig-cat-fixed-notify": {
     "review_status": "caption_reviewed_against_repository",
@@ -839,8 +842,9 @@
     "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "11d9fbfb8a37ffdf53c9f09591ee99607d6350046c29ea9530125045e01bacc9"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "11d9fbfb8a37ffdf53c9f09591ee99607d6350046c29ea9530125045e01bacc9",
+    "quantitative_note": "ref278 Table 2、ASIC Overview、On-die Packet BufferおよびHBM Packet Buffer本文でH1 6.4Tbps/2 slices/40MB、H2/H2R 12.8Tbps/4 slices/80MB、H2Rのみ8GB HBMを照合。N9332D-H2Rデータシートの25.6Tbpsは32×400Gの送受信合算に相当。旧資料の容量表記差・物理HBM構成は別件。"
   },
   "fig-nexus-85": {
     "review_status": "caption_reviewed_against_repository",
@@ -855,8 +859,9 @@
     "review_note": "論理接続と公称帯域の集計単位を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "fd7aaef6d7f16a79de1ff69b8d1f75d6ff3d97e20657f49e9617a89660686501"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "fd7aaef6d7f16a79de1ff69b8d1f75d6ff3d97e20657f49e9617a89660686501",
+    "quantitative_note": "ref281 N9K-X9716D-GX Line Card節、Fig.20/21前後の本文で16×400G、LS6400GX×2、MACsec ASIC×8、各ASICの前面8・内部8ポート、FM-G×4で6.4Tbps/LCを確認。公式LCデータシートは12.8Tbpsを掲示（16×400Gの送受信合算に相当）。MACsec ASIC物理型番・個別配線・暗号性能は未確認。"
   },
   "fig-nexus-93": {
     "review_status": "caption_reviewed_against_repository",
@@ -871,16 +876,18 @@
     "review_note": "LEMと前面ポートの配置順を是正。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "599fd5157bb63bcd9864eb61885cc7c3ead3d938f6d7dc82973a641b9cd4e564"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "599fd5157bb63bcd9864eb61885cc7c3ead3d938f6d7dc82973a641b9cd4e564",
+    "quantitative_note": "ref306 Product overview、ref18 Table 1/2でN9408集中型、LEM最大8、64×400Gまたは128×200G、LS25600GX2A対応、25.6Tbpsを確認。最大構成の公称値、LEM混成時・実効性能は別。64×400Gの片方向ポート合計に一致。"
   },
   "fig-nexus-96": {
     "review_status": "caption_reviewed_against_repository",
     "review_note": "HBMのスライス別論理割当と物理HBM数の区別、静的／動的閾値を明記。容量の原典照合は別工程。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "f80bc479b36c3752f978fca2e9d07da06142cd2abeed18986fbee596371e58c3"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "f80bc479b36c3752f978fca2e9d07da06142cd2abeed18986fbee596371e58c3",
+    "quantitative_note": "ref307 On-die Packet Buffer、HBM Packet Buffer本文でH2R 4 slices、80MBオンチップ、8GB HBM、各slice最大2GB、HBM静的閾値・オンチップ動的alphaを確認。物理HBM個数やパッケージ構成は未確認。"
   },
   "fig-nexus-87": {
     "review_status": "edited_against_repository",

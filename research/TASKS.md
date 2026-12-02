@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E08-B: Nexus 9000系（fig-nexus-86/92/95/96）と横断比較（fig-cross-106/107/108）から順次定量候補を照合する。**
+**E08-B: ASR1000系（fig-asr-67/68）、Security、WLAN、Silicon One/UADPの残り11図を順次照合する。第9回の原典照合結果・未反映の出典メタデータと図表記改善は監査記録参照。**
 
-E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち一次資料照合済み44、識別名のみで対象外3、未着手18、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし40図。図全体の原典・ブラウザ目視は別工程。
+E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち一次資料照合済み51、識別名のみで対象外3、未着手11、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし40図。図全体の原典・ブラウザ目視は別工程。
 
 
 ## 運用
@@ -65,7 +65,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | E06-D | P2 | DONE | Catalyst 9000：既存7製品節のSKU/Stub/Stack/PHY/IE補強、C9350/C9610独立節と確認済みポート割当、LAN入口導線、出典2件追加。全SKU/全slot/slice未確定事項はT07とE06-Eへ。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT9000.md) |
 | E06-E | P2 | DONE | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等12節を編集監査、10節補強、C9550独立節追加。既存全カタログ・図マーカー保持。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-REMAINING.md) |
 | E08-A | P2 | DONE | 全141図機械点検、個別141図を既存資料記録に照合（117図修正・24図キャプション確認）。未レビュー0。線意味候補2（fig-54、fig-nexus-94の偽陽性）、汎用キャプション0、aria-label不足0、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
-| E08-B | P2 | DOING | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合。候補65図中44一次資料照合済み、3識別名のみで対象外、18未着手。SP系16図、C3K/C45/C65/C9Kの18候補、Nexus固定型/FEX系7図、Nexus 7000/7700系6図を処理済み。[第1回](QUANTITATIVE-AUDIT-20261202-ASR9K.md)・[第2回](QUANTITATIVE-AUDIT-20261202-ASR9K-REST.md)・[第3回](QUANTITATIVE-AUDIT-20261202-SP.md)・[第4回](QUANTITATIVE-AUDIT-20261202-C3K.md)・[第5回](QUANTITATIVE-AUDIT-20261202-C45-C65.md)・[第6回](QUANTITATIVE-AUDIT-20261202-C9K.md)・[第7回](QUANTITATIVE-AUDIT-20261202-NEXUS-FIXED.md)・[第8回](QUANTITATIVE-AUDIT-20261202-NEXUS-7K.md) |
+| E08-B | P2 | DOING | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合。候補65図中51一次資料照合済み、3識別名のみで対象外、11未着手。SP系16図、C3K/C45/C65/C9Kの18候補、Nexus固定型/FEX系7図、Nexus 7000/7700系6図、Nexus 9000・横断比較7図を処理済み。[第1回](QUANTITATIVE-AUDIT-20261202-ASR9K.md)・[第2回](QUANTITATIVE-AUDIT-20261202-ASR9K-REST.md)・[第3回](QUANTITATIVE-AUDIT-20261202-SP.md)・[第4回](QUANTITATIVE-AUDIT-20261202-C3K.md)・[第5回](QUANTITATIVE-AUDIT-20261202-C45-C65.md)・[第6回](QUANTITATIVE-AUDIT-20261202-C9K.md)・[第7回](QUANTITATIVE-AUDIT-20261202-NEXUS-FIXED.md)・[第8回](QUANTITATIVE-AUDIT-20261202-NEXUS-7K.md)・[第9回](QUANTITATIVE-AUDIT-20261202-NEXUS9K-CROSS.md) |
 | E08-C | P2 | DONE | 全141図のID・配置・出典・SVG・数値候補・個別状態・SHA256付き台帳を生成、回帰テスト成功。[運用](FIGURE-AUDIT-README.md) |
 
 ## B. 技術調査（編集工程のDONEと独立）
@@ -175,3 +175,5 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: E08-B第7回をPR #36（976a7fe）でmain統合。Nexus固定型/FEXの7図（fig-nexus-78/79/80/97/98/99/100）定量照合。2148T PDF URL修正と原画像、5548P UPC/UCF、BIGSUR TAC本文、BRKDCN-3734別ミラーのslide 18/23/27/57/64/78/80–81原画像、3636C-Rデータシートで確認。Monticelloのポート群と3636C-RのMACsec割当、slide 80の32 QSFP28表記の矛盾を記録。図7件・本文補強、既存7出典メタデータ更新、ref309解析失敗記録。生成コミットa87ba00、main台帳確認。定量候補38/65一次資料照合、3対象外、24未着手。図面レビュー117修正・24説明確認。slide 28原画像取得失敗、物理配線・個別CIログ・公開ページ目視未確認。次回Nexusモジュラー系・横断比較。
 
 - 2026-12-02: E08-B第8回をPR #37（038c148）でmain統合。Nexus 7000/7700の6図（fig-nexus-82/88/89/90/104/105）定量照合。VDCガイド、M3 ELAM、Supervisor比較表、2013/2014 BRKARC-3470で確認。M348XPのELAM 12ポート/ASICとVDC 24ポート/ASICの不一致、F2e/F3のSoC単位とmodule単位の資源差、Fabric 1/2および7700の並列化を明記。図6件・本文・出典6件更新、ref329取得失敗は代替一次資料ref326で照合。生成コミット4761d84。定量候補44/65一次資料照合、3対象外、18未着手。図面レビュー119修正・22説明確認。2013資料原画像取得タイムアウト、物理配線・個別CIログ・公開ページ目視未確認。次回Nexus 9000系・横断比較。
+
+- 2026-12-02: E08-B第9回：Nexus 9000/横断比較7図の定量候補をCisco公式本文と2015資料抽出テキストで照合。既存図SHA維持、手動レビュー・定量台帳を更新。累計51一次資料照合、3対象外、11未着手。ref337原画像はサイズ制限、出典メタデータ・図表記改善・生成検証・ブラウザ目視は残件。[監査](QUANTITATIVE-AUDIT-20261202-NEXUS9K-CROSS.md)。次回ASR1K、Security/WLAN、Silicon One/UADP。
