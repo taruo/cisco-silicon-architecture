@@ -5,7 +5,7 @@
 
 ## 次回着手
 
-**E09第4回: 初回描画遅延案はアンカー2/3失敗により不採用。作業ブランチ `research/e09-full-rendering-20261202` の保守案 [run 46828680569](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46828680569) を確認。`research/FULL-RENDER-20261202-GUARDED.json` の初期表示・索引可視性・直接/同一ページアンカー・印刷media・オフライン検索等を評価し、互換性と性能改善が両立する場合のみ採用。失敗なら見送り、試験記録をmainに保存しE09完了判断。**
+**V02第1回: 代表公開ページ・旧アンカー・検索・折りたたみ・印刷・オフラインのブラウザ検証を進める。E09で現行版・保守案ともref732への同一ページ内hash移動が失敗した原因を優先切り分け（実クリック、初期URL、hashchange、scroll-behavior、最終位置、ブラウザ幅）。E09完了。E11の全主張根拠監査を継続し、E10はE11等の後。**
 
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし30図。図全体の原典・ブラウザ目視は別工程。
 
@@ -33,7 +33,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
 | E07 | P2 | DONE | 全6分野・技術入口・製品一覧・比較ガイド・目次・相互リンクの役割整理、C9350/C9550/C9610導線、4回帰テスト。全43ページ・旧アンカー・一括版維持。 | [監査](NAVIGATION-AUDIT-20261201.md) |
 | E08 | P2 | PARTIAL | 全141図の機械棚卸し・個別レビュー、定量候補65件の処理完了。第9～13回の編集反映完了、全原本・目視は残件 | E08-A〜D、E11/V02 |
-| E09 | P2 | PARTIAL | 検索最適化PR #46統合済み。全章版初回描画遅延試験はload 2919.1→1046msだが直接アンカー2/3失敗で不採用。製品章のみ・target存在時無効の保守案を比較中、採否未決 | [検索比較記録](INDEX-PERFORMANCE-20261202.md)・[初回描画試験](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46825351368)・[保守案](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46828680569) |
+| E09 | P2 | DONE | 索引性能のChrome実測、検索キャッシュ・差分更新をPR #46統合。描画遅延2案を比較し必須互換性未達で不採用。全データ保持。ref732同一ページ内hash失敗の原因切り分けをV02へ | [検索比較](INDEX-PERFORMANCE-20261202.md)・[描画試験・採否](FULL-RENDER-20261202.md) |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
 | E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
 
@@ -91,7 +91,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | ID | 優先 | 状態 | 残件・完了条件 |
 |---|---|---|---|
 | V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号・旧WANで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
-| V02 | P2 | TODO | 公開ページの代表ブラウザ表示、旧アンカー、検索、折りたたみ、印刷を確認。検証環境と未実施範囲を記録 |
+| V02 | P2 | PARTIAL | 代表ブラウザ・旧アンカー・検索・折りたたみ・印刷・オフラインを確認。E09の直接アンカー3/3、同一ページhash2/3、検索・印刷media・file://検査を継承。ref732の既存問題または試験不備を優先切り分け。実機Safari・目視・印刷実物は未検証 | [E09描画試験](FULL-RENDER-20261202.md) |
 | V03 | P2 | TODO | 最新版の機械監査スナップショット更新（件数、出典状況、未確定分類）。技術的全件検証とは区別 |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
 
@@ -200,3 +200,5 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: E09第2回続き。PR #46のTASKS.md競合を既存main履歴保持で解消、最終CI 46825021230成功、squash ef0cfa0、main台帳再読込確認。E09第3回試験：`research/e09-full-rendering-20261202` にscreen限定・full-reference限定のcontent-visibility:auto/contain-intrinsic-size:auto 800pxを試験実装（49645c4）。`scripts/benchmark-full-render.cjs` で前後交互5回・実際に索引を画面内表示、初期描画、アンカー3件、window.find代理試験、print media computed style、file://検索を検証。run 46825351368の生成・検証成功、ブラウザ比較結果未確認。試験CSSはmain未統合。実機Safari・ブラウザUIの検索・印刷実物は未確認。次回同runのログ・JSONから採否判断。
 
 - 2026-12-02: E09第3回試験結果確認。Chrome 158.0.8127.88、390×844、4倍CPU throttle、交互5回。初回案はDCL 1537.3→580.9ms、load 2919.1→1046ms、FCP 268→200ms、DOM52,447・検索1,523記録維持。DOPPLER/QFP/解除2フレーム183.9/138.2/309.3→161.4/20.4/28ms。ただし入力欄可視性は未検証、性能値は条件付き。直接アンカーfig-cat9k-120/ref732失敗（fig-asr-67成功）、window.find代理/print media/file://成功。run 46825351368の失敗を確認し初回案は不採用、JSONは試験ブランチbf2b3f9に保存。保守案9648a5aは.familyだけ遅延・:target存在時無効、索引/出典を除外。比較スクリプトに入力欄可視性・hashchange・findProxy必須を追加。run 46828680569開始、結果未確認。試験CSSはmain未統合。
+
+- 2026-12-02: E09第4回。保守案run 46828680569、生成/静的検証成功、ブラウザ比較は必須hash検査で失敗。現行/試験両方でref732同一ページ内移動失敗、直接3/3・hash2/3、検索欄可視性・file://・印刷media・window.find代理成功。load 3692.8→1660.3ms。描画遅延は不採用、PR #46の現行版維持。試験生データと再現スクリプトをmain保存。[採否記録](FULL-RENDER-20261202.md)。E09定義範囲完了、原因切り分けとブラウザ検証をV02に移管。
