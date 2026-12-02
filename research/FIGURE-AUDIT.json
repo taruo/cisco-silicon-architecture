@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 35,
+    "no_access_confirmed_reference_in_metadata": 30,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -5917,14 +5917,18 @@
         "wlc"
       ],
       "title": "WLAN-10　Catalyst 9800-40 / 80：ハードウェア転送構成",
-      "caption": "BRKEWN-3013とCisco Press Chapter 2の機能配置。実線は前面ポート・NP5c・ASTRO・QFP間の双方向の主経路とASTROの暗号支援接続。破線はCPUとの制御連携。C9800-40/80のQFP complex数は物理パッケージ数を証明しない。個別バス、バッファ容量、配線は未確認。  [19] [462] [463] [464]",
+      "caption": "BRKEWN-3013とCisco Press Chapter 2の機能配置。実線は前面ポート・NP5c・ASTRO・QFP間の双方向の主経路とASTROの暗号支援接続。破線はCPUとの制御連携。C9800-40/80のQFP complex数は物理パッケージ数を証明しない。内蔵ポートは40が4、80が8（拡張スロットを除く）。80の1GE対応範囲は公式資料内で表記差があり本文参照。個別バス、バッファ容量、配線は未確認。 [20] [727]  [19] [462] [463] [464]",
       "refs": [
+        "ref20",
+        "ref727",
         "ref19",
         "ref462",
         "ref463",
         "ref464"
       ],
       "reference_status_from_metadata": {
+        "ref20": "accessible",
+        "ref727": "not_checked",
         "ref19": "not_checked",
         "ref462": "accessible",
         "ref463": "accessible",
@@ -5959,9 +5963,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "7a32bd15bfe8db9318ccf9ab9629b47f1c57e7152928cabbc63a9bdbccbd4bcf",
+      "sha256": "464d9f961019163c70638af02c370cf17ff8ab5ec755d2642936b36bb76e5615",
       "review_status": "edited_against_repository",
-      "review_note": "両端矢印のSVG marker方向と主経路・暗号支援の関係を明示。",
+      "review_note": "両端矢印のSVG marker方向と主経路・暗号支援の関係を明示。 定量監査の仕様条件・根拠範囲を図注へ反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -6026,12 +6030,18 @@
         "aironet"
       ],
       "title": "WLAN-01　Aironet 3502E 無線構成（図37）",
-      "caption": "Aironet 3502Eの部品調査に基づく機能構成。線は有線PHY、CPU、2.4/5GHz MAC/BBPとRFトランシーバの論理接続を示し、単方向の通信・実際のバス配線・部品の全リビジョン共通性を示さない。  [102]",
+      "caption": "Aironet 3502Eの部品調査に基づく機能構成。線は有線PHY、CPU、2.4/5GHz MAC/BBPとRFトランシーバの論理接続を示し、単方向の通信・実際のバス配線・部品の全リビジョン共通性を示さない。公式無線仕様は2×3:2、NIST認証の型番は88W8364で、C suffix・RFチップは第三者部品調査に依存する。 [728] [100] [101]  [102]",
       "refs": [
+        "ref728",
+        "ref100",
+        "ref101",
         "ref102"
       ],
       "reference_status_from_metadata": {
-        "ref102": "not_checked"
+        "ref728": "accessible",
+        "ref100": "accessible",
+        "ref101": "accessible",
+        "ref102": "accessible"
       },
       "viewbox": "0 0 760 341",
       "labels": [
@@ -6051,12 +6061,11 @@
       ],
       "line_element_count": 5,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "c5ba33951f73f0d19fdb9ca2c00415798123b627417fd66edd7d8fc510221f0e",
+      "sha256": "4726a26a467ac40fc2412e27e485fcc4faf90abda31512982447d54b63f706b5",
       "review_status": "edited_against_repository",
-      "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。",
+      "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。 定量監査の仕様条件・根拠範囲を図注へ反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -6071,14 +6080,18 @@
         "aironet"
       ],
       "title": "WLAN-02　Aironet 3702 無線構成（図38）",
-      "caption": "Aironet 3702の実機ログに基づく構成報告。CPUと2.4/5GHz無線チップの機能対応を比較する図であり、物理バスや信号経路を確定しない。個別ログへの直接参照は未特定。  [100] [101]",
+      "caption": "AIR-CAP3702E-A-K9 V01の転載実機ログおよび第三者部品調査に基づく構成例。P1020・周波数帯対応は部品欄、公式無線仕様は4×4:3。物理バス、信号経路、全基板リビジョンの共通性を確定しない。 [392] [729]  [100] [101]",
       "refs": [
+        "ref392",
+        "ref729",
         "ref100",
         "ref101"
       ],
       "reference_status_from_metadata": {
-        "ref100": "not_checked",
-        "ref101": "not_checked"
+        "ref392": "accessible",
+        "ref729": "accessible",
+        "ref100": "accessible",
+        "ref101": "accessible"
       },
       "viewbox": "0 0 760 171",
       "labels": [
@@ -6095,12 +6108,11 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "286d48af5fba9ef53dfee2dfaad0b739531ca33ccaefc74eccfe6496590e199b",
+      "sha256": "978f646b040dd156b38fb5072869cb56026c717d4a7215fac82ec2c806791c65",
       "review_status": "edited_against_repository",
-      "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。",
+      "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。 定量監査の仕様条件・根拠範囲を図注へ反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -6115,11 +6127,13 @@
         "aironet"
       ],
       "title": "WLAN-03　Aironet 4800 Analytics Radio（図39）",
-      "caption": "Aironet 4800の機能群を比較。Flexible RadioとDedicated Radioはクライアント通信、Analytics RadioはRF監視・位置測定、BLEは別機能を担う。各ブロックの位置はCPUからのパケット転送経路や物理接続を示さない。物理ICの型番は未特定。  [114]",
+      "caption": "Aironet 4800の機能群を比較。Flexible Radioは2.4/5 GHz通信または監視、Dedicated Radioは5 GHz通信、Analytics Radioは受信専用（0×4）のRF監視・位置測定、BLEは別機能を担う。 [730]各ブロックの位置はCPUからのパケット転送経路や物理接続を示さない。物理ICの型番は未特定。  [114]",
       "refs": [
+        "ref730",
         "ref114"
       ],
       "reference_status_from_metadata": {
+        "ref730": "accessible",
         "ref114": "not_checked"
       },
       "viewbox": "0 0 760 171",
@@ -6130,21 +6144,21 @@
         "Dedicated Radio",
         "5 GHz",
         "Analytics Radio",
-        "RF監視・位置測定",
+        "RF監視・位置測定（0×4）",
         "BLE"
       ],
       "quantitative_label_candidates": [
         "2.4 / 5 GHz",
-        "5 GHz"
+        "5 GHz",
+        "RF監視・位置測定（0×4）"
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "95f0213a8dcc91d3ea23c7ba8f075279b19dfcac3ef4f938a852325441c4f41d",
+      "sha256": "966dca554fc395d3aee35cd34aaeb9b314fe6e1ed08a978372f1f0e8ccff6886",
       "review_status": "edited_against_repository",
-      "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。",
+      "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。 定量監査の仕様条件・根拠範囲を図注へ反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -6288,12 +6302,16 @@
         "meraki"
       ],
       "title": "WLAN-07　Meraki MR32 ESPRESSO（図43）",
-      "caption": "MR32のLinux DTSに基づく機能構成。線はSoCと有線・通信無線・Air Marshal・BLEの論理関係を示す。PoEは給電、Air MarshalとBLEは別機能であり、すべてのユーザデータの経路ではない。DTSは公式BOMや物理バス全配線・全リビジョンの保証ではない。  [117]",
+      "caption": "MR32のLinux DTSと追加パッチの実機部品報告、公式MRシリーズ資料に基づく機能構成。線はSoCと有線・通信無線・Air Marshal・BLEの論理関係を示す。PoEは給電、Air MarshalとBLEは別機能であり、すべてのユーザデータの経路ではない。個別チップ型番は実機報告による。DTS・実機報告は公式BOMや物理バス全配線・全リビジョンの保証ではない。 [731] [732]  [117]",
       "refs": [
+        "ref731",
+        "ref732",
         "ref117"
       ],
       "reference_status_from_metadata": {
-        "ref117": "not_checked"
+        "ref731": "accessible",
+        "ref732": "accessible",
+        "ref117": "accessible"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -6315,12 +6333,11 @@
       ],
       "line_element_count": 5,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "ad34d36cc6bb97fa73f0b84e270ef064817bf0112ea5cbcde274e7f359177a7f",
+      "sha256": "f9d96ac2ce65c44f017469a475f80a0f7bfe5d7eb5e9ed26674e46ea6123b462",
       "review_status": "edited_against_repository",
-      "review_note": "PoEと有線通信、監視無線と通信無線を区別。",
+      "review_note": "PoEと有線通信、監視無線と通信無線を区別。 定量監査の仕様条件・根拠範囲を図注へ反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -6466,7 +6483,7 @@
         "silicon-one"
       ],
       "title": "S1-02　G300とP200の転送・バッファ比較",
-      "caption": "左右はG300とP200の別デバイスの公称帯域・SerDes・処理方式・バッファ機能の比較。上段から下段は分類であり、パケットの直列処理順序やチップレットの物理実装ではない。SA/LCは動作モード別の値で、SerDesの公称レートの合計と同義ではない。  [508] [510]",
+      "caption": "左右はG300とP200の別デバイスの公称帯域・SerDes・処理方式・バッファ機能の比較。上段から下段は分類であり、パケットの直列処理順序やチップレットの物理実装ではない。SA/LCは動作モード別の公称Ethernet容量で、SerDesの信号レート合計と同義ではない。G300も複雑フローのRTC柔軟性を備える。バッファ容量・物理ダイ構成は未確認。  [508] [510]",
       "refs": [
         "ref508",
         "ref510"
@@ -6500,9 +6517,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "17098c1c25fa3f61386b865257c70fea2ce544f8ca672c89efb049f49ec86228",
+      "sha256": "45d95b6d07cede6e3a63fc20f1b39c95895e69ea4d717aee7dbe5e9bfdc59b95",
       "review_status": "edited_against_repository",
-      "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。",
+      "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。 定量監査の仕様条件・根拠範囲を図注へ反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -6724,12 +6741,12 @@
         "cat9k-doppler-reuse"
       ],
       "title": "UADP-06　EtherSwitchモジュール：ルータとの機能分担（図120）",
-      "caption": "左右はホストルータと別SKUのEtherSwitchモジュールの構成例。線は内部リンクとモジュール側ポートの機能接続。モジュール内で完結するL2転送は通常ホストルータの転送処理を経由しない。2×10Gは内部リンク表記であり全前面ポートの同時線速を保証しない。実配線・ASIC搭載数は示さない。  [362]",
+      "caption": "左右はホストルータと別SKUのEtherSwitchモジュールの構成例。線は内部リンクとモジュール側ポートの機能接続。モジュール内で完結するL2転送は通常ホストルータの転送処理を経由しない。2×10Gはホスト内部リンク表記。前面ポート片方向合計46/80 Gbpsとは別であり、全前面ポートのホスト経由同時線速を保証しない。実配線・ASIC搭載数は示さない。  [362]",
       "refs": [
         "ref362"
       ],
       "reference_status_from_metadata": {
-        "ref362": "not_checked"
+        "ref362": "accessible"
       },
       "viewbox": "0 0 760 344",
       "labels": [
@@ -6740,7 +6757,7 @@
         "C-SM-16P4M2X",
         "UADP 2.0 mini 準拠",
         "前面ポート",
-        "16×1G + 4×mGig + 2×10G",
+        "16×1G + 4×2.5G + 2×10G",
         "Catalyst 8300",
         "ホストルータの転送処理",
         "内部リンク",
@@ -6748,22 +6765,21 @@
         "C-SM-40P8M2X",
         "UADP 2.0 mini 準拠",
         "前面ポート",
-        "40×1G + 8×mGig + 2×10G"
+        "40×1G + 8×2.5G + 2×10G"
       ],
       "quantitative_label_candidates": [
         "2 × 10G",
-        "16×1G + 4×mGig + 2×10G",
+        "16×1G + 4×2.5G + 2×10G",
         "2 × 10G",
-        "40×1G + 8×mGig + 2×10G"
+        "40×1G + 8×2.5G + 2×10G"
       ],
       "line_element_count": 6,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "c07cbdb2798ed9500c15a0abba6328b4ab726b66444b4847542199bb3225e242",
+      "sha256": "30aef8092d078ed9bc7ed076c0641f694a90dc23a697a7e43cf4aeaf398de79b",
       "review_status": "edited_against_repository",
-      "review_note": "内部リンクとモジュール内L2転送の区別を追加。",
+      "review_note": "内部リンクとモジュール内L2転送の区別を追加。 定量監査の仕様条件・根拠範囲を図注へ反映。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
