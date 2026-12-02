@@ -669,8 +669,9 @@
     "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "17098c1c25fa3f61386b865257c70fea2ce544f8ca672c89efb049f49ec86228"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "17098c1c25fa3f61386b865257c70fea2ce544f8ca672c89efb049f49ec86228",
+    "quantitative_note": "ref508 Cisco G300 Data Sheet (2026-02-10) Product overview、Table 1、Featuresで102.4Tbps full-duplex SA、512×224Gbps LR SerDes、512 MAC、最大1.6TbE、共有オンダイバッファ、低遅延programmable processor＋複雑フローのRTC柔軟性を確認。ref510 P200 Data Sheet (2025-10-08) Product overview、Table 1、Features、Traffic management、Network processorでSA 51.2Tbps/LC 25.6Tbps full-duplex、512×112G SerDes、最大800GbE、共有オンダイ＋パッケージ内外部バッファ、分散RTCを確認。公称Ethernet容量とSerDes信号レートの単純合計を区別。G300の外部バッファは資料未記載、容量・メモリ種類・物理ダイ数は未確認。G300/P200を排他的なpipeline/RTCとして分類しない。"
   },
   "fig-cat9k-118": {
     "review_status": "caption_reviewed_against_repository",
@@ -693,8 +694,9 @@
     "review_note": "内部リンクとモジュール内L2転送の区別を追加。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "c07cbdb2798ed9500c15a0abba6328b4ab726b66444b4847542199bb3225e242"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "c07cbdb2798ed9500c15a0abba6328b4ab726b66444b4847542199bb3225e242",
+    "quantitative_note": "ref362の公式canonical URL https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8300-series-edge-platforms/catalyst-8000-sm-switch-module-ds.html (2024-06-17) Product highlights、Table 1/4/7でUADP 2.0 mini準拠、C-SM-16P4M2X=16×1G+4×2.5G+2×10G、C-SM-40P8M2X=40×1G+8×2.5G+2×10G、両者ホスト内部2×10Gbps、local line-rate L2 switching、MAC 32000/VLAN 1000を確認。前面片方向ポート合計46/80Gbps対ホスト20Gbpsは算術上2.3/4倍、全フローのホスト経由を前提にしない。ASIC物理個数、内部配線、リンク分散方式、ホスト実効性能は未確認。既存ref362のミラーURLは未確認、公式canonical本文で代替。"
   },
   "fig-25": {
     "review_status": "edited_against_repository",
