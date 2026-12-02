@@ -19,3 +19,7 @@ directは同一ページURLのハッシュを連続してpage.gotoする手順�
 公開URL https://taruo.github.io/cisco-silicon-architecture/ および reference/codenames.html、reference/sources.html は今回の外部閲覧手段で取得不可。これはサイト停止を意味しない。V02で公開HTTP実測、印刷実物、Safari等を別途検証する。
 
 生データ: BROWSER-NAVIGATION-20261202.json。
+
+## 第2回 修正確認
+
+[run 46830300491](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46830300491) 成功、生成コミット d8212ce。Chrome 158.0.8127.36、同じ2 viewport/4倍CPU。位置が連続3回安定する判定へ強化しfresh（about:blankからロード）も追加。各幅fresh/direct/hash/link/hash-auto 15/15、分割・旧URL4/4、カタログentry-1075への実click+展開1/1、file://ref732 1/1、計42/42。DOPPLER 105名称/106記録、pageerror0。全章版scroll-behavior:autoとreduced-motion対応を採用。今回の検査はChromeの位置・DOMに基づく検証、公開URL実接続・印刷実物・Safari実機・目視は未確認。生データ BROWSER-NAVIGATION-20261202-FIX.json。
