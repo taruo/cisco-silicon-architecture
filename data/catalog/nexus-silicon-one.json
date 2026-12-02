@@ -68,11 +68,11 @@
       "name": "N9K-X9836E-SP2R-O",
       "classification": "ラインカードPID",
       "deployment": "Nexus 9800",
-      "description": "36×800G。P200採用系列。",
-      "citations": "公式・一次資料 <a href=\"#ref284\">[284]</a> <a href=\"#ref286\">[286]</a>",
+      "description": "36×800G OSFP（28.8 Tbps、9.374 Bpps、全ポートMACsec）。N9800データシートTable 1はパケットバッファ288MB＋32GB（2基相当容量）を記載し、PSODCN-2246 slide 11はP200単位で144MBオンダイ＋16GB on-chip HBM3と表記。動作にはN9K-C9808-FM-B（7枚以上で線速）とN9K-C9800-SUP-Bが必須（FM-A/SUP-A非対応）。物理ダイ個数はデータシートに明記なしのため直接断定を留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref284\">[284]</a> <a class=\"ref\" href=\"#ref286\">[286]</a> <a class=\"ref\" href=\"#ref775\">[775]</a> <a class=\"ref\" href=\"#ref776\">[776]</a>",
       "index_category": "board",
       "index_group": "datacenter",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-0763",
@@ -80,11 +80,11 @@
       "name": "N9100 / Spectrum-X",
       "classification": "他社シリコン採用系列",
       "deployment": "Nexus One",
-      "description": "NVIDIA Spectrum-X対応系列。具体的SKU/ASIC型番は追加確認が必要。",
-      "citations": "公式・一次資料 <a href=\"#ref287\">[287]</a>",
+      "description": "NVIDIA Spectrum-X対応系列。Cisco Live 2026（PSODCN-2246 slide 10）でN9100 NS4（Q2CY26予定、NVIDIA Spectrum 4採用、NCP参照アーキテクチャ準拠）を確認。個別PID一覧・基板詳細仕様は追加確認が必要。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref287\">[287]</a> <a class=\"ref\" href=\"#ref776\">[776]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-2506",
@@ -145,6 +145,30 @@
       "index_category": "diagnostic",
       "index_group": "datacenter",
       "caveat": false
+    },
+    {
+      "id": "entry-2550",
+      "evidence": "official",
+      "name": "N9364E-SP2R-O / N9364E-SP2R-Q",
+      "classification": "51.2T FD Scale-Across 固定型スイッチ",
+      "deployment": "Nexus 9300（P200）",
+      "description": "3RU 64×800G（OSFP / QSFP-DD）。Silicon One P200（102.4T HD / 51.2T FD、19.2Bpps、144MB完全共有オンダイバッファ＋16GB HBM）を搭載し、制御CPUにAMD Ryzen Embedded V3000 3.0GHz・64GB DDR5を採用。全ポートMACsec/IPsec対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref774\">[774]</a> <a class=\"ref\" href=\"#ref776\">[776]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-2551",
+      "evidence": "official",
+      "name": "N9K-C9808-FM-B / N9K-C9800-SUP-B",
+      "classification": "Nexus 9800 第2世代ファブリック・Supervisor PID",
+      "deployment": "Nexus 9808",
+      "description": "N9K-X9836E-SP2R-O（800G LC）対応の第2世代8スロットファブリックモジュール（FM-B）およびSupervisor（SUP-B）。N9808筐体で7枚構成（7+1冗長）によりスロットあたり28.8Tbps・筐体最大230.4Tbpsを実現。DM-A/900CD-Aとも互換。内部ファブリックASIC型番はデータシート非公開のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref775\">[775]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
     }
   ]
 }

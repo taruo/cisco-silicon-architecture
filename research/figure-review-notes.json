@@ -1191,5 +1191,23 @@
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "NIAP ST Table 4 pp.11–13原画像＋Intel ref712–714 CPU Specificationsで2.00/2.70/2.10 GHzベースクロックを照合。Turbo/実測性能ではない。",
     "sha256": "43ad65374bd31b8f91e05d93d895a31ebd99129db9db60b17a5163cf2f309392"
+  },
+  "fig-acacia-coherent-dsp": {
+    "review_status": "edited_against_repository",
+    "review_note": "Acacia光DSP世代とプラガブル光モジュール・LPOの対応を作成。実線矢印は公式資料で採用明記、破線はPID表にDSP名非明記のための留保と明記。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref767/768/769/776/779/780で7nm Meru/Greylock、5nm Jannu(1.2T/140Gbaud, NCS 1014 CIM 8 4枚4.8Tbps)、4nm Delphi(131Gbaud/DP04QSDD-ULH-A1 118Gbaud >3,000km/24W)、3nm Kibo(1.6T 8×200G)、DP08(>+1dBm/120km/>1,000km)、L800G LPOを照合。",
+    "sha256": "c91a7b9ec6ec3b6adca9dbb7508ca89b9f5de781abc68f3ba3ebcd86eb8e2e87"
+  },
+  "fig-board-peripherals": {
+    "review_status": "edited_against_repository",
+    "review_note": "主転送ASIC・制御CPUと周辺補助LSI（PHY/KBP/外部メモリ/TAm/IOFPGA/BMC/DPLL/PoE/FTW）の役割分担図を作成。破線枠と注記でSKU依存・型番非公開を明示。",
+    "external_source_review": "not_checked",
+    "visual_review": "not_checked",
+    "quantitative_review": "not_checked",
+    "quantitative_note": "",
+    "sha256": "0de245ffa9f1b328745d3c9c4a4e5ec837acaebf14896d7aee754f0f4983ca40"
   }
 }

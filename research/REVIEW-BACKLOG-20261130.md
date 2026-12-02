@@ -15,7 +15,7 @@
 - [ ] R08 SASQUATCH派生とMEシリーズの対応調査。entry-0004–0007、0012/0013、0028/0029から派生・PIDを照合。
 - [ ] R09 YETI2と3750Xの対応調査。entry-0003の2960との対応と、3750Xの実機CPU表記・物理SKUを区別。
 - [ ] R10 SUPER SOLANOとSSOの関係調査。未確認。
-- [ ] R11 Catalyst 9500のCPU型番確認。C9500、9500 High Performance、9500Xを分ける。
+- [ ] R11 Catalyst 9500のCPU型番確認。C9500、9500 High Performance、9500Xを分ける。（2026-12-03追記：C9500公式DS `ref773` の `Intel 2.3-GHz x86 8-core` 表記を `entry-1053`/`1054` へ併記し、`2.4 GHz`（`ref11`）・`2.7 GHz`/`Xeon D-1564N`（`ref79`）との資料差を記録。非X系の個別Intel SKUは未確定のまま維持。）
 
 ## 優先度：中
 - [x] R12 Sup720の帯域算出根拠追加。単方向/双方向、crossbar/fabric、バス、slot、実効packet rateを区別。

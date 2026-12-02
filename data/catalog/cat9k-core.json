@@ -104,11 +104,11 @@
       "name": "C9500X-28C8D<div class=\"related\"><a href=\"#cat9k-phy-crypto\">関連詳細</a></div>",
       "classification": "固定型SKU",
       "deployment": "Catalyst 9500X",
-      "description": "Q200採用。CDR5M PHY×11。CC評価構成のPHYはX7121M C0。 CC認証資料p.14でIntel Xeon D-1564Nを確認。公式白書では8コア2.4GHz Xeon-D NS。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref11\">[11]</a> <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref356\">[356]</a>",
+      "description": "Q200採用。CDR5M PHY×11。CC評価構成のPHYはX7121M C0。CC認証資料p.14でIntel Xeon D-1564Nを確認。アーキテクチャ白書は8コア2.4GHz Xeon-D NS、C9500データシートはIntel 2.3GHz 8コア・32GB DDR4、ウェビナー表は2.7GHzと資料間に周波数表記差あり。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref11\">[11]</a> <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref356\">[356]</a> <a class=\"ref\" href=\"#ref773\">[773]</a>",
       "index_category": "board",
       "index_group": "campus",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-1054",
@@ -116,11 +116,11 @@
       "name": "C9500X-60L4D<div class=\"related\"><a href=\"#cat9k-phy-crypto\">関連詳細</a></div>",
       "classification": "固定型SKU",
       "deployment": "Catalyst 9500X",
-      "description": "Q200採用。CDR5M PHY×5。28C8Dと同じPHY系列。CC評価資料の前面ポート表記は60×50G級＋4×400G級。 CC認証資料p.14でIntel Xeon D-1564Nを確認。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref11\">[11]</a> <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref356\">[356]</a>",
+      "description": "Q200採用。CDR5M PHY×5。28C8Dと同じPHY系列。CC評価資料の前面ポート表記は60×50G級＋4×400G級。CC認証資料p.14でIntel Xeon D-1564Nを確認。C9500データシートはIntel 2.3GHz 8コア・32GB DDR4表記（白書2.4GHz、ウェビナー2.7GHzと周波数表記差あり）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref11\">[11]</a> <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref356\">[356]</a> <a class=\"ref\" href=\"#ref773\">[773]</a>",
       "index_category": "board",
       "index_group": "campus",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-1055",
@@ -208,13 +208,13 @@
     },
     {
       "id": "entry-1062",
-      "evidence": "pending",
+      "evidence": "official",
       "name": "Q200 FIB scale",
-      "classification": "仕様・SDM上限",
+      "classification": "仕様・SDM上限（ASIC上限と製品上限の区別）",
       "deployment": "C9500X / C9600X",
-      "description": "9500白書本文10M/5M、比較表2M、9600白書2M/1M。条件未解明のため統一しない。",
-      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref11\">[11]</a>",
-      "index_category": "other",
+      "description": "C9500白書本文のQ200 ASIC項は最大10M IPv4/5M IPv6を記載する一方、同白書Table 3・C9500データシート・C9600白書Table 3はC9500X/C9600X-SUP-2の共有LPMハッシュテーブル（SDM）上限を最大2M IPv4（IPv6は2エントリ消費のため1M）と明記。ASIC上限値と製品実装上限の階層差であり、10M条件の詳細は未公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref11\">[11]</a> <a class=\"ref\" href=\"#ref773\">[773]</a> <a class=\"ref\" href=\"#ref12\">[12]</a>",
+      "index_category": "function",
       "index_group": "campus",
       "caveat": true
     },
@@ -248,8 +248,8 @@
       "name": "Cisco C9550 Series（24L4CD / 32C / 48L4CD / 64C-XL / 96L4D）",
       "classification": "Silicon One搭載 次世代キャンパスコアSmart Switch",
       "deployment": "Catalyst / Cisco C9550（IOS XE 26.x）",
-      "description": "24L4CD/48L4CD/32CはSilicon One E104（3.2T FD）、96L4DはE100（6.4T）、64C-XLはK100（6.4T）を搭載。IOS XE 26.2 FIPS 140-3（CiscoSSL FIPS Provider v8.0 #5430 / IC2M Rel 5b #5356）およびCisco Live Protect対応。AMD x86詳細発注SKUは非公開留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref761\">[761]</a> <a class=\"ref\" href=\"#ref754\">[754]</a>",
+      "description": "24L4CD（システム最大2.4T / E104 3.2T FD）・48L4CD（3.2T）・32C（3.2T）はE104×1・2.6Bpps・AMD x86最大3.8GHz 4コア・16GB DDR5・64MB SMS（512K IPv4 LPM）。96L4DはE100×1（6.4T FD・3.9Bpps・AMD 3.3GHz 8コア・32GB DDR5・64MB SMS・1M IPv4）。64C-XLはK100×1（6.4T FD・3.9Bpps・AMD 3.3GHz 8コア・32GB DDR5・64MB SMS＋8GB HBM・2M IPv4）。全機種PQC・100G IPsec/MACsec対応、AMD CPU発注SKUとPHY型番は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref711\">[711]</a> <a class=\"ref\" href=\"#ref761\">[761]</a> <a class=\"ref\" href=\"#ref754\">[754]</a>",
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
