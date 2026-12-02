@@ -220,16 +220,18 @@
     "review_note": "バッファ資源への矢印を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "81b319381ef1d7197e4a87356d5b267a6918337c8ab3e06f4704224cde58b88a"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref266 Unicast Traffic Flow And BufferingのNexus 6001/7.1(3)N1(1)本文で12×10G/3×40Gの共有Ingress 16MB・Egress 9MB、UCはegress満杯後ingress、MCはegressで保持・廃棄。25MB一体プールではない。",
+    "sha256": "3b3d78db2c0bb02348a9481e8b1f2244fffcba59aa0b1ec25c72436b46e137a9"
   },
   "fig-nexus-99": {
     "review_status": "edited_against_repository",
     "review_note": "中央グループだけにつながる破線を3グループの対応に変更。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "8acbe5dfc3965e62ca9713a446a5bc820a9b472a0778b19bc0e6b9724500d2bf"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref310 slide 64原画像、slide 63抽出テキストで3×6MB=18MBの出力バッファと各16ポート。Buffer 0=9–12/21–24/33–36/45–48、1=5–8/17–20/29–32/41–44、2=1–4/13–16/25–28/37–40。ref309解析失敗。",
+    "sha256": "9fd7fc29e49369137cdf08a1be2478c6f603f8171bb0b8c085486b3f3d86345e"
   },
   "fig-nexus-105": {
     "review_status": "edited_against_repository",
@@ -698,16 +700,18 @@
     "review_note": "片方向に見える矢印先端を削除。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "0caa30ff8c2c9bf4d2eb397b8b94bd57e447975d7c49f8d15092ae200ea824b3"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref262のURLを/c/en/usへ修正しPDF p.3原画像でrmon 0–5各8 HIFと上位ASIC 6・4 uplinkの診断図を確認。ref700 Table 1で48×1GE、4×10GE、片方向公称1.2:1。ASIC 6の物理型番未確定。",
+    "sha256": "16ab9cb28fb4346ca889cf99ba896dcc80062756631d641cc9353c281f8ac916"
   },
   "fig-nexus-79": {
     "review_status": "edited_against_repository",
     "review_note": "各ポート群から全UPCへの誤った全結合を撤去。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "6635e8873e143df5074d4e287ebe511ecf5b31ed31a7e54398b8f202be51bf31"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref264 PDF p.5原画像でUPC 8×1/10GEまたは8×1/2/4/8G FC、各port専用12G UCF link（20% overspeed）、100×100単段crossbarを確認。ref263製品概要と照合。",
+    "sha256": "6959add3455abcea733a5351628dc9da0dbc11149700fdbee27be4a17356ffea"
   },
   "fig-nexus-91": {
     "review_status": "caption_reviewed_against_repository",
@@ -722,24 +726,27 @@
     "review_note": "列境界にある破線を削除。共通部品と製品別実装の区別を明記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "700cf1691d682b4accdc677fac0f74f239eb8736c24a0f58db50e250be68feca"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref310 slide 18/57原画像でChimay/Leffe共用、Haggan Trident3 32×QSFP28＋2×10G SFP(MC)、Boddington Tofino 48×10/25G＋6×40/100G QSFP、BearValley×3。基板識別とASIC名を区別。",
+    "sha256": "cb2213650741c50131ba0798901a3c600b6cbd609e385f8bf6a2e5e4b81f5b8f"
   },
   "fig-nexus-98": {
     "review_status": "edited_against_repository",
     "review_note": "列境界にある破線を削除。管理系や個別パイプ割当を誤認しない構成。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "edd733c7656bd6e86112b9739271bcf4c550349a4f0e67440a012411db8334d7"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref310 slide 23/27原画像でBCM56970、4×1.6T、42MB=4×10.5MB、64 QSFP28=48＋16 MACsec、8 BearValley、Tyskie/MIFPGA0/1。slide 28画像取得失敗のため個別pipe-port配線は未確認。ref309取得試行は解析失敗。",
+    "sha256": "999ed8f59f9b02821b3addabf1f9525670fbfb874287eb1b85066904a3bbb1fb"
   },
   "fig-nexus-100": {
     "review_status": "edited_against_repository",
     "review_note": "4 FA×2 XBARの接続を行列として明記し重複線を回避。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "8eed874cb7237bec44c48c1a337d314bbb198aabc56152af830270a076437a8c"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref310 slide 78/80/81原画像で4GB GDDR5/port groupのIngress VOQ・16MB内蔵Egress、4 Jericho+と2 XBAR、各9前面ポート、29–36のみ4 BearValley経由。slide 80の32 QSFP28は同図28+8と矛盾、ref321 Table 3/Configurationで36、8 MACsec、16GB、7.2T合算（線速は115B超）。ref309解析失敗。",
+    "sha256": "28381763f69035219057f90241bd271aed56bd52324d5ac5e6b414475b113a86"
   },
   "fig-59": {
     "review_status": "edited_against_repository",

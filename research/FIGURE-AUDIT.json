@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 54,
+    "no_access_confirmed_reference_in_metadata": 48,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -12,8 +12,8 @@
   },
   "quantitative_review_status": {
     "not_applicable_identifier_only": 3,
-    "not_checked": 31,
-    "verified_primary_source": 31
+    "not_checked": 24,
+    "verified_primary_source": 38
   },
   "figures": [
     {
@@ -1918,12 +1918,14 @@
         "nexus-fex"
       ],
       "title": "FEX-01　2148T：ホストASICとアップリンク集約（図78）",
-      "caption": "PDF p.3の診断ポートマッピングを概念化。ASIC 0–5は各8 HIF、ASIC 6は上り側。実線は集約関係であり、内部の全物理配線ではない。ASIC 6の物理型番は未確定。FEXは親スイッチ側で転送判断を行う。  [262]",
+      "caption": "PDF p.3の診断ポートマッピングを概念化。ASIC 0–5は各8 HIF、ASIC 6は上り側。実線は集約関係であり、内部の全物理配線ではない。ASIC 6の物理型番は未確定。公式データシートTable 1は48×1GEと4×10GE（全リンク利用時の片方向公称比1.2:1）。前面番号とrmon/HIは連番対応ではない（前面26番＝rmon 3 HI0の例）。FEXは親スイッチ側で転送判断を行う。  [262] [700]",
       "refs": [
-        "ref262"
+        "ref262",
+        "ref700"
       ],
       "reference_status_from_metadata": {
-        "ref262": "accessible"
+        "ref262": "accessible",
+        "ref700": "accessible"
       },
       "viewbox": "0 0 760 265",
       "labels": [
@@ -1956,13 +1958,13 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "0caa30ff8c2c9bf4d2eb397b8b94bd57e447975d7c49f8d15092ae200ea824b3",
+      "sha256": "16ab9cb28fb4346ca889cf99ba896dcc80062756631d641cc9353c281f8ac916",
       "review_status": "edited_against_repository",
       "review_note": "片方向に見える矢印先端を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref262のURLを/c/en/usへ修正しPDF p.3原画像でrmon 0–5各8 HIFと上位ASIC 6・4 uplinkの診断図を確認。ref700 Table 1で48×1GE、4×10GE、片方向公称1.2:1。ASIC 6の物理型番未確定。"
     },
     {
       "id": "fig-nexus-79",
@@ -1974,21 +1976,21 @@
         "nexus-fixed"
       ],
       "title": "NFIX-01　Nexus 5500：UPCとUCF（図79）",
-      "caption": "各Port groupと担当UPCの機能接続、UPC間の転送を担う単段UCFを示す。実線は論理接続で、全前面ポートが全UPCに直結することを意味しない。専用12G/portは5548P資料の内部接続表記であり、前面ポート速度とは別。  [264] [263]",
+      "caption": "各Port groupと担当UPCの機能接続、UPC間の転送を担う単段UCFを示す。実線は論理接続で、全前面ポートが全UPCに直結することを意味しない。5548P白書p.5ではUPCは8×1/10GEまたは8×1/2/4/8G FCを担当。UPCからUCFへの各ポート専用12Gbpsは10GEに対する20%の内部ヘッダ余裕であり、前面ポート速度とは別。UCFは100×100単段crossbar＋scheduler。  [264] [263]",
       "refs": [
         "ref264",
         "ref263"
       ],
       "reference_status_from_metadata": {
-        "ref264": "not_checked",
-        "ref263": "not_checked"
+        "ref264": "accessible",
+        "ref263": "accessible"
       },
       "viewbox": "0 0 760 265",
       "labels": [
         "Port group",
-        "8 × 10G/FC",
+        "8 × 1/10GE or FC",
         "Port group",
-        "8 × 10G/FC",
+        "8 × 1/10GE or FC",
         "UPC 0",
         "専用12G/port",
         "UPC n",
@@ -1997,23 +1999,22 @@
         "単段クロスバー / scheduler"
       ],
       "quantitative_label_candidates": [
-        "8 × 10G/FC",
-        "8 × 10G/FC",
+        "8 × 1/10GE or FC",
+        "8 × 1/10GE or FC",
         "専用12G/port",
         "専用12G/port"
       ],
       "line_element_count": 1,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "6635e8873e143df5074d4e287ebe511ecf5b31ed31a7e54398b8f202be51bf31",
+      "sha256": "6959add3455abcea733a5351628dc9da0dbc11149700fdbee27be4a17356ffea",
       "review_status": "edited_against_repository",
       "review_note": "各ポート群から全UPCへの誤った全結合を撤去。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref264 PDF p.5原画像でUPC 8×1/10GEまたは8×1/2/4/8G FC、各port専用12G UCF link（20% overspeed）、100×100単段crossbarを確認。ref263製品概要と照合。"
     },
     {
       "id": "fig-nexus-80",
@@ -2025,12 +2026,12 @@
         "nexus-fixed"
       ],
       "title": "NFIX-02　BIGSUR：UPC単位のパケットメモリ（図80）",
-      "caption": "BIGSUR / UPC単位の前面ポート構成例と入力・出力バッファ資源を対比する。Ingress 16 MB、Egress 9 MBは資料記載値。上下の配置はフレーム本体の直列経路や物理メモリ配線を示さない。  [266]",
+      "caption": "BIGSUR / UPC単位の前面ポート構成例と入力・出力バッファ資源を対比する。Ingress 16 MB、Egress 9 MBは12×10GEまたは3×40GEのUPC共有資源（Nexus 6001、7.1(3)N1(1)のTAC文書）。ユニキャストは出口キューが満杯になると入口で待機し、マルチキャストは出口側で保持・廃棄。25MBの単一共有プールや単一ポートの使用可能量ではない。上下の配置はフレーム本体の直列経路や物理メモリ配線を示さない。  [266]",
       "refs": [
         "ref266"
       ],
       "reference_status_from_metadata": {
-        "ref266": "not_checked"
+        "ref266": "accessible"
       },
       "viewbox": "0 0 760 265",
       "labels": [
@@ -2048,16 +2049,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "81b319381ef1d7197e4a87356d5b267a6918337c8ab3e06f4704224cde58b88a",
+      "sha256": "3b3d78db2c0bb02348a9481e8b1f2244fffcba59aa0b1ec25c72436b46e137a9",
       "review_status": "edited_against_repository",
       "review_note": "バッファ資源への矢印を削除。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref266 Unicast Traffic Flow And BufferingのNexus 6001/7.1(3)N1(1)本文で12×10G/3×40Gの共有Ingress 16MB・Egress 9MB、UCはegress満杯後ingress、MCはegressで保持・廃棄。25MB一体プールではない。"
     },
     {
       "id": "fig-nexus-91",
@@ -2108,12 +2108,12 @@
         "nexus3k-xgs"
       ],
       "title": "NFIX-04　3132C-Zと34180YCの共通基板（図97）",
-      "caption": "上段は2製品の共通基板識別（Chimay CPU、Leffe管理I/O）、下2段は左の3132C-Zと右の34180YCの個別転送ASIC・ポート構成。配置は製品比較であり、相互接続やCPU/ASICの物理配線ではない。  [310]",
+      "caption": "上段は2製品の共通基板識別（Chimay CPU、Leffe管理I/O）、下2段は左の3132C-Zと右の34180YCの個別メイン基板・転送ASIC・ポート構成（slide 18/57）。Haggan/Boddingtonは基板名、Trident3/TofinoはASIC名。100GはQSFP28の最大速度、3132C-Zの2×10GはMC側SFP。34180YCの6 QSFPは3 BearValleyを経由。配置は製品比較であり、相互接続やCPU/ASICの物理配線ではない。  [310]",
       "refs": [
         "ref310"
       ],
       "reference_status_from_metadata": {
-        "ref310": "not_checked"
+        "ref310": "accessible"
       },
       "viewbox": "0 0 760 259",
       "labels": [
@@ -2132,16 +2132,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "700cf1691d682b4accdc677fac0f74f239eb8736c24a0f58db50e250be68feca",
+      "sha256": "cb2213650741c50131ba0798901a3c600b6cbd609e385f8bf6a2e5e4b81f5b8f",
       "review_status": "edited_against_repository",
       "review_note": "列境界にある破線を削除。共通部品と製品別実装の区別を明記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref310 slide 18/57原画像でChimay/Leffe共用、Haggan Trident3 32×QSFP28＋2×10G SFP(MC)、Boddington Tofino 48×10/25G＋6×40/100G QSFP、BearValley×3。基板識別とASIC名を区別。"
     },
     {
       "id": "fig-nexus-98",
@@ -2153,12 +2152,14 @@
         "nexus3k-xgs"
       ],
       "title": "NFIX-05　3264C-E：Tomahawk2内部パイプとMACsec（図98）",
-      "caption": "3264C-Eの管理系、Tomahawk2の4パイプ、前面64×100Gの機能群を整理。48×100GとBearValleyを介する16×100Gはポート側分類であり、特定パイプに固定割当する図ではない。正確な配線は原資料スライド28参照。  [309]",
+      "caption": "3264C-Eの管理系、Tomahawk2の4パイプ、前面64×100Gの機能群を整理。48×100GとBearValleyを介する16×100Gはポート側分類であり、特定パイプに固定割当する図ではない。ASIC単体6.4Tbps、4×1.6Tbps、42MB（4×10.5MB）の公称バッファはslide 23の資料値。MACsecポート群の8 BearValleyはslide 27の基板図で確認。10.5MBを単一ポートの利用可能量とみなさない。正確なポート割当はslide 28参照。  [309] [310]",
       "refs": [
-        "ref309"
+        "ref309",
+        "ref310"
       ],
       "reference_status_from_metadata": {
-        "ref309": "not_checked"
+        "ref309": "not_checked",
+        "ref310": "accessible"
       },
       "viewbox": "0 0 760 259",
       "labels": [
@@ -2185,16 +2186,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "edd733c7656bd6e86112b9739271bcf4c550349a4f0e67440a012411db8334d7",
+      "sha256": "999ed8f59f9b02821b3addabf1f9525670fbfb874287eb1b85066904a3bbb1fb",
       "review_status": "edited_against_repository",
       "review_note": "列境界にある破線を削除。管理系や個別パイプ割当を誤認しない構成。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref310 slide 23/27原画像でBCM56970、4×1.6T、42MB=4×10.5MB、64 QSFP28=48＋16 MACsec、8 BearValley、Tyskie/MIFPGA0/1。slide 28画像取得失敗のため個別pipe-port配線は未確認。ref309取得試行は解析失敗。"
     },
     {
       "id": "fig-nexus-99",
@@ -2206,12 +2206,14 @@
         "nexus3k-deep"
       ],
       "title": "NFIX-06　Monticello CRの3分割バッファ（図99）",
-      "caption": "破線はDecision Engineと3つのバッファグループ・各16ポートの機能対応を示す。実際の内部配線や物理転送順序ではない。各6MBは資料値であり、ポート番号は原資料スライド64参照。  [309]",
+      "caption": "破線はDecision Engineと3つのバッファグループ・各16ポートの機能対応を示す。実際の内部配線や物理転送順序ではない。各6MBはslide 64の出力バッファ公称値、総18MB。Buffer 0：9–12/21–24/33–36/45–48、Buffer 1：5–8/17–20/29–32/41–44、Buffer 2：1–4/13–16/25–28/37–40。16連番ポート単位ではなく4ポート単位の交互割当。  [309] [310]",
       "refs": [
-        "ref309"
+        "ref309",
+        "ref310"
       ],
       "reference_status_from_metadata": {
-        "ref309": "not_checked"
+        "ref309": "not_checked",
+        "ref310": "accessible"
       },
       "viewbox": "0 0 760 259",
       "labels": [
@@ -2233,16 +2235,15 @@
       ],
       "line_element_count": 2,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "8acbe5dfc3965e62ca9713a446a5bc820a9b472a0778b19bc0e6b9724500d2bf",
+      "sha256": "9fd7fc29e49369137cdf08a1be2478c6f603f8171bb0b8c085486b3f3d86345e",
       "review_status": "edited_against_repository",
       "review_note": "中央グループだけにつながる破線を3グループの対応に変更。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref310 slide 64原画像、slide 63抽出テキストで3×6MB=18MBの出力バッファと各16ポート。Buffer 0=9–12/21–24/33–36/45–48、1=5–8/17–20/29–32/41–44、2=1–4/13–16/25–28/37–40。ref309解析失敗。"
     },
     {
       "id": "fig-nexus-100",
@@ -2254,14 +2255,16 @@
         "nexus3k-deep"
       ],
       "title": "NFIX-07　Redcastle：3636C-R内部ファブリック（図100）",
-      "caption": "各Jericho+は両XBARに接続する構成例。●はファブリックの論理接続関係を表し、XBAR同士の直列接続や全物理配線を示さない。CPU管理系は接続省略、4GB GDDR5は各ASICの資料値、MACsec側は第4 ASIC。28ポート側の個別配線は省略。   [310] [309]",
+      "caption": "各Jericho+は両XBARに接続する構成例。●はファブリックの論理接続関係を表し、XBAR同士の直列接続や全物理配線を示さない。CPU管理系は接続省略、4GB GDDR5は各port groupのIngress VOQ用（slide 78）、4群で装置16GB、ASIC内蔵16MBはEgress用。slide 80–81ではJericho+ 1/2/3/4が各1–9/10–18/19–27/28–36を担当し、第4 ASICの29–36が4 BearValley経由のMACsec対応。slide 80下段の32 QSFP28は28＋8の表記および公式36ポート仕様と不整合。36ポートを採用。   [310] [309] [321]",
       "refs": [
         "ref310",
-        "ref309"
+        "ref309",
+        "ref321"
       ],
       "reference_status_from_metadata": {
-        "ref310": "not_checked",
-        "ref309": "not_checked"
+        "ref310": "accessible",
+        "ref309": "not_checked",
+        "ref321": "accessible"
       },
       "viewbox": "0 0 760 335",
       "labels": [
@@ -2291,16 +2294,15 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "8eed874cb7237bec44c48c1a337d314bbb198aabc56152af830270a076437a8c",
+      "sha256": "28381763f69035219057f90241bd271aed56bd52324d5ac5e6b414475b113a86",
       "review_status": "edited_against_repository",
       "review_note": "4 FA×2 XBARの接続を行列として明記し重複線を回避。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
-      "quantitative_review": "not_checked",
-      "quantitative_note": ""
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref310 slide 78/80/81原画像で4GB GDDR5/port groupのIngress VOQ・16MB内蔵Egress、4 Jericho+と2 XBAR、各9前面ポート、29–36のみ4 BearValley経由。slide 80の32 QSFP28は同図28+8と矛盾、ref321 Table 3/Configurationで36、8 MACsec、16GB、7.2T合算（線速は115B超）。ref309解析失敗。"
     },
     {
       "id": "fig-59",
