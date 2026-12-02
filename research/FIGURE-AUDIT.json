@@ -17,7 +17,7 @@
   "figures": [
     {
       "id": "fig-history-spinin",
-      "path": "diagrams\\fig-history-spinin.html",
+      "path": "diagrams/fig-history-spinin.html",
       "placement_ids": [
         "part-history",
         "history-core",
@@ -73,7 +73,7 @@
     },
     {
       "id": "fig-history-dune",
-      "path": "diagrams\\fig-history-dune.html",
+      "path": "diagrams/fig-history-dune.html",
       "placement_ids": [
         "part-history",
         "history-core",
@@ -122,7 +122,7 @@
     },
     {
       "id": "fig-cross-106",
-      "path": "diagrams\\fig-cross-106.html",
+      "path": "diagrams/fig-cross-106.html",
       "placement_ids": [
         "part-history",
         "history-core",
@@ -179,7 +179,7 @@
     },
     {
       "id": "fig-cross-107",
-      "path": "diagrams\\fig-cross-107.html",
+      "path": "diagrams/fig-cross-107.html",
       "placement_ids": [
         "part-history",
         "history-core",
@@ -246,7 +246,7 @@
     },
     {
       "id": "fig-cross-108",
-      "path": "diagrams\\fig-cross-108.html",
+      "path": "diagrams/fig-cross-108.html",
       "placement_ids": [
         "part-history",
         "history-core",
@@ -291,7 +291,7 @@
     },
     {
       "id": "fig-cat-fixed-notify",
-      "path": "diagrams\\fig-cat-fixed-notify.html",
+      "path": "diagrams/fig-cat-fixed-notify.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -331,7 +331,7 @@
     },
     {
       "id": "fig-35",
-      "path": "diagrams\\fig-35.html",
+      "path": "diagrams/fig-35.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -372,7 +372,7 @@
     },
     {
       "id": "fig-01",
-      "path": "diagrams\\fig-01.html",
+      "path": "diagrams/fig-01.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -424,7 +424,7 @@
     },
     {
       "id": "fig-02",
-      "path": "diagrams\\fig-02.html",
+      "path": "diagrams/fig-02.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -472,7 +472,7 @@
     },
     {
       "id": "fig-03",
-      "path": "diagrams\\fig-03.html",
+      "path": "diagrams/fig-03.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -516,7 +516,7 @@
     },
     {
       "id": "fig-04",
-      "path": "diagrams\\fig-04.html",
+      "path": "diagrams/fig-04.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -571,7 +571,7 @@
     },
     {
       "id": "fig-05",
-      "path": "diagrams\\fig-05.html",
+      "path": "diagrams/fig-05.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -640,7 +640,7 @@
     },
     {
       "id": "fig-06",
-      "path": "diagrams\\fig-06.html",
+      "path": "diagrams/fig-06.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -681,7 +681,7 @@
     },
     {
       "id": "fig-51",
-      "path": "diagrams\\fig-51.html",
+      "path": "diagrams/fig-51.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -734,7 +734,7 @@
     },
     {
       "id": "fig-52",
-      "path": "diagrams\\fig-52.html",
+      "path": "diagrams/fig-52.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -788,7 +788,7 @@
     },
     {
       "id": "fig-53",
-      "path": "diagrams\\fig-53.html",
+      "path": "diagrams/fig-53.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -842,7 +842,7 @@
     },
     {
       "id": "fig-54",
-      "path": "diagrams\\fig-54.html",
+      "path": "diagrams/fig-54.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -890,7 +890,7 @@
     },
     {
       "id": "fig-37",
-      "path": "diagrams\\fig-37.html",
+      "path": "diagrams/fig-37.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -928,7 +928,7 @@
     },
     {
       "id": "fig-64",
-      "path": "diagrams\\fig-64.html",
+      "path": "diagrams/fig-64.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -973,7 +973,7 @@
     },
     {
       "id": "fig-60",
-      "path": "diagrams\\fig-60.html",
+      "path": "diagrams/fig-60.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1013,7 +1013,7 @@
     },
     {
       "id": "fig-61",
-      "path": "diagrams\\fig-61.html",
+      "path": "diagrams/fig-61.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1056,7 +1056,7 @@
     },
     {
       "id": "fig-62",
-      "path": "diagrams\\fig-62.html",
+      "path": "diagrams/fig-62.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1103,7 +1103,7 @@
     },
     {
       "id": "fig-63",
-      "path": "diagrams\\fig-63.html",
+      "path": "diagrams/fig-63.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1159,7 +1159,7 @@
     },
     {
       "id": "fig-cat5000-bus",
-      "path": "diagrams\\fig-cat5000-bus.html",
+      "path": "diagrams/fig-cat5000-bus.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1206,7 +1206,7 @@
     },
     {
       "id": "fig-38",
-      "path": "diagrams\\fig-38.html",
+      "path": "diagrams/fig-38.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1249,7 +1249,7 @@
     },
     {
       "id": "fig-46",
-      "path": "diagrams\\fig-46.html",
+      "path": "diagrams/fig-46.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1305,7 +1305,7 @@
     },
     {
       "id": "fig-47",
-      "path": "diagrams\\fig-47.html",
+      "path": "diagrams/fig-47.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1361,7 +1361,7 @@
     },
     {
       "id": "fig-48",
-      "path": "diagrams\\fig-48.html",
+      "path": "diagrams/fig-48.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1423,7 +1423,7 @@
     },
     {
       "id": "fig-49",
-      "path": "diagrams\\fig-49.html",
+      "path": "diagrams/fig-49.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1459,7 +1459,7 @@
     },
     {
       "id": "fig-50",
-      "path": "diagrams\\fig-50.html",
+      "path": "diagrams/fig-50.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1496,7 +1496,7 @@
     },
     {
       "id": "fig-cat9k-109",
-      "path": "diagrams\\fig-cat9k-109.html",
+      "path": "diagrams/fig-cat9k-109.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1543,7 +1543,7 @@
     },
     {
       "id": "fig-cat9k-110",
-      "path": "diagrams\\fig-cat9k-110.html",
+      "path": "diagrams/fig-cat9k-110.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1597,7 +1597,7 @@
     },
     {
       "id": "fig-cat9k-111",
-      "path": "diagrams\\fig-cat9k-111.html",
+      "path": "diagrams/fig-cat9k-111.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1640,7 +1640,7 @@
     },
     {
       "id": "fig-cat9k-112",
-      "path": "diagrams\\fig-cat9k-112.html",
+      "path": "diagrams/fig-cat9k-112.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1685,7 +1685,7 @@
     },
     {
       "id": "fig-cat9k-115",
-      "path": "diagrams\\fig-cat9k-115.html",
+      "path": "diagrams/fig-cat9k-115.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1724,7 +1724,7 @@
     },
     {
       "id": "fig-cat9k-116",
-      "path": "diagrams\\fig-cat9k-116.html",
+      "path": "diagrams/fig-cat9k-116.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1765,7 +1765,7 @@
     },
     {
       "id": "fig-cat9k-113",
-      "path": "diagrams\\fig-cat9k-113.html",
+      "path": "diagrams/fig-cat9k-113.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1816,7 +1816,7 @@
     },
     {
       "id": "fig-cat9k-119",
-      "path": "diagrams\\fig-cat9k-119.html",
+      "path": "diagrams/fig-cat9k-119.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1859,7 +1859,7 @@
     },
     {
       "id": "fig-cat9k-117",
-      "path": "diagrams\\fig-cat9k-117.html",
+      "path": "diagrams/fig-cat9k-117.html",
       "placement_ids": [
         "part-products",
         "campus",
@@ -1898,7 +1898,7 @@
     },
     {
       "id": "fig-nexus-78",
-      "path": "diagrams\\fig-nexus-78.html",
+      "path": "diagrams/fig-nexus-78.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -1956,7 +1956,7 @@
     },
     {
       "id": "fig-nexus-79",
-      "path": "diagrams\\fig-nexus-79.html",
+      "path": "diagrams/fig-nexus-79.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2006,7 +2006,7 @@
     },
     {
       "id": "fig-nexus-80",
-      "path": "diagrams\\fig-nexus-80.html",
+      "path": "diagrams/fig-nexus-80.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2049,7 +2049,7 @@
     },
     {
       "id": "fig-nexus-91",
-      "path": "diagrams\\fig-nexus-91.html",
+      "path": "diagrams/fig-nexus-91.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2088,7 +2088,7 @@
     },
     {
       "id": "fig-nexus-97",
-      "path": "diagrams\\fig-nexus-97.html",
+      "path": "diagrams/fig-nexus-97.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2132,7 +2132,7 @@
     },
     {
       "id": "fig-nexus-98",
-      "path": "diagrams\\fig-nexus-98.html",
+      "path": "diagrams/fig-nexus-98.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2186,7 +2186,7 @@
     },
     {
       "id": "fig-nexus-99",
-      "path": "diagrams\\fig-nexus-99.html",
+      "path": "diagrams/fig-nexus-99.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2235,7 +2235,7 @@
     },
     {
       "id": "fig-nexus-100",
-      "path": "diagrams\\fig-nexus-100.html",
+      "path": "diagrams/fig-nexus-100.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2294,7 +2294,7 @@
     },
     {
       "id": "fig-59",
-      "path": "diagrams\\fig-59.html",
+      "path": "diagrams/fig-59.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2346,7 +2346,7 @@
     },
     {
       "id": "fig-nexus-81",
-      "path": "diagrams\\fig-nexus-81.html",
+      "path": "diagrams/fig-nexus-81.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2385,7 +2385,7 @@
     },
     {
       "id": "fig-nexus-82",
-      "path": "diagrams\\fig-nexus-82.html",
+      "path": "diagrams/fig-nexus-82.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2434,7 +2434,7 @@
     },
     {
       "id": "fig-nexus-88",
-      "path": "diagrams\\fig-nexus-88.html",
+      "path": "diagrams/fig-nexus-88.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2500,7 +2500,7 @@
     },
     {
       "id": "fig-nexus-89",
-      "path": "diagrams\\fig-nexus-89.html",
+      "path": "diagrams/fig-nexus-89.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2588,7 +2588,7 @@
     },
     {
       "id": "fig-nexus-90",
-      "path": "diagrams\\fig-nexus-90.html",
+      "path": "diagrams/fig-nexus-90.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2654,7 +2654,7 @@
     },
     {
       "id": "fig-nexus-103",
-      "path": "diagrams\\fig-nexus-103.html",
+      "path": "diagrams/fig-nexus-103.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2709,7 +2709,7 @@
     },
     {
       "id": "fig-nexus-104",
-      "path": "diagrams\\fig-nexus-104.html",
+      "path": "diagrams/fig-nexus-104.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2759,7 +2759,7 @@
     },
     {
       "id": "fig-nexus-105",
-      "path": "diagrams\\fig-nexus-105.html",
+      "path": "diagrams/fig-nexus-105.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2811,7 +2811,7 @@
     },
     {
       "id": "fig-nexus-83",
-      "path": "diagrams\\fig-nexus-83.html",
+      "path": "diagrams/fig-nexus-83.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2850,7 +2850,7 @@
     },
     {
       "id": "fig-nexus-84",
-      "path": "diagrams\\fig-nexus-84.html",
+      "path": "diagrams/fig-nexus-84.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2901,7 +2901,7 @@
     },
     {
       "id": "fig-nexus-86",
-      "path": "diagrams\\fig-nexus-86.html",
+      "path": "diagrams/fig-nexus-86.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2950,7 +2950,7 @@
     },
     {
       "id": "fig-nexus-85",
-      "path": "diagrams\\fig-nexus-85.html",
+      "path": "diagrams/fig-nexus-85.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -2987,7 +2987,7 @@
     },
     {
       "id": "fig-nexus-92",
-      "path": "diagrams\\fig-nexus-92.html",
+      "path": "diagrams/fig-nexus-92.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3036,7 +3036,7 @@
     },
     {
       "id": "fig-nexus-93",
-      "path": "diagrams\\fig-nexus-93.html",
+      "path": "diagrams/fig-nexus-93.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3085,7 +3085,7 @@
     },
     {
       "id": "fig-nexus-101",
-      "path": "diagrams\\fig-nexus-101.html",
+      "path": "diagrams/fig-nexus-101.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3130,7 +3130,7 @@
     },
     {
       "id": "fig-nexus-102",
-      "path": "diagrams\\fig-nexus-102.html",
+      "path": "diagrams/fig-nexus-102.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3177,7 +3177,7 @@
     },
     {
       "id": "fig-nexus-95",
-      "path": "diagrams\\fig-nexus-95.html",
+      "path": "diagrams/fig-nexus-95.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3220,7 +3220,7 @@
     },
     {
       "id": "fig-nexus-96",
-      "path": "diagrams\\fig-nexus-96.html",
+      "path": "diagrams/fig-nexus-96.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3269,7 +3269,7 @@
     },
     {
       "id": "fig-nexus-87",
-      "path": "diagrams\\fig-nexus-87.html",
+      "path": "diagrams/fig-nexus-87.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3315,7 +3315,7 @@
     },
     {
       "id": "fig-nexus-94",
-      "path": "diagrams\\fig-nexus-94.html",
+      "path": "diagrams/fig-nexus-94.html",
       "placement_ids": [
         "part-products",
         "datacenter",
@@ -3358,7 +3358,7 @@
     },
     {
       "id": "fig-router7500-vip",
-      "path": "diagrams\\fig-router7500-vip.html",
+      "path": "diagrams/fig-router7500-vip.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3400,7 +3400,7 @@
     },
     {
       "id": "fig-router7200-pci",
-      "path": "diagrams\\fig-router7200-pci.html",
+      "path": "diagrams/fig-router7200-pci.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3447,7 +3447,7 @@
     },
     {
       "id": "fig-isr-70",
-      "path": "diagrams\\fig-isr-70.html",
+      "path": "diagrams/fig-isr-70.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3493,7 +3493,7 @@
     },
     {
       "id": "fig-isr-71",
-      "path": "diagrams\\fig-isr-71.html",
+      "path": "diagrams/fig-isr-71.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3531,7 +3531,7 @@
     },
     {
       "id": "fig-isr-72",
-      "path": "diagrams\\fig-isr-72.html",
+      "path": "diagrams/fig-isr-72.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3571,7 +3571,7 @@
     },
     {
       "id": "fig-isr-73",
-      "path": "diagrams\\fig-isr-73.html",
+      "path": "diagrams/fig-isr-73.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3610,7 +3610,7 @@
     },
     {
       "id": "fig-isr-74",
-      "path": "diagrams\\fig-isr-74.html",
+      "path": "diagrams/fig-isr-74.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3651,7 +3651,7 @@
     },
     {
       "id": "fig-isr-75",
-      "path": "diagrams\\fig-isr-75.html",
+      "path": "diagrams/fig-isr-75.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3691,7 +3691,7 @@
     },
     {
       "id": "fig-isr-77",
-      "path": "diagrams\\fig-isr-77.html",
+      "path": "diagrams/fig-isr-77.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3735,7 +3735,7 @@
     },
     {
       "id": "fig-isr-76",
-      "path": "diagrams\\fig-isr-76.html",
+      "path": "diagrams/fig-isr-76.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3783,7 +3783,7 @@
     },
     {
       "id": "fig-40",
-      "path": "diagrams\\fig-40.html",
+      "path": "diagrams/fig-40.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3824,7 +3824,7 @@
     },
     {
       "id": "fig-asr-65",
-      "path": "diagrams\\fig-asr-65.html",
+      "path": "diagrams/fig-asr-65.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3869,7 +3869,7 @@
     },
     {
       "id": "fig-asr-66",
-      "path": "diagrams\\fig-asr-66.html",
+      "path": "diagrams/fig-asr-66.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3913,7 +3913,7 @@
     },
     {
       "id": "fig-asr-67",
-      "path": "diagrams\\fig-asr-67.html",
+      "path": "diagrams/fig-asr-67.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -3966,7 +3966,7 @@
     },
     {
       "id": "fig-asr-68",
-      "path": "diagrams\\fig-asr-68.html",
+      "path": "diagrams/fig-asr-68.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -4022,7 +4022,7 @@
     },
     {
       "id": "fig-asr-69",
-      "path": "diagrams\\fig-asr-69.html",
+      "path": "diagrams/fig-asr-69.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -4066,7 +4066,7 @@
     },
     {
       "id": "fig-41",
-      "path": "diagrams\\fig-41.html",
+      "path": "diagrams/fig-41.html",
       "placement_ids": [
         "part-products",
         "enterprise",
@@ -4105,7 +4105,7 @@
     },
     {
       "id": "fig-router10000-pxf",
-      "path": "diagrams\\fig-router10000-pxf.html",
+      "path": "diagrams/fig-router10000-pxf.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4188,7 +4188,7 @@
     },
     {
       "id": "fig-gsr-engine2",
-      "path": "diagrams\\fig-gsr-engine2.html",
+      "path": "diagrams/fig-gsr-engine2.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4231,7 +4231,7 @@
     },
     {
       "id": "fig-crs-benes",
-      "path": "diagrams\\fig-crs-benes.html",
+      "path": "diagrams/fig-crs-benes.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4272,7 +4272,7 @@
     },
     {
       "id": "fig-crs-x-slices",
-      "path": "diagrams\\fig-crs-x-slices.html",
+      "path": "diagrams/fig-crs-x-slices.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4328,7 +4328,7 @@
     },
     {
       "id": "fig-ncs-fe3600",
-      "path": "diagrams\\fig-ncs-fe3600.html",
+      "path": "diagrams/fig-ncs-fe3600.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4376,7 +4376,7 @@
     },
     {
       "id": "fig-ncs-fabric",
-      "path": "diagrams\\fig-ncs-fabric.html",
+      "path": "diagrams/fig-ncs-fabric.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4413,7 +4413,7 @@
     },
     {
       "id": "fig-ncs-macsec-lc",
-      "path": "diagrams\\fig-ncs-macsec-lc.html",
+      "path": "diagrams/fig-ncs-macsec-lc.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4517,7 +4517,7 @@
     },
     {
       "id": "fig-c8k-roc",
-      "path": "diagrams\\fig-c8k-roc.html",
+      "path": "diagrams/fig-c8k-roc.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4558,7 +4558,7 @@
     },
     {
       "id": "fig-07",
-      "path": "diagrams\\fig-07.html",
+      "path": "diagrams/fig-07.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4615,7 +4615,7 @@
     },
     {
       "id": "fig-08",
-      "path": "diagrams\\fig-08.html",
+      "path": "diagrams/fig-08.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4669,7 +4669,7 @@
     },
     {
       "id": "fig-09",
-      "path": "diagrams\\fig-09.html",
+      "path": "diagrams/fig-09.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4718,7 +4718,7 @@
     },
     {
       "id": "fig-10",
-      "path": "diagrams\\fig-10.html",
+      "path": "diagrams/fig-10.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4767,7 +4767,7 @@
     },
     {
       "id": "fig-11",
-      "path": "diagrams\\fig-11.html",
+      "path": "diagrams/fig-11.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4817,7 +4817,7 @@
     },
     {
       "id": "fig-12",
-      "path": "diagrams\\fig-12.html",
+      "path": "diagrams/fig-12.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4866,7 +4866,7 @@
     },
     {
       "id": "fig-13",
-      "path": "diagrams\\fig-13.html",
+      "path": "diagrams/fig-13.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4919,7 +4919,7 @@
     },
     {
       "id": "fig-14",
-      "path": "diagrams\\fig-14.html",
+      "path": "diagrams/fig-14.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -4963,7 +4963,7 @@
     },
     {
       "id": "fig-16",
-      "path": "diagrams\\fig-16.html",
+      "path": "diagrams/fig-16.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5007,7 +5007,7 @@
     },
     {
       "id": "fig-15",
-      "path": "diagrams\\fig-15.html",
+      "path": "diagrams/fig-15.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5048,7 +5048,7 @@
     },
     {
       "id": "fig-45",
-      "path": "diagrams\\fig-45.html",
+      "path": "diagrams/fig-45.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5119,7 +5119,7 @@
     },
     {
       "id": "fig-55",
-      "path": "diagrams\\fig-55.html",
+      "path": "diagrams/fig-55.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5175,7 +5175,7 @@
     },
     {
       "id": "fig-18",
-      "path": "diagrams\\fig-18.html",
+      "path": "diagrams/fig-18.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5214,7 +5214,7 @@
     },
     {
       "id": "fig-56",
-      "path": "diagrams\\fig-56.html",
+      "path": "diagrams/fig-56.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5268,7 +5268,7 @@
     },
     {
       "id": "fig-17",
-      "path": "diagrams\\fig-17.html",
+      "path": "diagrams/fig-17.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5312,7 +5312,7 @@
     },
     {
       "id": "fig-20",
-      "path": "diagrams\\fig-20.html",
+      "path": "diagrams/fig-20.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5355,7 +5355,7 @@
     },
     {
       "id": "fig-19",
-      "path": "diagrams\\fig-19.html",
+      "path": "diagrams/fig-19.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5393,7 +5393,7 @@
     },
     {
       "id": "fig-57",
-      "path": "diagrams\\fig-57.html",
+      "path": "diagrams/fig-57.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5451,7 +5451,7 @@
     },
     {
       "id": "fig-58",
-      "path": "diagrams\\fig-58.html",
+      "path": "diagrams/fig-58.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5511,7 +5511,7 @@
     },
     {
       "id": "fig-42",
-      "path": "diagrams\\fig-42.html",
+      "path": "diagrams/fig-42.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5561,7 +5561,7 @@
     },
     {
       "id": "fig-43",
-      "path": "diagrams\\fig-43.html",
+      "path": "diagrams/fig-43.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5611,7 +5611,7 @@
     },
     {
       "id": "fig-21",
-      "path": "diagrams\\fig-21.html",
+      "path": "diagrams/fig-21.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5648,7 +5648,7 @@
     },
     {
       "id": "fig-22",
-      "path": "diagrams\\fig-22.html",
+      "path": "diagrams/fig-22.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5695,7 +5695,7 @@
     },
     {
       "id": "fig-23",
-      "path": "diagrams\\fig-23.html",
+      "path": "diagrams/fig-23.html",
       "placement_ids": [
         "part-products",
         "carrier",
@@ -5738,7 +5738,7 @@
     },
     {
       "id": "fig-39",
-      "path": "diagrams\\fig-39.html",
+      "path": "diagrams/fig-39.html",
       "placement_ids": [
         "part-products",
         "security",
@@ -5791,7 +5791,7 @@
     },
     {
       "id": "fig-24",
-      "path": "diagrams\\fig-24.html",
+      "path": "diagrams/fig-24.html",
       "placement_ids": [
         "part-products",
         "security",
@@ -5829,7 +5829,7 @@
     },
     {
       "id": "fig-sec-4200-offload",
-      "path": "diagrams\\fig-sec-4200-offload.html",
+      "path": "diagrams/fig-sec-4200-offload.html",
       "placement_ids": [
         "part-products",
         "security",
@@ -5876,7 +5876,7 @@
     },
     {
       "id": "fig-wlc-9800-hw",
-      "path": "diagrams\\fig-wlc-9800-hw.html",
+      "path": "diagrams/fig-wlc-9800-hw.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -5939,7 +5939,7 @@
     },
     {
       "id": "fig-wlc-9800-cpdp",
-      "path": "diagrams\\fig-wlc-9800-cpdp.html",
+      "path": "diagrams/fig-wlc-9800-cpdp.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -5989,7 +5989,7 @@
     },
     {
       "id": "fig-26",
-      "path": "diagrams\\fig-26.html",
+      "path": "diagrams/fig-26.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6039,7 +6039,7 @@
     },
     {
       "id": "fig-27",
-      "path": "diagrams\\fig-27.html",
+      "path": "diagrams/fig-27.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6086,7 +6086,7 @@
     },
     {
       "id": "fig-28",
-      "path": "diagrams\\fig-28.html",
+      "path": "diagrams/fig-28.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6132,7 +6132,7 @@
     },
     {
       "id": "fig-29",
-      "path": "diagrams\\fig-29.html",
+      "path": "diagrams/fig-29.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6171,7 +6171,7 @@
     },
     {
       "id": "fig-30",
-      "path": "diagrams\\fig-30.html",
+      "path": "diagrams/fig-30.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6213,7 +6213,7 @@
     },
     {
       "id": "fig-31",
-      "path": "diagrams\\fig-31.html",
+      "path": "diagrams/fig-31.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6259,7 +6259,7 @@
     },
     {
       "id": "fig-32",
-      "path": "diagrams\\fig-32.html",
+      "path": "diagrams/fig-32.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6309,7 +6309,7 @@
     },
     {
       "id": "fig-33",
-      "path": "diagrams\\fig-33.html",
+      "path": "diagrams/fig-33.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6348,7 +6348,7 @@
     },
     {
       "id": "fig-34",
-      "path": "diagrams\\fig-34.html",
+      "path": "diagrams/fig-34.html",
       "placement_ids": [
         "part-products",
         "wireless",
@@ -6394,7 +6394,7 @@
     },
     {
       "id": "fig-silicon-one-modes",
-      "path": "diagrams\\fig-silicon-one-modes.html",
+      "path": "diagrams/fig-silicon-one-modes.html",
       "placement_ids": [
         "part-technology",
         "tech-silicon-one",
@@ -6438,7 +6438,7 @@
     },
     {
       "id": "fig-silicon-one-buffer",
-      "path": "diagrams\\fig-silicon-one-buffer.html",
+      "path": "diagrams/fig-silicon-one-buffer.html",
       "placement_ids": [
         "part-technology",
         "tech-silicon-one",
@@ -6489,7 +6489,7 @@
     },
     {
       "id": "fig-36",
-      "path": "diagrams\\fig-36.html",
+      "path": "diagrams/fig-36.html",
       "placement_ids": [
         "part-technology",
         "tech-uadp",
@@ -6528,7 +6528,7 @@
     },
     {
       "id": "fig-cat9k-118",
-      "path": "diagrams\\fig-cat9k-118.html",
+      "path": "diagrams/fig-cat9k-118.html",
       "placement_ids": [
         "part-technology",
         "tech-uadp",
@@ -6572,7 +6572,7 @@
     },
     {
       "id": "fig-cat9k-121",
-      "path": "diagrams\\fig-cat9k-121.html",
+      "path": "diagrams/fig-cat9k-121.html",
       "placement_ids": [
         "part-technology",
         "tech-uadp",
@@ -6615,7 +6615,7 @@
     },
     {
       "id": "fig-cat9k-122",
-      "path": "diagrams\\fig-cat9k-122.html",
+      "path": "diagrams/fig-cat9k-122.html",
       "placement_ids": [
         "part-technology",
         "tech-uadp",
@@ -6653,7 +6653,7 @@
     },
     {
       "id": "fig-cat9k-114",
-      "path": "diagrams\\fig-cat9k-114.html",
+      "path": "diagrams/fig-cat9k-114.html",
       "placement_ids": [
         "part-technology",
         "tech-uadp",
@@ -6694,7 +6694,7 @@
     },
     {
       "id": "fig-cat9k-120",
-      "path": "diagrams\\fig-cat9k-120.html",
+      "path": "diagrams/fig-cat9k-120.html",
       "placement_ids": [
         "part-technology",
         "tech-uadp",
@@ -6747,7 +6747,7 @@
     },
     {
       "id": "fig-25",
-      "path": "diagrams\\fig-25.html",
+      "path": "diagrams/fig-25.html",
       "placement_ids": [
         "part-technology",
         "tech-crypto",
@@ -6797,7 +6797,7 @@
     },
     {
       "id": "fig-44",
-      "path": "diagrams\\fig-44.html",
+      "path": "diagrams/fig-44.html",
       "placement_ids": [
         "part-technology",
         "tech-crypto",
