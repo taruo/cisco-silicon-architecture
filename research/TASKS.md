@@ -5,9 +5,9 @@
 
 ## 次回着手
 
-**E08-B: Silicon One G300/P200（fig-silicon-one-buffer）とUADP/EtherSwitch（fig-cat9k-120）の残り2図を照合する。第9～12回の未反映出典メタデータ・図表記改善・資料間差は各監査記録参照。**
+**E08-D: 第9～13回の定量監査記録から、公開図・本文・出典メタデータの未反映事項を抽出し、原典確認範囲に限って反映・再生成・検証する。その後E09の大型索引性能実測へ進む。**
 
-E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち一次資料照合済み60、識別名のみで対象外3、未着手2、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし40図。図全体の原典・ブラウザ目視は別工程。
+E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし40図。図全体の原典・ブラウザ目視は別工程。
 
 
 ## 運用
@@ -32,7 +32,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | E05 | P1 | DONE | 章内の説明順と代表図、診断章の配置を点検。旧WAN・ISR・ASR9000・Nexus9000完了 | E05-A〜D |
 | E06 | P2 | DONE | LAN/DC製品章の補強を定義範囲で完了。個別物理同定・全原典・全図はT系/E08/E11へ | E06-A〜E |
 | E07 | P2 | DONE | 全6分野・技術入口・製品一覧・比較ガイド・目次・相互リンクの役割整理、C9350/C9550/C9610導線、4回帰テスト。全43ページ・旧アンカー・一括版維持。 | [監査](NAVIGATION-AUDIT-20261201.md) |
-| E08 | P2 | PARTIAL | 全141図の機械棚卸し・台帳完了、個別141図確認（117修正・24説明確認）、未レビュー0。定量・原本・目視は残件 | E08-A〜C |
+| E08 | P2 | PARTIAL | 全141図の機械棚卸し・個別レビュー、定量候補65件の処理完了。第9～13回の編集反映・原本・目視は残件 | E08-A〜D、E11/V02 |
 | E09 | P2 | TODO | 大型索引のDOM生成・検索性能を実測、フィルタ・遅延生成等を必要に応じ改善 | codenames/components/diagrams/sources |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
 | E11 | P2 | PARTIAL | 全件の主張別根拠監査。到達性・証明範囲・一次/二次・留保を記録 | 機械監査と原本検証を分離。R系と連携 |
@@ -65,8 +65,9 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | E06-D | P2 | DONE | Catalyst 9000：既存7製品節のSKU/Stub/Stack/PHY/IE補強、C9350/C9610独立節と確認済みポート割当、LAN入口導線、出典2件追加。全SKU/全slot/slice未確定事項はT07とE06-Eへ。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-CAT9000.md) |
 | E06-E | P2 | DONE | 初期固定LAN・Nexus固定型/7000・6500・ASR1000/8500等12節を編集監査、10節補強、C9550独立節追加。既存全カタログ・図マーカー保持。main生成・検証済み。[監査](PRODUCT-AUDIT-20261201-REMAINING.md) |
 | E08-A | P2 | DONE | 全141図機械点検、個別141図を既存資料記録に照合（117図修正・24図キャプション確認）。未レビュー0。線意味候補2（fig-54、fig-nexus-94の偽陽性）、汎用キャプション0、aria-label不足0、原本・目視未確認。[台帳](FIGURE-AUDIT.json) |
-| E08-B | P2 | DOING | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合。候補65図中60一次資料照合済み、3識別名のみで対象外、2未着手。SP系16図、C3K/C45/C65/C9Kの18候補、Nexus固定型/FEX系7図、Nexus 7000/7700系6図、Nexus 9000・横断比較7図、ASR1000系2図、Security 2図、WLAN 5図を処理済み（FWSMのNP別内訳はCommunity技術記事、無線部品同定は第三者実機資料による留保あり）。[第1回](QUANTITATIVE-AUDIT-20261202-ASR9K.md)・[第2回](QUANTITATIVE-AUDIT-20261202-ASR9K-REST.md)・[第3回](QUANTITATIVE-AUDIT-20261202-SP.md)・[第4回](QUANTITATIVE-AUDIT-20261202-C3K.md)・[第5回](QUANTITATIVE-AUDIT-20261202-C45-C65.md)・[第6回](QUANTITATIVE-AUDIT-20261202-C9K.md)・[第7回](QUANTITATIVE-AUDIT-20261202-NEXUS-FIXED.md)・[第8回](QUANTITATIVE-AUDIT-20261202-NEXUS-7K.md)・[第9回](QUANTITATIVE-AUDIT-20261202-NEXUS9K-CROSS.md)・[第10回](QUANTITATIVE-AUDIT-20261202-ASR1K.md)・[第11回](QUANTITATIVE-AUDIT-20261202-SECURITY.md)・[第12回](QUANTITATIVE-AUDIT-20261202-WLAN.md) |
+| E08-B | P2 | DONE | 帯域・pps・メモリ・コア・ポート・SerDesの単位、方向、SKU、計測条件を照合。候補65図中62照合済み、3識別名のみで対象外、0未着手（機械抽出候補の定義範囲を完了）。SP系16図、C3K/C45/C65/C9Kの18候補、Nexus固定型/FEX系7図、Nexus 7000/7700系6図、Nexus 9000・横断比較7図、ASR1000系2図、Security 2図、WLAN 5図、Silicon One/UADP 2図を処理済み（FWSMのNP別内訳はCommunity技術記事、無線部品同定は第三者実機資料による留保あり）。[第1回](QUANTITATIVE-AUDIT-20261202-ASR9K.md)・[第2回](QUANTITATIVE-AUDIT-20261202-ASR9K-REST.md)・[第3回](QUANTITATIVE-AUDIT-20261202-SP.md)・[第4回](QUANTITATIVE-AUDIT-20261202-C3K.md)・[第5回](QUANTITATIVE-AUDIT-20261202-C45-C65.md)・[第6回](QUANTITATIVE-AUDIT-20261202-C9K.md)・[第7回](QUANTITATIVE-AUDIT-20261202-NEXUS-FIXED.md)・[第8回](QUANTITATIVE-AUDIT-20261202-NEXUS-7K.md)・[第9回](QUANTITATIVE-AUDIT-20261202-NEXUS9K-CROSS.md)・[第10回](QUANTITATIVE-AUDIT-20261202-ASR1K.md)・[第11回](QUANTITATIVE-AUDIT-20261202-SECURITY.md)・[第12回](QUANTITATIVE-AUDIT-20261202-WLAN.md)・[第13回](QUANTITATIVE-AUDIT-20261202-S1-UADP.md) |
 | E08-C | P2 | DONE | 全141図のID・配置・出典・SVG・数値候補・個別状態・SHA256付き台帳を生成、回帰テスト成功。[運用](FIGURE-AUDIT-README.md) |
+| E08-D | P2 | TODO | 第9～13回の定量監査で明示した未反映事項を一覧化し、図・本文・出典メタデータに反映。例：HBM単位、SIP40 SPA条件、YODA PPE/暗号性能資料差、4200性能/CPU/ポート表記差、WLAN参照先、ref362 canonical。原典未取得・物理同定未確定は留保。SHAと台帳再生成、公開HTML再生成・全検証、main再読込を完了条件とする。全原典・目視はE11/V02へ |
 
 ## B. 技術調査（編集工程のDONEと独立）
 
@@ -183,3 +184,5 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: E08-B第11回：FWSM・Secure Firewall 4200の2図を照合。FWSM 6×1GbE、各NP1/2の3×1GbE（Community技術記事）、公式公称5.5Gbpsを区別。4200 slide 7/9/10原画像で暗号内部リンク50/100/200Gbps、Fabric 100/100/2×100Gbps確認。NGFW 65/80/140と65/85/145の資料差、物理/論理CPU表記、固定ポート25/50GE差を留保。既存図SHA維持、公開本文・出典メタデータ未変更。累計55照合・3対象外・7未着手。[監査](QUANTITATIVE-AUDIT-20261202-SECURITY.md)。次回WLAN。
 
 - 2026-12-02: E08-B第12回：WLAN 5図を公式資料と実機報告で照合。C9800-40/80 single/dual QFP、SFP+4/8（Cisco Live原画像）、3502E/3702デュアルバンド・MIMO、3702Eの実機ログ直接参照先発見、4800の0×4監視無線と25アンテナ素子、MR32公式基板写真・Linux DTS追加パッチの部品構成確認。物理チップ同定・全revision共通性・未取得原本は留保。図SHA維持、公開図・本文・出典メタデータ未変更。累計60照合・3対象外・2未着手。[監査](QUANTITATIVE-AUDIT-20261202-WLAN.md)。次回Silicon One/UADP。
+
+- 2026-12-02: E08-B第13回：G300/P200、UADP/EtherSwitchの2図を公式データシートHTMLで照合。SA/LCとSerDes信号速度、共有バッファと外部バッファ、前面ポートとホスト接続を区別。図SHA維持、公開本文・図・出典メタデータ未変更。全65候補のうち62照合、3対象外、未着手0。機械抽出候補の定義範囲でE08-B終了。E08-Dを新設し第9～13回未反映事項を扱う。[監査](QUANTITATIVE-AUDIT-20261202-S1-UADP.md)。次回E08-D。
