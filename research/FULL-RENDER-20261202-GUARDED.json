@@ -1,0 +1,402 @@
+{
+  "browser": "158.0.8127.36",
+  "viewport": "390x844",
+  "cpuThrottle": 4,
+  "repetitions": 5,
+  "samples": {
+    "base": [
+      {
+        "dcl": 4680.300000000003,
+        "load": 4699.899999999994,
+        "fcp": 588,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "visible",
+        "scroll": 195.3000000000029,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 26,
+            "total": 260.3000000000029,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 2.599999999991269,
+            "total": 202.89999999999418,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 6.30000000000291,
+            "total": 411.40000000000873,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 1578.9000000000087,
+        "load": 3536.7000000000116,
+        "fcp": 240,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "visible",
+        "scroll": 67.30000000000291,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 14.799999999988358,
+            "total": 240.29999999998836,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 1.1999999999970896,
+            "total": 179.6999999999971,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 6.100000000005821,
+            "total": 485.5,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 3907.100000000006,
+        "load": 3924.5,
+        "fcp": 312,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "visible",
+        "scroll": 66.09999999999127,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 10.19999999999709,
+            "total": 260.1999999999971,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 3.1000000000058208,
+            "total": 220.8000000000029,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 7.2000000000116415,
+            "total": 473.90000000000873,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 1889.300000000003,
+        "load": 3471,
+        "fcp": 272,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "visible",
+        "scroll": 66.59999999999127,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 10.19999999999709,
+            "total": 243.39999999999418,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 3,
+            "total": 189.40000000000873,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 6,
+            "total": 407.6000000000058,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 3675.5,
+        "load": 3692.800000000003,
+        "fcp": 332,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "visible",
+        "scroll": 23,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 9.10000000000582,
+            "total": 240.8000000000029,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 2.6999999999970896,
+            "total": 179,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 6.100000000005821,
+            "total": 398,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      }
+    ],
+    "trial": [
+      {
+        "dcl": 1709.7999999999884,
+        "load": 1726.5,
+        "fcp": 276,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "auto",
+        "scroll": 24.19999999999709,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 12.599999999991269,
+            "total": 185,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 3.5,
+            "total": 145.3000000000029,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 5.69999999999709,
+            "total": 376.1999999999971,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 711.7000000000116,
+        "load": 1694.2000000000116,
+        "fcp": 208,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "auto",
+        "scroll": 29.40000000000873,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 8.69999999999709,
+            "total": 182.40000000000873,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 3.099999999991269,
+            "total": 126.5,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 5.30000000000291,
+            "total": 373.8000000000029,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 758.6000000000058,
+        "load": 1617.300000000003,
+        "fcp": 268,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "auto",
+        "scroll": 28.39999999999418,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 12.599999999991269,
+            "total": 178.1999999999971,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 2.900000000008731,
+            "total": 127.40000000000873,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 4.899999999994179,
+            "total": 330,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 688,
+        "load": 1598.800000000003,
+        "fcp": 220,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "auto",
+        "scroll": 78.10000000000582,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 9.69999999999709,
+            "total": 208.89999999999418,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 3.1000000000058208,
+            "total": 147.1999999999971,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 5.69999999999709,
+            "total": 370.3999999999942,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      },
+      {
+        "dcl": 760.8000000000029,
+        "load": 1660.300000000003,
+        "fcp": 264,
+        "nodes": 52447,
+        "records": 1523,
+        "cv": "auto",
+        "scroll": 24.39999999999418,
+        "initiallyVisible": true,
+        "search": {
+          "DOPPLER": {
+            "sync": 11.39999999999418,
+            "total": 200.59999999999127,
+            "count": 106,
+            "visible": true
+          },
+          "QFP": {
+            "sync": 2.2999999999883585,
+            "total": 135.09999999999127,
+            "count": 29,
+            "visible": true
+          },
+          "(clear)": {
+            "sync": 6,
+            "total": 353.09999999999127,
+            "count": 1523,
+            "visible": true
+          }
+        }
+      }
+    ]
+  },
+  "medians": {
+    "base": {
+      "nodes": 52447,
+      "records": 1523,
+      "cv": "visible",
+      "dcl": 3675.5,
+      "load": 3692.8,
+      "fcp": 312,
+      "scroll": 66.6,
+      "search": {
+        "DOPPLER": {
+          "sync": 10.2,
+          "total": 243.4,
+          "count": 106
+        },
+        "QFP": {
+          "sync": 2.7,
+          "total": 189.4,
+          "count": 29
+        },
+        "(clear)": {
+          "sync": 6.1,
+          "total": 411.4,
+          "count": 1523
+        }
+      }
+    },
+    "trial": {
+      "nodes": 52447,
+      "records": 1523,
+      "cv": "auto",
+      "dcl": 758.6,
+      "load": 1660.3,
+      "fcp": 264,
+      "scroll": 28.4,
+      "search": {
+        "DOPPLER": {
+          "sync": 11.4,
+          "total": 185,
+          "count": 106
+        },
+        "QFP": {
+          "sync": 3.1,
+          "total": 135.1,
+          "count": 29
+        },
+        "(clear)": {
+          "sync": 5.7,
+          "total": 370.4,
+          "count": 1523
+        }
+      }
+    }
+  },
+  "checks": {
+    "base": {
+      "anchors": {
+        "fig-cat9k-120": true,
+        "fig-asr-67": true,
+        "ref732": true
+      },
+      "hashChanges": {
+        "fig-cat9k-120": true,
+        "ref732": false,
+        "fig-asr-67": true
+      },
+      "indexVisible": true,
+      "findProxy": true,
+      "printVisibility": true,
+      "offline": true,
+      "errors": []
+    },
+    "trial": {
+      "anchors": {
+        "fig-cat9k-120": true,
+        "fig-asr-67": true,
+        "ref732": true
+      },
+      "hashChanges": {
+        "fig-cat9k-120": true,
+        "ref732": false,
+        "fig-asr-67": true
+      },
+      "indexVisible": true,
+      "findProxy": true,
+      "printVisibility": true,
+      "offline": true,
+      "errors": []
+    }
+  }
+}
