@@ -368,8 +368,20 @@
       "name": "Cisco 8100 Series 制御プレーンCPU・DRAM・代表電力（PID別、データシートTable 3/5）",
       "classification": "Cisco 8100 Series（製品PID層・ホストCPU層。スイッチASICとは別）",
       "deployment": "Cisco 8100（SONiC / IOS XR / FBOSS）",
-      "description": "Cisco 8100 Series公式データシート（Updated: October 19, 2026）Table 3：8102-64H-O＝Intel 4-core 2.4GHz・16GB DRAM・代表電力256W（6.4T）、8101-32FH-O＝Intel 4-core 2.4GHz・32GB・288W（12.8T）、8101-32FH-O-C01＝Intel 4-core 2.4GHz・16GB、8122-64EH-O＝Intel 4-core 2.4GHz・64GB・2x SFP28 telemetry、8122x-64EF-O＝AMD 8-core・32GB DDR5・1x QSFP28 telemetry・代表1011W（51.2T）、8102-28FH-DPU-O＝Intel 16-core 2.5GHz・DPUカード4枚（各400Gでスイッチ ASICへ接続）・代表1210W。8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）でホストCPUのベンダー・コア数・DRAMが異なる点は、同じ51.2T/G200系PIDでも制御プレーンが別構成であることを示す（Table 5は両PIDをG200・112G SerDes・HBMなしと記載）。8122-64EH-Oの代表電力は「TBD」と記載され未確定、8501-SYS-MTは寸法・重量のみでCPU・電力の記載がない。CPU型番（SKU）はいずれも本文に明示がない。製品PID層・ホストCPU層・ASIC層を分離し、CPU/DRAM記載をASIC同一性の根拠にしない。。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref784\">[784]</a>",
+      "description": "Cisco 8100 Series公式データシート（Updated: October 19, 2026）Table 3：8102-64H-O＝Intel 4-core 2.4GHz・16GB DRAM・代表電力256W（6.4T）、8101-32FH-O＝Intel 4-core 2.4GHz・32GB・288W（12.8T）、8101-32FH-O-C01＝Intel 4-core 2.4GHz・16GB、8122-64EH-O＝Intel 4-core 2.4GHz・64GB・2x SFP28 telemetry、8122x-64EF-O＝AMD 8-core・32GB DDR5・1x QSFP28 telemetry・代表1011W（51.2T）、8102-28FH-DPU-O＝Intel 16-core 2.5GHz・DPUカード4枚（各400Gでスイッチ ASICへ接続）・代表1210W。8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）でホストCPUのベンダー・コア数・DRAMが異なる点は、同じ51.2T/G200系PIDでも制御プレーンが別構成であることを示す（Table 5は両PIDをG200・112G SerDes・HBMなしと記載）。8122-64EH-Oの代表電力は「TBD」と記載され未確定、8501-SYS-MTは寸法・重量のみでCPU・電力の記載がない。CPU型番（SKU）はいずれも本文に明示がない。製品PID層・ホストCPU層・ASIC層を分離し、CPU/DRAM記載をASIC同一性の根拠にしない。。 追記（2026-12-03）：Ciscoブログref785（2024-10-16）はMeta展開予定の「OCP-inspired Cisco 8501」をSilicon One G200搭載と記載し、8122-64EH/EHFを同系統の製品として挙げる。データシートPID表記（8122-64EH-O／8122x-64EF-O）とブログ表記（EH/EHF）は別資料の呼称差として保持。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref784\">[784]</a>  <a class=\"ref\" href=\"#ref785\">[785]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
+    },
+    {
+      "id": "entry-2557",
+      "evidence": "official",
+      "name": "Cisco 8501（8501-SYS-MT）とSilicon One G200の関係",
+      "classification": "Cisco 8100系の製品PID層とASIC世代（公開ASIC世代名）の対応",
+      "deployment": "Meta OCP-inspired 51.2T固定型（FBOSS）",
+      "description": "データシート（ref784）は8501-SYS-MTを51.2Tbps・4RU・64×800G OSFP800・「SONiC not supported. Ships with FBOSS OS」と記載するがASIC名は無い。Cisco公式ブログ（ref785、2024-10-16）は、MetaがOCPで展開予定とした「OCP-inspired Cisco 8501」をCisco Silicon One G200とCisco設計システムの組合せと記載する。両資料を合わせ、8501のASIC世代はG200系と整理できるが、ブログは型番末尾（-SYS-MT）を明示せず、G200とG200_Xの区別・ダイ個数・基板コードは未確認。T20の8501分を部分解消、残件はT25へ。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref785\">[785]</a>  <a class=\"ref\" href=\"#ref784\">[784]</a>",
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
