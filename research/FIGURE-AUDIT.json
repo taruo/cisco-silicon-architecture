@@ -904,7 +904,7 @@
         "ref14"
       ],
       "reference_status_from_metadata": {
-        "ref2": "not_checked",
+        "ref2": "accessible",
         "ref14": "accessible"
       },
       "viewbox": "0 0 760 341",
