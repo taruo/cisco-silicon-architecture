@@ -968,8 +968,9 @@
     "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "cfe937c327cec3859d80f155ad8822809ed096bcb2b1b9b381e36d23595f2ab7"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "cfe937c327cec3859d80f155ad8822809ed096bcb2b1b9b381e36d23595f2ab7",
+    "quantitative_note": "ref15/648 Cisco Community技術記事（NP1 and NP2; NP3; Control Point）で各NP1/2の3×1GbE・合計6GbE、既存セッション検索・NAT/TCP検査とNP3新規セッション/ACL、CP選択処理を確認。ref588は6Gbps EtherChannelと単一フローの制約を説明。Cisco公式Server Farm Security v2.1設計ガイドのFWSM節で単体5.5Gbps公称転送を照合。各NPのリンク内訳はCommunity技術記事によるもので、公式ハードウェア配線図による独立確認は未実施。旧公式仕様ページの取得タイムアウト。ref36/37の物理ASIC同定は本監査の範囲外。"
   },
   "fig-24": {
     "review_status": "edited_against_repository",
@@ -984,8 +985,9 @@
     "review_note": "内部リンクのレートとサービス実効性能を分離。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "2bd9fbbaf4142d082324c9f5953563a9571b648fa255f4f1ed143301e4068620"
+    "quantitative_review": "verified_primary_source",
+    "sha256": "2bd9fbbaf4142d082324c9f5953563a9571b648fa255f4f1ed143301e4068620",
+    "quantitative_note": "ref592 Cisco Live BRKSEC-2239 (2025) slide 7/9/10原画像確認。4215/4225/4245順にFPGA–Crypto Engines chip-to-chip 50/100/200Gbps、FPGA–Internal Switch Fabric Ethernet 100/100/2×100Gbps。CPU 1/1/2基、slide 9の64/128/256 coresはslide 7の32–128 (64–256)との比較から論理CPU数と解釈、正確なCPU型番・SMT状態は未確認。RAM 256/512GB/1TB。ref594 DTLS crypto acceleration節でFPGAとNitrox V（FTD 7.6以降、DTLS 1.2、クラスタ/マルチインスタンス等の制限）を確認。公式4200データシートTable 1とslide 10のNGFW 65/80/140対65/85/145Gbps差を留保、IPsec 45/80/140は一致、測定条件を保持。内部リンクの方向合算定義・暗号ASIC物理数のSKU別割当は未確認。"
   },
   "fig-wlc-9800-hw": {
     "review_status": "edited_against_repository",
