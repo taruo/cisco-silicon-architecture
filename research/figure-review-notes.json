@@ -510,12 +510,12 @@
   },
   "fig-cross-107": {
     "review_status": "edited_against_repository",
-    "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。",
+    "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。 EDCをPHYS論理インスタンス表記に変更、L3LKPの確認範囲とMAC_0／Linksecを区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "6104da6fc37e1373a6aeb7e5b9bf3a5bbbf4937e3f11281c9d041e6baf46bd0a",
-    "quantitative_note": "ref334 N7K-M224XP-23L dev-port-map全24ポートとnum_inst欄を照合：PHYS 6（4ポートごと、左右各3）、MAC_0 2、RWR_0 4、L2LKP 2、L3LKP 2、QUEUE 4、SWICHF 1。前面1–12/13–24で対応群が切り替わる。表示は論理インスタンス、物理チップ数・Linksec対応・L4検索範囲は未証明。ref336は別途SKT–SAC障害例。"
+    "quantitative_note": "ref334 N7K-M224XP-23L dev-port-map全24ポートとnum_inst欄を照合：PHYS 6（4ポートごと、左右各3）、MAC_0 2、RWR_0 4、L2LKP 2、L3LKP 2、QUEUE 4、SWICHF 1。前面1–12/13–24で対応群が切り替わる。表示は論理インスタンス、物理チップ数・Linksec対応・L4検索範囲は未証明。ref336は別途SKT–SAC障害例。",
+    "sha256": "b3c21a971fe3e9a906f9c8f4633b74c1e0da717a43002df4f42b629be5c0b6e3"
   },
   "fig-cat-fixed-notify": {
     "review_status": "caption_reviewed_against_repository",
@@ -846,12 +846,12 @@
   },
   "fig-nexus-86": {
     "review_status": "edited_against_repository",
-    "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。",
+    "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。 HBMの単位を8 GBに明確化、4 slices各最大2 GBの論理割当を追記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "11d9fbfb8a37ffdf53c9f09591ee99607d6350046c29ea9530125045e01bacc9",
-    "quantitative_note": "ref278 Table 2、ASIC Overview、On-die Packet BufferおよびHBM Packet Buffer本文でH1 6.4Tbps/2 slices/40MB、H2/H2R 12.8Tbps/4 slices/80MB、H2Rのみ8GB HBMを照合。N9332D-H2Rデータシートの25.6Tbpsは32×400Gの送受信合算に相当。旧資料の容量表記差・物理HBM構成は別件。"
+    "quantitative_note": "ref278 Table 2、ASIC Overview、On-die Packet BufferおよびHBM Packet Buffer本文でH1 6.4Tbps/2 slices/40MB、H2/H2R 12.8Tbps/4 slices/80MB、H2Rのみ8GB HBMを照合。N9332D-H2Rデータシートの25.6Tbpsは32×400Gの送受信合算に相当。旧資料の容量表記差・物理HBM構成は別件。",
+    "sha256": "d64531abbdf3fb44ac2da83e18b4eec5dd698e045498227bb37f54b2dc5baac5"
   },
   "fig-nexus-85": {
     "review_status": "caption_reviewed_against_repository",
