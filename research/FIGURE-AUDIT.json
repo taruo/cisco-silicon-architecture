@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 19,
+    "no_access_confirmed_reference_in_metadata": 12,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -3706,7 +3706,7 @@
         "ref256"
       ],
       "reference_status_from_metadata": {
-        "ref256": "not_checked"
+        "ref256": "accessible"
       },
       "viewbox": "0 0 760 440",
       "labels": [
@@ -3726,9 +3726,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 10,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "df0ed94db55efe294c7b61f4e577915388b5083633297bf82db963dcddddc634",
       "review_status": "caption_reviewed_against_repository",
       "review_note": "通過パケットの経路にQAT処理委譲・復帰とIOSd punt/injectが側路として存在すること、物理配線ではない旨を確認。",
@@ -3844,7 +3842,7 @@
         "ref220"
       ],
       "reference_status_from_metadata": {
-        "ref219": "not_checked",
+        "ref219": "accessible",
         "ref220": "not_checked"
       },
       "viewbox": "0 0 760 318",
@@ -3864,9 +3862,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "b36958a7e2ab10d7ba54cac4f6da23480a1dc8b1be2ae784be611f18e871408c",
       "review_status": "edited_against_repository",
       "review_note": "RPをESIの通常データ経路から分離。",
@@ -3939,7 +3935,7 @@
       "reference_status_from_metadata": {
         "ref722": "accessible",
         "ref723": "accessible",
-        "ref219": "not_checked",
+        "ref219": "accessible",
         "ref222": "accessible"
       },
       "viewbox": "0 0 760 292",
@@ -4841,8 +4837,8 @@
         "ref64"
       ],
       "reference_status_from_metadata": {
-        "ref61": "not_checked",
-        "ref62": "not_checked",
+        "ref61": "accessible",
+        "ref62": "accessible",
         "ref63": "not_checked",
         "ref64": "accessible"
       },
@@ -4889,8 +4885,8 @@
         "ref715"
       ],
       "reference_status_from_metadata": {
-        "ref61": "not_checked",
-        "ref62": "not_checked",
+        "ref61": "accessible",
+        "ref62": "accessible",
         "ref715": "accessible"
       },
       "viewbox": "0 0 760 264",
@@ -4942,7 +4938,7 @@
         "ref68"
       ],
       "reference_status_from_metadata": {
-        "ref66": "not_checked",
+        "ref66": "accessible",
         "ref67": "not_checked",
         "ref68": "not_checked"
       },
@@ -4960,9 +4956,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "7db3187ec99000e6fb74720dcb398676258256cb269aa828ae05a1c2122404ba",
       "review_status": "edited_against_repository",
       "review_note": "メモリを最終処理段に見せる矢印を削除、論理処理順と並列処理を明記。",
@@ -5032,8 +5026,8 @@
         "ref65"
       ],
       "reference_status_from_metadata": {
-        "ref61": "not_checked",
-        "ref62": "not_checked",
+        "ref61": "accessible",
+        "ref62": "accessible",
         "ref65": "accessible"
       },
       "viewbox": "0 0 760 341",
@@ -5293,9 +5287,9 @@
         "ref76"
       ],
       "reference_status_from_metadata": {
-        "ref71": "not_checked",
+        "ref71": "accessible",
         "ref73": "not_checked",
-        "ref76": "not_checked"
+        "ref76": "accessible"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -5311,9 +5305,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "b841fa085b2aef1bf4c905496233facbc677ad1ebcd98e5e6ff418f46edf64e1",
       "review_status": "edited_against_repository",
       "review_note": "主CPU制御、独立管理、ユーザデータ転送の関係を分離。",
@@ -5341,7 +5333,7 @@
       "reference_status_from_metadata": {
         "ref64": "accessible",
         "ref65": "accessible",
-        "ref76": "not_checked"
+        "ref76": "accessible"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -5721,7 +5713,7 @@
         "ref78"
       ],
       "reference_status_from_metadata": {
-        "ref76": "not_checked",
+        "ref76": "accessible",
         "ref78": "not_checked"
       },
       "viewbox": "0 0 760 341",
@@ -5739,9 +5731,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 11,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "575e6b6f6393911080f2eba24a085f0f296fc4024a2de736c6a2eaf25365c360",
       "review_status": "edited_against_repository",
       "review_note": "STARKAD監視側からクロック供給への接続線を除去。",
@@ -6197,7 +6187,7 @@
         "ref110"
       ],
       "reference_status_from_metadata": {
-        "ref110": "not_checked"
+        "ref110": "accessible"
       },
       "viewbox": "0 0 760 426",
       "labels": [
@@ -6216,9 +6206,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "3340b4a72a6c8c8aea87cde3d1f6b6ec1047e74016a3d022dc8822818dedad0f",
       "review_status": "edited_against_repository",
       "review_note": "特許に由来する機能一覧と実装済み信号経路を区別。",
@@ -6380,7 +6368,7 @@
       ],
       "reference_status_from_metadata": {
         "ref109": "not_checked",
-        "ref110": "not_checked",
+        "ref110": "accessible",
         "ref118": "not_checked",
         "ref119": "not_checked"
       },
@@ -6399,9 +6387,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 8,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "0499c6046c181485c25509d3b7ae479aa14367142a6de67af0c3bc290771bc55",
       "review_status": "edited_against_repository",
       "review_note": "組織史とシリコン系譜を区別。",
