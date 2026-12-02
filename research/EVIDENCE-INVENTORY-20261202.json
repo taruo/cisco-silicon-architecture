@@ -549,20 +549,20 @@
     }
   },
   "source_access_status": {
-    "not_checked": 308,
-    "accessible": 436,
+    "not_checked": 299,
+    "accessible": 445,
     "unavailable": 2,
     "redirected": 5
   },
   "source_metadata_coverage": {
     "reference_label": 751,
     "evidence_scope": 751,
-    "publisher": 461,
-    "document_type": 459,
-    "publication_date": 82,
-    "updated_at": 92,
-    "locator": 417,
-    "verified_at": 441,
+    "publisher": 470,
+    "document_type": 468,
+    "publication_date": 85,
+    "updated_at": 93,
+    "locator": 425,
+    "verified_at": 450,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -7424,7 +7424,7 @@
     "ref330"
   ],
   "mechanical_review_flags": {
-    "no_access_confirmed_source": 490,
+    "no_access_confirmed_source": 369,
     "no_direct_source": 1
   },
   "mechanical_review_records": [
@@ -7831,36 +7831,6 @@
       ]
     },
     {
-      "id": "entry-0224",
-      "name": "Xeon D-1563N",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0225",
-      "name": "BCM82757",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0226",
-      "name": "CoMIRA / Questa Sim 10.7",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
       "id": "entry-0422",
       "name": "AMAC",
       "flags": [
@@ -8138,17 +8108,6 @@
       ]
     },
     {
-      "id": "entry-0208",
-      "name": "NITROX II / OCTEON",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref221",
-        "ref83"
-      ]
-    },
-    {
       "id": "entry-0209",
       "name": "1SR",
       "flags": [
@@ -8168,66 +8127,6 @@
       "sources": [
         "ref50",
         "ref52"
-      ]
-    },
-    {
-      "id": "entry-0211",
-      "name": "Xeon E3-1125C",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0212",
-      "name": "Xeon E3-1125C v2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0213",
-      "name": "Xeon L5238",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0214",
-      "name": "Xeon D-1527",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0215",
-      "name": "VSC84xx / VSC85xx",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0216",
-      "name": "OCTEON II",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
       ]
     },
     {
@@ -8314,68 +8213,6 @@
       ]
     },
     {
-      "id": "entry-0549",
-      "name": "CN2420",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref221"
-      ]
-    },
-    {
-      "id": "entry-0550",
-      "name": "CN2435",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref221"
-      ]
-    },
-    {
-      "id": "entry-0551",
-      "name": "CN2450",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref221"
-      ]
-    },
-    {
-      "id": "entry-0552",
-      "name": "CN2460",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref221",
-        "ref219"
-      ]
-    },
-    {
-      "id": "entry-0553",
-      "name": "CN2430",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref219",
-        "ref221"
-      ]
-    },
-    {
-      "id": "entry-0554",
-      "name": "CN6870",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref221"
-      ]
-    },
-    {
       "id": "entry-0564",
       "name": "ASR1000-RP1",
       "flags": [
@@ -8383,17 +8220,6 @@
       ],
       "sources": [
         "ref223"
-      ]
-    },
-    {
-      "id": "entry-0565",
-      "name": "ASR1000-RP2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref223",
-        "ref83"
       ]
     },
     {
@@ -8555,76 +8381,6 @@
       ],
       "sources": [
         "ref76"
-      ]
-    },
-    {
-      "id": "entry-0285",
-      "name": "ODIN",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref70"
-      ]
-    },
-    {
-      "id": "entry-0286",
-      "name": "VALHALLA",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref70"
-      ]
-    },
-    {
-      "id": "entry-0287",
-      "name": "RYAN",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref70"
-      ]
-    },
-    {
-      "id": "entry-0288",
-      "name": "JETFIRE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref70"
-      ]
-    },
-    {
-      "id": "entry-0289",
-      "name": "TAIKO",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref70"
-      ]
-    },
-    {
-      "id": "entry-0290",
-      "name": "BUSHIDO",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref70"
-      ]
-    },
-    {
-      "id": "entry-0291",
-      "name": "HARAQUIRI",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref70"
       ]
     },
     {
@@ -9476,76 +9232,6 @@
       ]
     },
     {
-      "id": "entry-1113",
-      "name": "Board ID 0x6053",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref358"
-      ]
-    },
-    {
-      "id": "entry-1114",
-      "name": "FPGA Version 0x0206",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref358"
-      ]
-    },
-    {
-      "id": "entry-1115",
-      "name": "FPGA Version 0x0110",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref358"
-      ]
-    },
-    {
-      "id": "entry-1116",
-      "name": "Doppler Misc 0x311",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref358"
-      ]
-    },
-    {
-      "id": "entry-1117",
-      "name": "DopplerD Misc 0xff",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref358"
-      ]
-    },
-    {
-      "id": "entry-1121",
-      "name": "SBC Enable",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref358"
-      ]
-    },
-    {
-      "id": "entry-1122",
-      "name": "FRU Power Cntrl",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref358"
-      ]
-    },
-    {
       "id": "entry-0411",
       "name": "RUMI",
       "flags": [
@@ -9772,16 +9458,6 @@
       ]
     },
     {
-      "id": "entry-0620",
-      "name": "PPE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
-      ]
-    },
-    {
       "id": "entry-0621",
       "name": "BQS",
       "flags": [
@@ -9789,16 +9465,6 @@
       ],
       "sources": [
         "ref247"
-      ]
-    },
-    {
-      "id": "entry-0622",
-      "name": "Aggregate Shaper",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
       ]
     },
     {
@@ -9852,26 +9518,6 @@
       ]
     },
     {
-      "id": "entry-0628",
-      "name": "Xeon D-1530",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0629",
-      "name": "VSC85xx Intellisec",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
       "id": "entry-0630",
       "name": "NIM",
       "flags": [
@@ -9899,76 +9545,6 @@
       ],
       "sources": [
         "ref245"
-      ]
-    },
-    {
-      "id": "entry-0633",
-      "name": "ISR4221",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
-      ]
-    },
-    {
-      "id": "entry-0634",
-      "name": "ISR4321",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
-      ]
-    },
-    {
-      "id": "entry-0635",
-      "name": "ISR4331",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
-      ]
-    },
-    {
-      "id": "entry-0636",
-      "name": "ISR4351",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
-      ]
-    },
-    {
-      "id": "entry-0637",
-      "name": "ISR4431",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
-      ]
-    },
-    {
-      "id": "entry-0638",
-      "name": "ISR4451-X",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
-      ]
-    },
-    {
-      "id": "entry-0639",
-      "name": "ISR4461",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref241"
       ]
     },
     {
@@ -10022,16 +9598,6 @@
       ]
     },
     {
-      "id": "entry-0586",
-      "name": "NM / NME",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
       "id": "entry-0587",
       "name": "FIO派生コード",
       "flags": [
@@ -10042,56 +9608,6 @@
       ]
     },
     {
-      "id": "entry-0588",
-      "name": "XFORMERS / Xformers",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0589",
-      "name": "TRIPOD / Tripod",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0590",
-      "name": "DXN06",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0591",
-      "name": "DXN11",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0592",
-      "name": "DXN17",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
       "id": "entry-0593",
       "name": "MGF",
       "flags": [
@@ -10099,56 +9615,6 @@
       ],
       "sources": [
         "ref237"
-      ]
-    },
-    {
-      "id": "entry-0594",
-      "name": "MGF SerDes",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0595",
-      "name": "I/O Controller ASIC",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0596",
-      "name": "I/O FPGA",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0597",
-      "name": "Cavium CPU",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0598",
-      "name": "Freescale CPU",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
       ]
     },
     {
@@ -10209,26 +9675,6 @@
       ],
       "sources": [
         "ref255"
-      ]
-    },
-    {
-      "id": "entry-0605",
-      "name": "EHWIC",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
-      ]
-    },
-    {
-      "id": "entry-0606",
-      "name": "SM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
       ]
     },
     {
@@ -10319,16 +9765,6 @@
       ],
       "sources": [
         "ref239"
-      ]
-    },
-    {
-      "id": "entry-0616",
-      "name": "PVDM3–MGF",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref235"
       ]
     },
     {
@@ -10512,86 +9948,6 @@
       ]
     },
     {
-      "id": "entry-0477",
-      "name": "Atom C2558",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0478",
-      "name": "Atom C2718",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0479",
-      "name": "Xeon E3-1105C",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0480",
-      "name": "Xeon E3-1105C v2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0481",
-      "name": "Xeon D-1563N",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0482",
-      "name": "Xeon D-1573N",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0483",
-      "name": "Xeon D-2148NT",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
-      "id": "entry-0484",
-      "name": "Xeon D-2168NT",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref83"
-      ]
-    },
-    {
       "id": "entry-0459",
       "name": "STINKBUG",
       "flags": [
@@ -10702,36 +10058,6 @@
       "sources": [
         "ref118",
         "ref119"
-      ]
-    },
-    {
-      "id": "entry-0676",
-      "name": "NFE / Trident II",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0677",
-      "name": "NFE2 / Tomahawk",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0678",
-      "name": "MONTICELLO",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
       ]
     },
     {
@@ -11144,127 +10470,6 @@
       ]
     },
     {
-      "id": "entry-0909",
-      "name": "Monticello CR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0910",
-      "name": "Decision Engine",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0911",
-      "name": "Output Buffer 0/1/2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0912",
-      "name": "ReWrite",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0913",
-      "name": "Warp / Normal",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0914",
-      "name": "Warp SPAN",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0915",
-      "name": "Core i3-3227U",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0916",
-      "name": "MI FPGA / CPLD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0917",
-      "name": "Jericho+ / BCM88680",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309",
-        "ref317"
-      ]
-    },
-    {
-      "id": "entry-0918",
-      "name": "PP / TM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0919",
-      "name": "GDDR5 / on-chip",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0920",
-      "name": "N3K-C36180YC-R",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
       "id": "entry-0883",
       "name": "Trident+",
       "flags": [
@@ -11272,168 +10477,6 @@
       ],
       "sources": [
         "ref320"
-      ]
-    },
-    {
-      "id": "entry-0884",
-      "name": "Trident 2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0885",
-      "name": "Trident 2+",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309",
-        "ref320"
-      ]
-    },
-    {
-      "id": "entry-0886",
-      "name": "Trident 3 / BCM56870",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0887",
-      "name": "FleXGS",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0888",
-      "name": "MMU",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0889",
-      "name": "FalconCore / FC",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0897",
-      "name": "Tomahawk",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309",
-        "ref320"
-      ]
-    },
-    {
-      "id": "entry-0898",
-      "name": "Tomahawk2 / BCM56970",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0899",
-      "name": "SmartBuffer",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0900",
-      "name": "Tyskie",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0901",
-      "name": "Shocktop",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0902",
-      "name": "BlondeBock",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0903",
-      "name": "Tetley",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0904",
-      "name": "MIFPGA 0 / 1",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0905",
-      "name": "CPLD0 / CPLD1",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
-      ]
-    },
-    {
-      "id": "entry-0906",
-      "name": "N3K-C3264C-E",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref309"
       ]
     },
     {
@@ -11689,19 +10732,6 @@
       ]
     },
     {
-      "id": "entry-0980",
-      "name": "BEARVALLEY / BV",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref331",
-        "ref332",
-        "ref333",
-        "ref309"
-      ]
-    },
-    {
       "id": "entry-0822",
       "name": "TAH",
       "flags": [
@@ -11742,97 +10772,6 @@
       ]
     },
     {
-      "id": "entry-0717",
-      "name": "NFE / T2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270",
-        "ref271"
-      ]
-    },
-    {
-      "id": "entry-0718",
-      "name": "NFE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0719",
-      "name": "NFE2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0720",
-      "name": "ALE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0721",
-      "name": "ALE2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0722",
-      "name": "ASE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0723",
-      "name": "ASE2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0724",
-      "name": "ASE3",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0725",
-      "name": "LSE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
       "id": "entry-0726",
       "name": "LSE2",
       "flags": [
@@ -11850,177 +10789,6 @@
       ],
       "sources": [
         "ref271"
-      ]
-    },
-    {
-      "id": "entry-0728",
-      "name": "N9332PQ",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0729",
-      "name": "N9K-M4PC-CFP2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0730",
-      "name": "N9K-M6PQ / M12PQ",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0731",
-      "name": "N9K-M6PQ-E",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref270"
-      ]
-    },
-    {
-      "id": "entry-0927",
-      "name": "N9K-C9504-FM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref315",
-        "ref314"
-      ]
-    },
-    {
-      "id": "entry-0928",
-      "name": "N9K-C9508-FM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref315",
-        "ref314"
-      ]
-    },
-    {
-      "id": "entry-0929",
-      "name": "N9K-C9516-FM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref315",
-        "ref314"
-      ]
-    },
-    {
-      "id": "entry-0930",
-      "name": "N9K-C9504-FM-S / C9508-FM-S",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314"
-      ]
-    },
-    {
-      "id": "entry-0931",
-      "name": "N9K-X9432C-S",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref311"
-      ]
-    },
-    {
-      "id": "entry-0932",
-      "name": "N9K-X9736PQ",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref311"
-      ]
-    },
-    {
-      "id": "entry-0933",
-      "name": "N9K-X9636PQ",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref311"
-      ]
-    },
-    {
-      "id": "entry-0934",
-      "name": "N9K-X9536PQ",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref311"
-      ]
-    },
-    {
-      "id": "entry-0935",
-      "name": "N9K-X9432PQ",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref311"
-      ]
-    },
-    {
-      "id": "entry-0936",
-      "name": "N9K-X9564PX / X9564TX",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref311"
-      ]
-    },
-    {
-      "id": "entry-0937",
-      "name": "N9K-X9464PX",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref311"
-      ]
-    },
-    {
-      "id": "entry-0938",
-      "name": "Jericho / BCM88670",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref316"
       ]
     },
     {
@@ -12959,16 +11727,6 @@
       ]
     },
     {
-      "id": "ref70",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref71",
       "status": "not_checked",
       "missing": [
@@ -13050,16 +11808,6 @@
     },
     {
       "id": "ref82",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref83",
       "status": "not_checked",
       "missing": [
         "publisher",
@@ -14161,16 +12909,6 @@
       ]
     },
     {
-      "id": "ref221",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref223",
       "status": "not_checked",
       "missing": [
@@ -14281,16 +13019,6 @@
       ]
     },
     {
-      "id": "ref235",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref236",
       "status": "not_checked",
       "missing": [
@@ -14332,16 +13060,6 @@
     },
     {
       "id": "ref240",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref241",
       "status": "not_checked",
       "missing": [
         "publisher",
@@ -14582,16 +13300,6 @@
     },
     {
       "id": "ref269",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref270",
       "status": "not_checked",
       "missing": [
         "publisher",
@@ -14875,15 +13583,6 @@
       ]
     },
     {
-      "id": "ref309",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref311",
       "status": "not_checked",
       "missing": [
@@ -14895,16 +13594,6 @@
     },
     {
       "id": "ref313",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref314",
       "status": "not_checked",
       "missing": [
         "publisher",
@@ -15249,16 +13938,6 @@
     },
     {
       "id": "ref357",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref358",
       "status": "not_checked",
       "missing": [
         "publisher",
