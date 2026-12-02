@@ -322,7 +322,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref219原PDFは10.9MB制限で取得失敗。同名Cisco資料のdevice.report転載抽出 slide 19/20で入力128MB、出力8MB、IOCP SC854x、MARMOT分類・スケジューラ確認。Cisco SIP hardware guideのSIP40節で40Gbps aggregate、4 HH/2 FH/2 HH+1 FH、最大96ポート確認。SIP40以外・個別配線・元PDF画像未確認。"
+    "quantitative_note": "ref219原PDFは10.9MB制限で取得失敗。同名Cisco資料のdevice.report転載抽出 slide 19/20で入力128MB、出力8MB、IOCP SC854x、MARMOT分類・スケジューラ確認。Cisco SIP hardware guideのSIP40節で40Gbps aggregate、4 HH/2 FH/2 HH+1 FH、最大96ポート確認。SIP40以外・個別配線・元PDF画像未確認。",
+    "sha256": "6458eab0b2dbf6049a91040bfc347bd70c365289653cb16a6a3b8ab446734dc3"
   },
   "fig-asr-69": {
     "review_status": "edited_against_repository",
@@ -965,7 +966,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref22 Table 3・ESP200/100-X/200-X節でdual/quad QFP complexおよび1/2 third-generation ASIC（crypto内蔵）確認。ref220 slide 19抽出テキストでESP100/200 2/4 Yoda、原画像11.15MB制限で取得失敗。ref453別ミラーCisco Connect p.10原画像でYoda 0/1実装確認。ref22のsecond/third generation混在、Cisco Connectの62 PPE/ASIC・124/ESP100とref219転載slide 28の64 PPE/ASIC差を保持。物理コア/有効コアの差かは未証明。"
+    "quantitative_note": "ref22 Table 3・ESP200/100-X/200-X節でdual/quad QFP complexおよび1/2 third-generation ASIC（crypto内蔵）確認。ref220 slide 19抽出テキストでESP100/200 2/4 Yoda、原画像11.15MB制限で取得失敗。ref453別ミラーCisco Connect p.10原画像でYoda 0/1実装確認。ref22のsecond/third generation混在、Cisco Connectの62 PPE/ASIC・124/ESP100とref219転載slide 28の64 PPE/ASIC差を保持。物理コア/有効コアの差かは未証明。",
+    "sha256": "3fbb3b6de358eb31ead3f1d4ede0c99ccd86dd80467910f46b8773e47c37432a"
   },
   "fig-39": {
     "review_status": "caption_reviewed_against_repository",
@@ -973,7 +975,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref15/648 Cisco Community技術記事（NP1 and NP2; NP3; Control Point）で各NP1/2の3×1GbE・合計6GbE、既存セッション検索・NAT/TCP検査とNP3新規セッション/ACL、CP選択処理を確認。ref588は6Gbps EtherChannelと単一フローの制約を説明。Cisco公式Server Farm Security v2.1設計ガイドのFWSM節で単体5.5Gbps公称転送を照合。各NPのリンク内訳はCommunity技術記事によるもので、公式ハードウェア配線図による独立確認は未実施。旧公式仕様ページの取得タイムアウト。ref36/37の物理ASIC同定は本監査の範囲外。"
+    "quantitative_note": "ref15/648 Cisco Community技術記事（NP1 and NP2; NP3; Control Point）で各NP1/2の3×1GbE・合計6GbE、既存セッション検索・NAT/TCP検査とNP3新規セッション/ACL、CP選択処理を確認。ref588は6Gbps EtherChannelと単一フローの制約を説明。Cisco公式Server Farm Security v2.1設計ガイドのFWSM節で単体5.5Gbps公称転送を照合。各NPのリンク内訳はCommunity技術記事によるもので、公式ハードウェア配線図による独立確認は未実施。旧公式仕様ページの取得タイムアウト。ref36/37の物理ASIC同定は本監査の範囲外。",
+    "sha256": "fdcf40540edf2d66451eb08e9b66414650c84c2d3d9edc0cdcc626ae588a6aad"
   },
   "fig-24": {
     "review_status": "edited_against_repository",
@@ -989,7 +992,8 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "quantitative_note": "ref592 Cisco Live BRKSEC-2239 (2025) slide 7/9/10原画像確認。4215/4225/4245順にFPGA–Crypto Engines chip-to-chip 50/100/200Gbps、FPGA–Internal Switch Fabric Ethernet 100/100/2×100Gbps。CPU 1/1/2基、slide 9の64/128/256 coresはslide 7の32–128 (64–256)との比較から論理CPU数と解釈、正確なCPU型番・SMT状態は未確認。RAM 256/512GB/1TB。ref594 DTLS crypto acceleration節でFPGAとNitrox V（FTD 7.6以降、DTLS 1.2、クラスタ/マルチインスタンス等の制限）を確認。公式4200データシートTable 1とslide 10のNGFW 65/80/140対65/85/145Gbps差を留保、IPsec 45/80/140は一致、測定条件を保持。内部リンクの方向合算定義・暗号ASIC物理数のSKU別割当は未確認。"
+    "quantitative_note": "ref592 Cisco Live BRKSEC-2239 (2025) slide 7/9/10原画像確認。4215/4225/4245順にFPGA–Crypto Engines chip-to-chip 50/100/200Gbps、FPGA–Internal Switch Fabric Ethernet 100/100/2×100Gbps。CPU 1/1/2基、slide 9の64/128/256 coresはslide 7の32–128 (64–256)との比較から論理CPU数と解釈、正確なCPU型番・SMT状態は未確認。RAM 256/512GB/1TB。ref594 DTLS crypto acceleration節でFPGAとNitrox V（FTD 7.6以降、DTLS 1.2、クラスタ/マルチインスタンス等の制限）を確認。公式4200データシートTable 1とslide 10のNGFW 65/80/140対65/85/145Gbps差を留保、IPsec 45/80/140は一致、測定条件を保持。内部リンクの方向合算定義・暗号ASIC物理数のSKU別割当は未確認。",
+    "sha256": "34a432b5850160cb4983c9eedd6dcf761028b5dad8e8b344d34377b120d1aa33"
   },
   "fig-wlc-9800-hw": {
     "review_status": "edited_against_repository",

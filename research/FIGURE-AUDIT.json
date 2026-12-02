@@ -3947,12 +3947,16 @@
         "asr"
       ],
       "title": "ASR1K-04　SIP40：MARMOTの機能構成（図67）",
-      "caption": "SIP40の公開構成図に基づく機能関係。実線はESI・MARMOT・SPAおよび付随バッファの論理接続、破線はIOCPの制御系。バッファは直列の処理段ではない。入力128MB・出力8MBは資料図の表記で、全SIPへの外挿はしない。  [219] [222]",
+      "caption": "SIP40の公開構成図に基づく機能関係。実線はESI・MARMOT・SPAおよび付随バッファの論理接続、破線はIOCPの制御系。バッファは直列の処理段ではない。入力128MB・出力8MBは資料図の表記で、全SIPへの外挿はしない。SIP40の集約帯域は最大40 Gbps、SPAは半高4枚・全高2枚・半高2枚＋全高1枚の構成に対応。 [722] [723]  [219] [222]",
       "refs": [
+        "ref722",
+        "ref723",
         "ref219",
         "ref222"
       ],
       "reference_status_from_metadata": {
+        "ref722": "accessible",
+        "ref723": "accessible",
         "ref219": "not_checked",
         "ref222": "accessible"
       },
@@ -3967,20 +3971,20 @@
         "8 MB",
         "IOCP",
         "SC854x SoC",
-        "SPA × 最大4"
+        "SPA × 最大4（半高）"
       ],
       "quantitative_label_candidates": [
         "128 MB",
         "8 MB",
-        "SPA × 最大4"
+        "SPA × 最大4（半高）"
       ],
       "line_element_count": 5,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "5675e7b9cc156a8b81fcff34f13aa45d1f2c2d0002e0e917efb7fca1795a99ce",
+      "sha256": "6458eab0b2dbf6049a91040bfc347bd70c365289653cb16a6a3b8ab446734dc3",
       "review_status": "edited_against_repository",
-      "review_note": "IOCPと転送経路を区別。",
+      "review_note": "IOCPと転送経路を区別。 半高SPA条件、40 Gbps、正式設置ガイドと転載テキストの根拠を追記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -3996,12 +4000,16 @@
         "asr"
       ],
       "title": "ASR1K-05　ESP100/200 と ESP100-X/200-X の物理QFP数（図68）",
-      "caption": "ESP100のYODA×2、ESP200のYODA×4、ESP100-XのGen3×1、ESP200-XのGen3×2を資料上の構成として比較。YODAの内部世代呼称と市場向けQFP世代は一致するとは限らない。物理QFP数とコア数、ESP帯域、暗号性能は別の指標。  [22] [220]",
+      "caption": "ESP100のYODA×2、ESP200のYODA×4、ESP100-XのGen3×1、ESP200-XのGen3×2を資料上の構成として比較。YODAの内部世代呼称と市場向けQFP世代は一致するとは限らない。物理QFP数とコア数、ESP帯域、暗号性能は別の指標。ESP100基板写真のYODA 2基と62 PPE/ASICに対し、別資料では64 PPE/ASICと記載する。コア数・暗号性能の資料差は本文参照。 [723] [724]  [22] [220]",
       "refs": [
+        "ref723",
+        "ref724",
         "ref22",
         "ref220"
       ],
       "reference_status_from_metadata": {
+        "ref723": "accessible",
+        "ref724": "accessible",
         "ref22": "accessible",
         "ref220": "not_checked"
       },
@@ -4030,9 +4038,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "2aaf71c1927cbf2d361d45182385417b5301b0e50c773ec6d1ecfc4fbad55612",
+      "sha256": "3fbb3b6de358eb31ead3f1d4ede0c99ccd86dd80467910f46b8773e47c37432a",
       "review_status": "edited_against_repository",
-      "review_note": "本文のYODA世代呼称の不整合を図の説明にも反映。",
+      "review_note": "本文のYODA世代呼称の不整合を図の説明にも反映。 YODA 62/64 PPE差、実機基板写真と別資料を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -5771,14 +5779,16 @@
         "fwsm"
       ],
       "title": "SEC-01　FWSM パケット処理分担（図11）",
-      "caption": "論理処理の分岐を示す。NP1/2は受信時に処理し、必要に応じてNP3、さらにCPへ渡す。NP3・CPからの戻り経路は省略。6GbEは接続リンクの合計で、実効FW性能ではない。物理配線の完全な復元図ではない。 [648] [15] [36] [37]",
+      "caption": "論理処理の分岐を示す。NP1/2は受信時に処理し、必要に応じてNP3、さらにCPへ渡す。NP3・CPからの戻り経路は省略。6GbEは接続リンクの合計で、実効FW性能ではない。NP1/2別の3リンクはCommunity技術記事による構成で、公式物理配線図による独立確認は未実施。公式設計ガイドの単体公称転送性能は5.5 Gbps。物理配線の完全な復元図ではない。 [725] [648] [15] [36] [37]",
       "refs": [
+        "ref725",
         "ref648",
         "ref15",
         "ref36",
         "ref37"
       ],
       "reference_status_from_metadata": {
+        "ref725": "accessible",
         "ref648": "accessible",
         "ref15": "accessible",
         "ref36": "not_checked",
@@ -5805,9 +5815,9 @@
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "cfe937c327cec3859d80f155ad8822809ed096bcb2b1b9b381e36d23595f2ab7",
+      "sha256": "fdcf40540edf2d66451eb08e9b66414650c84c2d3d9edc0cdcc626ae588a6aad",
       "review_status": "caption_reviewed_against_repository",
-      "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。",
+      "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。 NP別リンクのCommunity根拠と公式公称5.5 Gbpsを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -5860,7 +5870,7 @@
         "secure-fw-modern"
       ],
       "title": "SEC-03　4200のCPU・FPGA・暗号エンジン",
-      "caption": "2025年Cisco Live slide 9の4215/4225/4245の機能・リンク関係を簡略化。FPGA側へ適格フローをオフロードし、暗号処理はNitrox V等の機能を利用する。実線と50/100/200G、100/2×100Gの表記は資料上の内部リンク関係であり、装置全体のFW/IPS/IPsec実効性能・個別物理配線・全フローの処理経路ではない。  [592] [594]",
+      "caption": "2025年Cisco Live slide 9の4215/4225/4245の機能・リンク関係を簡略化。FPGA側へ適格フローをオフロードし、暗号処理はNitrox V等の機能を利用する。機種順（4215/4225/4245）の50/100/200GはChip-to-Chip Link、100/100/2×100Gは内部Ethernet接続。いずれも資料上の内部リンク関係であり、装置全体のFW/IPS/IPsec実効性能・個別物理配線・全フローの処理経路ではない。  [592] [594]",
       "refs": [
         "ref592",
         "ref594"
@@ -5878,21 +5888,21 @@
         "Crypto Engines",
         "Nitrox V",
         "50/100/200G",
-        "100 / 2×100G",
+        "100 / 100 / 2×100G",
         "Internal Switch Fabric",
         "On-board / expansion interface modules"
       ],
       "quantitative_label_candidates": [
         "50/100/200G",
-        "100 / 2×100G"
+        "100 / 100 / 2×100G"
       ],
       "line_element_count": 4,
       "mechanical_flags": [
         "quantitative_labels_review_required"
       ],
-      "sha256": "2bd9fbbaf4142d082324c9f5953563a9571b648fa255f4f1ed143301e4068620",
+      "sha256": "34a432b5850160cb4983c9eedd6dcf761028b5dad8e8b344d34377b120d1aa33",
       "review_status": "edited_against_repository",
-      "review_note": "内部リンクのレートとサービス実効性能を分離。",
+      "review_note": "内部リンクのレートとサービス実効性能を分離。 モデル順の内部暗号リンクとEthernet接続を明確化。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
