@@ -220,12 +220,12 @@
     },
     {
       "id": "entry-0026",
-      "evidence": "pending",
+      "evidence": "other",
       "name": "HULC running config / DAI / DHCP Snooping",
       "classification": "IOSプロセス識別",
       "deployment": "HULC",
-      "description": "設定同期・セキュリティ関連。個別機能の資料未特定。",
-      "citations": "出典未特定・未確認（検索用候補）",
+      "description": "利用者のIOSプロセス一覧にHULC DAI Process、HULC DHCP Snoopi、hulc running con（表示幅による省略）が現れる。プロセス名の存在を示すが、設定同期機構・各プロセスの内部実装は未確認。",
+      "citations": "実機・公開資料 <a class=\"ref\" href=\"#ref745\">[745]</a>",
       "index_category": "diagnostic",
       "index_group": "campus",
       "caveat": true
