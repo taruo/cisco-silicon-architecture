@@ -2,14 +2,14 @@
   "records": 1523,
   "catalogs": 67,
   "figures": 141,
-  "sources": 747,
+  "sources": 751,
   "evidence": {
-    "official": 1265,
-    "other": 208,
-    "pending": 50
+    "official": 1271,
+    "other": 210,
+    "pending": 42
   },
   "caveats": 597,
-  "without_direct_source": 9,
+  "without_direct_source": 1,
   "sections": {
     "3750": {
       "records": 7,
@@ -21,11 +21,11 @@
     },
     "4500": {
       "records": 68,
-      "official": 48,
+      "official": 49,
       "other": 17,
-      "pending": 3,
+      "pending": 2,
       "caveats": 28,
-      "without_direct_source": 1
+      "without_direct_source": 0
     },
     "6500": {
       "records": 59,
@@ -37,11 +37,11 @@
     },
     "8500": {
       "records": 9,
-      "official": 6,
+      "official": 7,
       "other": 1,
-      "pending": 2,
+      "pending": 1,
       "caveats": 5,
-      "without_direct_source": 1
+      "without_direct_source": 0
     },
     "aironet": {
       "records": 21,
@@ -461,11 +461,11 @@
     },
     "rf": {
       "records": 16,
-      "official": 11,
-      "other": 0,
-      "pending": 5,
+      "official": 15,
+      "other": 1,
+      "pending": 0,
       "caveats": 8,
-      "without_direct_source": 5
+      "without_direct_source": 0
     },
     "router10000": {
       "records": 20,
@@ -534,10 +534,10 @@
     "whales": {
       "records": 17,
       "official": 0,
-      "other": 16,
-      "pending": 1,
+      "other": 17,
+      "pending": 0,
       "caveats": 4,
-      "without_direct_source": 1
+      "without_direct_source": 0
     },
     "wlc": {
       "records": 31,
@@ -549,20 +549,20 @@
     }
   },
   "source_access_status": {
-    "not_checked": 316,
-    "accessible": 424,
+    "not_checked": 314,
+    "accessible": 430,
     "unavailable": 2,
     "redirected": 5
   },
   "source_metadata_coverage": {
-    "reference_label": 747,
-    "evidence_scope": 747,
-    "publisher": 451,
-    "document_type": 449,
-    "publication_date": 80,
-    "updated_at": 85,
-    "locator": 405,
-    "verified_at": 429,
+    "reference_label": 751,
+    "evidence_scope": 751,
+    "publisher": 455,
+    "document_type": 453,
+    "publication_date": 81,
+    "updated_at": 86,
+    "locator": 411,
+    "verified_at": 435,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -965,9 +965,11 @@
       "id": "entry-0487",
       "section": "4500",
       "name": "NFL",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref2"
+      ]
     },
     {
       "id": "entry-0489",
@@ -1474,9 +1476,11 @@
       "id": "entry-0223",
       "section": "8500",
       "name": "08-1083-02",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref748"
+      ]
     },
     {
       "id": "entry-0226",
@@ -5673,41 +5677,52 @@
       "id": "entry-0452",
       "section": "rf",
       "name": "RHL Radio",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref749"
+      ]
     },
     {
       "id": "entry-0453",
       "section": "rf",
       "name": "BCM49408 / 94908SV",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref750",
+        "ref751"
+      ]
     },
     {
       "id": "entry-0454",
       "section": "rf",
       "name": "IPQ8078",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref85"
+      ]
     },
     {
       "id": "entry-0456",
       "section": "rf",
       "name": "IPQ8076",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref85"
+      ]
     },
     {
       "id": "entry-0457",
       "section": "rf",
       "name": "IPQ6010",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref85"
+      ]
     },
     {
       "id": "entry-0458",
@@ -6844,9 +6859,11 @@
       "id": "entry-0233",
       "section": "whales",
       "name": "TCAM2CR",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref131"
+      ]
     },
     {
       "id": "entry-0242",
@@ -7407,8 +7424,8 @@
     "ref330"
   ],
   "mechanical_review_flags": {
-    "no_access_confirmed_source": 581,
-    "no_direct_source": 9
+    "no_access_confirmed_source": 575,
+    "no_direct_source": 1
   },
   "mechanical_review_records": [
     {
@@ -7449,26 +7466,6 @@
       ],
       "sources": [
         "ref1"
-      ]
-    },
-    {
-      "id": "entry-0080",
-      "name": "PPE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref2"
-      ]
-    },
-    {
-      "id": "entry-0081",
-      "name": "FFE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref2"
       ]
     },
     {
@@ -7534,14 +7531,6 @@
       "sources": [
         "ref198"
       ]
-    },
-    {
-      "id": "entry-0487",
-      "name": "NFL",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
     },
     {
       "id": "entry-0488",
@@ -7840,14 +7829,6 @@
       "sources": [
         "ref54"
       ]
-    },
-    {
-      "id": "entry-0223",
-      "name": "08-1083-02",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
     },
     {
       "id": "entry-0224",
@@ -13062,56 +13043,6 @@
       ]
     },
     {
-      "id": "entry-0452",
-      "name": "RHL Radio",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0453",
-      "name": "BCM49408 / 94908SV",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0454",
-      "name": "IPQ8078",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0455",
-      "name": "IPQ8076",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref85"
-      ]
-    },
-    {
-      "id": "entry-0456",
-      "name": "IPQ8076",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0457",
-      "name": "IPQ6010",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
       "id": "entry-0458",
       "name": "CleanAir Pro",
       "flags": [
@@ -13309,14 +13240,6 @@
       ]
     },
     {
-      "id": "entry-0233",
-      "name": "TCAM2CR",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
       "id": "entry-0234",
       "name": "PSoC CPU / NILE",
       "flags": [
@@ -13355,36 +13278,6 @@
       ],
       "sources": [
         "ref48"
-      ]
-    },
-    {
-      "id": "entry-0197",
-      "name": "Xeon D-1563N",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref85"
-      ]
-    },
-    {
-      "id": "entry-0198",
-      "name": "Xeon D-1548",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref85"
-      ]
-    },
-    {
-      "id": "entry-0199",
-      "name": "Xeon Silver 4116T",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref85"
       ]
     },
     {
@@ -13452,12 +13345,10 @@
     },
     {
       "id": "ref2",
-      "status": "not_checked",
+      "status": "accessible",
       "missing": [
         "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
+        "document_type"
       ]
     },
     {
@@ -14075,12 +13966,10 @@
     },
     {
       "id": "ref85",
-      "status": "not_checked",
+      "status": "accessible",
       "missing": [
         "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
+        "document_type"
       ]
     },
     {
