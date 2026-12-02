@@ -7,6 +7,8 @@
 
 **E11第9回: PR #55（E11 P8, b41efbc）・PR #56（ローカル調査統合, 4f6bc46）・PR #57（Acacia光DSP / 基板周辺LSI独立章, 8705488）をすべてmainへ統合済み（1,569記録・69カテゴリ・45分割ページ・772出典・141図）。本PRでref752〜ref771のURL実アクセス確認（2026-12-03: 19件accessible / 1件redirected）およびproducts.html等のCisco C9350/C9550/C9610シリーズ表記統一を反映。次はref87/157/236/252/313等を照合。DOPPLER A/B/C/FおよびMDS/UCS独立章HOLDは維持。**
 
+**E11第10回（自動調査・小規模）: ref87/157/236/252/313のURL実アクセス確認（2026-12-03、curl.exe -sIL）。ref87・ref157はNIST FIPS PDF本文（#2116 p.1/3/18、#2341 p.3/5）の抽出テキストで根拠を確認しpublisher/document_type/locatorを記録、ref252・ref313はHTTP 200のみ（本文未照合）、ref236は403でunavailable（迂回せず）。access_status内訳: accessible 487 / not_checked 276 / redirected 6 / unavailable 3（計772）。新規課題T13〜T15登録。新規出典追加なし。DOPPLER A/B/C/FとT12 HOLDは維持。**
+
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし12図。図全体の原典・ブラウザ目視は別工程。
 
 
@@ -85,6 +87,9 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T10 | P2 | PARTIAL | 過去チャット・旧HTMLからの収録漏れ再照合。詳細は [RECOVERY-AUDIT.md](RECOVERY-AUDIT.md)。全履歴回収未完、JAX/TABOM等の回収済み記録を保持 |
 | T11 | P2 | PARTIAL | 外部レビューR01〜R18。詳細・個別状態・完了条件は [REVIEW-BACKLOG-20261130.md](REVIEW-BACKLOG-20261130.md) に委任。現時点のチェック済みはR07/R12/R15、残15件は未完（R18はCI確認待ちの記録） |
 | T12 | — | HOLD | MDS/UCS独立章。ユーザーの解除指示があるまで着手しない。既存関連記録は保持 |
+| T13 | P2 | TODO | FIPS 140-2 #2116（Catalyst 4500 Sup7-E/Sup7L-E/4500X）はHardware欄に XGStub ASIC（CAVP 2057）・Radian ASIC（CAVP 1589）を別々に列挙（PDF p.18）。両CAVP証明書の対象アルゴリズム・対応ASIC/ボードをNIST CAVP一次登録で確認し、既存XGSTUB/RADIAN記録のどの層（公開名/内部ASIC名/診断名）に当たるか分離する。物理ダイ同一性は断定しない |
+| T14 | P3 | TODO | ref236（Cisco中国語ルータカタログ）はHTTP 403でアクセス不能（迂回せず）。2800 FIO ASIC/MIPS/暗号回路の根拠は代替一次資料（2800データシート・HW設置ガイド）を探して差し替えまたは併記。ref252（Community DSPログ）・ref313（UCSCミラー白書）は到達のみ確認、本文照合（SP2700/DM8147、p.5–6のバッファ/VOQ）とCisco原本URL探索が残る |
+| T15 | P3 | TODO | FIPS #2341（3650/3850）p.5はDoppler ASICを「NG3K/NGWCの最重要部品」と記述するが、Doppler A/B/C/F等の物理世代対応は記載なし。FIPS文書の世代記述と既存Doppler記録の境界条件を再点検（DOPPLER A/B/C/F留保は維持） |
 
 ## C. 検証残件
 
