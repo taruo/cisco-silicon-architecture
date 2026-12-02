@@ -1,0 +1,25 @@
+name: E09 browser index benchmark
+on:
+  push:
+    branches: ['research/e09-index-performance-20261202']
+    paths:
+      - '.github/workflows/e09-benchmark-once.yml'
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Install optional browser driver
+        run: npm install --prefix "$RUNNER_TEMP/e09" --no-save --package-lock=false playwright-core@1.56.1
+      - name: Measure baseline
+        run: |
+          export NODE_PATH="$RUNNER_TEMP/e09/node_modules"
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
+          test -x "$CHROME_PATH"
+          node scripts/benchmark-index.cjs docs
