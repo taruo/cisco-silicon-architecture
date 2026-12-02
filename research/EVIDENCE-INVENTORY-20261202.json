@@ -2,7 +2,7 @@
   "records": 1523,
   "catalogs": 67,
   "figures": 141,
-  "sources": 751,
+  "sources": 752,
   "evidence": {
     "official": 1271,
     "other": 210,
@@ -549,20 +549,20 @@
     }
   },
   "source_access_status": {
-    "not_checked": 286,
-    "accessible": 458,
+    "not_checked": 281,
+    "accessible": 464,
     "unavailable": 2,
     "redirected": 5
   },
   "source_metadata_coverage": {
-    "reference_label": 751,
-    "evidence_scope": 751,
-    "publisher": 483,
-    "document_type": 481,
-    "publication_date": 89,
-    "updated_at": 96,
-    "locator": 437,
-    "verified_at": 463,
+    "reference_label": 752,
+    "evidence_scope": 752,
+    "publisher": 488,
+    "document_type": 486,
+    "publication_date": 91,
+    "updated_at": 98,
+    "locator": 442,
+    "verified_at": 469,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -7424,7 +7424,7 @@
     "ref330"
   ],
   "mechanical_review_flags": {
-    "no_access_confirmed_source": 302,
+    "no_access_confirmed_source": 262,
     "no_direct_source": 1
   },
   "mechanical_review_records": [
@@ -7469,28 +7469,6 @@
       ]
     },
     {
-      "id": "entry-0083",
-      "name": "XPP",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref198",
-        "ref199"
-      ]
-    },
-    {
-      "id": "entry-0084",
-      "name": "NFE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref198",
-        "ref199"
-      ]
-    },
-    {
       "id": "entry-0086",
       "name": "DAGOBAH",
       "flags": [
@@ -7520,28 +7498,6 @@
       ],
       "sources": [
         "ref215"
-      ]
-    },
-    {
-      "id": "entry-0486",
-      "name": "VFE2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref198"
-      ]
-    },
-    {
-      "id": "entry-0488",
-      "name": "XGSTUB",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref87",
-        "ref93",
-        "ref198"
       ]
     },
     {
@@ -7801,26 +7757,6 @@
       ]
     },
     {
-      "id": "entry-0218",
-      "name": "1RM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-0219",
-      "name": "1GD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
       "id": "entry-0220",
       "name": "ACE",
       "flags": [
@@ -8075,17 +8011,6 @@
       ]
     },
     {
-      "id": "entry-0204",
-      "name": "LUKE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220",
-        "ref51"
-      ]
-    },
-    {
       "id": "entry-0205",
       "name": "ASTRO",
       "flags": [
@@ -8094,17 +8019,6 @@
       "sources": [
         "ref53",
         "ref227"
-      ]
-    },
-    {
-      "id": "entry-0206",
-      "name": "SCOOBY",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220",
-        "ref228"
       ]
     },
     {
@@ -8130,47 +8044,6 @@
       ]
     },
     {
-      "id": "entry-0529",
-      "name": "MCP",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220"
-      ]
-    },
-    {
-      "id": "entry-0530",
-      "name": "CPP10",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220",
-        "ref229"
-      ]
-    },
-    {
-      "id": "entry-0531",
-      "name": "CPP10+",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220"
-      ]
-    },
-    {
-      "id": "entry-0543",
-      "name": "HT-DP",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220"
-      ]
-    },
-    {
       "id": "entry-0564",
       "name": "ASR1000-RP1",
       "flags": [
@@ -8189,28 +8062,6 @@
       "sources": [
         "ref223",
         "ref234"
-      ]
-    },
-    {
-      "id": "entry-0569",
-      "name": "ASR1001-X",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220",
-        "ref224"
-      ]
-    },
-    {
-      "id": "entry-0570",
-      "name": "ASR1002-X",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref220",
-        "ref224"
       ]
     },
     {
@@ -8428,76 +8279,6 @@
       ]
     },
     {
-      "id": "entry-1000",
-      "name": "C9200CX CPU complex",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref340"
-      ]
-    },
-    {
-      "id": "entry-1006",
-      "name": "C9200CX-12T/12P-2X2G / 12P-2XGH",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref340"
-      ]
-    },
-    {
-      "id": "entry-1007",
-      "name": "C9200CX-8P-2X2G / 8P-2XGH",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref340"
-      ]
-    },
-    {
-      "id": "entry-1065",
-      "name": "DopplerD Misc Cntrl Reg",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref342"
-      ]
-    },
-    {
-      "id": "entry-1066",
-      "name": "Doppler Misc Reg",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref342"
-      ]
-    },
-    {
-      "id": "entry-1067",
-      "name": "1588 Sync Pulse Reg",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref342"
-      ]
-    },
-    {
-      "id": "entry-1068",
-      "name": "Mainboard Misc Cntrl Reg",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref342"
-      ]
-    },
-    {
       "id": "entry-1069",
       "name": "Doppler Frame Descriptor",
       "flags": [
@@ -8525,96 +8306,6 @@
       ],
       "sources": [
         "ref344"
-      ]
-    },
-    {
-      "id": "entry-2096",
-      "name": "STARFLEET_PROMETHEUS",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2097",
-      "name": "STARFLEET_GRYPHON",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2098",
-      "name": "STARFLEET_SKYFOX",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2099",
-      "name": "STARFLEET_GRYPHON_LITE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2101",
-      "name": "BIGBANG-STARGAZER / NGWC-INTREPID",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2102",
-      "name": "MARTIAN",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2103",
-      "name": "FARSCAPE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2104",
-      "name": "BORG",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
-      "id": "entry-2105",
-      "name": "SCORPION",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
       ]
     },
     {
@@ -8699,16 +8390,6 @@
       "sources": []
     },
     {
-      "id": "entry-2095",
-      "name": "JURA / NGMOD-JURA",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref430"
-      ]
-    },
-    {
       "id": "entry-1145",
       "name": "Flexible deterministic binary scheduler",
       "flags": [
@@ -8776,26 +8457,6 @@
       ],
       "sources": [
         "ref369"
-      ]
-    },
-    {
-      "id": "entry-1159",
-      "name": "C9200CX-8UXG-2X / 8UXG-2XH",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref340"
-      ]
-    },
-    {
-      "id": "entry-1160",
-      "name": "64-byte frame descriptor / 256-byte segment",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref340"
       ]
     },
     {
@@ -9937,57 +9598,6 @@
       ]
     },
     {
-      "id": "entry-0696",
-      "name": "M3",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref275",
-        "ref267"
-      ]
-    },
-    {
-      "id": "entry-0697",
-      "name": "F1",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref275"
-      ]
-    },
-    {
-      "id": "entry-0699",
-      "name": "F3",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref275"
-      ]
-    },
-    {
-      "id": "entry-0700",
-      "name": "F4 (module)",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref275"
-      ]
-    },
-    {
-      "id": "entry-0703",
-      "name": "Fabric 3",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref275"
-      ]
-    },
-    {
       "id": "entry-0705",
       "name": "N7K-M202CF-22L",
       "flags": [
@@ -10015,16 +9625,6 @@
       ],
       "sources": [
         "ref274"
-      ]
-    },
-    {
-      "id": "entry-0716",
-      "name": "Supervisor 3",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref275"
       ]
     },
     {
@@ -10289,17 +9889,6 @@
       ],
       "sources": [
         "ref339"
-      ]
-    },
-    {
-      "id": "entry-0056",
-      "name": "DOPPLER D",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref31",
-        "ref342"
       ]
     },
     {
@@ -11940,16 +11529,6 @@
       ]
     },
     {
-      "id": "ref198",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref199",
       "status": "not_checked",
       "missing": [
@@ -12544,16 +12123,6 @@
       ]
     },
     {
-      "id": "ref275",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref277",
       "status": "not_checked",
       "missing": [
@@ -12984,26 +12553,6 @@
       ]
     },
     {
-      "id": "ref340",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref342",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref343",
       "status": "not_checked",
       "missing": [
@@ -13319,13 +12868,6 @@
     },
     {
       "id": "ref408",
-      "status": "not_checked",
-      "missing": [
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref430",
       "status": "not_checked",
       "missing": [
         "verified_at"
