@@ -145,6 +145,30 @@
       "index_category": "board",
       "index_group": "security",
       "caveat": true
+    },
+    {
+      "id": "entry-2522",
+      "evidence": "official",
+      "name": "Secure Firewall 220 / 240P",
+      "classification": "分散拠点向け小型NGFW（200 Series）",
+      "deployment": "Secure Firewall 200（FTD / ASA）",
+      "description": "統合SoC・EVE/SnortML・SD-WAN統合の小型NGFW。220はファンレス・4×1GbE＋1×1G SFP（FW 2G / NGFW 1.5G）、240Pはアクティブ冷却・8×1GbE（うちEthernet 1/5〜1/8の4ポートがIEEE 802.3at PoE+ 計120W）＋2×1G SFP（FW 3.5〜4.5G）。個別SoCベンダー型番は公式非公開のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref759\">[759]</a>",
+      "index_category": "board",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2523",
+      "evidence": "official",
+      "name": "FMC 1800 / 2800 / 4800（FMC x800 Series）",
+      "classification": "UCS M8基盤 統合管理アプライアンス",
+      "deployment": "Secure Firewall Management Center",
+      "description": "UCS M8サーバー基盤を採用したx700後継ハードウェアFMC。DDR5-5600 RDIMM（1800: 64GB、2800: 96GB、4800: 384GB）および10G RJ45＋10/25G SFP28アップリンクを搭載。各モデルの個別CPU SKUはサマリー非明記のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref760\">[760]</a>",
+      "index_category": "board",
+      "index_group": "security",
+      "caveat": true
     }
   ]
 }

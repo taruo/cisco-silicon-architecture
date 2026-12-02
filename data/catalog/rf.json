@@ -193,6 +193,18 @@
       "index_category": "function",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2526",
+      "evidence": "official",
+      "name": "CW9171I / 9172I / 9174 / 9176ISEC / 9177 / 9178I / 9179F（CleanAir Pro）",
+      "classification": "Wi-Fi 7 AP群・専用スキャン無線世代",
+      "deployment": "Cisco Wireless 917x（IOS XE / Meraki）",
+      "description": "カスタムCisco RF ASIC依存から転換したトライバンド専用スキャン無線＋AI/MLのCleanAir Proを搭載。CW9176ISECはTrust AnchorによるCNSA 2.0量子耐性ブート、CW9177はIoT無線SiLabs EFR32MG24統合、CW9178Iは4ラジオ16ストリームに対応。メイン無線SoC型番は公式非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref763\">[763]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
