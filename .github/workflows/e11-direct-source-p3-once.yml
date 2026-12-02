@@ -1,0 +1,45 @@
+name: E11 P3 regenerate and validate
+on:
+  push:
+    branches: ['research/e11-direct-source-fpga-wireless-20261202']
+    paths:
+      - '.github/workflows/e11-direct-source-p3-once.yml'
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Build and validate
+        run: |
+          python3 scripts/build.py
+          python3 scripts/validate.py
+          python3 scripts/build.py --check
+          python3 -m unittest discover -s scripts -p 'test_*.py'
+          python3 scripts/figure_audit.py --check
+          python3 scripts/audit.py --output research/EVIDENCE-INVENTORY-20261202.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          d=json.loads(Path('research/EVIDENCE-INVENTORY-20261202.json').read_text())
+          assert d['records']==1523 and d['sources']==747 and d['figures']==141
+          assert d['without_direct_source']==9
+          assert d['caveats']==597
+          assert d['mechanical_review_flags'].get('caveat_text_mismatch_candidate',0)==0
+          print({k:d[k] for k in ('records','sources','figures','evidence','mechanical_review_flags')})
+          PY
+      - name: Commit generated documents and audit inventory
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/ research/EVIDENCE-INVENTORY-20261202.json
+          git diff --cached --quiet || git commit -m 'Regenerate E11 P3 source-linked records and audit inventory'
+          git push origin HEAD:research/e11-direct-source-fpga-wireless-20261202
