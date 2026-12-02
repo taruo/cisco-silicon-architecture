@@ -9,6 +9,8 @@
 
 **E11第10回（自動調査・小規模）: ref87/157/236/252/313のURL実アクセス確認（2026-12-03、curl.exe -sIL）。ref87・ref157はNIST FIPS PDF本文（#2116 p.1/3/18、#2341 p.3/5）の抽出テキストで根拠を確認しpublisher/document_type/locatorを記録、ref252・ref313はHTTP 200のみ（本文未照合）、ref236は403でunavailable（迂回せず）。access_status内訳: accessible 487 / not_checked 276 / redirected 6 / unavailable 3（計772）。新規課題T13〜T15登録。新規出典追加なし。DOPPLER A/B/C/FとT12 HOLDは維持。**
 
+**自動調査第12回（2026-12-03 JST）: T13をNIST CAVP検索で部分解消（AES 2057＝Cisco Cat4K ASIC、AES 1589＝Broadcom Radian、ref782/783）。T18の一部としてN9164E-NS4-O設置ガイド（ref781、目次のみ）、新規調査としてCisco 8100 Series公式データシート（ref784、entry-2554追加）を反映。1,574記録・784出典・143図・pending 41・access_status: accessible 505 / not_checked 269 / redirected 6 / restricted 2 / unavailable 2。新規課題T19〜T21登録。DOPPLER A/B/C/FとT12 HOLDは維持。**
+
 **E11第11回＋新規調査（2026-12-03 JST）: Windows `scripts/figure_audit.py` パス区切りを `/` へ正規化し、`ref81/86/88/236/313/318/319/399` 本文・メタデータ照合、`ref208/252` Cloudflare JS制限記録、`Q200 FIB scale`（`entry-1062`：ASIC 10M/5M vs 製品SDM 2M/1M）解消、`C9550`（`ref711`）・`N9364E-SP2R`・`N9K-X9836E-SP2R-O`（`FM-B`/`SUP-B`必須・`288MB+32GB` vs `144MB+16GB HBM3`）・`N9100 NS4`・`Cisco 8200/8800 K100`・`Acacia 400G ULH/800G ZR+`・`Cisco L800G OSFP LPO` を一次資料（`ref773`〜`ref780`追加）で調査・更新。`acacia-optical`（`fig-acacia-coherent-dsp`）および `board-peripherals`（`fig-board-peripherals`）SVG図解と `data/relations.json` 11関係を追加（1,573記録・69カテゴリ・45分割ページ・780出典・143図・108識別子・81関係、`pending` 41、`access_status`: accessible 501 / not_checked 269 / redirected 6 / restricted 2 / unavailable 2）。新規深掘り課題 `T16`〜`T18` を登録。次は `T13`〜`T18` および `ref147/239/295/297/366` 等の照合。DOPPLER A/B/C/FおよびT12 HOLDは維持。**
 
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし12図。図全体の原典・ブラウザ目視は別工程。
@@ -89,12 +91,15 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T10 | P2 | PARTIAL | 過去チャット・旧HTMLからの収録漏れ再照合。詳細は [RECOVERY-AUDIT.md](RECOVERY-AUDIT.md)。全履歴回収未完、JAX/TABOM等の回収済み記録を保持 |
 | T11 | P2 | PARTIAL | 外部レビューR01〜R18。詳細・個別状態・完了条件は [REVIEW-BACKLOG-20261130.md](REVIEW-BACKLOG-20261130.md) に委任。現時点のチェック済みはR07/R12/R15、残15件は未完（R18はCI確認待ちの記録） |
 | T12 | — | HOLD | MDS/UCS独立章。ユーザーの解除指示があるまで着手しない。既存関連記録は保持 |
-| T13 | P2 | TODO | FIPS 140-2 #2116（Catalyst 4500 Sup7-E/Sup7L-E/4500X）はHardware欄に XGStub ASIC（CAVP 2057）・Radian ASIC（CAVP 1589）を別々に列挙（PDF p.18）。両CAVP証明書の対象アルゴリズム・対応ASIC/ボードをNIST CAVP一次登録で確認し、既存XGSTUB/RADIAN記録のどの層（公開名/内部ASIC名/診断名）に当たるか分離する。物理ダイ同一性は断定しない |
+| T13 | P2 | PARTIAL | 2026-12-03 NIST CAVP検索で XGStub=AES 2057（Cisco「Cat4K ASIC Algorithm Implementation」2012-06-13、ref782）、Radian=AES 1589（Broadcom「Radian-MACSec10G/40G-AES」2011-03-08、登録者はCisco以外、ref783）を確認し entry-0488/0415/0505/0414/0138 に反映。#2116 p.18の対応付けに依存するため物理ダイ同一性は未確定。モード詳細・動作環境の個別証明ページ確認はT19へ |
 | T14 | P3 | PARTIAL | 2026-12-03再照合でref236 PDF（p.1-1 Cisco 2800 FIO ASIC-A、pp.1-11〜14で1800/1841にFIO表記なし）およびref313 PDF（pp.3–15, Table 3：X9636C-R/Q-R・Jericho・24GB GDDR5・VOQ・検索資源）の抽出本文を確認・更新済み。ref252はCloudflare JSチャレンジ（restricted）のため本文未検証。英語公式2800データシート探索、ref252実機ログ照合、ref313のCisco原本URL探索が残る |
 | T15 | P3 | TODO | FIPS #2341（3650/3850）p.5はDoppler ASICを「NG3K/NGWCの最重要部品」と記述するが、Doppler A/B/C/F等の物理世代対応は記載なし。FIPS文書の世代記述と既存Doppler記録の境界条件を再点検（DOPPLER A/B/C/F留保は維持） |
 | T16 | P2 | TODO | N9K-X9836E-SP2R-O（ref775 Table 1は288MB＋32GB、ref776 slide 11はP200単位144MB＋16GB on-chip HBM3と記載）およびN9K-C9808-FM-Bの物理P200／ファブリックASICダイ個数・内部配線・基板コードの一次資料確定（現時点はダイ数推定を留保） |
 | T17 | P2 | TODO | Cisco C9550（ref711：AMD 4C 3.8GHz / 8C 3.3GHz x86詳細発注SKU・外付けPHY/MACsec位置・PQC実装境界）およびCisco 8200（ref777：8201〜8223の個別Intel/AMD CPU SKU・8212-48FH-M採用Silicon One世代）の一次資料照合 |
 | T18 | P2 | TODO | N9100 NS4（ref776 slide 10のNVIDIA Spectrum 4採用系列）の正式データシート・PID一覧・NX-OS/SONiC構成・Spectrum-X関連SKU境界、およびCisco L800G OSFP LPO（ref776 slide 12）の対応製品互換マトリクス確認 |
+| T19 | P2 | TODO | CAVP AES 2057（Cat4K ASIC）・AES 1589（Broadcom Radian）の証明詳細ページ（対応モード、Operating Environment、証明日）を取得し、FIPS #2116・Sup2T/6800系FIPS文書が引くCAVP番号と照合。ref782/783は検索結果一覧のみで、同番号の他社登録を除外した確認に留まる。Cat4K ASICとXGStubの名称層（CAVP実装名 vs FIPS Hardware欄 vs 環境モニタ名）の対応表を作成（物理ダイ同一性は断定しない） |
+| T20 | P2 | TODO | Cisco 8100 Series（ref784）：8501-SYS-MT（51.2T 4RU・FBOSS・SONiC非対応）の搭載ASIC型番、8102-28FH-DPU-O のDPU部品と接続、8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）のASIC世代G200/G200X表記差、8102-64H-O/8101-32FH-OのQ200/Q100対応を一次資料で確定。二次要約に8122-64EHF-O表記が混在するため公式PID表記を優先して正規化 |
+| T21 | P3 | TODO | N9164E-NS4-O：データシート本文（ref781は設置ガイド目次のみ確認）の直接取得、ポート・SerDes・電源・OS（NX-OS/SONiC/Hyperfabric）の記載差、Cisco Live 2026のQ2CY26予定と実出荷時期の突合。検索要約由来の記述（160MB buffer等）は一次資料で再確認するまで本文反映しない |
 
 ## C. 検証残件
 
@@ -249,3 +254,4 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 
 - 2026-12-03: 第8回一時workflow削除、PR #55（head ede6d31）。通常CI in_progress、main未統合。 Pages未確認。
 - 2026-12-03: 第11回調査（ブランチ `auto/research-20261203-0154`）。Windows `scripts/figure_audit.py` の `/` 正規化修正、`ref81/86/88/236/313/318/319/399` 本文・メタデータ照合、`ref208/252` Cloudflare制限記録、Q200 FIB scale（`entry-1062`：ASIC 10M/5M vs SDM 2M/1M）解消、`C9550`/`N9364E-SP2R`/`N9K-X9836E-SP2R-O`/`N9100 NS4`/`Cisco 8200・8800 K100`/`Acacia 400G ULH・800G ZR+`/`Cisco L800G OSFP LPO` を `ref773`〜`ref780` で一次資料調査。`fig-acacia-coherent-dsp`・`fig-board-peripherals` SVG図解および `data/relations.json` 11関係を追加し、新規課題 `T16`〜`T18` を登録。
+- 2026-12-03: 第12回調査（ブランチ `auto/research-20261203-0233`）。T13: CAVP検索でXGStub=Cisco AES 2057（Cat4K ASIC）、Radian=Broadcom AES 1589を確認（ref782/783、一覧のみ）。T18: N9164E-NS4-O設置ガイド（ref781、目次のみ）。新規: Cisco 8100 Series PID表（ref784、entry-2554）。HEAD要求は404を返すためCAVPはGET 200で到達確認。build/validate/scripts配下unittest14件成功。新規課題T19〜T21。

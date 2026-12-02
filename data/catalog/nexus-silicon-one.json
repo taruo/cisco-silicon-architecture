@@ -80,8 +80,8 @@
       "name": "N9100 / Spectrum-X",
       "classification": "他社シリコン採用系列",
       "deployment": "Nexus One",
-      "description": "NVIDIA Spectrum-X対応系列。Cisco Live 2026（PSODCN-2246 slide 10）でN9100 NS4（Q2CY26予定、NVIDIA Spectrum 4採用、NCP参照アーキテクチャ準拠）を確認。個別PID一覧・基板詳細仕様は追加確認が必要。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref287\">[287]</a> <a class=\"ref\" href=\"#ref776\">[776]</a>",
+      "description": "NVIDIA Spectrum-X対応系列。Cisco Live 2026（PSODCN-2246 slide 10）でN9100 NS4（Q2CY26予定、NVIDIA Spectrum 4採用、NCP参照アーキテクチャ準拠）を確認。個別PID一覧・基板詳細仕様は追加確認が必要。 N9164E-NS4-O はCisco N9100 Series配下の独立ハードウェア設置ガイドを持つ（ref781、目次確認のみ。ASIC・ポート仕様の本文照合は未実施）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref287\">[287]</a> <a class=\"ref\" href=\"#ref776\">[776]</a> <a class=\"ref\" href=\"#ref781\">[781]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": true

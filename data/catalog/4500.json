@@ -284,8 +284,8 @@
       "name": "XGSTUB",
       "classification": "MACsec実装・センサー識別名",
       "deployment": "4500系",
-      "description": "FIPS/CAVPで暗号実装、環境モニタリングでXgstub A/Bとラインカード上の識別名を確認。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref93\">[93]</a> <a class=\"ref\" href=\"#ref198\">[198]</a>",
+      "description": "FIPS/CAVPで暗号実装、環境モニタリングでXgstub A/Bとラインカード上の識別名を確認。 NIST CAVP検索（ref782）ではAES 2057の登録名は Cisco Systems, Inc. の「Cat4K ASIC Algorithm Implementation」（2012-06-13）で、名称は“XGStub”ではなく“Cat4K ASIC”。FIPS #2116 p.18がXGStub ASICにCAVP 2057を対応付ける記述に依存するため、CAVP名・FIPS Hardware欄名・環境モニタ名の同一物理ダイ性は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref93\">[93]</a> <a class=\"ref\" href=\"#ref198\">[198]</a> <a class=\"ref\" href=\"#ref782\">[782]</a>",
       "index_category": "other",
       "index_group": "campus",
       "caveat": false
@@ -488,8 +488,8 @@
       "name": "RADIAN（4500系）",
       "classification": "Broadcom MACsec ASIC",
       "deployment": "Sup7世代の認証対象構成",
-      "description": "FIPS認証の対象構成に記載。個別搭載基板未確定。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref87\">[87]</a>",
+      "description": "FIPS認証の対象構成に記載。個別搭載基板未確定。 NIST CAVP検索（ref783）ではAES 1589の「Radian-MACSec10G/40G-AES」登録者は Broadcom Corporation（2011-03-08）で、Cisco名義ではない。FIPS #2116 p.18のRadian ASIC=CAVP 1589対応に依拠するため、Cisco基板上BCM型番との対応は未確定のまま。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref783\">[783]</a>",
       "index_category": "silicon",
       "index_group": "campus",
       "caveat": true
