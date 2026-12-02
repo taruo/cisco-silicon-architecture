@@ -5,7 +5,7 @@
 
 ## 次回着手
 
-**E11第2回続き: `research/e11-direct-source-aironet-asr-20261202` の [再生成run 46835568144](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46835568144) と監査JSONを確認。7記録・ref733–739追加、直接出典なし23→16、1523記録/141図維持、図監査等成功確認後、一時workflow削除、PR/CI/main統合。次に残16件（NFL、08-1083-02、PRISM、ASA FPGA3件、NL11K/NL12000、DOPPLER、HULC、TOPAZ、RF5件、TCAM2CR）を調査。**
+**E11第3回: 直接出典なし残16件（NFL、08-1083-02、PRISM、ASA FPGA3件、NL11K/NL12000、DOPPLER、HULC、TOPAZ、RF5件、TCAM2CR）を原本照合。名称存在・機能・SKU・物理ダイを区別し、確認できた範囲のみ反映。第2回はPR #49統合済み。**
 
 E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし30図。図全体の原典・ブラウザ目視は別工程。
 
@@ -35,7 +35,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | E08 | P2 | PARTIAL | 全141図の機械棚卸し・個別レビュー、定量候補65件の処理完了。第9～13回の編集反映完了、全原本・目視は残件 | E08-A〜D、E11/V02 |
 | E09 | P2 | DONE | 索引性能のChrome実測、検索キャッシュ・差分更新をPR #46統合。描画遅延2案を比較し必須互換性未達で不採用。全データ保持。ref732同一ページ内hash失敗の原因切り分けをV02へ | [検索比較](INDEX-PERFORMANCE-20261202.md)・[描画試験・採否](FULL-RENDER-20261202.md) |
 | E10 | P3 | TODO | 最終校正・公開表示・旧URL・印刷・検索・折りたたみ・オフライン動作を確認 | E01〜E09/E11の後。未解決事項を明示 |
-| E11 | P2 | PARTIAL | PR #48統合・留保不一致0、V03完了。直接出典なし23のうちAironet/ASR9K/CRSの7記録に根拠追加、生成・統合未確認。物理同定留保維持、残16件 | [第1回棚卸し](EVIDENCE-AUDIT-20261202-P1.md)・[第2回再生成run](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46835568144) |
+| E11 | P2 | PARTIAL | PR #48/#49統合・留保不一致0、V03完了。Aironet/ASR9K/CRSの7記録に直接出典追加、生成・CI・main監査JSON確認済み。物理同定留保維持、直接出典なし残16件 | [第1回棚卸し](EVIDENCE-AUDIT-20261202-P1.md)・[第2回再生成run](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46835568144) |
 
 ### 製品章・技術章の実行単位
 
@@ -92,7 +92,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 |---|---|---|---|
 | V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号・旧WANで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | PARTIAL | PR #47統合、回帰42/42。公開46/46 HTTP200・SHA一致、代表操作5/5、印刷3章53頁生成・縮小目視・抽出・折りたたみ復元成功。実機Safari、代表画面全章横断目視、紙実物等は未検証 | [公開・印刷記録](PUBLIC-PRINT-20261202.md)・[診断記録](BROWSER-NAVIGATION-20261202.md) |
-| V03 | P2 | DONE | 最新機械棚卸し1523記録/732出典/141図、留保597、フラグ不一致候補0。技術的全件検証とは区別 | [監査JSON](EVIDENCE-INVENTORY-20261202.json) |
+| V03 | P2 | DONE | 最新機械棚卸し1523記録/739出典/141図、留保597、フラグ不一致候補0。技術的全件検証とは区別 | [監査JSON](EVIDENCE-INVENTORY-20261202.json) |
 | V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
 
 ## 直近の作業履歴
@@ -218,3 +218,6 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 - 2026-12-02: E11第1回/V03再生成run 46834709248全工程成功、生成コミット939bb09。機械監査JSONの記録1523/出典732/図141・直接出典なし23・確認済み出典なし581を維持、留保586→597、留保不一致候補11→0。V03完了、E11の主張別原本照合は継続。
 
 - 2026-12-02: PR #48最終CI 46835141838成功、main squash 9e5551a、台帳再読込確認。E11第2回、Aironet MALLORCA/ABRAXAS/ACT2とASR9K PLX/AZTECA-DNV/ZOLA-PIZZA BOX/BCM5618を公開ログ・CRS公式guide Table 3-11と照合。ref733–739追加、7記録を補強（4 other、1 official、2 pending維持）、全留保維持、物理型番や全SKU同定は未確定。作業コミットf8d97fc、[run 46835568144](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46835568144) 開始済み。再生成・統合未確認、直接出典なし23→16は予定値。次回確認後残16件。
+
+- 2026-12-02: E11第2回run 46835568144成功（build/validate/build --check/unittest 14/14/figure_audit --check/監査JSON）。一時workflow削除、PR #49 CI [46861186478](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46861186478) 全工程成功、main squash cb4ce98。main監査JSONを再読込し1523記録/739出典/141図/直接出典なし16/留保597を確認。Pages再公開・目視は未確認。次回残16件。
+- 2026-12-02: GitHub失敗通知を調査。run 46795443525 は図台帳不一致（test_ledger_current_and_unique）、46823199732 はHTTP二重応答（現行benchmark-index.cjs修正確認）、46825351368/46828680569 は不採用の描画実験のアンカーassertion（PR #47で本体対処）。今後はPR作成前に生成・監査・テストを完了し、一時workflowを除去。必須検証の失敗を隠蔽しない。
