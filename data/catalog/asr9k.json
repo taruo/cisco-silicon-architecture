@@ -271,9 +271,9 @@
       "evidence": "pending",
       "name": "NL11K / NL12000",
       "classification": "検索プロセッサ候補",
-      "deployment": "NP4 / Tomahawk",
-      "description": "NetLogic KBP。Cisco搭載サフィックス・基板対応は未確定",
-      "citations": "出典未特定・未確認（検索用候補）",
+      "deployment": "NP4 / Tomahawk（採用未確認）",
+      "description": "NetLogic自身の2010年開示ではNL11Kは第6世代KBP、225Gbps raw chip-to-chip帯域、毎秒16億decision。NL12000との対応、Cisco搭載サフィックス・基板対応は未確認。",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref747\">[747]</a>",
       "index_category": "other",
       "index_group": "carrier",
       "caveat": true
