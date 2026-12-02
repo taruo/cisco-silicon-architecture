@@ -318,11 +318,10 @@
   },
   "fig-asr-67": {
     "review_status": "edited_against_repository",
-    "review_note": "IOCPと転送経路を区別。",
+    "review_note": "IOCPと転送経路を区別。 半高SPA条件、40 Gbps、正式設置ガイドと転載テキストの根拠を追記。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "5675e7b9cc156a8b81fcff34f13aa45d1f2c2d0002e0e917efb7fca1795a99ce",
     "quantitative_note": "ref219原PDFは10.9MB制限で取得失敗。同名Cisco資料のdevice.report転載抽出 slide 19/20で入力128MB、出力8MB、IOCP SC854x、MARMOT分類・スケジューラ確認。Cisco SIP hardware guideのSIP40節で40Gbps aggregate、4 HH/2 FH/2 HH+1 FH、最大96ポート確認。SIP40以外・個別配線・元PDF画像未確認。"
   },
   "fig-asr-69": {
@@ -962,20 +961,18 @@
   },
   "fig-asr-68": {
     "review_status": "edited_against_repository",
-    "review_note": "本文のYODA世代呼称の不整合を図の説明にも反映。",
+    "review_note": "本文のYODA世代呼称の不整合を図の説明にも反映。 YODA 62/64 PPE差、実機基板写真と別資料を明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "2aaf71c1927cbf2d361d45182385417b5301b0e50c773ec6d1ecfc4fbad55612",
     "quantitative_note": "ref22 Table 3・ESP200/100-X/200-X節でdual/quad QFP complexおよび1/2 third-generation ASIC（crypto内蔵）確認。ref220 slide 19抽出テキストでESP100/200 2/4 Yoda、原画像11.15MB制限で取得失敗。ref453別ミラーCisco Connect p.10原画像でYoda 0/1実装確認。ref22のsecond/third generation混在、Cisco Connectの62 PPE/ASIC・124/ESP100とref219転載slide 28の64 PPE/ASIC差を保持。物理コア/有効コアの差かは未証明。"
   },
   "fig-39": {
     "review_status": "caption_reviewed_against_repository",
-    "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。",
+    "review_note": "NP1/2既存フローとNP3新規/例外、CPへの選択処理、戻り経路省略、6GbEはリンク合計であることを確認。 NP別リンクのCommunity根拠と公式公称5.5 Gbpsを区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "cfe937c327cec3859d80f155ad8822809ed096bcb2b1b9b381e36d23595f2ab7",
     "quantitative_note": "ref15/648 Cisco Community技術記事（NP1 and NP2; NP3; Control Point）で各NP1/2の3×1GbE・合計6GbE、既存セッション検索・NAT/TCP検査とNP3新規セッション/ACL、CP選択処理を確認。ref588は6Gbps EtherChannelと単一フローの制約を説明。Cisco公式Server Farm Security v2.1設計ガイドのFWSM節で単体5.5Gbps公称転送を照合。各NPのリンク内訳はCommunity技術記事によるもので、公式ハードウェア配線図による独立確認は未実施。旧公式仕様ページの取得タイムアウト。ref36/37の物理ASIC同定は本監査の範囲外。"
   },
   "fig-24": {
@@ -988,11 +985,10 @@
   },
   "fig-sec-4200-offload": {
     "review_status": "edited_against_repository",
-    "review_note": "内部リンクのレートとサービス実効性能を分離。",
+    "review_note": "内部リンクのレートとサービス実効性能を分離。 モデル順の内部暗号リンクとEthernet接続を明確化。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "2bd9fbbaf4142d082324c9f5953563a9571b648fa255f4f1ed143301e4068620",
     "quantitative_note": "ref592 Cisco Live BRKSEC-2239 (2025) slide 7/9/10原画像確認。4215/4225/4245順にFPGA–Crypto Engines chip-to-chip 50/100/200Gbps、FPGA–Internal Switch Fabric Ethernet 100/100/2×100Gbps。CPU 1/1/2基、slide 9の64/128/256 coresはslide 7の32–128 (64–256)との比較から論理CPU数と解釈、正確なCPU型番・SMT状態は未確認。RAM 256/512GB/1TB。ref594 DTLS crypto acceleration節でFPGAとNitrox V（FTD 7.6以降、DTLS 1.2、クラスタ/マルチインスタンス等の制限）を確認。公式4200データシートTable 1とslide 10のNGFW 65/80/140対65/85/145Gbps差を留保、IPsec 45/80/140は一致、測定条件を保持。内部リンクの方向合算定義・暗号ASIC物理数のSKU別割当は未確認。"
   },
   "fig-wlc-9800-hw": {
