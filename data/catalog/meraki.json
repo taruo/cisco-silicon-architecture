@@ -124,12 +124,12 @@
     },
     {
       "id": "entry-0469",
-      "evidence": "pending",
+      "evidence": "other",
       "name": "TOPAZ",
-      "classification": "基板コード候補",
+      "classification": "製品・基板コード候補",
       "deployment": "MR34",
-      "description": "直接起動ログ参照要確認",
-      "citations": "出典未特定・未確認（検索用候補）",
+      "description": "FCC申請UDX-60025010のラベル資料メタデータにTOPAZ-LABEL-2、関連資料にMR34が現れる。起動ログ原本・PCB刻印・基板リビジョン対応は未確認。",
+      "citations": "実機・公開資料 <a class=\"ref\" href=\"#ref746\">[746]</a>",
       "index_category": "other",
       "index_group": "wireless",
       "caveat": true
