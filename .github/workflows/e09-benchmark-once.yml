@@ -23,3 +23,5 @@ jobs:
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -x "$CHROME_PATH"
           node scripts/benchmark-index.cjs docs
+
+# Retry after benchmark server fix.
