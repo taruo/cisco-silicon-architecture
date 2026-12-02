@@ -549,20 +549,20 @@
     }
   },
   "source_access_status": {
-    "not_checked": 314,
-    "accessible": 430,
+    "not_checked": 308,
+    "accessible": 436,
     "unavailable": 2,
     "redirected": 5
   },
   "source_metadata_coverage": {
     "reference_label": 751,
     "evidence_scope": 751,
-    "publisher": 455,
-    "document_type": 453,
-    "publication_date": 81,
-    "updated_at": 86,
-    "locator": 411,
-    "verified_at": 435,
+    "publisher": 461,
+    "document_type": 459,
+    "publication_date": 82,
+    "updated_at": 92,
+    "locator": 417,
+    "verified_at": 441,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -7424,7 +7424,7 @@
     "ref330"
   ],
   "mechanical_review_flags": {
-    "no_access_confirmed_source": 575,
+    "no_access_confirmed_source": 490,
     "no_direct_source": 1
   },
   "mechanical_review_records": [
@@ -8742,366 +8742,6 @@
       ]
     },
     {
-      "id": "entry-0361",
-      "name": "A9K-40GE-L/B/E",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0362",
-      "name": "A9K-4T-L/B/E",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0363",
-      "name": "A9K-8T/4-L/B/E",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0364",
-      "name": "A9K-2T20GE-L/B/E",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0365",
-      "name": "A9K-8T-L/B/E",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0366",
-      "name": "A9K-16/8T-B",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0367",
-      "name": "A9K-MOD80-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0368",
-      "name": "A9K-MOD160-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0369",
-      "name": "A9K-24X10GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0370",
-      "name": "A9K-36X10GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0371",
-      "name": "A9K-2X100GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0372",
-      "name": "A9K-1X100GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0373",
-      "name": "A9K-40GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0374",
-      "name": "A9K-4T16GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0375",
-      "name": "ASR-9001 / 9001-S",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0376",
-      "name": "A9K-8X100G-LB-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0377",
-      "name": "A9K-8X100GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0378",
-      "name": "A9K-4X100GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0379",
-      "name": "A9K-400G-DWDM-TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0380",
-      "name": "A9K-MOD400-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0381",
-      "name": "A9K-MOD200-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0382",
-      "name": "A9K-24X10GE-1G-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0383",
-      "name": "A9K-48X10GE-1G-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0384",
-      "name": "A99-12X100GE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0385",
-      "name": "A99-8X100GE-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0386",
-      "name": "A9K-16X100GE-TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0387",
-      "name": "A99-16X100GE-X-SE",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0388",
-      "name": "A99-32X100GE-TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0389",
-      "name": "A9K-4HG-FLEX-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0390",
-      "name": "A99-4HG-FLEX-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0391",
-      "name": "A9K-8HG-FLEX-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0392",
-      "name": "A9K-20HG-FLEX-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0393",
-      "name": "A99-32X100GE-X-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0394",
-      "name": "A99-10X400GE-X-SE/TR",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0397",
-      "name": "Service Infrastructure Module",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0398",
-      "name": "A9K-SIP-700",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
       "id": "entry-0402",
       "name": "RSP880",
       "flags": [
@@ -9156,18 +8796,6 @@
       ]
     },
     {
-      "id": "entry-0259",
-      "name": "TYPHOON",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref61",
-        "ref67",
-        "ref69"
-      ]
-    },
-    {
       "id": "entry-0261",
       "name": "SACRAMENTO",
       "flags": [
@@ -9176,18 +8804,6 @@
       "sources": [
         "ref61",
         "ref62"
-      ]
-    },
-    {
-      "id": "entry-0262",
-      "name": "TOMAHAWK",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref61",
-        "ref68",
-        "ref69"
       ]
     },
     {
@@ -9302,37 +8918,6 @@
       ],
       "sources": [
         "ref66"
-      ]
-    },
-    {
-      "id": "entry-0277",
-      "name": "ICU / EFD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
-      ]
-    },
-    {
-      "id": "entry-0279",
-      "name": "RLDRAM / QDR SRAM / TCAM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69",
-        "ref77"
-      ]
-    },
-    {
-      "id": "entry-0280",
-      "name": "CPP",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref69"
       ]
     },
     {
@@ -9691,36 +9276,6 @@
       ]
     },
     {
-      "id": "entry-1078",
-      "name": "ASIC version 0x448",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1079",
-      "name": "libasd2_DL.so",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1080",
-      "name": "DOPpler Examiner / dope.sh",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
       "id": "entry-1081",
       "name": "UDAP 1.0",
       "flags": [
@@ -9860,86 +9415,6 @@
       ]
     },
     {
-      "id": "entry-1099",
-      "name": "SifRacStatus / SifRacControl",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1100",
-      "name": "SifRacInsertedCnt / SifRacCopiedCnt",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1101",
-      "name": "SifRacPmaControl",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1102",
-      "name": "SifBallotWatchDogTimer",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1103",
-      "name": "SifPbcSifErrorCnt / SifSifPbcDroppedCnt",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1104",
-      "name": "SifSerdesHssMacroStatus",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1105",
-      "name": "SifSerdesHssChannelStatusRx / Tx",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
-      "id": "entry-1106",
-      "name": "SifRacDataCrcErrorCnt / SifgRacRwCrcErrorCnt",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350"
-      ]
-    },
-    {
       "id": "entry-1107",
       "name": "FED",
       "flags": [
@@ -10051,17 +9526,6 @@
       ]
     },
     {
-      "id": "entry-1120",
-      "name": "PCI Vendor ID / Device ID",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref350",
-        "ref358"
-      ]
-    },
-    {
       "id": "entry-1121",
       "name": "SBC Enable",
       "flags": [
@@ -10079,116 +9543,6 @@
       ],
       "sources": [
         "ref358"
-      ]
-    },
-    {
-      "id": "entry-1088",
-      "name": "OCI",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1089",
-      "name": "Stub ASIC 0",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1090",
-      "name": "SLI MAC 9 / 1",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1091",
-      "name": "OCI MAC 10 / 11",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1092",
-      "name": "fp_portmap.xml",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1093",
-      "name": "lcportmap.xml",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1094",
-      "name": "IQS",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1095",
-      "name": "AQM",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1096",
-      "name": "IsmF / IqmC",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1097",
-      "name": "LD / CD / RD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
-      ]
-    },
-    {
-      "id": "entry-1098",
-      "name": "CMAN / IOMD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref349"
       ]
     },
     {
@@ -12194,127 +11548,6 @@
       ]
     },
     {
-      "id": "entry-0795",
-      "name": "Power Manager",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0796",
-      "name": "Power Manager SPI",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0797",
-      "name": "IO / IO SPI",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0798",
-      "name": "SFP SPI",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0799",
-      "name": "Forwarding Engine EPLD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0800",
-      "name": "FE Bridge (1)/(2)",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0801",
-      "name": "Linksec Engine (1)–(8)",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0802",
-      "name": "Inband EPLD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0803",
-      "name": "Local Bus CPLD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0804",
-      "name": "CMP CPLD",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
-      "id": "entry-0805",
-      "name": "Fan Controller (1)/(2)",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref292",
-        "ref293"
-      ]
-    },
-    {
       "id": "entry-0954",
       "name": "LAMIRA",
       "flags": [
@@ -12791,82 +12024,6 @@
       ]
     },
     {
-      "id": "entry-0939",
-      "name": "N9K-X9636C-R",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref313",
-        "ref312"
-      ]
-    },
-    {
-      "id": "entry-0940",
-      "name": "N9K-X9636Q-R",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref313",
-        "ref312"
-      ]
-    },
-    {
-      "id": "entry-0941",
-      "name": "N9K-X9636C-RX",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref312"
-      ]
-    },
-    {
-      "id": "entry-0942",
-      "name": "N9K-X96136YC-R",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref312"
-      ]
-    },
-    {
-      "id": "entry-0943",
-      "name": "N9K-X9624D-R2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref312",
-        "ref322"
-      ]
-    },
-    {
-      "id": "entry-0944",
-      "name": "N9K-C9504-FM-R / C9508-FM-R",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref312",
-        "ref322"
-      ]
-    },
-    {
-      "id": "entry-0945",
-      "name": "N9K-C9508-FM-R2",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref312"
-      ]
-    },
-    {
       "id": "entry-0946",
       "name": "VOQ",
       "flags": [
@@ -12914,39 +12071,6 @@
       ],
       "sources": [
         "ref313"
-      ]
-    },
-    {
-      "id": "entry-0951",
-      "name": "EOBC / Inband / Module CPU",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref314",
-        "ref312"
-      ]
-    },
-    {
-      "id": "entry-0952",
-      "name": "Jericho2 / BCM88690",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref318",
-        "ref312"
-      ]
-    },
-    {
-      "id": "entry-0953",
-      "name": "Ramon / BCM88790",
-      "flags": [
-        "no_access_confirmed_source"
-      ],
-      "sources": [
-        "ref319",
-        "ref312"
       ]
     },
     {
@@ -13826,16 +12950,6 @@
     },
     {
       "id": "ref68",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref69",
       "status": "not_checked",
       "missing": [
         "publisher",
@@ -15632,26 +14746,6 @@
       ]
     },
     {
-      "id": "ref292",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref293",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
       "id": "ref294",
       "status": "not_checked",
       "missing": [
@@ -15791,16 +14885,6 @@
     },
     {
       "id": "ref311",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref312",
       "status": "not_checked",
       "missing": [
         "publisher",
@@ -16095,26 +15179,6 @@
     },
     {
       "id": "ref348",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref349",
-      "status": "not_checked",
-      "missing": [
-        "publisher",
-        "document_type",
-        "locator",
-        "verified_at"
-      ]
-    },
-    {
-      "id": "ref350",
       "status": "not_checked",
       "missing": [
         "publisher",
