@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 30,
+    "no_access_confirmed_reference_in_metadata": 24,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -1698,7 +1698,7 @@
         "ref349"
       ],
       "reference_status_from_metadata": {
-        "ref349": "not_checked"
+        "ref349": "accessible"
       },
       "viewbox": "0 0 760 332",
       "labels": [
@@ -1713,9 +1713,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 3,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "c9652d0d719359b984eb827e730d2d6b1bfef34f526ccc726858988a592b7022",
       "review_status": "caption_reviewed_against_repository",
       "review_note": "TACのGig1/0/13個別例としてStub ASIC0、NIF MAC23、SLI MAC9、SUP ASIC1/core0を区別。逆方向・OCIの留保を確認。",
@@ -1739,7 +1737,7 @@
         "ref349"
       ],
       "reference_status_from_metadata": {
-        "ref349": "not_checked"
+        "ref349": "accessible"
       },
       "viewbox": "0 0 760 232",
       "labels": [
@@ -1756,9 +1754,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 2,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "80d2312104f1e593ec2e69aac52f5caef5c25d5ee360216b1e2db7f6bde30384",
       "review_status": "edited_against_repository",
       "review_note": "SLI/OCIを独立した並列リンクに描き直した。",
@@ -1876,7 +1872,7 @@
         "ref350"
       ],
       "reference_status_from_metadata": {
-        "ref350": "not_checked"
+        "ref350": "accessible"
       },
       "viewbox": "0 0 760 332",
       "labels": [
@@ -1891,9 +1887,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "344033d1db66c4c79ac9ad8541036a32074d2bb52b87d93d987c5e1ada694ec1",
       "review_status": "edited_against_repository",
       "review_note": "観測点を直列経路に見せる矢印を削除。",
@@ -3156,7 +3150,7 @@
       ],
       "reference_status_from_metadata": {
         "ref314": "not_checked",
-        "ref312": "not_checked",
+        "ref312": "accessible",
         "ref322": "not_checked"
       },
       "viewbox": "0 0 760 259",
@@ -3176,9 +3170,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "b311a4a684379b5cb8474ef8159aeec171c53ee54bc16afa97c4763a33ecbbd4",
       "review_status": "edited_against_repository",
       "review_note": "列間の不明瞭な線を除去。",
@@ -5007,7 +4999,7 @@
       ],
       "reference_status_from_metadata": {
         "ref63": "not_checked",
-        "ref69": "not_checked",
+        "ref69": "accessible",
         "ref77": "not_checked"
       },
       "viewbox": "0 0 760 171",
@@ -5024,9 +5016,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "f390f227a0a44c9985e7717e63678bb3b1ec3b6042362af937e6ea446d99218b",
       "review_status": "edited_against_repository",
       "review_note": "メモリ接続の下向き矢印を除去。",
@@ -5259,7 +5249,7 @@
         "ref173"
       ],
       "reference_status_from_metadata": {
-        "ref69": "not_checked",
+        "ref69": "accessible",
         "ref172": "accessible",
         "ref173": "accessible"
       },
@@ -5695,7 +5685,7 @@
         "ref179"
       ],
       "reference_status_from_metadata": {
-        "ref69": "not_checked",
+        "ref69": "accessible",
         "ref75": "accessible",
         "ref179": "accessible"
       },
@@ -6579,7 +6569,7 @@
         "ref358"
       ],
       "reference_status_from_metadata": {
-        "ref350": "not_checked",
+        "ref350": "accessible",
         "ref358": "not_checked"
       },
       "viewbox": "0 0 760 261",
@@ -6599,9 +6589,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "06c450de95b6dd65f85e15d3c70fc71a340e89e6c77bd00bae4c4c38a22ab762",
       "review_status": "caption_reviewed_against_repository",
       "review_note": "ASIC version、FPGA board ID、FPGA register、PCI VID:DIDの別名前空間、異なる装置の例示値という留保を確認。",
