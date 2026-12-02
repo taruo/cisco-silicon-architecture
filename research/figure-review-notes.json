@@ -238,8 +238,8 @@
     "review_note": "2装置の列間にあった矢印を各列の段間に移動。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "2a5bfd410771adef3492fe618699a88f10e703130c5559f9451310b1a11304c8"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref326 slide 37/38原画像で7000 110G×5、7700 220G×6（550G/1.32T per slot）、3-stage crossbar、図示LC/FM ASIC 1/2基。7700の110Gは2×55Gの1組、FM当たり2組。7004対象外、実効帯域はLCとFM依存。"
   },
   "fig-nexus-101": {
     "review_status": "edited_against_repository",
@@ -769,32 +769,32 @@
     "review_note": "全LCから全FMへの矢印を除去し、互換表と誤認しない構成。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "0749e43a0905f13400864eabcbcf93de2bb97d88ac8ab5f3a9d11bbd1e96c7b0"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref276 2013 slide 35–38抽出テキストでM1 80G、M2 240G、F2/F2e 480G、Fab1 46G×5、Fab2 110G×5確認。slide 37/38画像取得はタイムアウト。7004はFMなし。"
   },
   "fig-nexus-88": {
-    "review_status": "caption_reviewed_against_repository",
+    "review_status": "edited_against_repository",
     "review_note": "2×24、4×6、6×2のポート数と各SKUの表示が整合。M348XPのELAM資料との不一致留保を確認。原典の物理個数は再確認が必要。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "260a49179adc0ce16679172fda9447be1206aecc09690f2d30757382166cf051"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref288 Interface Allocation、Tables 18/20/22、M3 guidelinesで2/4/6 ASICと24×10G/6×40G/2×100Gを確認。ref193はN77-M348XP-23Lを2 F4 ASIC各12ポートと記載、VDCガイドと不一致。後者の24ポート群を採用、物理ダイ対応未確定。"
   },
   "fig-nexus-89": {
     "review_status": "edited_against_repository",
     "review_note": "VDC論理グループと物理実装の確度を区別。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "cdc74242aea904031b7e8e9896ef8dd4c46f01fad9f7ec2e1089e9b30ae4265e"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref288 Interface Allocation, Tables 8/10/14でF312FQ 6×2×40G、F312CK 12×1×100G、F348XP 6×8×10G確認。全revisionの物理パッケージ数の独立検証は残る。"
   },
   "fig-nexus-90": {
-    "review_status": "caption_reviewed_against_repository",
+    "review_status": "edited_against_repository",
     "review_note": "CPUコア数とパッケージ数を区別しSup2Eの2ソケットを明示した比較。クロック・メモリ値の原典照合は別工程。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "74ec19a9291f788ea3795730bed2d47a4d54a1c39d2cd75ade99a83537f11e5d"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref289 Supervisors表でSup1 2 core/1.66GHz/8GB、Sup2 4/2.13/12、Sup2E 8（dual quad）/2.13/32、Sup3E 8 Broadwell DE/2.0/64。ref290 Table 2でSup2/2E確認。待機Supと合算しない。"
   },
   "fig-nexus-103": {
     "review_status": "edited_against_repository",
@@ -809,8 +809,8 @@
     "review_note": "比較列間の矢印を撤去。資源の集計単位を明示。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
-    "quantitative_review": "not_checked",
-    "sha256": "cb2b5452bdda2f499ba903822fa621b73c42af57eab1f16d6fe950ebcf23122c"
+    "quantitative_review": "verified_primary_source",
+    "quantitative_note": "ref326 slide 33/34原画像でF2e/F3の60/148Mpps（L2とL3個別）、4×10G/8×10G・2×40G・1×100G、MAC 16K/64K、FIB 32K/16Kと64K/32K、CL 16K/16Kを確認。module FIB同値、MAC/CL合算は特定設定。ref329取得タイムアウト、代替一次資料ref326。コード名自体の独立同定は別工程。"
   },
   "fig-nexus-83": {
     "review_status": "edited_against_repository",
