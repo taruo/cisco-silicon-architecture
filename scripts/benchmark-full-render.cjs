@@ -33,15 +33,15 @@ const round=x=>Math.round(x*100)/100;
     });
     const interaction=await page.evaluate(async()=>{
       const q=document.querySelector('#q');const frame=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r)));
-      const start=performance.now();q.scrollIntoView({block:'center',behavior:'instant'});await frame();const scroll=performance.now()-start;
+      const start=performance.now();q.scrollIntoView({block:'center',behavior:'instant'});await frame();const scroll=performance.now()-start;const visible=()=>{const b=q.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight&&b.height>0};const initiallyVisible=visible();
       const rows=[...document.querySelectorAll('.indexrecord')],out={};
       for(const term of ['DOPPLER','QFP','']){
         const expected=rows.filter(r=>r.dataset.key.toLowerCase().includes(term.toLowerCase())).length;
         q.value=term;const start=performance.now();q.dispatchEvent(new Event('input',{bubbles:true}));const sync=performance.now()-start;await frame();const total=performance.now()-start;
         const actual=rows.filter(r=>!r.hidden&&!r.closest('.indexentry').hidden).length;
         if(actual!==expected)throw Error('Search mismatch '+term);
-        out[term||'(clear)']={sync,total,count:actual};
-      }return {scroll,search:out};
+        out[term||'(clear)']={sync,total,count:actual,visible:visible()};
+      }return {scroll,initiallyVisible,search:out};
     });
     samples[key].push({...v,...interaction});
   }
@@ -50,10 +50,15 @@ const round=x=>Math.round(x*100)/100;
     const s=samples[key];result.medians[key]={nodes:s[0].nodes,records:s[0].records,cv:s[0].cv};
     for(const metric of ['dcl','load','fcp','scroll'])result.medians[key][metric]=s.every(x=>typeof x[metric]==='number')?round(median(s.map(x=>x[metric]))):null;
     result.medians[key].search={};for(const term of Object.keys(s[0].search))result.medians[key].search[term]={sync:round(median(s.map(x=>x.search[term].sync))),total:round(median(s.map(x=>x.search[term].total))),count:s[0].search[term].count};
-    const checks={anchors:{}};result.checks[key]=checks;
+    const checks={anchors:{},hashChanges:{},indexVisible:s.every(x=>x.initiallyVisible&&Object.values(x.search).every(v=>v.visible))};result.checks[key]=checks;
     for(const id of ['fig-cat9k-120','fig-asr-67','ref732']){
       await page.goto(url+key+'/full.html#'+id,{waitUntil:'load'});
       try{await page.waitForFunction(id=>{const e=document.getElementById(id);if(!e)return false;const b=e.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight&&b.height>0},id,{timeout:6000});checks.anchors[id]=true}catch{checks.anchors[id]=false}
+    }
+    await page.goto(url+key+'/full.html',{waitUntil:'load'});
+    for(const id of ['fig-cat9k-120','ref732','fig-asr-67']){
+      await page.evaluate(id=>{location.hash=id},id);
+      try{await page.waitForFunction(id=>{const e=document.getElementById(id);if(!e)return false;const b=e.getBoundingClientRect();return b.bottom>0&&b.top<innerHeight&&b.height>0},id,{timeout:8000});checks.hashChanges[id]=true}catch{checks.hashChanges[id]=false}
     }
     await page.goto(url+key+'/full.html',{waitUntil:'load'});
     checks.findProxy=await page.evaluate(()=>{window.scrollTo({top:0,behavior:'instant'});return typeof window.find==='function'?window.find('C-SM-16P4M2X'):null});
@@ -69,6 +74,6 @@ const round=x=>Math.round(x*100)/100;
   console.log('FULL_RENDER_RESULT '+JSON.stringify(result));
   if(process.env.BENCHMARK_OUT)fs.writeFileSync(process.env.BENCHMARK_OUT,JSON.stringify(result,null,2)+'\n');
   // Record compatibility failures without promoting the experiment to main.
-  for(const c of Object.values(result.checks))assert.ok(c.offline&&c.printVisibility&&Object.values(c.anchors).every(Boolean)&&!c.errors.length,JSON.stringify(c));
+  for(const c of Object.values(result.checks))assert.ok(c.offline&&c.printVisibility&&c.findProxy&&c.indexVisible&&Object.values(c.anchors).every(Boolean)&&Object.values(c.hashChanges).every(Boolean)&&!c.errors.length,JSON.stringify(c));
  }finally{if(browser)await browser.close();server.close()}
 })().catch(e=>{console.error(e);process.exitCode=1});

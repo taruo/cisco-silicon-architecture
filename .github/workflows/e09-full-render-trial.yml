@@ -1,4 +1,4 @@
-name: E09 full offline rendering experiment
+name: E09 guarded full offline rendering experiment
 on:
   push:
     branches: ['research/e09-full-rendering-20261202']
@@ -35,14 +35,14 @@ jobs:
           export NODE_PATH="$RUNNER_TEMP/e09/node_modules"
           export CHROME_PATH="$(command -v google-chrome || command -v chromium)"
           test -x "$CHROME_PATH"
-          BENCHMARK_OUT=research/FULL-RENDER-20261202-TRIAL.json node scripts/benchmark-full-render.cjs "$RUNNER_TEMP/e09-base/docs" docs
+          BENCHMARK_OUT=research/FULL-RENDER-20261202-GUARDED.json node scripts/benchmark-full-render.cjs "$RUNNER_TEMP/e09-base/docs" docs
       - name: Save experimental results
         if: always()
         run: |
-          if test -f research/FULL-RENDER-20261202-TRIAL.json; then
+          if test -f research/FULL-RENDER-20261202-GUARDED.json; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add docs/ research/FULL-RENDER-20261202-TRIAL.json
+            git add docs/ research/FULL-RENDER-20261202-GUARDED.json
             git diff --cached --quiet || git commit -m 'Save full rendering experiment and generated output'
             git push origin HEAD:research/e09-full-rendering-20261202
           fi
