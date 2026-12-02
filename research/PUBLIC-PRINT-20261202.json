@@ -1,0 +1,401 @@
+{
+  "browser": "158.0.8127.36",
+  "base": "https://taruo.github.io/cisco-silicon-architecture/",
+  "checkedAt": "2026-12-02T07:36:34.465Z",
+  "http": [
+    {
+      "name": "index.html",
+      "status": 200,
+      "bytes": 5016,
+      "sameAsMain": true,
+      "sha256": "264508c7680cb2f2574b33fafda09c4201b9c25d4af2e8008cba53d548090bda"
+    },
+    {
+      "name": "about.html",
+      "status": 200,
+      "bytes": 20507,
+      "sameAsMain": true,
+      "sha256": "eeff3db9e3161ebea3ab54e5f6a28c6b21ee76413ced4268f4e566811a221d4e"
+    },
+    {
+      "name": "history/index.html",
+      "status": 200,
+      "bytes": 70723,
+      "sameAsMain": true,
+      "sha256": "370fd1b608f59a6efb082b70037bd2c2c70d4a77c4cdda33f92591e487d11263"
+    },
+    {
+      "name": "products.html",
+      "status": 200,
+      "bytes": 6047,
+      "sameAsMain": true,
+      "sha256": "e159092feac5d543a378326322c8bcc9d04e9332a8cd3428d8c2e4153bdd94d1"
+    },
+    {
+      "name": "lan-switching/index.html",
+      "status": 200,
+      "bytes": 7194,
+      "sameAsMain": true,
+      "sha256": "6d54ab1dc66ddf63d2ca7955420727388c578e51cd256f26000d9f82d2b602f1"
+    },
+    {
+      "name": "lan-switching/classic.html",
+      "status": 200,
+      "bytes": 96529,
+      "sameAsMain": true,
+      "sha256": "4857046cf6ba87388c8832dfbb5ba544551b6687fc42ebe8336fb8363cd8a184"
+    },
+    {
+      "name": "lan-switching/4500.html",
+      "status": 200,
+      "bytes": 52283,
+      "sameAsMain": true,
+      "sha256": "9248062477d7662601dea58fc173db2e4e80b6b9474a723f6d3a6157b99d5c10"
+    },
+    {
+      "name": "lan-switching/5000.html",
+      "status": 200,
+      "bytes": 22504,
+      "sameAsMain": true,
+      "sha256": "cd350c4a85ad29cb79cfbb3a73a1faf44f59f707d7411da33527776a5b146a1c"
+    },
+    {
+      "name": "lan-switching/6500.html",
+      "status": 200,
+      "bytes": 58906,
+      "sameAsMain": true,
+      "sha256": "403b751ffb11a11f48a9af5ddb7d15447e31857d29a2d701f7638b1bb5f7c51c"
+    },
+    {
+      "name": "lan-switching/9000.html",
+      "status": 200,
+      "bytes": 102927,
+      "sameAsMain": true,
+      "sha256": "552b7f3c369446b5d77c9910f118bf9b2fe607f373e6fdd74fc981e5fb1a3dff"
+    },
+    {
+      "name": "data-center/index.html",
+      "status": 200,
+      "bytes": 6549,
+      "sameAsMain": true,
+      "sha256": "00416dd41f99d9028ea3e33971fb6dd6282fe23f33a5003e51a3f67f3ccf0eec"
+    },
+    {
+      "name": "data-center/fex.html",
+      "status": 200,
+      "bytes": 18735,
+      "sameAsMain": true,
+      "sha256": "213d117d70612c327045edc3788e140aa925800c293f83dbf00f176ba696db3e"
+    },
+    {
+      "name": "data-center/fixed.html",
+      "status": 200,
+      "bytes": 49224,
+      "sameAsMain": true,
+      "sha256": "2db6ef7f0370c8d7abbb941b7ca153aa456708fc85d3e2984ccc6d612dae0398"
+    },
+    {
+      "name": "data-center/7000.html",
+      "status": 200,
+      "bytes": 75033,
+      "sameAsMain": true,
+      "sha256": "1c4c7980842df033e79edf82c27d2b4925dcb6748e1f3193e24fd6eb78bc4ef4"
+    },
+    {
+      "name": "data-center/9000.html",
+      "status": 200,
+      "bytes": 101392,
+      "sameAsMain": true,
+      "sha256": "b173b9e34002e90030cf1741be2afd68034ecde2001f8e16be55a7707627e453"
+    },
+    {
+      "name": "enterprise-wan/index.html",
+      "status": 200,
+      "bytes": 5954,
+      "sameAsMain": true,
+      "sha256": "8d4df55bbb8e5f26c1acbe3f015091969677f85e95b779d8a362e2f72d8093d5"
+    },
+    {
+      "name": "enterprise-wan/legacy.html",
+      "status": 200,
+      "bytes": 28505,
+      "sameAsMain": true,
+      "sha256": "53cb02f20ff6d6e01038060cf5251176cecf422e09a57dc3fd789b608d6a2742"
+    },
+    {
+      "name": "enterprise-wan/isr.html",
+      "status": 200,
+      "bytes": 69382,
+      "sameAsMain": true,
+      "sha256": "cedc9b3ad521fdeeccdf4b99f13b4792e08f8e233baade47f0fc2ed3320b2295"
+    },
+    {
+      "name": "enterprise-wan/asr1000.html",
+      "status": 200,
+      "bytes": 60724,
+      "sameAsMain": true,
+      "sha256": "9ad1cb925da4a2bbfb74d1d5b4464358ecf927c20ef76e9ac44962352c13c214"
+    },
+    {
+      "name": "service-provider/index.html",
+      "status": 200,
+      "bytes": 6244,
+      "sameAsMain": true,
+      "sha256": "c50e2e484bad4872a18b420be468180352421b4c86adcacadfb8bfd473d715a8"
+    },
+    {
+      "name": "service-provider/10000.html",
+      "status": 200,
+      "bytes": 31370,
+      "sameAsMain": true,
+      "sha256": "3fc207a373d7169d67857f5459035f454f4fd60b61185c3786e4afb032fa99ff"
+    },
+    {
+      "name": "service-provider/gsr.html",
+      "status": 200,
+      "bytes": 24395,
+      "sameAsMain": true,
+      "sha256": "2a7f8263cbe2a9d7edc2db82854e0da6e7b5923062003bb7a66fcb9847e0f824"
+    },
+    {
+      "name": "service-provider/crs.html",
+      "status": 200,
+      "bytes": 23624,
+      "sameAsMain": true,
+      "sha256": "6ebc9ca17eb4a56dac92d29cd2a2729dcbb1b7767fb95b1c8456550b7ec65cf8"
+    },
+    {
+      "name": "service-provider/ncs.html",
+      "status": 200,
+      "bytes": 27937,
+      "sameAsMain": true,
+      "sha256": "31270488236fad04b5804fa4e6fb478a0b5a5225539168eb4d7fedbb4f97ce42"
+    },
+    {
+      "name": "service-provider/cisco8000.html",
+      "status": 200,
+      "bytes": 15499,
+      "sameAsMain": true,
+      "sha256": "94c373b3f6ce9325ea51e8c9719fcc92ebb0603773651e1f9d87e186325c488c"
+    },
+    {
+      "name": "service-provider/access.html",
+      "status": 200,
+      "bytes": 41143,
+      "sameAsMain": true,
+      "sha256": "f421e9fc42494f8be7540084c7646d8c551c8d0a8511b127f2ae99ac64d20d2a"
+    },
+    {
+      "name": "service-provider/asr9000.html",
+      "status": 200,
+      "bytes": 128701,
+      "sameAsMain": true,
+      "sha256": "498a59024f609b79ef4b652af5885e7f929d5ed817c3f9def18a1c7d4046d48e"
+    },
+    {
+      "name": "security/index.html",
+      "status": 200,
+      "bytes": 46428,
+      "sameAsMain": true,
+      "sha256": "3c508cc46189a7f1739258138c31540e461361b78c03949f3a58af53ed65eef4"
+    },
+    {
+      "name": "wireless/index.html",
+      "status": 200,
+      "bytes": 90742,
+      "sameAsMain": true,
+      "sha256": "6e1ed259b29ff5b4b935500a71f4ad6b12ff045b6bb55b7be5fcec83e5b83212"
+    },
+    {
+      "name": "silicon/index.html",
+      "status": 200,
+      "bytes": 5880,
+      "sameAsMain": true,
+      "sha256": "9abeed48282a976a1af4149c6ec88ee5370f9459983828390f64495b0f42404a"
+    },
+    {
+      "name": "silicon/earl.html",
+      "status": 200,
+      "bytes": 14443,
+      "sameAsMain": true,
+      "sha256": "387baf305aeb9e4facf04ae3d81a57560480d2e4d8dc166dd06e9f95a264fb9b"
+    },
+    {
+      "name": "silicon/qfp.html",
+      "status": 200,
+      "bytes": 16531,
+      "sameAsMain": true,
+      "sha256": "d6ab976594145506b1a78a5e4c10308098552933f8e36d51ed8706a334252b0e"
+    },
+    {
+      "name": "silicon/cloud-scale.html",
+      "status": 200,
+      "bytes": 13780,
+      "sameAsMain": true,
+      "sha256": "3c4f01348d381cdd1f2ea954bf30dfd7aeabd9246deffecf04dd01a32f75f115"
+    },
+    {
+      "name": "silicon/merchant.html",
+      "status": 200,
+      "bytes": 16292,
+      "sameAsMain": true,
+      "sha256": "70b3a32eef9f0d1861c1199ca9c0a2ba76e50ff3d8871cef050cfd6d801454c3"
+    },
+    {
+      "name": "silicon/silicon-one.html",
+      "status": 200,
+      "bytes": 35047,
+      "sameAsMain": true,
+      "sha256": "62b1209fdb7fd9c0431f9984a9dade30f2356a5194dcf46248e7f5e7c540a902"
+    },
+    {
+      "name": "silicon/uadp.html",
+      "status": 200,
+      "bytes": 68564,
+      "sameAsMain": true,
+      "sha256": "7d555580d075dcf6b31aebfb01ac855228143633c3f8874a39a9a94e96ff98c3"
+    },
+    {
+      "name": "silicon/other.html",
+      "status": 200,
+      "bytes": 13167,
+      "sameAsMain": true,
+      "sha256": "d09bcb7c65f2e65ee590da6dc8d9ae72e0d9318da9183253fbb4e3c98f83ecc4"
+    },
+    {
+      "name": "silicon/crypto.html",
+      "status": 200,
+      "bytes": 21165,
+      "sameAsMain": true,
+      "sha256": "22cea084ef47f9fc0243bf9aac0a496327d2154f2a90114ca32d548a544dce83"
+    },
+    {
+      "name": "reference/components.html",
+      "status": 200,
+      "bytes": 525204,
+      "sameAsMain": true,
+      "sha256": "7bcd05168075831bd93cad661162984a2daa4e7bd7d2e23bbae109e2a02c9ff5"
+    },
+    {
+      "name": "reference/codenames.html",
+      "status": 200,
+      "bytes": 1341438,
+      "sameAsMain": true,
+      "sha256": "e3d8512b880081716e307d4a50ceffda20d6f519613d3b57b7dc3d2dd6d7b5ab"
+    },
+    {
+      "name": "reference/coverage.html",
+      "status": 200,
+      "bytes": 15906,
+      "sameAsMain": true,
+      "sha256": "019da20b925dea4a2a76125c81ce903790278f4896299a3c53156cdd93f91038"
+    },
+    {
+      "name": "reference/diagrams.html",
+      "status": 200,
+      "bytes": 19245,
+      "sameAsMain": true,
+      "sha256": "9ba5a3601f80f9e614f4ed159768236b11b47cf6ad9091cc5fe3bd787e310148"
+    },
+    {
+      "name": "reference/sources.html",
+      "status": 200,
+      "bytes": 213690,
+      "sameAsMain": true,
+      "sha256": "77ec221d79f9338a263f408f53d02e29c5fe8dc41ed2d2f62952aacb177b79e6"
+    },
+    {
+      "name": "full.html",
+      "status": 200,
+      "bytes": 3213080,
+      "sameAsMain": true,
+      "sha256": "2632d6dcdb380b934d248d0a6c93af58b1f5b01c9cca6d7739d57a223d2eeb22"
+    },
+    {
+      "name": "assets/style.css",
+      "status": 200,
+      "bytes": 10567,
+      "sameAsMain": true,
+      "sha256": "61590324e37f59c3d0232095da6845b099d229ec9eefb95cc8496517bfff0a11"
+    },
+    {
+      "name": "assets/legacy-anchors.js",
+      "status": 200,
+      "bytes": 104744,
+      "sameAsMain": true,
+      "sha256": "3ab18d64a0c371a46a96b97179a59db97256156396890d63f803f4e082c2fa33"
+    }
+  ],
+  "publicNavigation": [
+    {
+      "name": "index.html",
+      "id": "fig-cat9k-120",
+      "expected": "silicon/uadp.html",
+      "ok": true,
+      "url": "https://taruo.github.io/cisco-silicon-architecture/silicon/uadp.html#fig-cat9k-120"
+    },
+    {
+      "name": "index.html",
+      "id": "ref732",
+      "expected": "reference/sources.html",
+      "ok": true,
+      "url": "https://taruo.github.io/cisco-silicon-architecture/reference/sources.html#ref732"
+    },
+    {
+      "name": "full.html",
+      "id": "ref732",
+      "expected": "full.html",
+      "ok": true,
+      "url": "https://taruo.github.io/cisco-silicon-architecture/full.html#ref732"
+    },
+    {
+      "name": "reference/sources.html",
+      "id": "ref732",
+      "expected": "reference/sources.html",
+      "ok": true,
+      "url": "https://taruo.github.io/cisco-silicon-architecture/reference/sources.html#ref732"
+    }
+  ],
+  "print": [
+    {
+      "name": "silicon/uadp.html",
+      "catalogs": 6,
+      "closedBefore": 6,
+      "pages": 14,
+      "bytes": 979627,
+      "extractedChars": 29541,
+      "containsMarker": true,
+      "closedAfter": 6,
+      "ok": true
+    },
+    {
+      "name": "enterprise-wan/asr1000.html",
+      "catalogs": 2,
+      "closedBefore": 2,
+      "pages": 12,
+      "bytes": 879577,
+      "extractedChars": 24079,
+      "containsMarker": true,
+      "closedAfter": 2,
+      "ok": true
+    },
+    {
+      "name": "reference/sources.html",
+      "catalogs": 0,
+      "closedBefore": 0,
+      "pages": 27,
+      "bytes": 955206,
+      "extractedChars": 55953,
+      "containsMarker": true,
+      "closedAfter": 0,
+      "ok": true
+    }
+  ],
+  "publicSearch": {
+    "count": "105名称 / 106記録",
+    "url": "https://taruo.github.io/cisco-silicon-architecture/silicon/uadp.html#entry-1075",
+    "ok": true
+  },
+  "publicPageErrors": [],
+  "localPageErrors": []
+}
