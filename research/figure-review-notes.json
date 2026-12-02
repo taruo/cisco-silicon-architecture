@@ -426,30 +426,30 @@
   },
   "fig-26": {
     "review_status": "edited_against_repository",
-    "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。",
+    "review_note": "送受信が双方向であることを踏まえ矢印先端を削除。 定量監査の仕様条件・根拠範囲を図注へ反映。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "c5ba33951f73f0d19fdb9ca2c00415798123b627417fd66edd7d8fc510221f0e",
-    "quantitative_note": "Cisco Aironet 3500公式データシートTable 1で3502Eのデュアルバンド2.4/5GHz、2×3:2、最大300Mbps（40MHz、短GI）、1GbEを確認。ref102のAIR-CAP3502E-A-K9部品調査で各無線の88W8364C/88W8063、PowerPC460、BCM54610を再照合。NIST #2421/#2745 Hardware Versionsでは3502e/iと88W8364の対応を確認、C suffixとRFチップ、全revision・物理バスは公式仕様による確認ではない。"
+    "quantitative_note": "Cisco Aironet 3500公式データシートTable 1で3502Eのデュアルバンド2.4/5GHz、2×3:2、最大300Mbps（40MHz、短GI）、1GbEを確認。ref102のAIR-CAP3502E-A-K9部品調査で各無線の88W8364C/88W8063、PowerPC460、BCM54610を再照合。NIST #2421/#2745 Hardware Versionsでは3502e/iと88W8364の対応を確認、C suffixとRFチップ、全revision・物理バスは公式仕様による確認ではない。",
+    "sha256": "4726a26a467ac40fc2412e27e485fcc4faf90abda31512982447d54b63f706b5"
   },
   "fig-27": {
     "review_status": "edited_against_repository",
-    "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。",
+    "review_note": "実機報告の確度を保ち、未確認のCPU接続線を撤去。 定量監査の仕様条件・根拠範囲を図注へ反映。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "286d48af5fba9ef53dfee2dfaad0b739531ca33ccaefc74eccfe6496590e199b",
-    "quantitative_note": "Cisco公式Aironet 1700/2700/3700 Deployment Guide（2014-10）p.2原画像で4×4:3、80MHz最大1.3Gbps、Enterprise Mobility 8.5設計ガイドの3700節で2.4/5GHzデュアルバンドを確認。DeviWiki AIR-CAP3702E-A-K9（VID V01、A0、IOS 15.3(3)JA1の転載実機ログ）でRadio0=8764/Q2、Radio1=8864/Q5、PowerPC 800MHz、第三者部品欄P1020を確認。ref100/101 NIST Hardware Versionsは3702と88W8764Cの認証対応を支持するが8864の物理型番や全BOMを証明しない。従来未特定のログ参照先を発見、公開図の出典追加は未実施。"
+    "quantitative_note": "Cisco公式Aironet 1700/2700/3700 Deployment Guide（2014-10）p.2原画像で4×4:3、80MHz最大1.3Gbps、Enterprise Mobility 8.5設計ガイドの3700節で2.4/5GHzデュアルバンドを確認。DeviWiki AIR-CAP3702E-A-K9（VID V01、A0、IOS 15.3(3)JA1の転載実機ログ）でRadio0=8764/Q2、Radio1=8864/Q5、PowerPC 800MHz、第三者部品欄P1020を確認。ref100/101 NIST Hardware Versionsは3702と88W8764Cの認証対応を支持するが8864の物理型番や全BOMを証明しない。従来未特定のログ参照先を発見、公開図の出典追加は未実施。",
+    "sha256": "978f646b040dd156b38fb5072869cb56026c717d4a7215fac82ec2c806791c65"
   },
   "fig-28": {
     "review_status": "edited_against_repository",
-    "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。",
+    "review_note": "通信無線と監視無線を同列の転送経路に見せる矢印を撤去。 定量監査の仕様条件・根拠範囲を図注へ反映。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "95f0213a8dcc91d3ea23c7ba8f075279b19dfcac3ef4f938a852325441c4f41d",
-    "quantitative_note": "Cisco Aironet 4800 Getting Started Guide Access Point Features、Antennas and Radios、Internal Antennasと公式データシートでFlexible 2.4/5GHz、Dedicated 5GHz、Analytics（2.4/5GHz対応、listen-only 0×4）、BLEを確認。25アンテナ素子=4 dual band+4 single band+16 Hyperlocation+1 BLE送信。BLE受信は16素子側。第三無線は受信専用で16空間ストリームを意味しない。Flexible radioは監視モードもあり。AP-COS CPU・物理IC型番は別途調査、ref114 FCC原本未確認。"
+    "quantitative_note": "Cisco Aironet 4800 Getting Started Guide Access Point Features、Antennas and Radios、Internal Antennasと公式データシートでFlexible 2.4/5GHz、Dedicated 5GHz、Analytics（2.4/5GHz対応、listen-only 0×4）、BLEを確認。25アンテナ素子=4 dual band+4 single band+16 Hyperlocation+1 BLE送信。BLE受信は16素子側。第三無線は受信専用で16空間ストリームを意味しない。Flexible radioは監視モードもあり。AP-COS CPU・物理IC型番は別途調査、ref114 FCC原本未確認。",
+    "sha256": "966dca554fc395d3aee35cd34aaeb9b314fe6e1ed08a978372f1f0e8ccff6886"
   },
   "fig-29": {
     "review_status": "edited_against_repository",
@@ -477,12 +477,12 @@
   },
   "fig-32": {
     "review_status": "edited_against_repository",
-    "review_note": "PoEと有線通信、監視無線と通信無線を区別。",
+    "review_note": "PoEと有線通信、監視無線と通信無線を区別。 定量監査の仕様条件・根拠範囲を図注へ反映。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "ad34d36cc6bb97fa73f0b84e270ef064817bf0112ea5cbcde274e7f359177a7f",
-    "quantitative_note": "Cisco MR Seriesデータシートp.2基板写真とp.6比較表の原画像で2.4GHz/5GHzクライアント無線、専用デュアルバンドWIDS/WIPS、BLE、1GbE/PoE、2×2:2を確認。ref117 Linux DTSのEspresso/BCM53016 compatibleと128MiB、追加パッチ2020-08-22の実機記録でBCM53016A1 1GHz 2core、BCM43520 2基（an+ac/bgn各2×2:2）、BCM43428 abgn 1×1:1、BCM20732 BLE、128MiB NANDを照合。DTS単体には全チップ型番が明記されない。パッチは実機調査であり公式BOMではない。MR32単独データシートPDF取得タイムアウト、公式MRシリーズ資料で代替。"
+    "quantitative_note": "Cisco MR Seriesデータシートp.2基板写真とp.6比較表の原画像で2.4GHz/5GHzクライアント無線、専用デュアルバンドWIDS/WIPS、BLE、1GbE/PoE、2×2:2を確認。ref117 Linux DTSのEspresso/BCM53016 compatibleと128MiB、追加パッチ2020-08-22の実機記録でBCM53016A1 1GHz 2core、BCM43520 2基（an+ac/bgn各2×2:2）、BCM43428 abgn 1×1:1、BCM20732 BLE、128MiB NANDを照合。DTS単体には全チップ型番が明記されない。パッチは実機調査であり公式BOMではない。MR32単独データシートPDF取得タイムアウト、公式MRシリーズ資料で代替。",
+    "sha256": "f9d96ac2ce65c44f017469a475f80a0f7bfe5d7eb5e9ed26674e46ea6123b462"
   },
   "fig-33": {
     "review_status": "edited_against_repository",
@@ -666,12 +666,12 @@
   },
   "fig-silicon-one-buffer": {
     "review_status": "edited_against_repository",
-    "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。",
+    "review_note": "比較項目間の線を削除しSA/LCとSerDesの指標を区別。 定量監査の仕様条件・根拠範囲を図注へ反映。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "17098c1c25fa3f61386b865257c70fea2ce544f8ca672c89efb049f49ec86228",
-    "quantitative_note": "ref508 Cisco G300 Data Sheet (2026-02-10) Product overview、Table 1、Featuresで102.4Tbps full-duplex SA、512×224Gbps LR SerDes、512 MAC、最大1.6TbE、共有オンダイバッファ、低遅延programmable processor＋複雑フローのRTC柔軟性を確認。ref510 P200 Data Sheet (2025-10-08) Product overview、Table 1、Features、Traffic management、Network processorでSA 51.2Tbps/LC 25.6Tbps full-duplex、512×112G SerDes、最大800GbE、共有オンダイ＋パッケージ内外部バッファ、分散RTCを確認。公称Ethernet容量とSerDes信号レートの単純合計を区別。G300の外部バッファは資料未記載、容量・メモリ種類・物理ダイ数は未確認。G300/P200を排他的なpipeline/RTCとして分類しない。"
+    "quantitative_note": "ref508 Cisco G300 Data Sheet (2026-02-10) Product overview、Table 1、Featuresで102.4Tbps full-duplex SA、512×224Gbps LR SerDes、512 MAC、最大1.6TbE、共有オンダイバッファ、低遅延programmable processor＋複雑フローのRTC柔軟性を確認。ref510 P200 Data Sheet (2025-10-08) Product overview、Table 1、Features、Traffic management、Network processorでSA 51.2Tbps/LC 25.6Tbps full-duplex、512×112G SerDes、最大800GbE、共有オンダイ＋パッケージ内外部バッファ、分散RTCを確認。公称Ethernet容量とSerDes信号レートの単純合計を区別。G300の外部バッファは資料未記載、容量・メモリ種類・物理ダイ数は未確認。G300/P200を排他的なpipeline/RTCとして分類しない。",
+    "sha256": "45d95b6d07cede6e3a63fc20f1b39c95895e69ea4d717aee7dbe5e9bfdc59b95"
   },
   "fig-cat9k-118": {
     "review_status": "caption_reviewed_against_repository",
@@ -691,12 +691,12 @@
   },
   "fig-cat9k-120": {
     "review_status": "edited_against_repository",
-    "review_note": "内部リンクとモジュール内L2転送の区別を追加。",
+    "review_note": "内部リンクとモジュール内L2転送の区別を追加。 定量監査の仕様条件・根拠範囲を図注へ反映。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "c07cbdb2798ed9500c15a0abba6328b4ab726b66444b4847542199bb3225e242",
-    "quantitative_note": "ref362の公式canonical URL https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8300-series-edge-platforms/catalyst-8000-sm-switch-module-ds.html (2024-06-17) Product highlights、Table 1/4/7でUADP 2.0 mini準拠、C-SM-16P4M2X=16×1G+4×2.5G+2×10G、C-SM-40P8M2X=40×1G+8×2.5G+2×10G、両者ホスト内部2×10Gbps、local line-rate L2 switching、MAC 32000/VLAN 1000を確認。前面片方向ポート合計46/80Gbps対ホスト20Gbpsは算術上2.3/4倍、全フローのホスト経由を前提にしない。ASIC物理個数、内部配線、リンク分散方式、ホスト実効性能は未確認。既存ref362のミラーURLは未確認、公式canonical本文で代替。"
+    "quantitative_note": "ref362の公式canonical URL https://www.cisco.com/c/en/us/products/collateral/routers/catalyst-8300-series-edge-platforms/catalyst-8000-sm-switch-module-ds.html (2024-06-17) Product highlights、Table 1/4/7でUADP 2.0 mini準拠、C-SM-16P4M2X=16×1G+4×2.5G+2×10G、C-SM-40P8M2X=40×1G+8×2.5G+2×10G、両者ホスト内部2×10Gbps、local line-rate L2 switching、MAC 32000/VLAN 1000を確認。前面片方向ポート合計46/80Gbps対ホスト20Gbpsは算術上2.3/4倍、全フローのホスト経由を前提にしない。ASIC物理個数、内部配線、リンク分散方式、ホスト実効性能は未確認。既存ref362のミラーURLは未確認、公式canonical本文で代替。",
+    "sha256": "30aef8092d078ed9bc7ed076c0641f694a90dc23a697a7e43cf4aeaf398de79b"
   },
   "fig-25": {
     "review_status": "edited_against_repository",
@@ -997,12 +997,12 @@
   },
   "fig-wlc-9800-hw": {
     "review_status": "edited_against_repository",
-    "review_note": "両端矢印のSVG marker方向と主経路・暗号支援の関係を明示。",
+    "review_note": "両端矢印のSVG marker方向と主経路・暗号支援の関係を明示。 定量監査の仕様条件・根拠範囲を図注へ反映。",
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "7a32bd15bfe8db9318ccf9ab9629b47f1c57e7152928cabbc63a9bdbccbd4bcf",
-    "quantitative_note": "ref462 BRKEWN-3013 2019 slide 17/27付近の転載テキストとCisco Live BRKEWN-3628 2023 PDF p.12原画像でNP5c、10G PHY、SFP+×4/×8、Astro、Single/Dual QFP、別暗号チップ、バッファ・CPU制御接続を確認。公式Deployment Guideと9800-40データシートで内蔵10GE/1GE 4/8を確認。QFP complex数は物理ダイ・パッケージ数ではない。9800-80拡張ポートを除く。ref463 PDFは50.1MB制限で原画像取得失敗、別Cisco Live原画像で代替。"
+    "quantitative_note": "ref462 BRKEWN-3013 2019 slide 17/27付近の転載テキストとCisco Live BRKEWN-3628 2023 PDF p.12原画像でNP5c、10G PHY、SFP+×4/×8、Astro、Single/Dual QFP、別暗号チップ、バッファ・CPU制御接続を確認。公式Deployment Guideと9800-40データシートで内蔵10GE/1GE 4/8を確認。QFP complex数は物理ダイ・パッケージ数ではない。9800-80拡張ポートを除く。ref463 PDFは50.1MB制限で原画像取得失敗、別Cisco Live原画像で代替。",
+    "sha256": "464d9f961019163c70638af02c370cf17ff8ab5ec755d2642936b36bb76e5615"
   },
   "fig-wlc-9800-cpdp": {
     "review_status": "edited_against_repository",
