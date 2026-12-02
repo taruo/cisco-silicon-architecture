@@ -7,7 +7,7 @@
 
 **E09: 大型索引（codenames/components/diagrams/sources）のDOM生成・検索性能を実測し、必要な改善を行う。E08-Dの第9～13回編集反映は一巡。全原典・物理同定・ブラウザ目視はE11/T系/V02に残す。**
 
-E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし35図。図全体の原典・ブラウザ目視は別工程。
+E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし30図。図全体の原典・ブラウザ目視は別工程。
 
 
 ## 運用
@@ -191,4 +191,4 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 
 - 2026-12-02: E08-D第2回、ASR1000・Securityの図4点、本文4箇所、出典ref722–726追加・既存6件メタデータ補強。SIP40半高条件、YODA 62/64 PPEと暗号性能差、FWSMのリンク容量と公称性能、4200の内部リンク・試験条件・単一トンネル性能・資料間差を反映。生成コミットcc9ecf7、[再生成・検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46814419801)成功。定量監査62件維持。物理同定・原画像未取得資料・公開目視は残件。[編集記録](QUANTITATIVE-REFLECTION-20261202-ASR-SECURITY.md)。次回WLAN/Silicon One/UADP。
 
-- 2026-12-02: E08-D第3回、WLAN・Silicon One/UADP図7点・本文7箇所、ref727–732追加、既存10件補強。WLC80の1GEポート表記差、Aironet 3702Eログ、4800受信専用無線、MR32のDTSとパッチ、G300/P200の信号レート、EtherSwitch前面・ホスト帯域の区別を反映。原画像未取得資料・物理同定・公開目視は別管理。[編集記録](QUANTITATIVE-REFLECTION-20261202-WLAN-S1-UADP.md)。次回E09。
+- 2026-12-02: E08-D第3回、WLAN・Silicon One/UADP図7点・本文7箇所、ref727–732追加、既存10件補強。WLC80の1GEポート表記差、Aironet 3702Eログ、4800受信専用無線、MR32のDTSとパッチ、G300/P200の信号レート、EtherSwitch前面・ホスト帯域の区別を反映。生成コミット76f993b、[再生成・検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46816207129)成功。定量監査62件維持。原画像未取得資料・物理同定・公開目視は別管理。[編集記録](QUANTITATIVE-REFLECTION-20261202-WLAN-S1-UADP.md)。次回E09。
