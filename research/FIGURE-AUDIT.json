@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 12,
+    "no_access_confirmed_reference_in_metadata": 10,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -698,7 +698,7 @@
       ],
       "reference_status_from_metadata": {
         "ref347": "not_checked",
-        "ref157": "not_checked",
+        "ref157": "accessible",
         "ref160": "accessible",
         "ref168": "not_checked"
       },
@@ -3098,7 +3098,7 @@
         "ref313"
       ],
       "reference_status_from_metadata": {
-        "ref313": "not_checked"
+        "ref313": "accessible"
       },
       "viewbox": "0 0 760 286",
       "labels": [
@@ -3119,9 +3119,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 5,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "1d634c08faab7b9e769f1c52474216966f4277ed3eea97ffdb5bc2c6c4bebe98",
       "review_status": "edited_against_repository",
       "review_note": "データ経路と逆方向のクレジット制御を分離。",
@@ -3462,7 +3460,7 @@
         "ref236"
       ],
       "reference_status_from_metadata": {
-        "ref236": "not_checked"
+        "ref236": "unavailable"
       },
       "viewbox": "0 0 760 262",
       "labels": [
@@ -3757,7 +3755,7 @@
         "ref248": "not_checked",
         "ref249": "not_checked",
         "ref250": "not_checked",
-        "ref252": "not_checked",
+        "ref252": "accessible",
         "ref253": "not_checked"
       },
       "viewbox": "0 0 760 295",
@@ -3774,9 +3772,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "41451e797bd2ef8c02a76f2530433d830651e0b34a7b3f9f1d8ab875773d25f4",
       "review_status": "edited_against_repository",
       "review_note": "DSPと基板の物理配線と読める線を除去。",
@@ -6767,7 +6763,7 @@
       ],
       "reference_status_from_metadata": {
         "ref86": "not_checked",
-        "ref87": "not_checked",
+        "ref87": "accessible",
         "ref97": "not_checked",
         "ref98": "accessible"
       },
