@@ -7,7 +7,7 @@
 
 **E08-D第2回: ASR1000・Security（第10/11回定量監査）の未反映事項を図・本文・出典へ反映する。続いてWLAN・Silicon One/UADP（第12/13回）。第9回Nexus 9000/横断比較は第1回編集記録参照。**
 
-E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし40図。図全体の原典・ブラウザ目視は別工程。
+E08-A/C完了（全141図個別レビュー、修正119、キャプション確認22）。E08-Bは65図のうち照合済み62（一部Community・第三者資料の留保あり）、識別名のみで対象外3、未着手0、取得阻害0（fig-13は代替一次資料で照合。旧ref61/62の取得阻害自体は残る）。research/FIGURE-AUDIT.json の quantitative_review_status と quantitative_note に進捗・根拠・留保を記録する。原典に到達できない場合は未確認のまま記録。機械線意味候補2件は偽陽性、汎用キャプション・aria-label不足0、出典アクセス確認記録なし35図。図全体の原典・ブラウザ目視は別工程。
 
 
 ## 運用
@@ -187,4 +187,4 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 
 - 2026-12-02: E08-B第13回：G300/P200、UADP/EtherSwitchの2図を公式データシートHTMLで照合。SA/LCとSerDes信号速度、共有バッファと外部バッファ、前面ポートとホスト接続を区別。図SHA維持、公開本文・図・出典メタデータ未変更。全65候補のうち62照合、3対象外、未着手0。機械抽出候補の定義範囲でE08-B終了。E08-Dを新設し第9～13回未反映事項を扱う。[監査](QUANTITATIVE-AUDIT-20261202-S1-UADP.md)。次回E08-D。
 
-- 2026-12-02: E08-D第1回、Nexus9000・製品横断比較を編集。図2点・本文3箇所、出典ref720/721追加と既存6件メタデータ補強。原画像未取得・物理同定・公開目視は残件。次回ASR1000/Security。[編集記録](QUANTITATIVE-REFLECTION-20261202-NEXUS9K-CROSS.md)
+- 2026-12-02: E08-D第1回、Nexus9000・製品横断比較を編集。図2点・本文3箇所、出典ref720/721追加と既存6件メタデータ補強。生成コミット33d2f2b、[再生成・検証](https://github.com/taruo/cisco-silicon-architecture/actions/runs/46804005829)の図台帳再生成・build/validate/unittest/audit/build --check・生成コミット成功。出典アクセス確認記録なし40→35図、定量監査状態62件維持。原画像未取得・物理同定・公開目視は残件。次回ASR1000/Security。[編集記録](QUANTITATIVE-REFLECTION-20261202-NEXUS9K-CROSS.md)
