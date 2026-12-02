@@ -1,0 +1,161 @@
+{
+  "browser": "158.0.8127.88",
+  "viewport": "390x844",
+  "cpuThrottle": 4,
+  "repetitions": 5,
+  "pages": {
+    "reference/codenames.html": {
+      "dcl": 411.7,
+      "load": 555.7,
+      "nodes": 17111,
+      "records": 1523,
+      "groups": 1443,
+      "relations": 0,
+      "deployments": 0,
+      "figures": 0,
+      "sources": 0,
+      "svg": 0,
+      "bytes": 1341009,
+      "search": {
+        "DOPPLER": {
+          "sync_ms": 11.9,
+          "two_frames_ms": 69.4,
+          "count": "105名称 / 106記録"
+        },
+        "SACRAMENTO": {
+          "sync_ms": 10.5,
+          "two_frames_ms": 38.8,
+          "count": "6名称 / 7記録"
+        },
+        "QFP": {
+          "sync_ms": 10.7,
+          "two_frames_ms": 40,
+          "count": "29名称 / 29記録"
+        },
+        "Nexus 9000": {
+          "sync_ms": 11,
+          "two_frames_ms": 41.6,
+          "count": "111名称 / 111記録"
+        },
+        "__NO_MATCH__": {
+          "sync_ms": 9.4,
+          "two_frames_ms": 37.9,
+          "count": "0名称 / 0記録"
+        },
+        "(clear)": {
+          "sync_ms": 6.8,
+          "two_frames_ms": 214.1,
+          "count": "1,443名称 / 1,523記録"
+        }
+      }
+    },
+    "reference/components.html": {
+      "dcl": 409.8,
+      "load": 423.1,
+      "nodes": 9290,
+      "records": 0,
+      "groups": 0,
+      "relations": 70,
+      "deployments": 943,
+      "figures": 0,
+      "sources": 0,
+      "svg": 0,
+      "bytes": 525013,
+      "componentSearch": {
+        "#rel-q": {
+          "expected": 3,
+          "sync_ms": 0.4,
+          "two_frames_ms": 33.4
+        },
+        "#dep-q": {
+          "expected": 8,
+          "sync_ms": 5.7,
+          "two_frames_ms": 33.7
+        }
+      }
+    },
+    "reference/diagrams.html": {
+      "dcl": 42.4,
+      "load": 43.5,
+      "nodes": 255,
+      "records": 0,
+      "groups": 0,
+      "relations": 0,
+      "deployments": 0,
+      "figures": 141,
+      "sources": 0,
+      "svg": 0,
+      "bytes": 19245
+    },
+    "reference/sources.html": {
+      "dcl": 58.4,
+      "load": 240.1,
+      "nodes": 1535,
+      "records": 0,
+      "groups": 0,
+      "relations": 0,
+      "deployments": 0,
+      "figures": 0,
+      "sources": 732,
+      "svg": 0,
+      "bytes": 213690
+    },
+    "full.html": {
+      "dcl": 1679.6,
+      "load": 3467.9,
+      "nodes": 52447,
+      "records": 1523,
+      "groups": 1443,
+      "relations": 70,
+      "deployments": 943,
+      "figures": 141,
+      "sources": 732,
+      "svg": 142,
+      "bytes": 3212331,
+      "search": {
+        "DOPPLER": {
+          "sync_ms": 12.8,
+          "two_frames_ms": 214.1,
+          "count": "105名称 / 106記録"
+        },
+        "SACRAMENTO": {
+          "sync_ms": 11.7,
+          "two_frames_ms": 178.8,
+          "count": "6名称 / 7記録"
+        },
+        "QFP": {
+          "sync_ms": 11.4,
+          "two_frames_ms": 178.4,
+          "count": "29名称 / 29記録"
+        },
+        "Nexus 9000": {
+          "sync_ms": 12.9,
+          "two_frames_ms": 193.4,
+          "count": "111名称 / 111記録"
+        },
+        "__NO_MATCH__": {
+          "sync_ms": 12.2,
+          "two_frames_ms": 174.3,
+          "count": "0名称 / 0記録"
+        },
+        "(clear)": {
+          "sync_ms": 7.9,
+          "two_frames_ms": 387.7,
+          "count": "1,443名称 / 1,523記録"
+        }
+      },
+      "componentSearch": {
+        "#rel-q": {
+          "expected": 3,
+          "sync_ms": 0.7,
+          "two_frames_ms": 140.2
+        },
+        "#dep-q": {
+          "expected": 8,
+          "sync_ms": 7.1,
+          "two_frames_ms": 201.7
+        }
+      }
+    }
+  }
+}
