@@ -9,6 +9,8 @@
 
 **E11第10回（自動調査・小規模）: ref87/157/236/252/313のURL実アクセス確認（2026-12-03、curl.exe -sIL）。ref87・ref157はNIST FIPS PDF本文（#2116 p.1/3/18、#2341 p.3/5）の抽出テキストで根拠を確認しpublisher/document_type/locatorを記録、ref252・ref313はHTTP 200のみ（本文未照合）、ref236は403でunavailable（迂回せず）。access_status内訳: accessible 487 / not_checked 276 / redirected 6 / unavailable 3（計772）。新規課題T13〜T15登録。新規出典追加なし。DOPPLER A/B/C/FとT12 HOLDは維持。**
 
+**自動調査第13回（2026-12-03 JST）: T20をPARTIAL化（ref784本文再取得、entry-2555追加：8100系PID別ホストCPU/DRAM/代表電力）。T19/T21のURL再確認（T21本文はAkamaiのAccess Deniedのため迂回せず未取得）。新規課題T22〜T24登録。1,575記録・784出典・143図・pending 41。DOPPLER A/B/C/FとT12 HOLDは維持。**
+
 **自動調査第12回（2026-12-03 JST）: T13をNIST CAVP検索で部分解消（AES 2057＝Cisco Cat4K ASIC、AES 1589＝Broadcom Radian、ref782/783）。T18の一部としてN9164E-NS4-O設置ガイド（ref781、目次のみ）、新規調査としてCisco 8100 Series公式データシート（ref784、entry-2554追加）を反映。1,574記録・784出典・143図・pending 41・access_status: accessible 505 / not_checked 269 / redirected 6 / restricted 2 / unavailable 2。新規課題T19〜T21登録。DOPPLER A/B/C/FとT12 HOLDは維持。**
 
 **E11第11回＋新規調査（2026-12-03 JST）: Windows `scripts/figure_audit.py` パス区切りを `/` へ正規化し、`ref81/86/88/236/313/318/319/399` 本文・メタデータ照合、`ref208/252` Cloudflare JS制限記録、`Q200 FIB scale`（`entry-1062`：ASIC 10M/5M vs 製品SDM 2M/1M）解消、`C9550`（`ref711`）・`N9364E-SP2R`・`N9K-X9836E-SP2R-O`（`FM-B`/`SUP-B`必須・`288MB+32GB` vs `144MB+16GB HBM3`）・`N9100 NS4`・`Cisco 8200/8800 K100`・`Acacia 400G ULH/800G ZR+`・`Cisco L800G OSFP LPO` を一次資料（`ref773`〜`ref780`追加）で調査・更新。`acacia-optical`（`fig-acacia-coherent-dsp`）および `board-peripherals`（`fig-board-peripherals`）SVG図解と `data/relations.json` 11関係を追加（1,573記録・69カテゴリ・45分割ページ・780出典・143図・108識別子・81関係、`pending` 41、`access_status`: accessible 501 / not_checked 269 / redirected 6 / restricted 2 / unavailable 2）。新規深掘り課題 `T16`〜`T18` を登録。次は `T13`〜`T18` および `ref147/239/295/297/366` 等の照合。DOPPLER A/B/C/FおよびT12 HOLDは維持。**
@@ -97,9 +99,12 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T16 | P2 | TODO | N9K-X9836E-SP2R-O（ref775 Table 1は288MB＋32GB、ref776 slide 11はP200単位144MB＋16GB on-chip HBM3と記載）およびN9K-C9808-FM-Bの物理P200／ファブリックASICダイ個数・内部配線・基板コードの一次資料確定（現時点はダイ数推定を留保） |
 | T17 | P2 | TODO | Cisco C9550（ref711：AMD 4C 3.8GHz / 8C 3.3GHz x86詳細発注SKU・外付けPHY/MACsec位置・PQC実装境界）およびCisco 8200（ref777：8201〜8223の個別Intel/AMD CPU SKU・8212-48FH-M採用Silicon One世代）の一次資料照合 |
 | T18 | P2 | TODO | N9100 NS4（ref776 slide 10のNVIDIA Spectrum 4採用系列）の正式データシート・PID一覧・NX-OS/SONiC構成・Spectrum-X関連SKU境界、およびCisco L800G OSFP LPO（ref776 slide 12）の対応製品互換マトリクス確認 |
-| T19 | P2 | TODO | CAVP AES 2057（Cat4K ASIC）・AES 1589（Broadcom Radian）の証明詳細ページ（対応モード、Operating Environment、証明日）を取得し、FIPS #2116・Sup2T/6800系FIPS文書が引くCAVP番号と照合。ref782/783は検索結果一覧のみで、同番号の他社登録を除外した確認に留まる。Cat4K ASICとXGStubの名称層（CAVP実装名 vs FIPS Hardware欄 vs 環境モニタ名）の対応表を作成（物理ダイ同一性は断定しない） |
-| T20 | P2 | TODO | Cisco 8100 Series（ref784）：8501-SYS-MT（51.2T 4RU・FBOSS・SONiC非対応）の搭載ASIC型番、8102-28FH-DPU-O のDPU部品と接続、8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）のASIC世代G200/G200X表記差、8102-64H-O/8101-32FH-OのQ200/Q100対応を一次資料で確定。二次要約に8122-64EHF-O表記が混在するため公式PID表記を優先して正規化 |
-| T21 | P3 | TODO | N9164E-NS4-O：データシート本文（ref781は設置ガイド目次のみ確認）の直接取得、ポート・SerDes・電源・OS（NX-OS/SONiC/Hyperfabric）の記載差、Cisco Live 2026のQ2CY26予定と実出荷時期の突合。検索要約由来の記述（160MB buffer等）は一次資料で再確認するまで本文反映しない |
+| T19 | P2 | TODO | 2026-12-03：ref782のGET=HTTP 200を再確認（HEADは404、検索ページがJS描画のため証明詳細は本文から未取得）。 CAVP AES 2057（Cat4K ASIC）・AES 1589（Broadcom Radian）の証明詳細ページ（対応モード、Operating Environment、証明日）を取得し、FIPS #2116・Sup2T/6800系FIPS文書が引くCAVP番号と照合。ref782/783は検索結果一覧のみで、同番号の他社登録を除外した確認に留まる。Cat4K ASICとXGStubの名称層（CAVP実装名 vs FIPS Hardware欄 vs 環境モニタ名）の対応表を作成（物理ダイ同一性は断定しない） |
+| T20 | P2 | PARTIAL | 2026-12-03：ref784再取得で8122-64EH-O/8122x-64EF-OのG200・112G SerDes・HBMなし（Table 5）と公式PID表記を確認、PID別ホストCPU/DRAM/代表電力をentry-2555へ追加。8501-SYS-MTとDPU機のASIC型番は本文に明示なく未解決。残件：Cisco 8100 Series（ref784）：8501-SYS-MT（51.2T 4RU・FBOSS・SONiC非対応）の搭載ASIC型番、8102-28FH-DPU-O のDPU部品と接続、8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）のASIC世代G200/G200X表記差、8102-64H-O/8101-32FH-OのQ200/Q100対応を一次資料で確定。二次要約に8122-64EHF-O表記が混在するため公式PID表記を優先して正規化 |
+| T21 | P3 | TODO | 2026-12-03：ref781はcurl.exe -sILで200を再確認。ブラウザ偽装UAのGETはAkamaiが403相当のAccess Deniedを返したため迂回せず本文取得は未達（データシート本文は引き続き未取得）。 N9164E-NS4-O：データシート本文（ref781は設置ガイド目次のみ確認）の直接取得、ポート・SerDes・電源・OS（NX-OS/SONiC/Hyperfabric）の記載差、Cisco Live 2026のQ2CY26予定と実出荷時期の突合。検索要約由来の記述（160MB buffer等）は一次資料で再確認するまで本文反映しない |
+| T22 | P2 | TODO | Cisco 8100 Series 8122-64EH-O（Intel 4-core 2.4GHz・64GB）と8122x-64EF-O（AMD 8-core・32GB DDR5）で同じG200系51.2T PIDのホストCPUが異なる理由・世代境界、およびTable 3の代表電力TBD（8122-64EH-O）の更新版データシート・設置ガイドでの確定（entry-2555、ref784）。CPU SKUとスイッチASIC同一性は分離して扱う |
+| T23 | P3 | TODO | 公式CiscoドキュメントはHTTP HEAD/無UA取得は成功する一方、ブラウザUAではAkamai Access Deniedとなる場合がある。取得方針（HEADのみ確認／本文は取得可能なURLのみ照合）を台帳化し、access_status=restricted/unavailableの基準をEVIDENCE監査へ追記。アクセス制御は迂回しない |
+| T24 | P3 | TODO | NIST CSRC CAVP検索ページ（ref782/783）がJS描画のためHEAD=404/GET=200となり本文に検証詳細が含まれない。公式の静的証明書ページ・CSVまたはPDFの所在を探索し、T19の確認手段を確定 |
 
 ## C. 検証残件
 
