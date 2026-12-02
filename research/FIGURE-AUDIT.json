@@ -1,18 +1,18 @@
 {
   "scope": "Mechanical inventory, not claim/source/visual verification. Reference status is stored metadata only.",
-  "figure_count": 141,
+  "figure_count": 143,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 10,
-    "quantitative_labels_review_required": 65
+    "no_access_confirmed_reference_in_metadata": 9,
+    "quantitative_labels_review_required": 66
   },
   "review_status": {
     "caption_reviewed_against_repository": 22,
-    "edited_against_repository": 119
+    "edited_against_repository": 121
   },
   "quantitative_review_status": {
     "not_applicable_identifier_only": 3,
-    "verified_primary_source": 62
+    "verified_primary_source": 63
   },
   "figures": [
     {
@@ -3460,7 +3460,7 @@
         "ref236"
       ],
       "reference_status_from_metadata": {
-        "ref236": "unavailable"
+        "ref236": "accessible"
       },
       "viewbox": "0 0 760 262",
       "labels": [
@@ -3480,9 +3480,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 1,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "a675e85bd744eb16ecf0de3e8c675042a88e1cb6e743985c4b3b56a54e405591",
       "review_status": "edited_against_repository",
       "review_note": "CPUと暗号アクセラレータ双方からDDRへ接続する根拠未確認の配線を除去。",
@@ -3755,7 +3753,7 @@
         "ref248": "not_checked",
         "ref249": "not_checked",
         "ref250": "not_checked",
-        "ref252": "accessible",
+        "ref252": "restricted",
         "ref253": "not_checked"
       },
       "viewbox": "0 0 760 295",
@@ -3772,7 +3770,9 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [],
+      "mechanical_flags": [
+        "no_access_confirmed_reference_in_metadata"
+      ],
       "sha256": "41451e797bd2ef8c02a76f2530433d830651e0b34a7b3f9f1d8ab875773d25f4",
       "review_status": "edited_against_repository",
       "review_note": "DSPと基板の物理配線と読める線を除去。",
@@ -5803,7 +5803,7 @@
         "ref81"
       ],
       "reference_status_from_metadata": {
-        "ref81": "not_checked"
+        "ref81": "accessible"
       },
       "viewbox": "0 0 760 171",
       "labels": [
@@ -5816,9 +5816,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 2,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "fd35f267d86f9a8f377170300f250ae26a55864c9ee717702b597b28a6e78e12",
       "review_status": "edited_against_repository",
       "review_note": "機能割当を一方向のデータ移送と見せる矢印を削除。",
@@ -6762,7 +6760,7 @@
         "ref98"
       ],
       "reference_status_from_metadata": {
-        "ref86": "not_checked",
+        "ref86": "accessible",
         "ref87": "accessible",
         "ref97": "not_checked",
         "ref98": "accessible"
@@ -6845,6 +6843,162 @@
       "sha256": "9810cbc71b771eee6b4e22d86881aea2a42865ea2cc90cfd2c7c78f6c6ebaaf8",
       "review_status": "edited_against_repository",
       "review_note": "認証名の直接継承と読める恣意的な矢印を削除。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "not_checked",
+      "quantitative_note": ""
+    },
+    {
+      "id": "fig-acacia-coherent-dsp",
+      "path": "diagrams/fig-acacia-coherent-dsp.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-optical",
+        "acacia-optical"
+      ],
+      "title": "OPT-01　Acacia コヒーレントDSP世代と光モジュール・LPOの役割比較",
+      "caption": "Acacia コヒーレントDSP世代と光モジュール・LPOの役割比較。実線矢印は一次資料で明記されたDSPと製品/モジュールの採用対応、破線は資料上の直接対応表記がないための留保関係を示す。 [767] [768] [769] [776] [779] [780]",
+      "refs": [
+        "ref767",
+        "ref768",
+        "ref769",
+        "ref776",
+        "ref779",
+        "ref780"
+      ],
+      "reference_status_from_metadata": {
+        "ref767": "accessible",
+        "ref768": "accessible",
+        "ref769": "accessible",
+        "ref776": "accessible",
+        "ref779": "accessible",
+        "ref780": "accessible"
+      },
+      "viewbox": "0 0 820 340",
+      "labels": [
+        "Acacia 光DSP世代とプラガブル光モジュール体系（転送ASICとは別系統）",
+        "実線矢印：モジュール／製品採用が一次資料で明記 ／ 破線：PID表にDSPコード明記なしのため直接対応を留保",
+        "Meru / Pico",
+        "7nm (400G) / 100G-200G",
+        "400G QSFP-DD ZR/ZR+",
+        "CFP2-DCO",
+        "Greylock / Jannu",
+        "7nm (800G) / 5nm (1.2T)",
+        "Jannu: 140 Gbaud",
+        "NCS 1014 / CIM 8 搭載",
+        "Delphi (第9世代)",
+        "4nm (800G ZR+ / 400G ULH)",
+        "131 Gbaud / 相互運用PCS",
+        "DP04QSDD-ULH/LLH-A1",
+        "Kibo (クライアント)",
+        "3nm 1.6T PAM4",
+        "8×200G/lane (224G世代)",
+        "G300 / G302 向け設計",
+        "DP08QSDD / DP08SFP8",
+        "800ZR (120km) / ZR+ (>1,000km)",
+        "C/L帯・>+1 dBm（DSP名留保）",
+        "NCS 1014 / CIM 8",
+        "2RU・CIM 8×4枚＝4.8 Tbps",
+        "1.2T/波長 C+Lマルチホール",
+        "DP04QSDD-ULH / LLH-A1",
+        "118 Gbaud QPSK >3,000km",
+        "24W Type 2A / C-CMIS 1.3",
+        "L800G LPO / RHS・IHS",
+        "LPO：DSPレスでホスト等化",
+        "USFP (400G/lane Open仕様)",
+        "注：コヒーレントDSPの世代区分はダイマスクの直接継承を意味しない。PID一覧表にDSP型番記載がないモジュールは搭載DSPを留保。",
+        "L800G OSFP LPOは光モジュール側PAM4 DSPを省きホスト側Silicon Oneプラットフォームで信号処理する別設計。"
+      ],
+      "quantitative_label_candidates": [
+        "7nm (400G) / 100G-200G",
+        "400G QSFP-DD ZR/ZR+",
+        "7nm (800G) / 5nm (1.2T)",
+        "4nm (800G ZR+ / 400G ULH)",
+        "3nm 1.6T PAM4",
+        "8×200G/lane (224G世代)",
+        "2RU・CIM 8×4枚＝4.8 Tbps",
+        "1.2T/波長 C+Lマルチホール",
+        "24W Type 2A / C-CMIS 1.3",
+        "L800G LPO / RHS・IHS",
+        "USFP (400G/lane Open仕様)",
+        "L800G OSFP LPOは光モジュール側PAM4 DSPを省きホスト側Silicon Oneプラットフォームで信号処理する別設計。"
+      ],
+      "line_element_count": 5,
+      "mechanical_flags": [
+        "quantitative_labels_review_required"
+      ],
+      "sha256": "c91a7b9ec6ec3b6adca9dbb7508ca89b9f5de781abc68f3ba3ebcd86eb8e2e87",
+      "review_status": "edited_against_repository",
+      "review_note": "Acacia光DSP世代とプラガブル光モジュール・LPOの対応を作成。実線矢印は公式資料で採用明記、破線はPID表にDSP名非明記のための留保と明記。",
+      "external_source_review": "not_checked",
+      "visual_review": "not_checked",
+      "quantitative_review": "verified_primary_source",
+      "quantitative_note": "ref767/768/769/776/779/780で7nm Meru/Greylock、5nm Jannu(1.2T/140Gbaud, NCS 1014 CIM 8 4枚4.8Tbps)、4nm Delphi(131Gbaud/DP04QSDD-ULH-A1 118Gbaud >3,000km/24W)、3nm Kibo(1.6T 8×200G)、DP08(>+1dBm/120km/>1,000km)、L800G LPOを照合。"
+    },
+    {
+      "id": "fig-board-peripherals",
+      "path": "diagrams/fig-board-peripherals.html",
+      "placement_ids": [
+        "part-technology",
+        "tech-peripherals",
+        "board-peripherals"
+      ],
+      "title": "PERI-01　転送ASIC／制御CPUと基板周辺LSIの機能階層",
+      "caption": "転送ASIC・制御CPUと基板周辺LSIの機能階層を示す概念構成図。実線矢印は論理的な役割接続、破線枠は製品世代・SKUごとに採否や個別型番が異なる周辺LSI群を示す。 [752] [754] [755] [759] [760] [761] [770] [771]",
+      "refs": [
+        "ref752",
+        "ref754",
+        "ref755",
+        "ref759",
+        "ref760",
+        "ref761",
+        "ref770",
+        "ref771"
+      ],
+      "reference_status_from_metadata": {
+        "ref752": "accessible",
+        "ref754": "accessible",
+        "ref755": "accessible",
+        "ref759": "accessible",
+        "ref760": "accessible",
+        "ref761": "accessible",
+        "ref770": "accessible",
+        "ref771": "accessible"
+      },
+      "viewbox": "0 0 820 350",
+      "labels": [
+        "ネットワーク機器基板における主転送系・制御系と周辺補助LSIの役割分担",
+        "実線矢印：論理的な機能依存・入出力方向 ／ 破線枠：機種・SKUごとに実装やベンダー型番が異なる周辺LSI群",
+        "主転送ASIC / NPU（UADP・Silicon One・Cloud Scale等）",
+        "パケット解析・L2/L3検索・キュー・ファブリック転送",
+        "制御CPU（x86 / ARM）＆ システムメモリ",
+        "NOS（IOS XE / NX-OS / IOS XR）・ルーティング制御",
+        "External PHY / Retimer",
+        "Gearbox・信号等化・mGig",
+        "外付けMACsec（例: CDR5M）",
+        "Fail-to-Wire（NGFWバイパス）",
+        "KBP / 外部メモリ階層",
+        "KBP / eTCAM（大規模検索）",
+        "RLDRAM / QDR SRAM",
+        "HBM2E / HBM3（VOQバッファ）",
+        "TAm / ACT2 ＆ IOFPGA",
+        "SUDI鍵・TRNG（ESV #E4）",
+        "IOFPGA / MIFPGA / CPLD",
+        "電源・OIR・EPLD/FPD管理",
+        "BMC / EOBC / DPLL / PoE",
+        "BMC（AST2500/2600系）",
+        "DPLL（SyncE / Class C PTP）",
+        "独立PoE MCU / 制御用EOBC",
+        "データプレーンと管理・制御・保護プレーンの分離",
+        "EOBCはファブリックから独立したシャーシ内制御バス、TAm/BMC/PoE MCUはOS再起動やCPU停止中も独立動作を担う設計要素を含む。",
+        "※個別SKUの実際の部品点数・外販ベンダー発注型番・基板配線は非公開または機種依存のため本図で一括断定しない。"
+      ],
+      "quantitative_label_candidates": [],
+      "line_element_count": 5,
+      "mechanical_flags": [],
+      "sha256": "0de245ffa9f1b328745d3c9c4a4e5ec837acaebf14896d7aee754f0f4983ca40",
+      "review_status": "edited_against_repository",
+      "review_note": "主転送ASIC・制御CPUと周辺補助LSI（PHY/KBP/外部メモリ/TAm/IOFPGA/BMC/DPLL/PoE/FTW）の役割分担図を作成。破線枠と注記でSKU依存・型番非公開を明示。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "not_checked",

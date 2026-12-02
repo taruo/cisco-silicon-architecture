@@ -80,7 +80,7 @@
       "name": "FIO派生コード",
       "classification": "未同定",
       "deployment": "1800 / 3800",
-      "description": "2800の記述から他機種への共通採用や型番を推定しない。",
+      "description": "ref236（PDF p.1-1）で2800のFIO ASIC-Aを確認済みだが、同資料の1800/1841（pp.1-11〜14）や3800欄にはFIO表記がない。2800の記述から1800/3800への共通採用や型番を推定しない。",
       "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref236\">[236]</a>",
       "index_category": "other",
       "index_group": "enterprise",

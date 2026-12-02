@@ -541,6 +541,114 @@
       "label": "MACsec ASIC（型番未特定）",
       "kind": "asic_family",
       "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "c9550-24l4cd",
+      "label": "C9550-24L4CD",
+      "kind": "product_pid",
+      "scope": "C9550-24L4CD"
+    },
+    {
+      "id": "c9550-48l4cd",
+      "label": "C9550-48L4CD",
+      "kind": "product_pid",
+      "scope": "C9550-48L4CD"
+    },
+    {
+      "id": "c9550-32c",
+      "label": "C9550-32C",
+      "kind": "product_pid",
+      "scope": "C9550-32C"
+    },
+    {
+      "id": "c9550-96l4d",
+      "label": "C9550-96L4D",
+      "kind": "product_pid",
+      "scope": "C9550-96L4D"
+    },
+    {
+      "id": "c9550-64c-xl",
+      "label": "C9550-64C-XL",
+      "kind": "product_pid",
+      "scope": "C9550-64C-XL"
+    },
+    {
+      "id": "e104",
+      "label": "Silicon One E104",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "e100",
+      "label": "Silicon One E100",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "k100",
+      "label": "Silicon One K100",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "n9364e-sp2r",
+      "label": "N9364E-SP2R-O / -Q",
+      "kind": "product_pid",
+      "scope": "N9364E-SP2R-O / N9364E-SP2R-Q"
+    },
+    {
+      "id": "p200",
+      "label": "Silicon One P200",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ryzen-v3000",
+      "label": "AMD Ryzen Embedded V3000 3.0GHz",
+      "kind": "cpu",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "n9k-x9836e-sp2r-o",
+      "label": "N9K-X9836E-SP2R-O",
+      "kind": "module_pid",
+      "scope": "N9K-X9836E-SP2R-O"
+    },
+    {
+      "id": "ncs1014-cim8",
+      "label": "Cisco NCS 1014 / CIM 8",
+      "kind": "product_pid",
+      "scope": "Cisco NCS 1014 / CIM 8"
+    },
+    {
+      "id": "acacia-jannu",
+      "label": "Acacia Jannu (5nm)",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "dp04qsdd-ulh",
+      "label": "DP04QSDD-ULH-A1 / LLH-A1",
+      "kind": "module_pid",
+      "scope": "DP04QSDD-ULH-A1 / DP04QSDD-LLH-A1"
+    },
+    {
+      "id": "acacia-delphi",
+      "label": "Acacia Delphi (4nm)",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "tam-act2",
+      "label": "TAm / ACT2",
+      "kind": "asic_family",
+      "scope": "ハードウェアRoot of Trust（ファウンドリ非公開）"
+    },
+    {
+      "id": "ie3500",
+      "label": "Catalyst IE3500",
+      "kind": "product_family",
+      "scope": "Catalyst IE3500 Rugged/Heavy Duty"
     }
   ],
   "relations": [
@@ -1688,6 +1796,191 @@
         "ref378"
       ],
       "note": "6×3の資料記述から算出。物理刻印未確認"
+    },
+    {
+      "id": "relation-0071",
+      "subject": "c9550-24l4cd",
+      "predicate": "uses",
+      "object": "e104",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2524"
+      ],
+      "source_ids": [
+        "ref711"
+      ],
+      "note": "C9550データシートTable 11–12（システム帯域最大2.4T、ASIC 3.2T FD）"
+    },
+    {
+      "id": "relation-0072",
+      "subject": "c9550-48l4cd",
+      "predicate": "uses",
+      "object": "e104",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2524"
+      ],
+      "source_ids": [
+        "ref711"
+      ],
+      "note": "C9550データシートTable 11–12（3.2T FD）"
+    },
+    {
+      "id": "relation-0073",
+      "subject": "c9550-32c",
+      "predicate": "uses",
+      "object": "e104",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2524"
+      ],
+      "source_ids": [
+        "ref711"
+      ],
+      "note": "C9550データシートTable 11–12（3.2T FD）"
+    },
+    {
+      "id": "relation-0074",
+      "subject": "c9550-96l4d",
+      "predicate": "uses",
+      "object": "e100",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2524"
+      ],
+      "source_ids": [
+        "ref711"
+      ],
+      "note": "C9550データシートTable 11–12（6.4T FD、64MB SMS）"
+    },
+    {
+      "id": "relation-0075",
+      "subject": "c9550-64c-xl",
+      "predicate": "uses",
+      "object": "k100",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2524"
+      ],
+      "source_ids": [
+        "ref711"
+      ],
+      "note": "C9550データシートTable 11–12（6.4T FD、64MB SMS＋8GB HBM）"
+    },
+    {
+      "id": "relation-0076",
+      "subject": "n9364e-sp2r",
+      "predicate": "uses",
+      "object": "p200",
+      "role": "転送",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2550"
+      ],
+      "source_ids": [
+        "ref774"
+      ],
+      "note": "N9364E-SP2Rデータシート（144MBオンダイ＋16GB HBM）"
+    },
+    {
+      "id": "relation-0077",
+      "subject": "n9364e-sp2r",
+      "predicate": "uses",
+      "object": "ryzen-v3000",
+      "role": "制御CPU",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2550"
+      ],
+      "source_ids": [
+        "ref774"
+      ],
+      "note": "N9364E-SP2Rデータシート（64GB DDR5）"
+    },
+    {
+      "id": "relation-0078",
+      "subject": "n9k-x9836e-sp2r-o",
+      "predicate": "uses",
+      "object": "p200",
+      "role": "転送",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0762"
+      ],
+      "source_ids": [
+        "ref286",
+        "ref775",
+        "ref776"
+      ],
+      "note": "N9800データシート288MB+32GB、PSODCN-2246はP200単位144MB+16GB HBM3表記。ダイ個数は非明記"
+    },
+    {
+      "id": "relation-0079",
+      "subject": "ncs1014-cim8",
+      "predicate": "uses",
+      "object": "acacia-jannu",
+      "role": "光コヒーレントDSP",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2531",
+        "entry-2539"
+      ],
+      "source_ids": [
+        "ref767",
+        "ref768"
+      ],
+      "note": "NCS 1014はCIM 8を最大4枚収容（1.2T/波長）。CIM 8内のDSP枚数は非明記"
+    },
+    {
+      "id": "relation-0080",
+      "subject": "dp04qsdd-ulh",
+      "predicate": "uses",
+      "object": "acacia-delphi",
+      "role": "光コヒーレントDSP",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2532",
+        "entry-2535"
+      ],
+      "source_ids": [
+        "ref768",
+        "ref769",
+        "ref780"
+      ],
+      "note": "400G ULH/LLH QSFP-DD（118 Gbaud、>3,000km）"
+    },
+    {
+      "id": "relation-0081",
+      "subject": "ie3500",
+      "predicate": "uses",
+      "object": "tam-act2",
+      "role": "Root of Trust",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2525",
+        "entry-2540"
+      ],
+      "source_ids": [
+        "ref762",
+        "ref770"
+      ],
+      "note": "IE3500公式DSにTrust Anchor記載（個別発注明細は非公開）"
     }
   ]
 }

@@ -92,8 +92,8 @@
       "name": "DP04QSDD-ULH-A1 / DP04QSDD-LLH-A1",
       "classification": "400G QSFP-DD ULH / LLH コヒーレント光モジュール",
       "deployment": "長距離DWDMバックボーン / RON",
-      "description": "Acacia Delphi DSPを搭載する400G QSFP-DD Ultra Long Haul / Long Haulコヒーレントモジュール。従来の専用トランスポンダ領域だった長距離光伝送をルータのQSFP-DDポートへ統合。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a> <a class=\"ref\" href=\"#ref768\">[768]</a>",
+      "description": "Acacia Delphi DSPを搭載する400G QSFP-DD Ultra Long Haul / Long Haulコヒーレントモジュール（C帯DP04QSDD-ULH-A1、L帯DP04QSDD-LLH-A1）。24W QSFP-DD Type 2A枠で最大118 Gbaud（OpenROADM 7.0 QPSKで3,000km超、75GHz間隔時1,500km）、>+1 dBm送信出力、CMIS 5.3 / C-CMIS 1.3に対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a> <a class=\"ref\" href=\"#ref768\">[768]</a> <a class=\"ref\" href=\"#ref780\">[780]</a>",
       "index_category": "board",
       "index_group": "tech-optical",
       "caveat": false
@@ -104,8 +104,8 @@
       "name": "DP08QSDD / DP08SFP8（800G ZR / ZR+）",
       "classification": "800G QSFP-DD ＆ OSFP コヒーレント光モジュール群",
       "deployment": "単一スパンDCI・リージョナルDWDM RON",
-      "description": "DP08QSDD-ZRA/ZRB/LRB-A2およびDP08SFP8-ZRA/ZRB/LRB-A2。C/Lバンド・デュプレックスLC、OIF 800ZR（75/120km）およびOpenROADM/OpenZR+ PCS（800G/600G/400G, >1,000km）対応。PID表上に個別DSPコード名の明記がないため物理DSP断定は留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a>",
+      "description": "DP08QSDD-ZRA-A2/ZRB-A2/LRB-A2およびDP08SFP8-ZRA-A2/ZRB-A2/LRB-A2。C帯（1528.58–1567.34nm）・L帯（1570.21–1610.49nm）、>+1 dBm送信出力、QSFP-DD Type 2B / OSFP Power Class 8対応。OIF 800ZR（無増幅75km / 増幅120km）およびOpenROADM PCS（800G/600G/400G, >1,000km）に対応。PID表上に個別DSPコード名の明記がないため物理DSP断定は留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref769\">[769]</a> <a class=\"ref\" href=\"#ref779\">[779]</a>",
       "index_category": "board",
       "index_group": "tech-optical",
       "caveat": true
@@ -142,6 +142,18 @@
       "deployment": "長距離・メトロ・DCI DWDM伝送",
       "description": "2RU筐体に最大4枚のCIM 8（Acacia Jannu 5nm 1.2T DSP搭載）を収容し、最大4.8 Tbps（2.4 Tbps×2系統）のC+Lバンド光伝送を実現。Silicon One転送ASICとは別系統の光伝送エンジン。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref767\">[767]</a>",
+      "index_category": "board",
+      "index_group": "tech-optical",
+      "caveat": false
+    },
+    {
+      "id": "entry-2553",
+      "evidence": "official",
+      "name": "Cisco L800G OSFP LPO",
+      "classification": "800G リニアプラガブル光モジュール（DSPレス）",
+      "deployment": "Nexus 9364E-SG2X / Silicon One 800Gスイッチ",
+      "description": "Cisco Silicon Photonics採用の800G Linear Pluggable Optics（LPO）。モジュール側のPAM4 DSPを省き信号等化処理をホスト側Silicon Oneプラットフォームへ移管することで、モジュール消費電力約50%減・システム消費電力約30%減を実現（PSODCN-2246 slide 12）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref776\">[776]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
       "index_category": "board",
       "index_group": "tech-optical",
       "caveat": false

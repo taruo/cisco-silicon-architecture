@@ -200,7 +200,7 @@
       "name": "TINKERBELL / FULLERENE",
       "classification": "ボード識別（一部確認）",
       "deployment": "MX100 / MX80",
-      "description": "LinuxのMX100ボードドライバ冒頭コメントでTinkerbell＝MX100を確認できる。FULLERENE＝MX80は直接資料未確認。",
+      "description": "Linux mainline meraki-mx100.c（meraki-firmware-sources-r23-20150601由来、DMI_PRODUCT_NAME=MX100-HW、gpio_ich）でTinkerbell＝MX100を一次ソース確認。FULLERENE＝MX80は直接資料未確認のため留保維持。",
       "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref399\">[399]</a>",
       "index_category": "board",
       "index_group": "wireless",

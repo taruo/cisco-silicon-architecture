@@ -85,7 +85,7 @@ def report():
         if review and review.get("sha256") != digest:
             flags.append("manual_review_stale")
             review = {}
-        rows.append({"id":id,"path":str(path.relative_to(ROOT)),"placement_ids":where,"title":title,
+        rows.append({"id":id,"path":path.relative_to(ROOT).as_posix(),"placement_ids":where,"title":title,
             "caption":caption,"refs":refs,"reference_status_from_metadata":{r:status(r) for r in refs},
             "viewbox":view[1] if view else None,"labels":labels,"quantitative_label_candidates":numeric,
             "line_element_count":paths_count,"mechanical_flags":flags,"sha256":digest,
