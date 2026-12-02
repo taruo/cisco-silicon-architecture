@@ -244,12 +244,12 @@
     },
     {
       "id": "entry-0442",
-      "evidence": "pending",
+      "evidence": "other",
       "name": "PRISM / PRISM II",
-      "classification": "Harris / Intersil無線チップセット",
-      "deployment": "旧Aironet 4500 / 4800 / 340 / 350",
-      "description": "Aironet独自MACとの組み合わせ。各リビジョンの型番未特定",
-      "citations": "出典未特定・未確認（検索用候補）",
+      "classification": "Harris / Intersil無線チップセット関連部品",
+      "deployment": "AIR-PCM340実機（4500/4800/350は候補）",
+      "description": "AIR-PCM340の分解記録ではAironet独自MAC 608-004808-1、Intersil HFA3861B BBP、HFA3683A RF/IF、HFA3983 PA、HFA3783 IQモデムを確認。PRISM系部品の利用例であり、PRISM標準MAC搭載や他シリーズの全リビジョンは未確認。",
+      "citations": "実機・公開資料 <a class=\"ref\" href=\"#ref744\">[744]</a>",
       "index_category": "silicon",
       "index_group": "wireless",
       "caveat": true
