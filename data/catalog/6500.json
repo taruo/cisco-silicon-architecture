@@ -336,7 +336,7 @@
       "citations": "実機・二次資料 <a href=\"#ref35\">[35]</a> <a href=\"#ref147\">[147]</a> <a href=\"#ref148\">[148]</a> <a href=\"#ref149\">[149]</a> <a class=\"ref\" href=\"#ref620\">[620]</a> <a class=\"ref\" href=\"#ref621\">[621]</a>",
       "index_category": "silicon",
       "index_group": "campus",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-0122",
@@ -348,7 +348,7 @@
       "citations": "実機・二次資料 <a href=\"#ref35\">[35]</a> <a href=\"#ref147\">[147]</a> <a href=\"#ref148\">[148]</a> <a href=\"#ref149\">[149]</a> <a class=\"ref\" href=\"#ref620\">[620]</a> <a class=\"ref\" href=\"#ref621\">[621]</a>",
       "index_category": "silicon",
       "index_group": "campus",
-      "caveat": false
+      "caveat": true
     },
     {
       "id": "entry-0123",
