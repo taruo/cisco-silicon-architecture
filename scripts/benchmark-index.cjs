@@ -10,8 +10,8 @@ const server=http.createServer((req,res)=>{
   const file=path.resolve(root,'.'+new URL(req.url,'http://localhost').pathname);
   if(!file.startsWith(root+path.sep)){res.writeHead(403).end();return}
   const type=file.endsWith('.css')?'text/css':file.endsWith('.js')?'text/javascript':'text/html';
-  try{res.writeHead(200,{'Content-Type':type+'; charset=utf-8','Cache-Control':'no-store'});res.end(fs.readFileSync(file))}
-  catch{res.writeHead(404).end()}
+  let bytes;try{bytes=fs.readFileSync(file)}catch{res.writeHead(404).end();return}
+  res.writeHead(200,{'Content-Type':type+'; charset=utf-8','Cache-Control':'no-store'});res.end(bytes);
 });
 const targets=['reference/codenames.html','reference/components.html','reference/diagrams.html','reference/sources.html','full.html'];
 const median=xs=>[...xs].sort((a,b)=>a-b)[Math.floor(xs.length/2)];
