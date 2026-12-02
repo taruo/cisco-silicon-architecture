@@ -361,6 +361,18 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
+    },
+    {
+      "id": "entry-2555",
+      "evidence": "official",
+      "name": "Cisco 8100 Series 制御プレーンCPU・DRAM・代表電力（PID別、データシートTable 3/5）",
+      "classification": "Cisco 8100 Series（製品PID層・ホストCPU層。スイッチASICとは別）",
+      "deployment": "Cisco 8100（SONiC / IOS XR / FBOSS）",
+      "description": "Cisco 8100 Series公式データシート（Updated: October 19, 2026）Table 3：8102-64H-O＝Intel 4-core 2.4GHz・16GB DRAM・代表電力256W（6.4T）、8101-32FH-O＝Intel 4-core 2.4GHz・32GB・288W（12.8T）、8101-32FH-O-C01＝Intel 4-core 2.4GHz・16GB、8122-64EH-O＝Intel 4-core 2.4GHz・64GB・2x SFP28 telemetry、8122x-64EF-O＝AMD 8-core・32GB DDR5・1x QSFP28 telemetry・代表1011W（51.2T）、8102-28FH-DPU-O＝Intel 16-core 2.5GHz・DPUカード4枚（各400Gでスイッチ ASICへ接続）・代表1210W。8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）でホストCPUのベンダー・コア数・DRAMが異なる点は、同じ51.2T/G200系PIDでも制御プレーンが別構成であることを示す（Table 5は両PIDをG200・112G SerDes・HBMなしと記載）。8122-64EH-Oの代表電力は「TBD」と記載され未確定、8501-SYS-MTは寸法・重量のみでCPU・電力の記載がない。CPU型番（SKU）はいずれも本文に明示がない。製品PID層・ホストCPU層・ASIC層を分離し、CPU/DRAM記載をASIC同一性の根拠にしない。。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref784\">[784]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }
