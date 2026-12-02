@@ -2,14 +2,14 @@
   "records": 1523,
   "catalogs": 67,
   "figures": 141,
-  "sources": 732,
+  "sources": 739,
   "evidence": {
-    "official": 1262,
-    "other": 201,
-    "pending": 60
+    "official": 1263,
+    "other": 205,
+    "pending": 55
   },
   "caveats": 597,
-  "without_direct_source": 23,
+  "without_direct_source": 16,
   "sections": {
     "3750": {
       "records": 7,
@@ -46,10 +46,10 @@
     "aironet": {
       "records": 21,
       "official": 8,
-      "other": 8,
-      "pending": 5,
+      "other": 10,
+      "pending": 3,
       "caveats": 8,
-      "without_direct_source": 4
+      "without_direct_source": 1
     },
     "asa": {
       "records": 33,
@@ -77,11 +77,11 @@
     },
     "asr9k-fpd": {
       "records": 69,
-      "official": 50,
-      "other": 14,
-      "pending": 5,
+      "official": 51,
+      "other": 16,
+      "pending": 2,
       "caveats": 53,
-      "without_direct_source": 4
+      "without_direct_source": 0
     },
     "asr9k-lc": {
       "records": 42,
@@ -550,19 +550,19 @@
   },
   "source_access_status": {
     "not_checked": 316,
-    "accessible": 409,
+    "accessible": 416,
     "unavailable": 2,
     "redirected": 5
   },
   "source_metadata_coverage": {
-    "reference_label": 732,
-    "evidence_scope": 732,
-    "publisher": 438,
-    "document_type": 434,
+    "reference_label": 739,
+    "evidence_scope": 739,
+    "publisher": 445,
+    "document_type": 441,
     "publication_date": 80,
     "updated_at": 85,
-    "locator": 390,
-    "verified_at": 414,
+    "locator": 397,
+    "verified_at": 421,
     "archive_url": 0
   },
   "duplicate_source_urls": {
@@ -1529,9 +1529,12 @@
       "id": "entry-0439",
       "section": "aironet",
       "name": "MALLORCA",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref733",
+        "ref734"
+      ]
     },
     {
       "id": "entry-0440",
@@ -1539,15 +1542,20 @@
       "name": "ABRAXAS",
       "evidence": "pending",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref735"
+      ]
     },
     {
       "id": "entry-0441",
       "section": "aironet",
       "name": "ACT2",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref734",
+        "ref736"
+      ]
     },
     {
       "id": "entry-0442",
@@ -2348,9 +2356,11 @@
       "id": "entry-0339",
       "section": "asr9k-fpd",
       "name": "PLX",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref737"
+      ]
     },
     {
       "id": "entry-0340",
@@ -2358,23 +2368,29 @@
       "name": "AZTECA / DNV",
       "evidence": "pending",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref737"
+      ]
     },
     {
       "id": "entry-0341",
       "section": "asr9k-fpd",
       "name": "ZOLA / PIZZA BOX",
-      "evidence": "pending",
+      "evidence": "other",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref738"
+      ]
     },
     {
       "id": "entry-0342",
       "section": "asr9k-fpd",
       "name": "BCM5618",
-      "evidence": "pending",
+      "evidence": "official",
       "caveat": true,
-      "source_ids": []
+      "source_ids": [
+        "ref739"
+      ]
     },
     {
       "id": "entry-0343",
@@ -7058,7 +7074,7 @@
     "covered_entry_ids": 48
   },
   "deployment_index": {
-    "distinct_original_labels": 943,
+    "distinct_original_labels": 942,
     "records": 1523
   },
   "repeated_names_casefold": {
@@ -7373,7 +7389,7 @@
   ],
   "mechanical_review_flags": {
     "no_access_confirmed_source": 581,
-    "no_direct_source": 23
+    "no_direct_source": 16
   },
   "mechanical_review_records": [
     {
@@ -7914,30 +7930,6 @@
       "sources": [
         "ref108"
       ]
-    },
-    {
-      "id": "entry-0439",
-      "name": "MALLORCA",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0440",
-      "name": "ABRAXAS",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0441",
-      "name": "ACT2",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
     },
     {
       "id": "entry-0442",
@@ -8780,38 +8772,6 @@
       "sources": [
         "ref76"
       ]
-    },
-    {
-      "id": "entry-0339",
-      "name": "PLX",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0340",
-      "name": "AZTECA / DNV",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0341",
-      "name": "ZOLA / PIZZA BOX",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
-    },
-    {
-      "id": "entry-0342",
-      "name": "BCM5618",
-      "flags": [
-        "no_direct_source"
-      ],
-      "sources": []
     },
     {
       "id": "entry-0361",
