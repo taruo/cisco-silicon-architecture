@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 40,
+    "no_access_confirmed_reference_in_metadata": 35,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -136,8 +136,8 @@
         "ref337"
       ],
       "reference_status_from_metadata": {
-        "ref334": "not_checked",
-        "ref335": "not_checked",
+        "ref334": "accessible",
+        "ref335": "accessible",
         "ref337": "not_checked"
       },
       "viewbox": "0 0 760 260",
@@ -167,7 +167,6 @@
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "dd67f6a098bd7ac75e2afc946fe7f1b7b981768188c3a41991e09c09675dea0d",
@@ -187,41 +186,41 @@
         "silicon-cross-family"
       ],
       "title": "HIST-02　N7K-M224XP-23L：ポート群と内部デバイスの対応（図107）",
-      "caption": "公式dev-port-mapの論理グループを可視化。破線はポート群と内部識別子の対応で、GARUDA→VALKYRIE→検索エンジンといった処理順序やSerDes実配線を示さない。GARUDAのMAC/Linksec対応は候補、物理チップ個数・型番は未確定。  [334] [336]",
+      "caption": "公式dev-port-mapの論理グループを可視化。破線はポート群と内部識別子の対応で、GARUDA→VALKYRIE→検索エンジンといった処理順序やSerDes実配線を示さない。GARUDAのMAC_0対応は診断例で確認、Linksecとの物理的対応は未確定。EDCの3 instancesは各ポート群のPHYS論理インスタンス数であり物理チップ個数ではない。L3LKPのL4検索範囲、物理チップ個数・型番は未確定。  [334] [336]",
       "refs": [
         "ref334",
         "ref336"
       ],
       "reference_status_from_metadata": {
-        "ref334": "not_checked",
-        "ref336": "not_checked"
+        "ref334": "accessible",
+        "ref336": "accessible"
       },
       "viewbox": "0 0 760 464",
       "labels": [
         "前面ポート 1–12",
-        "EDC ×3",
+        "EDC / PHYS 3 instances",
         "4ポートごとのPHYS番号",
         "GARUDA 0",
-        "MAC / Linksec候補",
+        "MAC_0（Linksec未確定）",
         "VALKYRIE 0/1",
         "Rewrite",
         "EUREKA 0",
         "L2検索",
         "LAMIRA 0",
-        "L3/L4検索",
+        "L3検索（L3LKP）",
         "SKYTRAIN 0/1",
         "QUEUE",
         "前面ポート 13–24",
-        "EDC ×3",
+        "EDC / PHYS 3 instances",
         "4ポートごとのPHYS番号",
         "GARUDA 1",
-        "MAC / Linksec候補",
+        "MAC_0（Linksec未確定）",
         "VALKYRIE 2/3",
         "Rewrite",
         "EUREKA 1",
         "L2検索",
         "LAMIRA 1",
-        "L3/L4検索",
+        "L3検索（L3LKP）",
         "SKYTRAIN 2/3",
         "QUEUE",
         "SACRAMENTO 0",
@@ -229,20 +228,17 @@
       ],
       "quantitative_label_candidates": [
         "前面ポート 1–12",
-        "EDC ×3",
         "4ポートごとのPHYS番号",
         "前面ポート 13–24",
-        "EDC ×3",
         "4ポートごとのPHYS番号"
       ],
       "line_element_count": 12,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "6104da6fc37e1373a6aeb7e5b9bf3a5bbbf4937e3f11281c9d041e6baf46bd0a",
+      "sha256": "b3c21a971fe3e9a906f9c8f4633b74c1e0da717a43002df4f42b629be5c0b6e3",
       "review_status": "edited_against_repository",
-      "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。",
+      "review_note": "port-mapを信号経路と誤認しないよう線と説明を変更。 EDCをPHYS論理インスタンス表記に変更、L3LKPの確認範囲とMAC_0／Linksecを区別。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -262,7 +258,7 @@
         "ref335"
       ],
       "reference_status_from_metadata": {
-        "ref335": "not_checked"
+        "ref335": "accessible"
       },
       "viewbox": "0 0 760 108",
       "labels": [
@@ -283,7 +279,6 @@
       ],
       "line_element_count": 1,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
       "sha256": "a0d914bac8eb8d3dc5cd9b82f6a07d1c05648bd0f4f20551fb70328b3d2ebebd",
@@ -2878,7 +2873,7 @@
         "ref280"
       ],
       "reference_status_from_metadata": {
-        "ref278": "not_checked",
+        "ref278": "accessible",
         "ref279": "accessible",
         "ref280": "accessible"
       },
@@ -2922,12 +2917,12 @@
         "nexus"
       ],
       "title": "N9K-04　Cloud Scale H系：HBM搭載有無（図86）",
-      "caption": "H1・H2・H2Rの独立した比較列。帯域とスライス数、オンチップバッファと外部HBMは別指標であり、H2Rのみ深層バッファを追加する構成例。HBM容量の資料間表記差は共通技術章を参照。全Hシリーズのバッファ相互接続を示さない。  [278]",
+      "caption": "H1・H2・H2Rの独立した比較列。帯域とスライス数、オンチップバッファと外部HBMは別指標であり、H2Rのみ深層バッファを追加する構成例。H2RのHBMは4スライスに各最大2 GBを論理割当する。物理HBMチップ数ではない。HBM容量の資料間表記差は共通技術章を参照。全Hシリーズのバッファ相互接続を示さない。  [278]",
       "refs": [
         "ref278"
       ],
       "reference_status_from_metadata": {
-        "ref278": "not_checked"
+        "ref278": "accessible"
       },
       "viewbox": "0 0 760 180",
       "labels": [
@@ -2939,7 +2934,7 @@
         "12.8T / 4 slices",
         "40 MB",
         "80 MB",
-        "80 MB + 8G HBM"
+        "80 MB + 8 GB HBM"
       ],
       "quantitative_label_candidates": [
         "6.4T / 2 slices",
@@ -2947,16 +2942,15 @@
         "12.8T / 4 slices",
         "40 MB",
         "80 MB",
-        "80 MB + 8G HBM"
+        "80 MB + 8 GB HBM"
       ],
       "line_element_count": 0,
       "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata",
         "quantitative_labels_review_required"
       ],
-      "sha256": "11d9fbfb8a37ffdf53c9f09591ee99607d6350046c29ea9530125045e01bacc9",
+      "sha256": "d64531abbdf3fb44ac2da83e18b4eec5dd698e045498227bb37f54b2dc5baac5",
       "review_status": "edited_against_repository",
-      "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。",
+      "review_note": "全Hシリーズの全バッファに向かう18本の不要な線を撤去。 HBMの単位を8 GBに明確化、4 slices各最大2 GBの論理割当を追記。",
       "external_source_review": "not_checked",
       "visual_review": "not_checked",
       "quantitative_review": "verified_primary_source",
@@ -3304,7 +3298,7 @@
         "ref287"
       ],
       "reference_status_from_metadata": {
-        "ref278": "not_checked",
+        "ref278": "accessible",
         "ref283": "not_checked",
         "ref285": "not_checked",
         "ref286": "not_checked",
@@ -3322,9 +3316,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 3,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "6f74e3a8400f1c54697b1692f4077a2325c26a16607fccec17a83729047b7541",
       "review_status": "edited_against_repository",
       "review_note": "採用分類と設計継承を区別。",
