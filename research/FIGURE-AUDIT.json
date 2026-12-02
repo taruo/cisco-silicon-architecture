@@ -3,7 +3,7 @@
   "figure_count": 141,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 24,
+    "no_access_confirmed_reference_in_metadata": 19,
     "quantitative_labels_review_required": 65
   },
   "review_status": {
@@ -2146,7 +2146,7 @@
         "ref310"
       ],
       "reference_status_from_metadata": {
-        "ref309": "not_checked",
+        "ref309": "accessible",
         "ref310": "accessible"
       },
       "viewbox": "0 0 760 259",
@@ -2200,7 +2200,7 @@
         "ref310"
       ],
       "reference_status_from_metadata": {
-        "ref309": "not_checked",
+        "ref309": "accessible",
         "ref310": "accessible"
       },
       "viewbox": "0 0 760 259",
@@ -2251,7 +2251,7 @@
       ],
       "reference_status_from_metadata": {
         "ref310": "accessible",
-        "ref309": "not_checked",
+        "ref309": "accessible",
         "ref321": "accessible"
       },
       "viewbox": "0 0 760 335",
@@ -2825,7 +2825,7 @@
         "ref271"
       ],
       "reference_status_from_metadata": {
-        "ref270": "not_checked",
+        "ref270": "accessible",
         "ref271": "not_checked"
       },
       "viewbox": "0 0 760 265",
@@ -2839,9 +2839,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "db19ffebf9b73310fc5e5a318dcd7ce39a53c4c160a711ab2e3f9b3e57bbd233",
       "review_status": "edited_against_repository",
       "review_note": "一律の片方向パスを示す矢印先端を削除。",
@@ -3149,7 +3147,7 @@
         "ref322"
       ],
       "reference_status_from_metadata": {
-        "ref314": "not_checked",
+        "ref314": "accessible",
         "ref312": "accessible",
         "ref322": "not_checked"
       },
@@ -3510,7 +3508,7 @@
         "ref235"
       ],
       "reference_status_from_metadata": {
-        "ref235": "not_checked"
+        "ref235": "accessible"
       },
       "viewbox": "0 0 760 295",
       "labels": [
@@ -3524,9 +3522,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "dfebd8d210c86f72e6f5db95f977c42ef6551e5caf46c6c0a3d725da7c3d7b3b",
       "review_status": "edited_against_repository",
       "review_note": "機種・派生名の対応を明示。",
@@ -3551,7 +3547,7 @@
         "ref237"
       ],
       "reference_status_from_metadata": {
-        "ref235": "not_checked",
+        "ref235": "accessible",
         "ref237": "not_checked"
       },
       "viewbox": "0 0 760 295",
@@ -3566,9 +3562,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "20b0973162c05c59101aa81545abd6c57110d53a857dd4a7513d60e35d211da3",
       "review_status": "caption_reviewed_against_repository",
       "review_note": "MGF対応モジュール間L2通信とCPUポート・GE PHYの関係、1.25Gbps線路／1Gbps片方向ペイロード、非MGFモジュールPCIe省略の留保を確認。",
@@ -3592,7 +3586,7 @@
         "ref235"
       ],
       "reference_status_from_metadata": {
-        "ref235": "not_checked"
+        "ref235": "accessible"
       },
       "viewbox": "0 0 760 295",
       "labels": [
@@ -3607,9 +3601,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "5fb9918a822d7cb336afee00eab4e668a86cef052c8b9e0ccf9719b8a7531d21",
       "review_status": "edited_against_repository",
       "review_note": "DIMM/PVDM3/ISMと個別ASICの根拠未確認の接続線を除去。",
@@ -3675,7 +3667,7 @@
         "ref242"
       ],
       "reference_status_from_metadata": {
-        "ref241": "not_checked",
+        "ref241": "accessible",
         "ref242": "not_checked"
       },
       "viewbox": "0 0 760 295",
@@ -3690,9 +3682,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 6,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "e1fd898de3bbe3bd003190d8adc3aaccf2226e5b721f722f3569ad7ae1e6f06b",
       "review_status": "edited_against_repository",
       "review_note": "共有SoCの論理分離とShaper配置を明記。",
@@ -4054,7 +4044,7 @@
         "ref22"
       ],
       "reference_status_from_metadata": {
-        "ref221": "not_checked",
+        "ref221": "accessible",
         "ref22": "accessible"
       },
       "viewbox": "0 0 760 272",
@@ -6570,7 +6560,7 @@
       ],
       "reference_status_from_metadata": {
         "ref350": "accessible",
-        "ref358": "not_checked"
+        "ref358": "accessible"
       },
       "viewbox": "0 0 760 261",
       "labels": [
