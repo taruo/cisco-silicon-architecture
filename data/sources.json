@@ -12017,18 +12017,18 @@
   },
   {
     "id": "ref752",
-    "html": "<a href=\"https://www.slideshare.net/slideshow/iosxe-asr1k-isr4400/47466490\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Russia — Inside IOS XE architecture, ASR1K and ISR4400 (2015)</a> — 公開転載のslides 12–14, 19の抽出本文。MCP、Scooby、Marmot、HT-DP、CPP10/10+、Yoda/Luke、ESP世代。",
-    "url": "https://www.slideshare.net/slideshow/iosxe-asr1k-isr4400/47466490",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/switches/nexus-9000-series-switches/datasheet-listing.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Nexus 9000 Series Switches Data Sheets</a> — N9364C-H1 (LS6400H1) / N93400LD-H1 / N9332D-H2R (LS12800H2R) / N9364E-SG2X / N9324C-SE1U / S1HAL",
+    "url": "https://www.cisco.com/c/en/us/products/switches/nexus-9000-series-switches/datasheet-listing.html",
     "alias_of": null,
-    "publisher": "Cisco Russia / Oleg Tipisov",
-    "document_type": "conference_slides_external_mirror",
-    "publication_date": "2015-04-22",
+    "publisher": null,
+    "document_type": null,
+    "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-12-03",
-    "access_status": "accessible",
-    "reference_label": "Cisco Russia — Inside IOS XE architecture, ASR1K and ISR4400 (2015)",
-    "evidence_scope": "公開転載のslides 12–14, 19の抽出本文。MCP、Scooby、Marmot、HT-DP、CPP10/10+、Yoda/Luke、ESP世代。",
-    "locator": "slides 12–14, 19（公開転載HTML抽出本文、原PDF未取得。表紙Cisco Public、各スライドCisco Confidential表記あり）",
+    "verified_at": null,
+    "access_status": "not_checked",
+    "reference_label": "Cisco Nexus 9000 Series Switches Data Sheets",
+    "evidence_scope": "N9364C-H1 (LS6400H1) / N93400LD-H1 / N9332D-H2R (LS12800H2R) / N9364E-SG2X / N9324C-SE1U / S1HAL",
+    "locator": null,
     "updated_at": null
   },
   {
@@ -12333,6 +12333,22 @@
     "reference_label": "NIST CSRC ESV #E4: Cisco TRNG Core (CTC) on TAm 2.0",
     "evidence_scope": "TAm 2.0 上の SP 800-90B 物理乱数生成IPコア（Cisco TRNG Core）",
     "locator": null,
+    "updated_at": null
+  },
+  {
+    "id": "ref772",
+    "html": "<a href=\"https://www.slideshare.net/slideshow/iosxe-asr1k-isr4400/47466490\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Russia — Inside IOS XE architecture, ASR1K and ISR4400 (2015)</a> — 公開転載のslides 12–14, 19の抽出本文。MCP、Scooby、Marmot、HT-DP、CPP10/10+、Yoda/Luke、ESP世代。",
+    "url": "https://www.slideshare.net/slideshow/iosxe-asr1k-isr4400/47466490",
+    "alias_of": null,
+    "publisher": "Cisco Russia / Oleg Tipisov",
+    "document_type": "conference_slides_external_mirror",
+    "publication_date": "2015-04-22",
+    "archive_url": null,
+    "verified_at": "2026-12-03",
+    "access_status": "accessible",
+    "reference_label": "Cisco Russia — Inside IOS XE architecture, ASR1K and ISR4400 (2015)",
+    "evidence_scope": "公開転載のslides 12–14, 19の抽出本文。MCP、Scooby、Marmot、HT-DP、CPP10/10+、Yoda/Luke、ESP世代。",
+    "locator": "slides 12–14, 19（公開転載HTML抽出本文、原PDF未取得。表紙Cisco Public、各スライドCisco Confidential表記あり）",
     "updated_at": null
   }
 ]

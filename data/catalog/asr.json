@@ -33,7 +33,7 @@
       "classification": "第2世代QFP（CiscoのHX資料）",
       "deployment": "ASR1002-X、ESP100/200、ASR1001-HX/1002-HX",
       "description": "PPEとTMを統合。ESP100/200は2/4基、HXは1/2基。1001-HXは62 PPE×4＝248スレッド。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref230\">[230]</a> <a class=\"ref\" href=\"#ref50\">[50]</a> <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref230\">[230]</a> <a class=\"ref\" href=\"#ref50\">[50]</a> <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "other",
       "index_group": "enterprise",
       "caveat": false
@@ -45,7 +45,7 @@
       "classification": "QFP ASIC",
       "deployment": "ASR1001-X",
       "description": "Ciscoウェビナーで機種対応を確認。CPPDRVの割り込みログも存在。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref51\">[51]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref51\">[51]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "silicon",
       "index_group": "enterprise",
       "caveat": false
@@ -69,7 +69,7 @@
       "classification": "インターコネクトASIC",
       "deployment": "初期RP / ESP / SIP",
       "description": "ESIによるカード間転送、RPとのHT-DP接続。MIP100でもSCOOBY serial bridgeの診断名を確認。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref228\">[228]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref228\">[228]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "silicon",
       "index_group": "enterprise",
       "caveat": false
@@ -213,7 +213,7 @@
       "classification": "プラットフォーム開発名",
       "deployment": "ASR1000",
       "description": "Midrange Convergence Platform。7200/7300/10000の後継を意図した初期プロジェクト名。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
@@ -225,7 +225,7 @@
       "classification": "転送ASIC系列",
       "deployment": "ESP10 / ESP20",
       "description": "初期QFP系列。PPEとBQSからなる処理系。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref229\">[229]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref229\">[229]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "silicon",
       "index_group": "enterprise",
       "caveat": false
@@ -237,7 +237,7 @@
       "classification": "転送ASIC系列",
       "deployment": "ESP40",
       "description": "CPP10改良型。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "silicon",
       "index_group": "enterprise",
       "caveat": false
@@ -345,7 +345,7 @@
       "classification": "内部接続規格",
       "deployment": "RP / ESP / SIP",
       "description": "Enhanced SerDes Interconnect。初期11.5または23Gbps級、カード間データ転送。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref219\">[219]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref219\">[219]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "function",
       "index_group": "enterprise",
       "caveat": false
@@ -369,7 +369,7 @@
       "classification": "内部バス",
       "deployment": "SIP / SPA / ESP",
       "description": "SPA・集約回路などのパケット転送インターフェース。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref219\">[219]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref219\">[219]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "other",
       "index_group": "enterprise",
       "caveat": false
@@ -381,7 +381,7 @@
       "classification": "内部バス",
       "deployment": "RP / ESP / SIP",
       "description": "HyperTransport系のCPU側接続として構成図に記載。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "other",
       "index_group": "enterprise",
       "caveat": false
@@ -537,7 +537,7 @@
       "classification": "FRU / 転送基板",
       "deployment": "ASR1000",
       "description": "10Gbps。CPP10、リソース512MB、バッファ128MB。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
@@ -561,7 +561,7 @@
       "classification": "FRU / 転送基板",
       "deployment": "ASR1000",
       "description": "20Gbps。CPP10、リソース1GB、バッファ256MB。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
@@ -573,7 +573,7 @@
       "classification": "FRU / 転送基板",
       "deployment": "ASR1000",
       "description": "40Gbps。CPP10+。小パケット性能は帯域と単純比例しない。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
@@ -585,7 +585,7 @@
       "classification": "FRU / 転送基板",
       "deployment": "ASR1000",
       "description": "100Gbps、YODA×2、リソース4GB・バッファ1GB。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
@@ -597,7 +597,7 @@
       "classification": "FRU / 転送基板",
       "deployment": "ASR1000",
       "description": "200Gbps、YODA×4、リソース8GB・バッファ2GB。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a> <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
@@ -693,7 +693,7 @@
       "classification": "固定型ルータ",
       "deployment": "ASR1000",
       "description": "LUKE、2.5–20Gbps（ライセンス）。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref224\">[224]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref224\">[224]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
@@ -705,7 +705,7 @@
       "classification": "固定型ルータ",
       "deployment": "ASR1000",
       "description": "YODA、5–36Gbps（ライセンス）。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref224\">[224]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref220\">[220]</a> <a class=\"ref\" href=\"#ref224\">[224]</a> <a class=\"ref\" href=\"#ref772\">[772]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": false
