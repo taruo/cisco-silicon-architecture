@@ -2311,8 +2311,8 @@
         "ref3": "accessible",
         "ref190": "accessible",
         "ref191": "accessible",
-        "ref192": "not_checked",
-        "ref194": "not_checked",
+        "ref192": "accessible",
+        "ref194": "accessible",
         "ref193": "accessible"
       },
       "viewbox": "0 0 760 258",
@@ -2668,7 +2668,7 @@
       "reference_status_from_metadata": {
         "ref323": "not_checked",
         "ref324": "not_checked",
-        "ref194": "not_checked",
+        "ref194": "accessible",
         "ref326": "accessible"
       },
       "viewbox": "0 0 760 310",
