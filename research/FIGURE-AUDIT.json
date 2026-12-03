@@ -3540,7 +3540,7 @@
       ],
       "reference_status_from_metadata": {
         "ref235": "accessible",
-        "ref237": "not_checked"
+        "ref237": "accessible"
       },
       "viewbox": "0 0 760 295",
       "labels": [
@@ -3879,7 +3879,7 @@
       ],
       "reference_status_from_metadata": {
         "ref21": "accessible",
-        "ref229": "not_checked",
+        "ref229": "accessible",
         "ref230": "not_checked"
       },
       "viewbox": "0 0 760 280",

@@ -217,6 +217,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2590",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9164I Access Point（CW9164I）",
+      "classification": "Wi-Fi 6E Tri-band（2×2+4×4+4×4）アクセスポイント（Qualcomm IPQ8076搭載）",
+      "deployment": "Catalyst / Meraki クラウド管理切替対応 AP（内蔵無指向性アンテナ）",
+      "description": "公式データシート（ref833, 2026-09-01更新）に基づくWi-Fi 6E Tri-band（2.4GHz 2×2:2 / 5GHz 4×4:4 / 6GHz 4×4:4）アクセスポイント。2048 MB DRAM・1024 MB Flash、1× 100M/1G/2.5G mGig RJ-45、USB 2.0（4.5W）、BLE 5.1、CleanAir Pro専用スキャン無線を搭載。802.3bt UPOE / 802.3at PoE+ / 802.3af PoE（ステージング専用で全無線OFF）および54V DC入力に対応。CPU/SoCは17.12 Security Target（ref85）によりIPQ8076（ARMv8）を確認済み（全リビジョン共通性は留保）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref833\">[833]</a> <a class=\"ref\" href=\"#ref85\">[85]</a><div class=\"related\">搭載SoC・機能：<a href=\"#entry-0455\">IPQ8076</a> / <a href=\"#entry-0458\">CleanAir Pro</a></div>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
