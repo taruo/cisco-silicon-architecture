@@ -937,6 +937,18 @@
       "label": "ARM v7 800 MHz CPU",
       "kind": "cpu",
       "scope": "C1000 制御プレーンCPU"
+    },
+    {
+      "id": "n540x-6z6g-sys",
+      "label": "Cisco N540X-6Z6G-SYS",
+      "kind": "product_family",
+      "scope": "NCS 540 Small Density 1RU 6×10G+6×1G"
+    },
+    {
+      "id": "quad-a72-soc",
+      "label": "Quad A72 SoC 1.8GHz",
+      "kind": "cpu",
+      "scope": "N540X-6Z6G-SYS 制御プレーンCPU"
     }
   ],
   "relations": [
@@ -2727,6 +2739,22 @@
         "ref844"
       ],
       "note": "Cisco Catalyst 1000公式データシート（ref844）で全モデル共通のARM v7 800 MHz CPU搭載を明記"
+    },
+    {
+      "id": "relation-0109",
+      "subject": "n540x-6z6g-sys",
+      "predicate": "uses",
+      "object": "quad-a72-soc",
+      "role": "制御プレーンCPU（8GB DRAM / 16GB eMMC）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2598"
+      ],
+      "source_ids": [
+        "ref851"
+      ],
+      "note": "NCS 540 Small Density公式データシート（ref851 Table 1）でN540X-6Z6G-SYSのQuad A 72 SoC 1.8Ghz搭載を明記"
     }
   ]
 }

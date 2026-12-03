@@ -212,8 +212,8 @@
       "name": "Cisco Firepower 1000 Series（FPR-1010 / 1010E / 1120 / 1140 / 1150）",
       "classification": "Intel Atom C3000（Goldmont）SoC搭載デスクトップ/1RU NGFW",
       "deployment": "Cisco Firepower 1000 Series（FTD / ASA）",
-      "description": "公式データシート（ref840, 2023-10-23更新）およびNIST FIPS 140-3 #5069（ref841 pp.6-8）に基づくブランチ/SMB向けNGFW。FPR-1010はデスクトップ/壁掛型（1010Eはファンレス/拡張温度モデル）・8×1000BASE-T（2ポートPoE+ 802.3at対応）・Intel Atom C3558（Goldmont）・FTD FW+AVC 890 Mbps/IPS 900 Mbps/ASA 2 Gbps。1RUラック型の1120/1140/1150は8×RJ-45＋4×SFP（1150は2×SFP+2×10G SFP+）を搭載し、1120=Intel Atom C3858（FTD 2.3G/IPS 2.6G/ASA 4.5G）、1140=Intel Atom C3958（FTD 3.3G/IPS 3.5G/ASA 6G）、1150=Intel Atom C3958（FTD 5.3G/IPS 6.1G/ASA 7.5G）、共通で200 GBストレージ搭載。データシート非記載のDRAM容量およびQuickAssist暗号オフロード境界は留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref840\">[840]</a> <a class=\"ref\" href=\"#ref841\">[841]</a>",
+      "description": "公式データシート（ref840, 2023-10-23更新）・NIST FIPS 140-3 #5069（ref841 pp.6-8）・公式HW設置ガイド（ref846/ref847, 2026-08-12更新）に基づくブランチ/SMB向けNGFW。FPR-1010はデスクトップ/壁掛型ファンレス0 dBa・8×1000BASE-T（1010は150W AC＋ポート7–8 PoE+対応、1010Eは66W AC・PoE+非対応）・Intel Atom C3558（Goldmont）・8GB DRAM（非FRU）・200GB M.2 SATA SSD（非FRU）・FTD FW+AVC 890 Mbps/IPS 900 Mbps/ASA 2 Gbps。1RUラック型の1120/1140/1150は8×RJ-45＋4×SFP（1150はポート9/11が10G SFP+対応）、1120=Atom C3858＋16GB DDR4（FTD 2.3G/IPS 2.6G/ASA 4.5G）、1140=Atom C3958＋16GB DDR4（FTD 3.3G/IPS 3.5G/ASA 6G）、1150=Atom C3958＋32GB DDR4（FTD 5.3G/IPS 6.1G/ASA 7.5G）、共通で200GB 2.5インチSATA SSD（FRU FPR1K-RM-SSD200=）を搭載。QuickAssist暗号オフロード境界は留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref840\">[840]</a> <a class=\"ref\" href=\"#ref841\">[841]</a> <a class=\"ref\" href=\"#ref846\">[846]</a> <a class=\"ref\" href=\"#ref847\">[847]</a>",
       "index_category": "board",
       "index_group": "security",
       "caveat": true
@@ -224,8 +224,8 @@
       "name": "Cisco Firepower 2100 Series（FPR-2110 / 2120 / 2130 / 2140）",
       "classification": "Intel Xeon D-15xx（Broadwell）＋Octeon III暗号エンジン デュアルCPU 1RU NGFW",
       "deployment": "Cisco Firepower 2100 Series（FTD / ASA）",
-      "description": "公式データシート（ref842, 2025-04-04更新）およびNIST FIPS 140-3 #5035（ref843 pp.6-8）に基づく1RUエンタープライズ向けNGFW。データシートで「firewall, cryptographic, and threat inspectionを最適化するデュアルマルチコアCPUアーキテクチャ」と記載され、FIPS 140-3 #5035 Table 2で各モデルのIntel Xeon D（Broadwell）＋Octeon III Family Crypto Engine構成を確定（2110=Xeon D-1526、2120=D-1528、2130=D-1548、2140=D-1577；個別OCTEON III型番CN7230/7340/7350/7360はentry-0154〜0157参照）。固定12×1G RJ-45＋4×SFP（2130/2140は4×10G SFP+＋拡張NM 10G SFP+/1・10G FTW対応）、1×100GB/200GB SSD＋予備スロット、FTD FW+AVC+IPS 2.6/3.4/5.4/10.4 Gbps・IPsec Fastpath 0.95/1.2/1.9/3 Gbps（ASA 3/6/10/20 Gbps）。DRAM容量およびOcteon III〜Xeon D間バス境界は留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref842\">[842]</a> <a class=\"ref\" href=\"#ref843\">[843]</a> <a class=\"ref\" href=\"#ref81\">[81]</a><div class=\"related\">個別CPU/暗号：<a href=\"#entry-0154\">FP2110 (CN7230/D-1526)</a> / <a href=\"#entry-0155\">FP2120 (CN7340/D-1528)</a> / <a href=\"#entry-0156\">FP2130 (CN7350/D-1548)</a> / <a href=\"#entry-0157\">FP2140 (CN7360/D-1577)</a></div>",
+      "description": "公式データシート（ref842, 2025-04-04更新）・NIST FIPS 140-3 #5035（ref843 pp.6-8）・公式HW設置ガイド（ref848 表1）に基づく1RUエンタープライズ向けNGFW。L2/L3処理をCavium NPU、脅威検査をIntel x86 CPUで分担するデュアルマルチコア構成で、FIPS #5035 Table 2およびHW設置ガイド表1により、2110=Xeon D-1526（4C 1.8GHz・16GB DDR4）＋Cavium NPU（6C 1.2GHz・8GB RAM）、2120=Xeon D-1528（6C 1.9GHz・32GB DDR4）＋Cavium NPU（8C 1.2GHz・8GB RAM）、2130=Xeon D-1548（8C 2.0GHz・64GB DDR4）＋Cavium NPU（12C 1.2GHz・16GB RAM）、2140=Xeon D-1577（16C 1.3GHz・64GB DDR4）＋Cavium NPU（16C 1.8GHz・16GB RAM）、共通Flash 8GB（公称）を確定（個別OCTEON III型番CN7230/7340/7350/7360はentry-0154〜0157参照）。2110/2120は100GB SSDスロット×2（NMなし）、2130/2140は200GB SSDスロット×2＋拡張NMスロット×1。FTD FW+AVC+IPS 2.6/3.4/5.4/10.4 Gbps（ASA 3/6/10/20 Gbps）。Octeon III〜Xeon D間PCIe/DMA負荷分散境界は留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref842\">[842]</a> <a class=\"ref\" href=\"#ref843\">[843]</a> <a class=\"ref\" href=\"#ref848\">[848]</a> <a class=\"ref\" href=\"#ref81\">[81]</a><div class=\"related\">個別CPU/暗号：<a href=\"#entry-0154\">FP2110 (CN7230/D-1526)</a> / <a href=\"#entry-0155\">FP2120 (CN7340/D-1528)</a> / <a href=\"#entry-0156\">FP2130 (CN7350/D-1548)</a> / <a href=\"#entry-0157\">FP2140 (CN7360/D-1577)</a></div>",
       "index_category": "board",
       "index_group": "security",
       "caveat": true

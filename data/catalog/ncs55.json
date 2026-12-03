@@ -361,6 +361,18 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
+    },
+    {
+      "id": "entry-2598",
+      "evidence": "official",
+      "name": "Cisco NCS 540 Series Routers（Medium Density / Small Density）",
+      "classification": "I-Temp対応コンバージドアクセス・セルサイトルータ（IOS XR）",
+      "deployment": "N540-24Z8Q2C-SYS/-M / N540(X)-ACC-SYS / N540X-16Z4G8Q2C / N540X-12Z16G-SYS / N540-28Z4C-SYS / N540-12Z20G-SYS / N540X-16Z8Q2C-D、Small Density（N540X-6Z18G / 8Z16G / 4Z14G2Q / 6Z6G / N540-6Z14S / 6Z18G / 8Z12G）",
+      "description": "公式データシート2件（Medium Density ref850 2024-02-06更新 / Small Density ref851 2026-03-06更新）に基づくIOS XR搭載コンバージドアクセス/5Gセルサイトルータ群。Medium Density（1RU・奥行<300mm・全7機種群）は4コア1.5/1.6GHzまたは8コア1.7GHz x86 CPU、8/16/32GB DRAM、32/128GBストレージ、転送性能160 Mpps（12Z16G/12Z20G）または300 Mpps（24Z8Q2C/ACC/16Z4G8Q2C/28Z4C/16Z8Q2C）、SyncE・Class B/C PTP・内蔵GNSS（一部機種）を備える。Small Density（1RUまたは2.5RUファンレス・全7機種群）は4コア2GHz CPU（N540X-6Z6G-SYSのみQuad A72 SoC 1.8GHzと明記）、8GB DRAM、16GB eMMC、最大125 Mpps、G.8273.2 Class Cタイミング、SR-MPLS/SRv6対応。データシート上に転送ASIC（StrataDNX Qumran-AX/UX等）の具体型番記載はなく留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref850\">[850]</a> <a class=\"ref\" href=\"#ref851\">[851]</a>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }
