@@ -52,12 +52,12 @@
     },
     {
       "id": "entry-0205",
-      "evidence": "pending",
+      "evidence": "official",
       "name": "ASTRO",
       "classification": "ASIC・内部識別名",
       "deployment": "ASR1001-HXほか",
-      "description": "ROMMONとCSCuh76529で存在を確認。0.9V設定と最大1.0V要求の記載。ASRにおける正確な接続機能は未確定。",
-      "citations": "部分確認・未確定 <a class=\"ref\" href=\"#ref53\">[53]</a> <a class=\"ref\" href=\"#ref227\">[227]</a>",
+      "description": "ROMMONとCSCuh76529に加え、Cisco Live BRKARC-3603（pp.57-63）でASR1001-HX/ASR1002-HXのデータパス図（NIM/EPA/Interface → ASTRO → YODA → NP5）およびezman統計CLI（show platform hardware slot 0 ezman statistics / serdes statistics internal）でのASTRO経由を確認。物理ダイ型番・製造元は非公開留保。",
+      "citations": "公式・一次資料（物理ダイ未公開） <a class=\"ref\" href=\"#ref50\">[50]</a> <a class=\"ref\" href=\"#ref53\">[53]</a> <a class=\"ref\" href=\"#ref227\">[227]</a>",
       "index_category": "silicon",
       "index_group": "enterprise",
       "caveat": true

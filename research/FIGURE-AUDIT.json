@@ -3,7 +3,7 @@
   "figure_count": 143,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 7,
+    "no_access_confirmed_reference_in_metadata": 6,
     "quantitative_labels_review_required": 66
   },
   "review_status": {
@@ -347,7 +347,7 @@
       ],
       "reference_status_from_metadata": {
         "ref27": "not_checked",
-        "ref28": "not_checked",
+        "ref28": "accessible",
         "ref56": "accessible"
       },
       "viewbox": "0 0 760 256",
@@ -1219,7 +1219,7 @@
         "ref34"
       ],
       "reference_status_from_metadata": {
-        "ref34": "not_checked"
+        "ref34": "accessible"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -1236,9 +1236,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "cc641e9d1df619e0928cfd8ccb3c0b0253787695646877637e3b787cdb78f000",
       "review_status": "edited_against_repository",
       "review_note": "未確定のPinnacle→Superman/Tycho→Hyperion/Mistralの配線・処理順と読める矢印を削除。",
@@ -3796,7 +3794,7 @@
       "reference_status_from_metadata": {
         "ref21": "accessible",
         "ref22": "accessible",
-        "ref50": "not_checked"
+        "ref50": "accessible"
       },
       "viewbox": "0 0 760 341",
       "labels": [
@@ -4831,7 +4829,7 @@
       "reference_status_from_metadata": {
         "ref61": "accessible",
         "ref62": "accessible",
-        "ref63": "not_checked",
+        "ref63": "restricted",
         "ref64": "accessible"
       },
       "viewbox": "0 0 760 256",
@@ -4974,7 +4972,7 @@
         "ref77"
       ],
       "reference_status_from_metadata": {
-        "ref63": "not_checked",
+        "ref63": "restricted",
         "ref69": "accessible",
         "ref77": "accessible"
       },
@@ -5185,7 +5183,7 @@
         "ref65"
       ],
       "reference_status_from_metadata": {
-        "ref63": "not_checked",
+        "ref63": "restricted",
         "ref65": "accessible"
       },
       "viewbox": "0 0 760 256",
@@ -5365,7 +5363,7 @@
         "ref65"
       ],
       "reference_status_from_metadata": {
-        "ref63": "not_checked",
+        "ref63": "restricted",
         "ref65": "accessible"
       },
       "viewbox": "0 0 760 341",

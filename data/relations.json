@@ -721,6 +721,30 @@
       "label": "N9K-C9364D-GX2A",
       "kind": "product_pid",
       "scope": "Nexus 9300-GX2A 64×400G 2RUスイッチ"
+    },
+    {
+      "id": "n3550-t",
+      "label": "Nexus 3550-T",
+      "kind": "product_pid",
+      "scope": "48×25G SFP28 1RU 超低遅延プログラマブルスイッチ"
+    },
+    {
+      "id": "xilinx-vu35p",
+      "label": "Xilinx Virtex UltraScale+ VU35P",
+      "kind": "fpga",
+      "scope": "-3スピードグレード FPGA＋8GBオンボードHBM"
+    },
+    {
+      "id": "n3550-f",
+      "label": "Nexus 3550-F",
+      "kind": "product_pid",
+      "scope": "モジュラーL1マトリクス／プログラマブルL2スイッチ"
+    },
+    {
+      "id": "n35-f-ku115",
+      "label": "N35-F-KU115 (Kintex UltraScale KU115)",
+      "kind": "fpga",
+      "scope": "Nexus 3550-F 内部高密度FPGAモジュール"
     }
   ],
   "relations": [
@@ -2170,6 +2194,39 @@
         "ref800"
       ],
       "note": "BRKDCN-3939 pp.13, 29で9300-GX2AのLS25600GX2A搭載を明記"
+    },
+    {
+      "id": "relation-0089",
+      "subject": "n3550-t",
+      "predicate": "uses",
+      "object": "xilinx-vu35p",
+      "role": "全48×SFP28ポート直結メインFPGA（8GB HBM内蔵）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2570"
+      ],
+      "source_ids": [
+        "ref805"
+      ],
+      "note": "Nexus 3550-T公式データシート（ref805）で48ポート直結・VU35P -3・8GB HBMを明記"
+    },
+    {
+      "id": "relation-0090",
+      "subject": "n3550-f",
+      "predicate": "uses",
+      "object": "n35-f-ku115",
+      "role": "L2 Mux／カスタムアプリ用モジュラーFPGA（複数搭載可）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2571"
+      ],
+      "source_ids": [
+        "ref806",
+        "ref807"
+      ],
+      "note": "Nexus 3550-F公式データシート（ref806/807）でN35-F-KU115内部FPGAモジュール搭載を明記"
     }
   ]
 }

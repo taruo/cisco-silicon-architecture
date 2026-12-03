@@ -128,8 +128,8 @@
       "name": "N9K-C9364C-H1 / LS6400H1",
       "classification": "固定型スイッチ・Cloud Scale H1 ASIC",
       "deployment": "Nexus 9300-H1",
-      "description": "2RU・64×100G QSFP28（12.8 Tbps）。単一ダイ2スライス構成のCisco Cloud Scale LS6400H1を搭載（Silicon Oneではない）。40MBオンダイパケットバッファ（AFD/DPP/RoCEv2/ECN/PFC）、4コアCPU、末尾16ポート（49〜64）ワイヤレートMACsec対応。4コアCPUの個別ベンダー型番は非公開留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "description": "2RU・64×100G QSFP28（12.8 Tbps・2.5 bpps）。単一ダイ2スライス構成のCisco Cloud Scale LS6400H1を搭載（Silicon Oneではない）。40MBオンダイパケットバッファ（AFD/DPP/RoCEv2/ECN/PFC）、4コアCPU、32GBメモリ（64GB拡張可）、128GB SSD、1400W AC/2000W DC/HV電源、末尾16ポート（49〜64）ワイヤレートMACsec対応（ref808、2026-07-14更新）。4コアCPUの個別ベンダー型番は非公開留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref752\">[752]</a> <a class=\"ref\" href=\"#ref808\">[808]</a>",
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true
