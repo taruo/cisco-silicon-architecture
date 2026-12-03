@@ -5,6 +5,8 @@
 
 ## 次回着手
 
+**自動調査第17回（2026-12-03 JST）: E11未確認出典6件を実アクセス・本文照合（`ref10`/`ref19`の非公開`xgslb-v3.cisco.com`を`www.cisco.com`同一パスへ正規化、`ref26`/`ref30`/`ref32`/`ref54`とともに一次資料本文を直接確認し`accessible`・`verified_at: 2026-12-03`・`locator`補完）、`V04`（外部レビュー`R18`のmain CI成功確認・完了反映で`DONE`化、`T11`チェック済み`R07/R12/R15/R18`・残14件へ更新）、`entry-0220`（`ACE`、`ref26`/`ref54`照合でC8500-20X6C 4×QFP構成確認・`ACE`対応未確認のため`pending`維持）を実施。新規調査として`Cisco N9300-FX3 Series`（`ref789`・`entry-2560`）および`Cisco 8300 Series Secure Routers`（`ref790`・`entry-2561`）を追加し、新規課題`T32`・`T33`を登録。1,581記録・790出典（accessible 526 / not_checked 253 / redirected 6 / unavailable 3 / restricted 2）・143図・110識別子・83関係。DOPPLER A/B/C/FとT12 HOLDは維持。**
+
 **自動調査第16回（2026-12-03 JST）: E11未確認出典5件を実アクセス確認（`ref147/239/295/297`＝`accessible`・日付/locator補完、`ref366`＝HTTP 503で`unavailable`）、`T15`（FIPS #2341 `ref157` のDoppler世代境界確認・`DOPPLER A/B/C/F` 留保維持で`DONE`化）、`T17`/`T20`（`ref711` C9550・`ref777` 8200・`ref784` 8100の一次資料本文再照合と`verified_at`更新）を実施。新規調査として`C9610R / C9610-SUP-3（E100×4）/ SUP-3XL（K100×4）`（`ref787`・`entry-2558`・`relation-0082/0083`）および`Cisco Secure Firewall 1200 Series`（`ref788`・`entry-2559`）を追加し、新規課題`T30`・`T31`を登録。1,579記録・788出典（accessible 518 / not_checked 259 / redirected 6 / unavailable 3 / restricted 2）・143図・110識別子・83関係。DOPPLER A/B/C/FとT12 HOLDは維持。**
 
 **自動調査第15回（2026-12-03 JST・小規模）: T27をPARTIAL化（non-publicホスト5件ref25/271/328/391/437をwww.cisco.com同一パスへ訂正、HTTP 200確認、本文未照合）、T26をPARTIAL化（ref786本文再取得で102.4T表記・SGE2表記ゆれ確認）。新規出典・新規カタログ記録なし（G300/P200/8223は既収録のため新規調査は追加せず）。新規課題T28/T29登録。DOPPLER A/B/C/FとT12 HOLDは維持。**
@@ -97,7 +99,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T08 | P2 | TODO | 旧ルータ/IEの追加調査と独立章の必要性 |
 | T09 | P2 | PARTIAL | 構造化データの実体正規化・関係台帳の拡張、証拠と数量単位の維持 |
 | T10 | P2 | PARTIAL | 過去チャット・旧HTMLからの収録漏れ再照合。詳細は [RECOVERY-AUDIT.md](RECOVERY-AUDIT.md)。全履歴回収未完、JAX/TABOM等の回収済み記録を保持 |
-| T11 | P2 | PARTIAL | 外部レビューR01〜R18。詳細・個別状態・完了条件は [REVIEW-BACKLOG-20261130.md](REVIEW-BACKLOG-20261130.md) に委任。現時点のチェック済みはR07/R12/R15、残15件は未完（R18はCI確認待ちの記録） |
+| T11 | P2 | PARTIAL | 外部レビューR01〜R18。詳細・個別状態・完了条件は [REVIEW-BACKLOG-20261130.md](REVIEW-BACKLOG-20261130.md) に委任。現時点のチェック済みはR07/R12/R15/R18、残14件は未完 |
 | T12 | — | HOLD | MDS/UCS独立章。ユーザーの解除指示があるまで着手しない。既存関連記録は保持 |
 | T13 | P2 | PARTIAL | 2026-12-03 NIST CAVP検索で XGStub=AES 2057（Cisco「Cat4K ASIC Algorithm Implementation」2012-06-13、ref782）、Radian=AES 1589（Broadcom「Radian-MACSec10G/40G-AES」2011-03-08、登録者はCisco以外、ref783）を確認し entry-0488/0415/0505/0414/0138 に反映。#2116 p.18の対応付けに依存するため物理ダイ同一性は未確定。モード詳細・動作環境の個別証明ページ確認はT19へ |
 | T14 | P3 | PARTIAL | 2026-12-03再照合でref236 PDF（p.1-1 Cisco 2800 FIO ASIC-A、pp.1-11〜14で1800/1841にFIO表記なし）およびref313 PDF（pp.3–15, Table 3：X9636C-R/Q-R・Jericho・24GB GDDR5・VOQ・検索資源）の抽出本文を確認・更新済み。ref252はCloudflare JSチャレンジ（restricted）のため本文未検証。英語公式2800データシート探索、ref252実機ログ照合、ref313のCisco原本URL探索が残る |
@@ -118,6 +120,8 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T27 | P3 | PARTIAL | 2026-12-03（自動調査第15回）：ref25/271/328/391/437をwww.cisco.com同一パスへ訂正（5件ともcurl.exe -sILでHTTP 200、access_status=accessible、verified_at=2026-12-03）。ただし本文照合は未達でT28へ。ref437は旧team-development URLで2026-11-29にaccessible記録済だったが公開ホストへ統一。 元の課題：data/sources.jsonにnon-publicホスト（team-development.cisco.com）URLが残る5件（ref25/271/328/391/437、ref285は今回www.cisco.comへ訂正済み）。同一パスの公開URLがHTTP 200か確認し、本文照合の上でURL/html/access_statusを更新。応答のないホストを accessible にしない。パス不一致は削除せず alias/メモで保持
 | T30 | P2 | TODO | Cisco C9610R / C9610-SUP-3 / C9610-SUP-3XL（entry-2558, ref787）：Intel 2.0-GHz 8コアx86 CPUの個別発注SKU、外付けPHY/MACsec位置、C9610-LC-32CD / C9610-LC-40YL4CDの基板コードとC9600X/C9600系LCとのハードウェア差異、C9550（AMD DDR5）とC9610 SUP-3（Intel DDR4）の制御プレーン世代差の一次資料確認 |
 | T31 | P2 | TODO | Cisco Secure Firewall 1200 Series（entry-2559, ref788）：データシートは「efficient network processor」のみ記載。1210CE/1210CP/1220CX/1230/1240/1250に搭載されるARM SoC／NPUの物理型番・CPUコア数・DRAM容量・内蔵スイッチ/インライン暗号ブロックの境界を一次資料または実機情報で確定 |
+| T32 | P2 | TODO | Cisco N9300-FX3 Series（entry-2560, ref789）：データシート（Updated: 2026-10-09）は「Cloud Scale technology」「Single-slice forwarding engine」のみ記載。N93180YC-FX3 / N93108TC-FX3 / FX3P / N9348GC-FX3 / FX3PHに搭載されるCloud Scale ASIC具体世代コードおよび4コアx86 CPUの物理SKU、Table 5ファン表のN9K-C9348GC-FX3P表記ゆれ（FX3PH相当か）を一次資料・実機情報で確認 |
+| T33 | P2 | TODO | Cisco 8300 Series Secure Routers（entry-2561, ref790）：C8355-G2 / C8355-G2-MX / C8375-E-G2の中核SoC（SNP）について、データシート非記載の物理ベンダー・型番・CPUコア数・製造プロセス、およびC-SM-16P4M2X（UADP ASIC）搭載時と本体SoC間の内部接続帯域を一次資料で確認 |
 
 ## C. 検証残件
 
@@ -126,7 +130,7 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | V01 | P1 | TODO | WLC・名称監査・Security・SP・AP・PXF・アクセス・SP横断点検・EARL・QFP・Cloud Scale・XGS/DNX・Silicon One/UADP・その他シリコン/暗号・旧WANで未確認とされた検証結果を補う。対象コミットまたは最新版で build/validate/unittest/audit/build --check、個別CIログの確認。古い対象コミットの未実施検証は遡及して成功としない |
 | V02 | P2 | PARTIAL | PR #47統合、回帰42/42。公開46/46 HTTP200・SHA一致、代表操作5/5、印刷3章53頁生成・縮小目視・抽出・折りたたみ復元成功。実機Safari、代表画面全章横断目視、紙実物等は未検証 | [公開・印刷記録](PUBLIC-PRINT-20261202.md)・[診断記録](BROWSER-NAVIGATION-20261202.md) |
 | V03 | P2 | DONE | 最新機械棚卸し1523記録/751出典/141図、留保597、フラグ不一致候補0。技術的全件検証とは区別 | [監査JSON](EVIDENCE-INVENTORY-20261202.json) |
-| V04 | P2 | TODO | 既存レビュー R18 のCI確認・状態反映。T11の詳細台帳を更新 |
+| V04 | P2 | DONE | 2026-12-03確認：main CI（`build.yml`）の継続的成功を確認し、R18を完了へ更新（T11詳細台帳 [REVIEW-BACKLOG-20261130.md](REVIEW-BACKLOG-20261130.md) 反映済み） |
 
 ## 直近の作業履歴
 

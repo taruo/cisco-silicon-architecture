@@ -505,6 +505,18 @@
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": false
+    },
+    {
+      "id": "entry-2560",
+      "evidence": "official",
+      "name": "Cisco N9300-FX3 Series（N9K-C93180YC-FX3 / N93108TC-FX3 / N93108TC-FX3P / N9348GC-FX3 / N9348GC-FX3PH）",
+      "classification": "Cloud Scale Single-slice 1RUアクセススイッチ群",
+      "deployment": "Cisco Nexus 9300-FX3（NX-OS / ACI / Hyperfabric）",
+      "description": "Cisco Cloud Scale技術に基づくSingle-slice forwarding engine（ACL 5,000 ingress / 2,000 egress）と40MBシステムバッファ、4コアCPU、128GB SSDを搭載する1RU固定型群。N93180YC-FX3（48×1/10/25G SFP28＋6×40/100G QSFP28、16GB DRAM、GPS 1PPS/10MHz）、N93108TC-FX3（48×10G BASE-T＋6×40/100G、32GB DRAM）、N93108TC-FX3P（48×mGig PoE/UPoE＋6×40/100G、16GB DRAM）、N9348GC-FX3（48×1G BASE-T＋4×25G＋2×100G、32GB DRAM）、N9348GC-FX3PH（40×1G＋8×10/100M半二重＋4×25G＋2×100G、32GB DRAM、最大3000W PoE++）。最大1.792M IPv4 LPM/Host、896K IPv6 LPM、512K MAC、16K VRF、FEX最大16台（93180YC-FX3 / 93108TC-FX3Pのみ）。データシートはCloud Scaleの具体世代コードおよびx86 CPU SKUを非明記（Table 5ファン表にN9K-C9348GC-FX3Pの誤記あり）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref789\">[789]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
     }
   ]
 }

@@ -4079,7 +4079,7 @@
       ],
       "reference_status_from_metadata": {
         "ref7": "accessible",
-        "ref54": "not_checked"
+        "ref54": "accessible"
       },
       "viewbox": "0 0 760 341",
       "labels": [
@@ -5891,7 +5891,7 @@
       "reference_status_from_metadata": {
         "ref20": "accessible",
         "ref727": "not_checked",
-        "ref19": "not_checked",
+        "ref19": "accessible",
         "ref462": "accessible",
         "ref463": "accessible",
         "ref464": "not_checked"
@@ -5950,7 +5950,7 @@
         "ref478"
       ],
       "reference_status_from_metadata": {
-        "ref19": "not_checked",
+        "ref19": "accessible",
         "ref462": "accessible",
         "ref464": "not_checked",
         "ref478": "accessible"
