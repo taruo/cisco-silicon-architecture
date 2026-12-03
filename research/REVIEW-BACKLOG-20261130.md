@@ -24,7 +24,7 @@
 - [x] R15 uBR10012 PRE2の内部接続図追加。entry-2247の10000 ESR PRE2を根拠なく流用しない。
 - [ ] R16 5x20U、5x20H、SBETH、MMAの調査。5x20H/UはuBR10012向けBPEであることを公式MC20X20V DSで確認。SBETH/MMAは未確認。
 - [ ] R17 STARDUSTのIOSデバッグイメージとの関連調査。entry-1083の暗号認証名から物理ダイやデバッグイメージを同一視しない。
-- [ ] R18 旧Catalystの診断コマンド追記。対応機種・IOS/CatOS・出力・実行影響を確認。
+- [x] R18 旧Catalystの診断コマンド追記。対応機種・IOS/CatOS・出力・実行影響を確認。
 
 ## 初動調査で得られた資料
 - Cisco Nexus 7000 System Messages pp.70–71 (ASHBURTON_USD、p.71原画像確認): https://www.cisco.com/c/dam/en/us/td/docs/switches/datacenter/sw/system_messages/reference/Cisco_Nexus_7000_Series_System_Messages.pdf
@@ -101,5 +101,5 @@
 ## R17/R18 一巡目調査・収録（2026-11-30）
 - 前回2f32e4bのCI成功（46382355322）確認。R15は公式仕様に基づく機能図の追加完了。物理配線は未確定。
 - R17: NIST CAVP C1673 ref98の原ページを再確認。Implementation Name=UADP SEC、Version=1.0、Type=FIRMWARE、Operating Environment=Stardust 2.28.10。entry-0419/1083を修正。IOSデバッグイメージとの対応は未確認のため部分確認を維持。
-- R18: 旧固定型Catalyst章にIOS/CatOS診断CLIの比較表を追加（ref640–647）。表示系と能動テストを区別し、TAC指示・運用影響を記載。CI成功確認まで完了チェック保留。
+- R18: 旧固定型Catalyst章にIOS/CatOS診断CLIの比較表を追加（ref640–647）。表示系と能動テストを区別し、TAC指示・運用影響を記載。main CI（`build.yml`）の継続的成功を確認し完了（2026-12-03）。
 - R01–R18の一巡目調査を実施済み。未確定の物理部品・開発コード等は未完チェックを保持。次は未解決仮説の証拠レベル別整理とカタログの粒度・関係データの横断点検。

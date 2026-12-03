@@ -32,8 +32,8 @@
       "name": "ACE",
       "classification": "機種識別候補",
       "deployment": "C8500-20X6C",
-      "description": "QFP 3.0×4、896 PPE、3584スレッドは公式確認。ACEとの対応は未確認。",
-      "citations": "部分確認／未確定：構成のみ確認 <a href=\"#ref54\">[54]</a> ",
+      "description": "QFP 3.0×4、896 PPE、3584スレッドは公式ブログ（ref54）およびデータシート（ref26、Updated: 2026-10-09）でC8500-20X6Cの構成を確認済み。一方、両資料ともACEの記載はなく、ACEとの対応は未確認のまま留保。",
+      "citations": "部分確認／未確定：構成のみ確認 <a href=\"#ref54\">[54]</a> <a class=\"ref\" href=\"#ref26\">[26]</a>",
       "index_category": "other",
       "index_group": "enterprise",
       "caveat": true
@@ -154,6 +154,18 @@
       "deployment": "Cisco 8600 Series Secure Routers（IOS XE）",
       "description": "QFP 3.0搭載の3RU DC/エッジ向けセキュアルータ。20×1/10G SFP+＋6×40/100G QSFP28、64GB DRAM、480GB SSD、32GB eUSB bootflash、PQCレディ・ハードウェアMACsec統合。Silicon One Q200搭載のCisco 8608（IOS XR）とは別系統。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref757\">[757]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2561",
+      "evidence": "official",
+      "name": "Cisco 8300 Series Secure Routers（C8355-G2 / C8355-G2-MX / C8375-E-G2）",
+      "classification": "SNP/SoC統合 大規模ブランチ向け第2世代セキュアルータ",
+      "deployment": "Cisco 8300 Series Secure Routers（IOS XE 17.18.1a+ / Meraki MX）",
+      "description": "中央SoC統合設計（PQC readiness・AI/MLハードウェアアクセラレーション内蔵）を採用する1RU筐体群。C8375-E-G2（モジュラー：1×SM＋1×NIM＋1×PIM、2×10G SFP+＋4×2.5G mGig 2×UPoE+、DRAM 16GB/最大32GB、代表電力55W）とC8355-G2 / -MX（固定型：4×10G SFP+＋4×5G mGig UPoE+＋2×1G＋1×PIM、DRAM 16GB固定、代表電力45W）。両機種ともForwarding 38Gbps（512B）・IPsec 20Gbps（512B）・2M IPv4/IPv6経路・最大4,000 IPsecトンネル（IOS XE 26.2.1+）、SD-WAN 12Gbps（C8375-E-G2）/ 8.7Gbps（C8355-G2）、Threat Protection 7Gbps / 3.9Gbps（EMIX）。C-SM-16P4M2X（UADP ASIC搭載22ポートスイッチモジュール）に対応。データシートはSoC物理ベンダー/型番・CPUコア数を非明記。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref790\">[790]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
