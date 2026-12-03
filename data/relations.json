@@ -781,6 +781,30 @@
       "label": "Silicon One A100/L",
       "kind": "asic_family",
       "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
+    },
+    {
+      "id": "ie9300-series",
+      "label": "Catalyst IE9300",
+      "kind": "product_family",
+      "scope": "IE-9310 / IE-9320（28ポート1RU産業用スイッチ）"
+    },
+    {
+      "id": "uadp-family",
+      "label": "UADP",
+      "kind": "asic_family",
+      "scope": "Unified Access Data Plane（物理ダイ・リビジョン同一性を意味しない）"
+    },
+    {
+      "id": "ie3300-series",
+      "label": "Catalyst IE3300",
+      "kind": "product_family",
+      "scope": "IE-3300-8T2S / 8P2S / 8T2X / 8U2X"
+    },
+    {
+      "id": "iem-3300-modules",
+      "label": "IEM-3300",
+      "kind": "module_pid",
+      "scope": "IEM-3300-4MU/8T/8P/8S/16T/16P/6T2S/14T2S"
     }
   ],
   "relations": [
@@ -2311,6 +2335,40 @@
         "ref811"
       ],
       "note": "C9350公式データシート（ref811 Table 12）で1 or 2x A100/L搭載を明記"
+    },
+    {
+      "id": "relation-0094",
+      "subject": "ie9300-series",
+      "predicate": "uses",
+      "object": "uadp-family",
+      "role": "データプレーンASIC（UADPアーキテクチャ採用、物理リビジョン未特定）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2576"
+      ],
+      "source_ids": [
+        "ref816"
+      ],
+      "note": "Cisco IoTポートフォリオ資料（ref816 p.9）でCatalyst IE9300のUADP ASIC採用を明記。Dopplerリビジョンは留保"
+    },
+    {
+      "id": "relation-0095",
+      "subject": "ie3300-series",
+      "predicate": "supports",
+      "object": "iem-3300-modules",
+      "role": "DINレール拡張モジュール（最大26ポート、PoE拡張はPoE基本筐体のみ）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2579",
+        "entry-2577"
+      ],
+      "source_ids": [
+        "ref819",
+        "ref817"
+      ],
+      "note": "IE3300データシート（ref819 Table 3/5）でIEM-3300拡張8種を明記。IE-3400にも装着可だがSGT/SGACL非対応"
     }
   ]
 }
