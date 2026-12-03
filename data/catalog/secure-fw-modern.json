@@ -176,8 +176,20 @@
       "name": "Cisco Secure Firewall 1200 Series（1210CE / 1210CP / 1220CX / 1230 / 1240 / 1250）",
       "classification": "分散拠点向けネットワークプロセッサ／ARM SoC搭載ファイアウォール",
       "deployment": "Cisco Secure Firewall 1200 Series（FTD / ASA）",
-      "description": "コンパクトモデル1210CE/1210CP（FW 6.5 Gbps・TLS 1.0 Gbps・8×1GbE・1210CPは4×PoE最大120W）・1220CX（FW 9.0 Gbps・TLS 1.5 Gbps・8×1GbE+2×10G SFP+、480GB内蔵SSD）および1Uモデル1230/1240/1250（FW 13/18/24 Gbps・TLS 2.5/3.2/4.1 Gbps・1250は8×2.5GBASE-T+4×10G SFP+、960GB着脱式SSD）。FTD・ASA両対応でMulti-Instance非対応、Trustworthy Technologies（hardware root of trust）搭載。データシートは「efficient network processor」とのみ記載し、ARM SoC物理型番・CPUコア数・DRAM容量は非明記のため留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref788\">[788]</a> <a class=\"ref\" href=\"#ref597\">[597]</a>",
+      "description": "コンパクトモデル1210CE/1210CP（FW 6.5 Gbps・TLS 1.0 Gbps・8×1GbE・1210CPは4×PoE最大120W）・1220CX（FW 9.0 Gbps・TLS 1.5 Gbps・8×1GbE+2×10G SFP+、480GB NVMe）および1Uモデル1230/1240/1250（FW 13/18/24 Gbps・TLS 2.5/3.2/4.1 Gbps・1250は8×2.5GBASE-T+4×10G SFP+、960GB NVMe）。Cisco Live 2025 BRKSEC-2239（ref827 pp.16-25）により、1210CE/1210CP/1220CXは8 ARMコア・16GB RAM・480GB NVMe、1230/1240/1250は12〜16 ARMコア・16〜32GB DDR5 RAM・960GB NVMeを搭載し、SoC内蔵の暗号化/復号およびトラフィック処理アクセラレータを備えることを確認（物理ARM SoCベンダー/型番は未公開のため留保）。FTD・ASA両対応でMulti-Instance非対応、Trustworthy Technologies搭載。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref788\">[788]</a> <a class=\"ref\" href=\"#ref597\">[597]</a> <a class=\"ref\" href=\"#ref827\">[827]</a>",
+      "index_category": "board",
+      "index_group": "security",
+      "caveat": true
+    },
+    {
+      "id": "entry-2587",
+      "evidence": "official",
+      "name": "Cisco Secure Firewall 3100 Series（FPR-3105 / 3110 / 3120 / 3130 / 3140）",
+      "classification": "Datapath FPGA（Flow Offload / Crypto Engine）＋単一x86 CPU搭載 1RU NGFW",
+      "deployment": "Cisco Secure Firewall 3100 Series（FTD / ASA）",
+      "description": "1RUアプライアンスモード専用（仮想Supervisor・3110〜3140は最大8〜16ノードクラスタ・Multi-Instance最大3〜10対応）。公式データシート（ref829）およびBRKSEC-2239（ref827 pp.13-14）により、単一CPU 12〜32物理コア（HT時24〜64）・64〜256GB RAM・統合Datapath FPGA（Flow Offload & Crypto Engine）＋VPN暗号ハードウェアアクセラレータを搭載。固定I/Oは8×1G RJ-45＋8×10G SFP+（3105〜3120）または8×1/10/25G SFP28（3130〜3140）、1×拡張NMスロット（3130/3140は4×40G NM対応・FTW対応）、1×900GB SSD＋予備スロット、冗長400W AC/DC電源。FTD FW+AVC+IPS性能 10/17/21/38/45 Gbps、IPsec VPN Offload（FTD 7.2）11/13.5/33/39.4 Gbps（3105はNA）、ASA最大49 Gbps。モデル別物理Xeon SKUおよびFPGA/暗号チップ物理型番は非公開のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref829\">[829]</a> <a class=\"ref\" href=\"#ref827\">[827]</a> <a class=\"ref\" href=\"#ref592\">[592]</a><div class=\"related\">関連機能：<a href=\"#entry-2308\">Flow Offload Engine / Crypto Offload</a></div>",
       "index_category": "board",
       "index_group": "security",
       "caveat": true

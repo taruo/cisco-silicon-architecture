@@ -835,6 +835,30 @@
       "label": "IEM-3500",
       "kind": "module_pid",
       "scope": "IEM-3500拡張8種"
+    },
+    {
+      "id": "sf3100-series",
+      "label": "Secure Firewall 3100",
+      "kind": "product_family",
+      "scope": "FPR-3105 / 3110 / 3120 / 3130 / 3140"
+    },
+    {
+      "id": "flow-offload-engine",
+      "label": "Datapath FPGA (Flow Offload / Crypto Engine)",
+      "kind": "fpga",
+      "scope": "Secure Firewall 3100 Datapath FPGA"
+    },
+    {
+      "id": "cw9166-series",
+      "label": "Catalyst 9166 (CW9166I / CW9166D1)",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6E Tri-band 4x4:4 AP"
+    },
+    {
+      "id": "ipq8076",
+      "label": "Qualcomm IPQ8076",
+      "kind": "cpu",
+      "scope": "Wi-Fi 6E ARMv8 SoC"
     }
   ],
   "relations": [
@@ -2449,6 +2473,43 @@
         "ref821"
       ],
       "note": "IE3500データシート（ref821）でIEM-3500拡張8種を明記"
+    },
+    {
+      "id": "relation-0099",
+      "subject": "sf3100-series",
+      "predicate": "uses",
+      "object": "flow-offload-engine",
+      "role": "統合Datapath FPGA（Flow Offload & Crypto Engine）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2587",
+        "entry-2308"
+      ],
+      "source_ids": [
+        "ref827",
+        "ref829",
+        "ref592"
+      ],
+      "note": "BRKSEC-2239（ref827 pp.13-14）でIntegrated Datapath FPGA w/Flow Offload and Crypto Engineを明記"
+    },
+    {
+      "id": "relation-0100",
+      "subject": "cw9166-series",
+      "predicate": "uses",
+      "object": "ipq8076",
+      "role": "Wi-Fi 6E制御SoC（ARMv8）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2588",
+        "entry-0455"
+      ],
+      "source_ids": [
+        "ref830",
+        "ref85"
+      ],
+      "note": "Cisco 17.12 ST（ref85 p.19）でCW9166のCPU IPQ8076 ARMv8を明記"
     }
   ]
 }
