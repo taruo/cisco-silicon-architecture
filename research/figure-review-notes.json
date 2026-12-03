@@ -6,7 +6,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref129/130 表6・製品構成、ref718 PDF p.25原画像で24GE/2×10GEを照合。NILE別ポート割当はref127/128の第三者報告であり、原典配線は未確認。",
-    "sha256": "035ec460c4fd42a8cdfb6730b68358633da0b629c8744f3f748a9338c5a6bb7d"
+    "sha256": "05dc46519e95fc74fb89001568a256276d7053ad7f42fe43df3706744a442dd3"
   },
   "fig-35": {
     "review_status": "edited_against_repository",
@@ -39,7 +39,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "fa9278f1ee3c7bb74b6a963a99f2d687d5e018676c15309c88f3d62dbfaa3a62"
+    "sha256": "96841a8d33203607cf63a5884ac7c03dc07f31ae536c5051eb591ac08ae5fa8a"
   },
   "fig-05": {
     "review_status": "caption_reviewed_against_repository",
@@ -81,7 +81,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "37442289344dae2746700da6f9fd1aade0dd1157573a6501bb63dd767aa32a28"
+    "sha256": "7cb9e3cfae5d79ac91ad490d3ed10dd797d58d28a2da35c89ab98621981c4fff"
   },
   "fig-cross-106": {
     "review_status": "edited_against_repository",
@@ -133,7 +133,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref203 Cisco Doc45640転載PDF pp.2–3の原画像でASTRO 8×10/100・1G backplane、NiceR 4GE、LEMANS 8×10/100/1000を確認。管理トラフィックもSERDESを共有。Cisco旧URLは製品TechNotes一覧にリダイレクト。",
-    "sha256": "77b3ecdb66d1b8864a8763599c2fc74230a63d03946cf5a407ffb705d6e6f2d9"
+    "sha256": "8740b06099985839b5592bf6fe49b2c2e0ef35acc3559b0c02d9b36f37e3bfdd"
   },
   "fig-63": {
     "review_status": "edited_against_repository",
@@ -207,7 +207,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "9810cbc71b771eee6b4e22d86881aea2a42865ea2cc90cfd2c7c78f6c6ebaaf8"
+    "sha256": "7a7104afc486a3620e1de877b7b148bdda35804643a8716be2d24d293789b53c"
   },
   "fig-history-dune": {
     "review_status": "edited_against_repository",
@@ -215,7 +215,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "ff2435ca3df54d99f3da6f94d721f86c9598da636109fb4c2c8d0ba79645121c"
+    "sha256": "cb67c0fbbe3275c2d7f711444ab061d040ba10885fd7ef21de44a83530ecbe5a"
   },
   "fig-nexus-80": {
     "review_status": "edited_against_repository",
@@ -233,7 +233,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref310 slide 64原画像、slide 63抽出テキストで3×6MB=18MBの出力バッファと各16ポート。Buffer 0=9–12/21–24/33–36/45–48、1=5–8/17–20/29–32/41–44、2=1–4/13–16/25–28/37–40。ref309解析失敗。",
-    "sha256": "9fd7fc29e49369137cdf08a1be2478c6f603f8171bb0b8c085486b3f3d86345e"
+    "sha256": "136b13ae121bddce1451f0f366d4155ab0659754f38c8303d1e2e04bb8ee1775"
   },
   "fig-nexus-105": {
     "review_status": "edited_against_repository",
@@ -258,7 +258,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "b311a4a684379b5cb8474ef8159aeec171c53ee54bc16afa97c4763a33ecbbd4"
+    "sha256": "617577833cecc56904e8e4dd1a267be38ba59ee47295aa95e4dbd94dd59495e7"
   },
   "fig-isr-71": {
     "review_status": "edited_against_repository",
@@ -266,7 +266,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "dfebd8d210c86f72e6f5db95f977c42ef6551e5caf46c6c0a3d725da7c3d7b3b"
+    "sha256": "2b4f0113896b81614fbcc601da3cb5a3e07ee7734348de953135fa7f42c74444"
   },
   "fig-isr-74": {
     "review_status": "edited_against_repository",
@@ -282,7 +282,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "e1fd898de3bbe3bd003190d8adc3aaccf2226e5b721f722f3569ad7ae1e6f06b"
+    "sha256": "575a5a0fefb58f81836ffc38078cd4b471b63872dbba44a9e9c2257374e9dedc"
   },
   "fig-isr-76": {
     "review_status": "edited_against_repository",
@@ -290,7 +290,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "41451e797bd2ef8c02a76f2530433d830651e0b34a7b3f9f1d8ab875773d25f4"
+    "sha256": "1316c0e19751a6632aee380e78f6330e282df08bca2a1a547d344d2246e1015b"
   },
   "fig-40": {
     "review_status": "edited_against_repository",
@@ -323,7 +323,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref219原PDFは10.9MB制限で取得失敗。同名Cisco資料のdevice.report転載抽出 slide 19/20で入力128MB、出力8MB、IOCP SC854x、MARMOT分類・スケジューラ確認。Cisco SIP hardware guideのSIP40節で40Gbps aggregate、4 HH/2 FH/2 HH+1 FH、最大96ポート確認。SIP40以外・個別配線・元PDF画像未確認。",
-    "sha256": "6458eab0b2dbf6049a91040bfc347bd70c365289653cb16a6a3b8ab446734dc3"
+    "sha256": "f86417345f587ef1ab879dbe575be45e42bb9517a04e046abe7670913db629bc"
   },
   "fig-asr-69": {
     "review_status": "edited_against_repository",
@@ -364,7 +364,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "f555b5398cbd08e3d6356b157a42b2d4328291e91ee203ed43d605ade5cd00ca"
+    "sha256": "9f4b7e618a6fc5a2fa0539a0206c4b10bd9aa66b33c42b0de4bc6e62eb7496eb"
   },
   "fig-12": {
     "review_status": "edited_against_repository",
@@ -388,7 +388,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "d2fc5785ff9c9a976570865a052514b954eb3a1910422f98a34f80d7631e2918"
+    "sha256": "c4b35037431857fa74725fd51eec50b11772fb10d632585d43b0ab9731641194"
   },
   "fig-55": {
     "review_status": "edited_against_repository",
@@ -440,7 +440,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "Cisco公式Aironet 1700/2700/3700 Deployment Guide（2014-10）p.2原画像で4×4:3、80MHz最大1.3Gbps、Enterprise Mobility 8.5設計ガイドの3700節で2.4/5GHzデュアルバンドを確認。DeviWiki AIR-CAP3702E-A-K9（VID V01、A0、IOS 15.3(3)JA1の転載実機ログ）でRadio0=8764/Q2、Radio1=8864/Q5、PowerPC 800MHz、第三者部品欄P1020を確認。ref100/101 NIST Hardware Versionsは3702と88W8764Cの認証対応を支持するが8864の物理型番や全BOMを証明しない。従来未特定のログ参照先を発見、公開図の出典追加は未実施。",
-    "sha256": "978f646b040dd156b38fb5072869cb56026c717d4a7215fac82ec2c806791c65"
+    "sha256": "50497e308069ecde1ce7ceee1ff72206393a670d86f64e9acc7f6028fbcc16eb"
   },
   "fig-28": {
     "review_status": "edited_against_repository",
@@ -457,7 +457,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "891cee818ba5256e5e88178963464b63086d18fcf088f5308a492c26375bfaca"
+    "sha256": "e03292f9e75533d51fa4c6b92d8d829fe7f444945d60269e1f9633f0135d71a6"
   },
   "fig-30": {
     "review_status": "edited_against_repository",
@@ -482,7 +482,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "Cisco MR Seriesデータシートp.2基板写真とp.6比較表の原画像で2.4GHz/5GHzクライアント無線、専用デュアルバンドWIDS/WIPS、BLE、1GbE/PoE、2×2:2を確認。ref117 Linux DTSのEspresso/BCM53016 compatibleと128MiB、追加パッチ2020-08-22の実機記録でBCM53016A1 1GHz 2core、BCM43520 2基（an+ac/bgn各2×2:2）、BCM43428 abgn 1×1:1、BCM20732 BLE、128MiB NANDを照合。DTS単体には全チップ型番が明記されない。パッチは実機調査であり公式BOMではない。MR32単独データシートPDF取得タイムアウト、公式MRシリーズ資料で代替。",
-    "sha256": "f9d96ac2ce65c44f017469a475f80a0f7bfe5d7eb5e9ed26674e46ea6123b462"
+    "sha256": "f3a3eab2d82e5a7421ffe1e985ae662e594ddbde2eaf707a6c4fc993a9718ae5"
   },
   "fig-33": {
     "review_status": "edited_against_repository",
@@ -498,7 +498,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "0499c6046c181485c25509d3b7ae479aa14367142a6de67af0c3bc290771bc55"
+    "sha256": "0f183531cf6f83d86efbefee916dcdde43a3ce29ecf09ee7ebf03283a9779475"
   },
   "fig-history-spinin": {
     "review_status": "edited_against_repository",
@@ -506,7 +506,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "e677412843af770301cd866f4201f6d97f4b26633b8c415b7b36974dba4bb1f8"
+    "sha256": "6114690681ae0a033b516deec447ad5b6f3e20031458767662739d903af35b24"
   },
   "fig-cross-107": {
     "review_status": "edited_against_repository",
@@ -532,7 +532,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref120 slide 52/53原画像。比較設計48×GE＋4×10GE、STRIDER×4＋MADMAX×1→S88G×1、90→25W。ASIC名中の88Gは名称だがキャプションの実数も照合。",
-    "sha256": "d16590957a5ec10845f19f35a715e2e03b7e3983b13ef459426b51508bcc6a47"
+    "sha256": "91805b0b57f7cdcc19f4fdec920c1f2970b0ab93be54223364c2bcd3da8f6dbb"
   },
   "fig-06": {
     "review_status": "edited_against_repository",
@@ -602,7 +602,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref620 Table 2-40/50で4×12GE、2×20Gbps、1.2:1。SFP型channel 1/2=偶数/奇数、GE-TX型=25–48/1–24。ROHINI4/JANUS2/SSA2はref35公開実機ログ、ref148コミュニティ報告で確認。物理ダイ数の独立確認は未実施。",
-    "sha256": "30ec7e5654fdcb76e67c6388e70a3a683cac8187904789a1b0a583844a641bb1"
+    "sha256": "03653c6a9ae28ab4925539db1fb40c2731645920147575d4035230bcb17a79fa"
   },
   "fig-48": {
     "review_status": "edited_against_repository",
@@ -671,7 +671,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref508 Cisco G300 Data Sheet (2026-02-10) Product overview、Table 1、Featuresで102.4Tbps full-duplex SA、512×224Gbps LR SerDes、512 MAC、最大1.6TbE、共有オンダイバッファ、低遅延programmable processor＋複雑フローのRTC柔軟性を確認。ref510 P200 Data Sheet (2025-10-08) Product overview、Table 1、Features、Traffic management、Network processorでSA 51.2Tbps/LC 25.6Tbps full-duplex、512×112G SerDes、最大800GbE、共有オンダイ＋パッケージ内外部バッファ、分散RTCを確認。公称Ethernet容量とSerDes信号レートの単純合計を区別。G300の外部バッファは資料未記載、容量・メモリ種類・物理ダイ数は未確認。G300/P200を排他的なpipeline/RTCとして分類しない。",
-    "sha256": "45d95b6d07cede6e3a63fc20f1b39c95895e69ea4d717aee7dbe5e9bfdc59b95"
+    "sha256": "9c78f1876624f8b1c4327859bcf854af70a8c43885cd751b6d005eb3eb6fe819"
   },
   "fig-cat9k-118": {
     "review_status": "caption_reviewed_against_repository",
@@ -730,7 +730,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "59d49b39d74adb8225e68d947f577f456d57b972a4a67ed9179d2a3ab41eaeae"
+    "sha256": "3c6d716a4168503b31a119d37726ca0a5bb7807fac21e6f36282a1ac52958b4c"
   },
   "fig-nexus-97": {
     "review_status": "edited_against_repository",
@@ -739,7 +739,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref310 slide 18/57原画像でChimay/Leffe共用、Haggan Trident3 32×QSFP28＋2×10G SFP(MC)、Boddington Tofino 48×10/25G＋6×40/100G QSFP、BearValley×3。基板識別とASIC名を区別。",
-    "sha256": "cb2213650741c50131ba0798901a3c600b6cbd609e385f8bf6a2e5e4b81f5b8f"
+    "sha256": "3181d51462f0c9d40cad15fff7d103c187321f929419bfadfc1686cd9d1f32b1"
   },
   "fig-nexus-98": {
     "review_status": "edited_against_repository",
@@ -765,7 +765,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "5ff4ffb232d8b361936086326e667513aaaf6327f23b3de0249c300255fd34ca"
+    "sha256": "7ba6c3dc44db31e9ffa0683f5fcedfe21cf03a569a1975fd6cf18505e454e0a0"
   },
   "fig-nexus-81": {
     "review_status": "edited_against_repository",
@@ -782,7 +782,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref276 2013 slide 35–38抽出テキストでM1 80G、M2 240G、F2/F2e 480G、Fab1 46G×5、Fab2 110G×5確認。slide 37/38画像取得はタイムアウト。7004はFMなし。",
-    "sha256": "8090348ba1edbfc7d27dba0856a3f66e65a6894a7ef22a8b4f7d56733c2649c7"
+    "sha256": "6fa54fb770119419b6ea5e39f57426a604cdc01a223ec239d7ee5a366ccaff36"
   },
   "fig-nexus-88": {
     "review_status": "edited_against_repository",
@@ -800,7 +800,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref288 Interface Allocation, Tables 8/10/14でF312FQ 6×2×40G、F312CK 12×1×100G、F348XP 6×8×10G確認。全revisionの物理パッケージ数の独立検証は残る。",
-    "sha256": "b343ec9cf60d673ac4c157d64ce12bf09fd02110f3368d2c63f9560399922969"
+    "sha256": "569b853c31a3db885cb28d0dca0ab92db315e64d240768507c0b7e1e01b54f48"
   },
   "fig-nexus-90": {
     "review_status": "edited_against_repository",
@@ -817,7 +817,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "e6755162da4baf3c19e190552cf5d0a25a74c5980621a8164c701428faef7a65"
+    "sha256": "2768b34e8a91e3495806b29772d4b9ee68c2fd2c149c0f7a127fef9a39920b4b"
   },
   "fig-nexus-104": {
     "review_status": "edited_against_repository",
@@ -851,7 +851,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref278 Table 2、ASIC Overview、On-die Packet BufferおよびHBM Packet Buffer本文でH1 6.4Tbps/2 slices/40MB、H2/H2R 12.8Tbps/4 slices/80MB、H2Rのみ8GB HBMを照合。N9332D-H2Rデータシートの25.6Tbpsは32×400Gの送受信合算に相当。旧資料の容量表記差・物理HBM構成は別件。",
-    "sha256": "d64531abbdf3fb44ac2da83e18b4eec5dd698e045498227bb37f54b2dc5baac5"
+    "sha256": "af073724dd76075089dfc5da369e973af21f200485aa13195a6a0ef27840a19d"
   },
   "fig-nexus-85": {
     "review_status": "caption_reviewed_against_repository",
@@ -867,7 +867,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "fd7aaef6d7f16a79de1ff69b8d1f75d6ff3d97e20657f49e9617a89660686501",
+    "sha256": "42590c8189ecdf3dd6e85d25ba4662a0eed0e733e47f2838ff4dd30f36c1ac5c",
     "quantitative_note": "ref281 N9K-X9716D-GX Line Card節、Fig.20/21前後の本文で16×400G、LS6400GX×2、MACsec ASIC×8、各ASICの前面8・内部8ポート、FM-G×4で6.4Tbps/LCを確認。公式LCデータシートは12.8Tbpsを掲示（16×400Gの送受信合算に相当）。MACsec ASIC物理型番・個別配線・暗号性能は未確認。"
   },
   "fig-nexus-93": {
@@ -893,7 +893,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
-    "sha256": "f80bc479b36c3752f978fca2e9d07da06142cd2abeed18986fbee596371e58c3",
+    "sha256": "5cb19fc1494879e5121b3ae11940bb8295f73d8fbd03e23524f72904bae67aa0",
     "quantitative_note": "ref307 On-die Packet Buffer、HBM Packet Buffer本文でH2R 4 slices、80MBオンチップ、8GB HBM、各slice最大2GB、HBM静的閾値・オンチップ動的alphaを確認。物理HBM個数やパッケージ構成は未確認。"
   },
   "fig-nexus-87": {
@@ -902,7 +902,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "6f74e3a8400f1c54697b1692f4077a2325c26a16607fccec17a83729047b7541"
+    "sha256": "2facdf1eda246a75d0da4637ea74b14ee908002bf03a7f086046bee46eac6765"
   },
   "fig-nexus-94": {
     "review_status": "edited_against_repository",
@@ -934,7 +934,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "a675e85bd744eb16ecf0de3e8c675042a88e1cb6e743985c4b3b56a54e405591"
+    "sha256": "acda256dbc5e3c7b5a44ce7b137d30f93ef905bbb5c0c741be49284374dbfa1a"
   },
   "fig-isr-72": {
     "review_status": "caption_reviewed_against_repository",
@@ -976,7 +976,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref15/648 Cisco Community技術記事（NP1 and NP2; NP3; Control Point）で各NP1/2の3×1GbE・合計6GbE、既存セッション検索・NAT/TCP検査とNP3新規セッション/ACL、CP選択処理を確認。ref588は6Gbps EtherChannelと単一フローの制約を説明。Cisco公式Server Farm Security v2.1設計ガイドのFWSM節で単体5.5Gbps公称転送を照合。各NPのリンク内訳はCommunity技術記事によるもので、公式ハードウェア配線図による独立確認は未実施。旧公式仕様ページの取得タイムアウト。ref36/37の物理ASIC同定は本監査の範囲外。",
-    "sha256": "fdcf40540edf2d66451eb08e9b66414650c84c2d3d9edc0cdcc626ae588a6aad"
+    "sha256": "a4de3120f99f3a5e88bc4328eadbb38142b5b9ad6687de72bb94125ac234d820"
   },
   "fig-24": {
     "review_status": "edited_against_repository",
@@ -1002,7 +1002,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref462 BRKEWN-3013 2019 slide 17/27付近の転載テキストとCisco Live BRKEWN-3628 2023 PDF p.12原画像でNP5c、10G PHY、SFP+×4/×8、Astro、Single/Dual QFP、別暗号チップ、バッファ・CPU制御接続を確認。公式Deployment Guideと9800-40データシートで内蔵10GE/1GE 4/8を確認。QFP complex数は物理ダイ・パッケージ数ではない。9800-80拡張ポートを除く。ref463 PDFは50.1MB制限で原画像取得失敗、別Cisco Live原画像で代替。",
-    "sha256": "464d9f961019163c70638af02c370cf17ff8ab5ec755d2642936b36bb76e5615"
+    "sha256": "09b9e637b3b9d12416b0fd978bd22300f53bee1baa0c4795acb174c7cb0a8461"
   },
   "fig-wlc-9800-cpdp": {
     "review_status": "edited_against_repository",
@@ -1010,7 +1010,7 @@
     "external_source_review": "not_checked",
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
-    "sha256": "e592d6fa3a232979f31e64575aa5e2dc6f754debf411b87e2325e3d04ea5fad9"
+    "sha256": "49ce869b467e6db9e4e1447026478d4c05528f1fa57f0af8fbe7c5ec1fd93914"
   },
   "fig-router10000-pxf": {
     "review_status": "edited_against_repository",
@@ -1019,7 +1019,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref537/538 Cisco障害解析文書転載テキストのPRE1/2 FP節でBackplane Interface ASIC各1、PXF 2/4基。ref634 pp.2,4,5,10原画像でESR-PRE2 RM7000 500 MHz、RP ECC DRAM 1 GB、128 MB/column、総1 GB（8列は除算）、packet buffer 256 MB、uBR10012 WAN 6.4G・RF slot 3.2G full duplexを確認。ESRスロット仕様ではない。",
-    "sha256": "51daee5c9ecf03567384e0b319ef6a0f1cd844e52bb4368b57e3551d1ed80c76"
+    "sha256": "4cec60fb71d1e112b1703ce5ff54d6c11358e48b26f73390a084686a371ae683"
   },
   "fig-gsr-engine2": {
     "review_status": "edited_against_repository",
@@ -1061,7 +1061,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref599 slide 76/78/81原画像でPAT×2・INBAR×4、PAT 200 Gbps、400G 2 active slices / 200G 1 active sliceを確認。SerDes合算とは別。",
-    "sha256": "7c0ac0a27f603a81ade8edc3304f6f5e5cf4b44277909e8e349963ef0e295e0a"
+    "sha256": "13c631f741c36a2128a1c13a56a034b0f62f4c68b1d6d8b0202eea99012d6412"
   },
   "fig-08": {
     "review_status": "edited_against_repository",
@@ -1088,7 +1088,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref719 p.2原画像でASR920装置総バッファ12 MB、1GE/10GEデフォルトqueue buffer 48/120 KBを確認。ref134のCYLON内部構成は第三者報告。全CYLON製品のASIC単体容量ではない。",
-    "sha256": "bd44367fe51011c120ecb7f12b93e177fd907999646020404b4548db3506be2c"
+    "sha256": "251ce93a7cfc47bcf9ecc5dca8c0c5eba62df133ad6ae6810bc2240a1bd1d654"
   },
   "fig-13": {
     "review_status": "edited_against_repository",
@@ -1199,7 +1199,7 @@
     "visual_review": "not_checked",
     "quantitative_review": "verified_primary_source",
     "quantitative_note": "ref767/768/769/776/779/780で7nm Meru/Greylock、5nm Jannu(1.2T/140Gbaud, NCS 1014 CIM 8 4枚4.8Tbps)、4nm Delphi(131Gbaud/DP04QSDD-ULH-A1 118Gbaud >3,000km/24W)、3nm Kibo(1.6T 8×200G)、DP08(>+1dBm/120km/>1,000km)、L800G LPOを照合。",
-    "sha256": "c91a7b9ec6ec3b6adca9dbb7508ca89b9f5de781abc68f3ba3ebcd86eb8e2e87"
+    "sha256": "34c52ed505bb517859987ed9cb1f7ddd8fb7a40ef8f2890d6688e89f25dbfb19"
   },
   "fig-board-peripherals": {
     "review_status": "edited_against_repository",
@@ -1208,6 +1208,6 @@
     "visual_review": "not_checked",
     "quantitative_review": "not_checked",
     "quantitative_note": "",
-    "sha256": "0de245ffa9f1b328745d3c9c4a4e5ec837acaebf14896d7aee754f0f4983ca40"
+    "sha256": "a65935d3f4936bcde42222560bf9b5284be09cfe21be97f38f4a5aa0a62b0310"
   }
 }

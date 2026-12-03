@@ -787,7 +787,7 @@
       "name": "PREDATOR",
       "classification": "製品・プラットフォーム識別",
       "deployment": "Catalyst 4500-X",
-      "description": "公式3.5.xEのCSCug86547にPredatorとK10を併記。製品プラットフォーム側の識別候補で、K10 ASICの別名とは断定しない。",
+      "description": "公式3.5.xEのCSCug86547にPredatorとK10を併記。製品プラットフォーム側の識別候補で、K10 ASICの別名か否かは未解明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref457\">[457]</a>",
       "evidence": "official",
       "index_category": "board",

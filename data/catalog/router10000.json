@@ -175,7 +175,7 @@
       "name": "PRE5",
       "classification": "転送モジュール",
       "deployment": "Cisco uBR10012",
-      "description": "5 Toaster、WAN backhaul最大60Gbps（40 downstream + 20 upstream）。10000 ESR一般へ外挿しない。 RPメモリ4 GB。2014年9月9日以降の新CPU版（CAT1837、D507963）はIOS 12.2(33)SCH2以降。CPU型番は未記載。",
+      "description": "5 Toaster、WAN backhaul最大60Gbps（40 downstream + 20 upstream）。10000 ESR全般への適用可否は未確認。 RPメモリ4 GB。2014年9月9日以降の新CPU版（CAT1837、D507963）はIOS 12.2(33)SCH2以降。CPU型番は未記載。",
       "citations": "<a class=\"ref\" href=\"#ref542\">[542]</a> <a class=\"ref\" href=\"#ref543\">[543]</a>",
       "evidence": "official",
       "index_category": "board",

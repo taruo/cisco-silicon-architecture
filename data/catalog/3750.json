@@ -32,7 +32,7 @@
       "name": "YETI-2",
       "classification": "CPU・08-0718-01",
       "deployment": "WS-C2960-24TC-S / 48TT-L等",
-      "description": "部品記録に98P1561 GE14、IOSにPowerPC405。外付けDDR SDRAM。クロック・キャッシュ・プロセス未特定。 3750-XのPowerPC405というIOS表示は別項entry-0033で確認。これだけではYETI-2の物理部品98P1561 GE14の搭載を証明しない。",
+      "description": "部品記録に98P1561 GE14、IOSにPowerPC405。外付けDDR SDRAM。クロック・キャッシュ・プロセス未特定。 3750-XのPowerPC405というIOS表示は別項entry-0033で確認。これのみではYETI-2の物理部品98P1561 GE14搭載有無は未確認。",
       "citations": "実機・二次資料：実機基板調査 <a href=\"#ref28\">[28]</a> <a href=\"#ref29\">[29]</a>  <a class=\"ref\" href=\"#ref630\">[630]</a> <a class=\"ref\" href=\"#ref631\">[631]</a>",
       "index_category": "silicon",
       "index_group": "campus",

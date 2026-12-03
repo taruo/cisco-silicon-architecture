@@ -56,7 +56,7 @@
       "name": "TAHUSD",
       "classification": "NX-OSプロセス",
       "deployment": "Cloud Scale",
-      "description": "ASICのバッファ・キュー関連ログ。名称から特定の物理ASICとは断定しない。",
+      "description": "ASICのバッファ・キュー関連ログ。名称のみでは特定の物理ASICか否かは未解明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref302\">[302]</a>",
       "index_category": "other",
       "index_group": "datacenter",

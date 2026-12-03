@@ -680,7 +680,7 @@
       "name": "RWR_0 / QUEUE / SWICHF",
       "classification": "診断・内部機能",
       "deployment": "M3",
-      "description": "dev-port-mapのリライト、キュー、スイッチファブリック識別列。物理チップ数ではない。",
+      "description": "dev-port-mapのリライト、キュー、スイッチファブリック識別列。物理チップ数は不明。",
       "citations": "公式・一次資料 <a href=\"#ref193\">[193]</a>",
       "index_category": "diagnostic",
       "index_group": "datacenter",

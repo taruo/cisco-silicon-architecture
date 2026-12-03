@@ -44,7 +44,7 @@
       "name": "DXN11",
       "classification": "MGF識別名",
       "deployment": "2901 / 2911 / 2921",
-      "description": "中規模MGF派生。数字をポート数と断定しない。",
+      "description": "中規模MGF派生。数字がポート数を指すか否かは未解明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref235\">[235]</a>",
       "index_category": "other",
       "index_group": "enterprise",
