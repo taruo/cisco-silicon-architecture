@@ -889,6 +889,42 @@
       "label": "Qualcomm IPQ6010",
       "kind": "cpu",
       "scope": "Wi-Fi 6E ARMv8 SoC"
+    },
+    {
+      "id": "fp1010",
+      "label": "FPR-1010",
+      "kind": "product_pid",
+      "scope": "Firepower 1000デスクトップ型"
+    },
+    {
+      "id": "fp1120",
+      "label": "FPR-1120",
+      "kind": "product_pid",
+      "scope": "Firepower 1000 1RU"
+    },
+    {
+      "id": "fp1140-1150",
+      "label": "FPR-1140 / FPR-1150",
+      "kind": "product_pid",
+      "scope": "Firepower 1000 1RU上位機"
+    },
+    {
+      "id": "atom-c3558",
+      "label": "Intel Atom C3558",
+      "kind": "cpu",
+      "scope": "Goldmont 4C SoC"
+    },
+    {
+      "id": "atom-c3858",
+      "label": "Intel Atom C3858",
+      "kind": "cpu",
+      "scope": "Goldmont 12C SoC"
+    },
+    {
+      "id": "atom-c3958",
+      "label": "Intel Atom C3958",
+      "kind": "cpu",
+      "scope": "Goldmont 16C SoC"
     }
   ],
   "relations": [
@@ -2612,6 +2648,57 @@
         "ref85"
       ],
       "note": "Cisco 17.12 ST（ref85 p.20）でCW9162IのCPU IPQ6010 ARMv8を明記"
+    },
+    {
+      "id": "relation-0105",
+      "subject": "fp1010",
+      "predicate": "uses",
+      "object": "atom-c3558",
+      "role": "ホストCPU・暗号処理SoC（Goldmont）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2593"
+      ],
+      "source_ids": [
+        "ref840",
+        "ref841"
+      ],
+      "note": "NIST FIPS 140-3 #5069（ref841 Table 2）でFPR-1010のIntel Atom C3558 (Goldmont)搭載を明記"
+    },
+    {
+      "id": "relation-0106",
+      "subject": "fp1120",
+      "predicate": "uses",
+      "object": "atom-c3858",
+      "role": "ホストCPU・暗号処理SoC（Goldmont）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2593"
+      ],
+      "source_ids": [
+        "ref840",
+        "ref841"
+      ],
+      "note": "NIST FIPS 140-3 #5069（ref841 Table 2）でFPR-1120のIntel Atom C3858 (Goldmont)搭載を明記"
+    },
+    {
+      "id": "relation-0107",
+      "subject": "fp1140-1150",
+      "predicate": "uses",
+      "object": "atom-c3958",
+      "role": "ホストCPU・暗号処理SoC（Goldmont）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2593"
+      ],
+      "source_ids": [
+        "ref840",
+        "ref841"
+      ],
+      "note": "NIST FIPS 140-3 #5069（ref841 Table 2）でFPR-1140/FPR-1150双方のIntel Atom C3958 (Goldmont)搭載を明記"
     }
   ]
 }

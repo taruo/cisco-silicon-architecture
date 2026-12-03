@@ -148,12 +148,12 @@
     },
     {
       "id": "entry-0652",
-      "evidence": "pending",
+      "evidence": "official",
       "name": "NIM-4FXS",
       "classification": "アナログ音声NIM",
       "deployment": "ISR4000",
-      "description": "DM8147との対応は個別PID・DSPスロットの突合が必要。",
-      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref252\">[252]</a>",
+      "description": "Cisco公式データシート（ref838, 2017-05-16更新）により、NIM-4FXS（およびNIM-2FXS・NIM-2FXS/4FXO・NIM-4FXSP等）はTDMアナログ音声サービスおよび最大128msエコーキャンセル用の専用オンボードDSPをモジュール上に内蔵し、マザーボード側PVDMを追加せずにISR 4000（4321/4331/4351/4431/4451-X）でOIR（活性挿抜）動作することが確認済み。搭載DSPの物理ベンダー/型番（DM8147との対応等）はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref838\">[838]</a> / 実機・補足 <a class=\"ref\" href=\"#ref252\">[252]</a>",
       "index_category": "other",
       "index_group": "enterprise",
       "caveat": true
