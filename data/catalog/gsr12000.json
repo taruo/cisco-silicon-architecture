@@ -116,7 +116,7 @@
       "name": "PLU / TLU SDRAM",
       "classification": "検索メモリ識別",
       "deployment": "Engine 2",
-      "description": "診断例に各0x4000000・4バンクと表示。全LCの共通仕様とはしない。",
+      "description": "診断例に各0x4000000・4バンクと表示。全LCに共通か否かは未確認。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref370\">[370]</a>",
       "index_category": "diagnostic",
       "index_group": "carrier",

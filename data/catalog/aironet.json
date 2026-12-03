@@ -104,7 +104,7 @@
       "name": "P1020",
       "classification": "Freescale PowerPC SoC",
       "deployment": "AIR-CAP3702E-A-K9",
-      "description": "DeviWiki部品表はP1020、実機ログはPowerPC 800MHz、基板73-15397-01、製品VID V01と記載。ログ自体はP1020の型番を明記しない。",
+      "description": "DeviWiki部品表はP1020、実機ログはPowerPC 800MHz、基板73-15397-01、製品VID V01と記載。ログ自体にはP1020の型番記載なし（不明）。",
       "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref392\">[392]</a>",
       "index_category": "silicon",
       "index_group": "wireless",

@@ -68,7 +68,7 @@
       "name": "P100 / P200",
       "classification": "Silicon One ASIC",
       "deployment": "8800 800G世代",
-      "description": "対応LCで28.8Tbpsの前面ポート容量。個々の物理実装は要確認。 P200の単体・LCモード仕様と88-LC2-36EF-Mの製品帯域は区別する。",
+      "description": "対応LCで28.8Tbpsの前面ポート容量。個々の物理実装は要確認。 P200の単体・LCモード仕様と88-LC2-36EF-Mの製品帯域はそれぞれ別の値。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref381\">[381]</a> <a class=\"ref\" href=\"#ref510\">[510]</a> <a class=\"ref\" href=\"#ref511\">[511]</a>",
       "index_category": "silicon",
       "index_group": "carrier",

@@ -200,7 +200,7 @@
       "name": "DSPRM",
       "classification": "DSPリソース管理",
       "deployment": "ISR音声機能",
-      "description": "診断メニューに現れる管理機能。ASIC名ではない。",
+      "description": "診断メニューに現れる管理機能。ASIC名は不明。",
       "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref252\">[252]</a>",
       "index_category": "diagnostic",
       "index_group": "enterprise",

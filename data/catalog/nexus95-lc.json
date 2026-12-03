@@ -164,7 +164,7 @@
       "name": "FM-PWR",
       "classification": "電源供給用フィラー",
       "deployment": "FM-G構成",
-      "description": "未使用FMスロットを埋め、ファントレイへの給電を維持。転送ASICではない。",
+      "description": "未使用FMスロットを埋め、ファントレイへの給電を維持。転送ASICとは別。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref281\">[281]</a>",
       "index_category": "other",
       "index_group": "datacenter",

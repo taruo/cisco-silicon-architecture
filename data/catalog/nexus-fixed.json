@@ -56,7 +56,7 @@
       "name": "Warp mode",
       "classification": "パイプライン動作モード",
       "deployment": "Nexus 3500",
-      "description": "転送処理を短縮する動作モード。別ASICではない。",
+      "description": "転送処理を短縮する動作モード。同じASIC系統とみられる（詳細未解明）。",
       "citations": "公式・一次資料 <a href=\"#ref269\">[269]</a>",
       "index_category": "other",
       "index_group": "datacenter",

@@ -8,7 +8,7 @@
       "name": "LOTR",
       "classification": "製品プラットフォーム／HW・SWリリース",
       "deployment": "Catalyst 3750 / 3750G",
-      "description": "Cisco Press（2004年）で初代3750のLord of the Ringsという開発名を確認。初期HULC/SASQUATCHとの関係は文書64641を引用する二次資料に依拠。全SKUへの適用は未確定。 LOTRとPIXARを区別するSDM資料あり。2001年1月の文書名を訴訟資料で確認。",
+      "description": "Cisco Press（2004年）で初代3750のLord of the Ringsという開発名を確認。初期HULC/SASQUATCHとの関係は文書64641を引用する二次資料に依拠。全SKUへの適用は未確定。 LOTRとPIXARを分けて記載するSDM資料あり。2001年1月の文書名を訴訟資料で確認。",
       "citations": "実機・二次資料：非公式記事 <a href=\"#ref56\">[56]</a> <div class=\"related\">同名項目：<a href=\"#entry-0009\">HULC：共通プラットフォームとSTRIDER</a></div> <a class=\"ref\" href=\"#ref400\">[400]</a> <a class=\"ref\" href=\"#ref401\">[401]</a> <a class=\"ref\" href=\"#ref413\">[413]</a> <a class=\"ref\" href=\"#ref409\">[409]</a> <a class=\"ref\" href=\"#ref411\">[411]</a>",
       "index_category": "board",
       "index_group": "campus",

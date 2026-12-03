@@ -8,7 +8,7 @@
       "name": "UADP",
       "classification": "公開アーキテクチャ／ASIC系列名",
       "deployment": "Catalyst 3650 / 3850 / 9000等",
-      "description": "Unified Access Data Plane。CiscoがアーキテクチャおよびASIC系列の公開名称として使用。1.x / 2.x / 3.xは公開世代。初代3850の内部コードDOPPLERや派生識別子とは区別する。",
+      "description": "Unified Access Data Plane。CiscoがアーキテクチャおよびASIC系列の公開名称として使用。1.x / 2.x / 3.xは公開世代。初代3850の内部コードDOPPLERや派生識別子とは別。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref368\">[368]</a> <a class=\"ref\" href=\"#ref347\">[347]</a> <a class=\"ref\" href=\"#ref11\">[11]</a>",
       "index_category": "architecture",
       "index_group": "tech-uadp",

@@ -92,7 +92,7 @@
       "name": "UADP MSC",
       "classification": "暗号認証実装名",
       "deployment": "UADP",
-      "description": "AES 4769、2017-09-26。独立した外付けチップとは限らない。",
+      "description": "AES 4769、2017-09-26。独立した外付けチップか否かは未解明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref353\">[353]</a>",
       "index_category": "diagnostic",
       "index_group": "tech-uadp",

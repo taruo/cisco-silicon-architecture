@@ -19,7 +19,7 @@
       "name": "R4700",
       "classification": "CPU",
       "deployment": "NPE-100 / NPE-150",
-      "description": "150MHz。NPE-150はパケットSRAM 1MB。NPE名はCPUクロックと必ずしも同じではない。",
+      "description": "150MHz。NPE-150はパケットSRAM 1MB。NPE名とCPUクロックは対応が異なる場合あり。",
       "citations": "<a class=\"ref\" href=\"#ref530\">[530]</a>",
       "evidence": "official",
       "index_category": "silicon",

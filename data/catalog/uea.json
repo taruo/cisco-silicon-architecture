@@ -140,7 +140,7 @@
       "name": "RSP3C-200 / 400",
       "classification": "RSP製品型番",
       "deployment": "ASR900",
-      "description": "200/400G級の製品呼称。公式データシートTable 1では最大IF throughput 240/480Gbps、IPv4/IPv6性能300/600Mpps、RSP DRAM 8GB。ASIC単体性能ではない。",
+      "description": "200/400G級の製品呼称。公式データシートTable 1では最大IF throughput 240/480Gbps、IPv4/IPv6性能300/600Mpps、RSP DRAM 8GB。ASIC単体性能は別指標。",
       "citations": "公式資料 <a href=\"#ref137\">[137]</a>",
       "index_category": "board",
       "index_group": "carrier",

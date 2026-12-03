@@ -56,7 +56,7 @@
       "name": "F4",
       "classification": "L2 Forwarding Engine",
       "deployment": "Nexus 7000 M3",
-      "description": "M3のELAM内部ASIC名。製品のFシリーズを指すものではない。",
+      "description": "M3のELAM内部ASIC名。製品のFシリーズとは別。",
       "citations": "公式・一次資料 <a href=\"#ref3\">[3]</a> <a href=\"#ref193\">[193]</a>",
       "index_category": "other",
       "index_group": "datacenter",
