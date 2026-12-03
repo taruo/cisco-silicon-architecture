@@ -260,8 +260,8 @@
       "name": "Cisco C9610R / C9610-SUP-3 / C9610-SUP-3XL",
       "classification": "Silicon One搭載 次世代モジュラーキャンパスコアSmart Switch",
       "deployment": "Catalyst / Cisco C9610（C9610R 10スロット筐体）",
-      "description": "10スロット（SUP×2・LC×8、18RU、スロット最大6.4 Tbps / 3.2 Tbps FD）のモジュラー筐体C9610R向けスーパーバイザ。C9610-SUP-3はSilicon One E100×4（64MB SMS/ASIC、最大1M routes）、C9610-SUP-3XLはK100×4（64MB SMS＋最大8GB 2.5D HBM2E/ASIC、最大2M routes）を搭載し、いずれもシステム最大51.2 Tbps（25.6 Tbps FD）・15.6 Bpps・128K MAC・256K HCAM・Full Stack PQCに対応。制御プレーンは両モデルともIntel 2.0-GHz 8コアx86 CPU・32GB DDR4・最大960GB SATA SSDで、C9550系のAMD DDR5構成と異なる。ラインカードはC9610-LC-32CD（C9600X-LC-32CDのC9610R向け改良版）・C9610-LC-40YL4CDを収録。CPU発注SKU・PHY型番はデータシート非明記のため留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref787\">[787]</a>",
+      "description": "10スロット（SUP×2・LC×8、18RU、スロット最大6.4 Tbps / 3.2 Tbps FD、設置ノート記載では6.4 Tbps full-duplex per slot）のモジュラー筐体C9610R向けスーパーバイザ。C9610-SUP-3はSilicon One E100×4（64MB SMS/ASIC、最大1M routes）、C9610-SUP-3XLはK100（設置ノート原文はKypton (K100)表記）×4（64MB SMS＋最大8GB 2.5D HBM2E/ASIC、最大2M routes）を搭載し、いずれもシステム最大51.2 Tbps（25.6 Tbps FD）・15.6 Bpps・128K MAC・256K HCAM・Full Stack PQCに対応。制御プレーンは両モデルともIntel 2.0-GHz 8コアx86 CPU・32GB DDR4 SDRAM・32GBオンボードフラッシュ・最大960GB SATA SSDで、C9550系のAMD DDR5構成と異なる。ラインカードはC9610-LC-32CD（30×100G/40G＋2×400G/100G/40G、C9600X-LC-32CDのC9610R向け改良版）・C9610-LC-40YL4CD（40×50G/25G/10G/1G SFP56＋2×200G/100G/40G＋2×400G/200G/100G/40G）に対応し、C9610-LC-ADPTアダプタ経由でC9600-LC-40YL4CD / C9600-LC-48TX / C9600X-LC-32CD / C9600X-LC-56YL4Cも搭載可能。CPU発注SKU・外付けPHY/MACsec型番はデータシート・設置ノート非明記のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref787\">[787]</a> <a class=\"ref\" href=\"#ref791\">[791]</a> <a class=\"ref\" href=\"#ref792\">[792]</a>",
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
