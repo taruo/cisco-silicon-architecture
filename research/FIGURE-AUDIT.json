@@ -606,7 +606,7 @@
         "ref403": "accessible",
         "ref404": "accessible",
         "ref160": "accessible",
-        "ref347": "not_checked"
+        "ref347": "accessible"
       },
       "viewbox": "0 0 760 285",
       "labels": [
@@ -697,7 +697,7 @@
         "ref168"
       ],
       "reference_status_from_metadata": {
-        "ref347": "not_checked",
+        "ref347": "accessible",
         "ref157": "accessible",
         "ref160": "accessible",
         "ref168": "not_checked"
