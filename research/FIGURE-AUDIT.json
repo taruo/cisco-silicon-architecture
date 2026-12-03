@@ -3,7 +3,7 @@
   "figure_count": 143,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 9,
+    "no_access_confirmed_reference_in_metadata": 8,
     "quantitative_labels_review_required": 66
   },
   "review_status": {
@@ -2063,7 +2063,7 @@
         "ref299"
       ],
       "reference_status_from_metadata": {
-        "ref297": "not_checked",
+        "ref297": "accessible",
         "ref299": "not_checked"
       },
       "viewbox": "0 0 760 184",
@@ -2075,9 +2075,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "59d49b39d74adb8225e68d947f577f456d57b972a4a67ed9179d2a3ab41eaeae",
       "review_status": "caption_reviewed_against_repository",
       "review_note": "独立した商用ASIC採用例を比較し、型番末尾から推測しない旨を確認。",
@@ -6582,7 +6580,7 @@
         "ref366"
       ],
       "reference_status_from_metadata": {
-        "ref366": "not_checked"
+        "ref366": "unavailable"
       },
       "viewbox": "0 0 760 310",
       "labels": [

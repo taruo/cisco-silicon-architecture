@@ -649,6 +649,18 @@
       "label": "Catalyst IE3500",
       "kind": "product_family",
       "scope": "Catalyst IE3500 Rugged/Heavy Duty"
+    },
+    {
+      "id": "c9610-sup-3",
+      "label": "C9610-SUP-3",
+      "kind": "module_pid",
+      "scope": "C9610R向けスーパーバイザ（Silicon One E100×4）"
+    },
+    {
+      "id": "c9610-sup-3xl",
+      "label": "C9610-SUP-3XL",
+      "kind": "module_pid",
+      "scope": "C9610R向けスーパーバイザ（Silicon One K100×4）"
     }
   ],
   "relations": [
@@ -1981,6 +1993,38 @@
         "ref770"
       ],
       "note": "IE3500公式DSにTrust Anchor記載（個別発注明細は非公開）"
+    },
+    {
+      "id": "relation-0082",
+      "subject": "c9610-sup-3",
+      "predicate": "uses",
+      "object": "e100",
+      "role": "スーパーバイザ統合転送ASIC（64MB SMS/ASIC、最大1M routes）",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2558"
+      ],
+      "source_ids": [
+        "ref787"
+      ],
+      "note": "C9610公式DSに「four Cisco Silicon One K100 or E100 ASICs」およびSUP-3のE100/64MB SMS記載"
+    },
+    {
+      "id": "relation-0083",
+      "subject": "c9610-sup-3xl",
+      "predicate": "uses",
+      "object": "k100",
+      "role": "スーパーバイザ統合転送ASIC（64MB SMS＋最大8GB HBM2E/ASIC、最大2M routes）",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2558"
+      ],
+      "source_ids": [
+        "ref787"
+      ],
+      "note": "C9610公式DSに「four Cisco Silicon One K100 or E100 ASICs」およびSUP-3XLのK100/HBM2E記載"
     }
   ]
 }
