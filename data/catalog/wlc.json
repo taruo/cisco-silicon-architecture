@@ -367,7 +367,7 @@
       "name": "CW9800H / CW9800M / CW9800L",
       "classification": "OSイメージ識別",
       "deployment": "CW9800シリーズ",
-      "description": "IOS XE 26.1.xのイメージ接頭辞。H1/H2共通、M/L別。共通イメージは物理ダイ同一性を示さない。過去調査記録に基づく。",
+      "description": "IOS XE 26.1.xリリースノート（ref481, 2026-11-23更新）でCW9800L / CW9800M / CW9800H1 / CW9800H2の全機種が対象として明記され、H1/H2共通、M/L別のイメージ接頭辞と、CW9800Lにおける17.18.2 / 17.18.3 / 26.1.1からのISSU制限が確認されている。共通イメージは物理ダイ同一性を示さない。",
       "citations": "<a class=\"ref\" href=\"#ref481\">[481]</a>",
       "evidence": "official",
       "index_category": "diagnostic",

@@ -68,7 +68,7 @@
       "name": "N9K-X9836E-SP2R-O",
       "classification": "ラインカードPID",
       "deployment": "Nexus 9800",
-      "description": "36×800G OSFP（28.8 Tbps、9.374 Bpps、全ポートMACsec）。N9800データシートTable 1はパケットバッファ288MB＋32GB（2基相当容量）を記載し、PSODCN-2246 slide 11はP200単位で144MBオンダイ＋16GB on-chip HBM3と表記。動作にはN9K-C9808-FM-B（7枚以上で線速）とN9K-C9800-SUP-Bが必須（FM-A/SUP-A非対応）。物理ダイ個数はデータシートに明記なしのため直接断定を留保。",
+      "description": "36×800G OSFP（28.8 Tbps、9.374 Bpps、全ポートMACsec）。N9800データシート（ref284, 2026-06-02更新）Table 1はパケットバッファ288MB＋32GB（2基相当容量）およびhybrid HBM構成を記載し、4スロットN9K-C9804（FM-A）や400G級N9K-X9836DM-A / N9K-X98900CD-Aと異なりN9K-C9808-FM-B（7枚以上で線速）＋N9K-C9800-SUP-Bが必須（FM-A/SUP-A非対応）と明記。PSODCN-2246（ref776 slide 11）はP200単位で144MBオンダイ＋16GB on-chip HBM3と表記。なおref284本文にはP200/Silicon One名称および物理ダイ個数の明記がないため、物理ダイ個数の直接断定は留保。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref284\">[284]</a> <a class=\"ref\" href=\"#ref286\">[286]</a> <a class=\"ref\" href=\"#ref775\">[775]</a> <a class=\"ref\" href=\"#ref776\">[776]</a>",
       "index_category": "board",
       "index_group": "datacenter",
