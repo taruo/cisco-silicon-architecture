@@ -289,6 +289,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2573",
+      "evidence": "official",
+      "name": "Cisco Wireless 9174 Series（CW9174I / CW9174E）",
+      "classification": "Wi-Fi 7（802.11be）トライラジオ屋内アクセスポイント",
+      "deployment": "Cisco Wireless 9174 Series（CW9174I 内蔵アンテナ / CW9174E 外部アンテナ）",
+      "description": "2026-09-15更新の公式データシート（ref810）に基づくWi-Fi 7対応トライラジオAP。Flexible Radio Assignment（FRA）に対応し、6GHz（4×4 320MHz）＋5GHz（4×4 160MHz）＋2.4GHz（2×2 20MHz）で最大約17.5 Gbps PHY（デュアルバンド構成 5GHz 4×4 160MHz＋2.4GHz 4×4 20MHz時は最大約6.5 Gbps PHY）を実現。1×5G Multigigabit Ethernet（802.3at給電時は2.5G動作）およびBLE 5.3無線（将来ソフトウェアでBLE 6対応予定）・USB（802.3bt Class 5給電時9W）を搭載。ホストCPU・DRAM・Wi-Fi 7 SoC物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref810\">[810]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
