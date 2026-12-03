@@ -97,6 +97,30 @@
       "index_category": "function",
       "index_group": "enterprise",
       "caveat": false
+    },
+    {
+      "id": "entry-2599",
+      "evidence": "official",
+      "name": "Cisco Catalyst IR1101 Rugged Series Router（IR1101-K9 / IR1101-A-K9）",
+      "classification": "コンパクト・モジュール式産業用IoTルータ（IOS XE）",
+      "deployment": "IR1101-K9 / IR1101-A-K9（拡張モジュール・LTE/5Gプラガブルモジュール対応）",
+      "description": "公式データシート（ref856, 2026-10-12更新）および公式ハードウェア設置ガイド（ref857 pp.15-16）に基づくコンパクト・モジュール式産業用IoTルータ。4 GB DRAM（基板半田付け固定）および4 GBオンボードFlashメモリ（Cisco IOS XEイメージ用＋ROMMON用ブートフラッシュ）を搭載し、拡張モジュール上にオプションmSATA SSD（アプリケーションデータ記録用）を増設可能。SFP/GEポートに加えプラガブルLTE/5Gモジュール（P-5GS6-GL等）に対応し、Cisco Trust Anchor技術によるハードウェア/ソフトウェア真正性検証およびハードウェア暗号アクセラレーション（PKI・IPsec・DMVPN・GETVPN）を備える。CPU物理ベンダー/型番・オンボードスイッチング/PHY型番は非記載のため留保。",
+      "citations": "公式データシート・設置ガイド <a class=\"ref\" href=\"#ref856\">[856]</a> <a class=\"ref\" href=\"#ref857\">[857]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2600",
+      "evidence": "official",
+      "name": "Cisco Catalyst IR1800 Rugged Series Routers（IR1821 / IR1831 / IR1833 / IR1835）",
+      "classification": "車載・産業用モジュラールータ（IOS XE）",
+      "deployment": "IR1821-K9 / IR1831-K9 / IR1833-K9 / IR1835-K9",
+      "description": "公式データシート（ref858, 2026-10-12更新）および公式ハードウェア設置ガイド（ref859 p.2 Table 1, p.12）に基づく車載・産業用IOS XEモジュラールータ4機種。IR1821/IR1831/IR1833はCPU周波数600 MHz・4 GB DDRメモリ・4 GB Flashストレージ、上位のIR1835のみCPU周波数1200 MHz（1.2 GHz）・8 GB DDRメモリ・8 GB Flashストレージを搭載する。全モデル共通でコンボ10/100/1000 Mbps WAN（RJ-45/SFP）＋4×10/100/1000 Mbps RJ-45 LAN、1×Wi-Fi 6プラグインスロット（WP-WIFI6）、20 IPsecトンネル、Cisco Trust Anchorに対応。PIMスロット（1821=1基 / 1831・1833・1835=2基、5G Sub-6GHz P-5GS6-R16SA等）、PoE/SSDスロット（1833/1835）、GPS FRU（1835のみ）で差異化。SoC物理型番・5×1GEスイッチングASIC・暗号エンジン物理実装は非記載のため留保。",
+      "citations": "公式データシート・設置ガイド <a class=\"ref\" href=\"#ref858\">[858]</a> <a class=\"ref\" href=\"#ref859\">[859]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }

@@ -949,6 +949,30 @@
       "label": "Quad A72 SoC 1.8GHz",
       "kind": "cpu",
       "scope": "N540X-6Z6G-SYS 制御プレーンCPU"
+    },
+    {
+      "id": "ncs540-large-density",
+      "label": "Cisco NCS 540 Large Density",
+      "kind": "product_family",
+      "scope": "N540-24Q8L2DD-SYS / N540-24Q2C2DD-SYS（1RU 1 Tbps）"
+    },
+    {
+      "id": "x86-4c-1500mhz",
+      "label": "x86 4-core 1.5 GHz CPU",
+      "kind": "cpu",
+      "scope": "NCS 540 Large Density 制御プレーンCPU"
+    },
+    {
+      "id": "ir1101-series",
+      "label": "Cisco Catalyst IR1101",
+      "kind": "product_family",
+      "scope": "IR1101-K9 / IR1101-A-K9 産業用IoTルータ"
+    },
+    {
+      "id": "ir1800-series",
+      "label": "Cisco Catalyst IR1800",
+      "kind": "product_family",
+      "scope": "IR1821 / IR1831 / IR1833 / IR1835 車載・産業用ルータ"
     }
   ],
   "relations": [
@@ -2755,6 +2779,54 @@
         "ref851"
       ],
       "note": "NCS 540 Small Density公式データシート（ref851 Table 1）でN540X-6Z6G-SYSのQuad A 72 SoC 1.8Ghz搭載を明記"
+    },
+    {
+      "id": "relation-0110",
+      "subject": "ncs540-large-density",
+      "predicate": "uses",
+      "object": "x86-4c-1500mhz",
+      "role": "制御プレーンCPU（16GB DRAM / 64GBストレージ）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2598"
+      ],
+      "source_ids": [
+        "ref852"
+      ],
+      "note": "NCS 540 Large Density公式データシート（ref852, 2025-02-11更新）で4-core 1.5GHz x86 CPU搭載を明記"
+    },
+    {
+      "id": "relation-0111",
+      "subject": "ir1101-series",
+      "predicate": "uses",
+      "object": "tam-act2",
+      "role": "ハードウェア・ソフトウェア真正性検証（Cisco Trust Anchor）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2599"
+      ],
+      "source_ids": [
+        "ref856"
+      ],
+      "note": "Catalyst IR1101公式データシート（ref856）でCisco Trust Anchor Technology対応を明記（物理チップ型番は非記載）"
+    },
+    {
+      "id": "relation-0112",
+      "subject": "ir1800-series",
+      "predicate": "uses",
+      "object": "tam-act2",
+      "role": "ハードウェア・ソフトウェア真正性検証（Cisco Trust Anchor）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2600"
+      ],
+      "source_ids": [
+        "ref858"
+      ],
+      "note": "Catalyst IR1800公式データシート（ref858）でCisco Trust Anchor Technology対応を明記（物理チップ型番は非記載）"
     }
   ]
 }
