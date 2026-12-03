@@ -277,6 +277,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2569",
+      "evidence": "official",
+      "name": "Cisco Wireless 9172 Series（CW9172I / CW9172H）",
+      "classification": "Wi-Fi 7（802.11be）エントリー／ホスピタリティAP",
+      "deployment": "Cisco Wireless 9172 Series（IOS XE 17.15.2b / 17.17.1以降）",
+      "description": "2026-09-15更新の公式データシート（ref804）に基づくエントリーWi-Fi 7 Tri-radio AP群。屋内全方向型のCW9172I（IOS XE 17.15.2b以降）および壁面プレート型のCW9172H（IOS XE 17.17.1以降）とも、2.4GHz（2×2 20MHz）＋5GHz（2×2 160MHz）＋6GHz（2×2 320MHz）で最大9 Gbps PHY（CW9172Iは6GHz無効時5GHz 4×4 160MHz＋2.4GHz 2×2で最大6 Gbps）に対応し、専用スキャン/aux無線およびIoT（BLE 6）無線を内蔵。2.5G Multigigabit Ethernet（RJ-45）アップリンクを備え、CW9172Hは3×1G LANポート（内1ポートPoE out）およびパススルーポートを搭載。ホストCPU・DRAM・Wi-Fi 7 SoC物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref804\">[804]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }

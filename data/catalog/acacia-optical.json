@@ -152,11 +152,11 @@
       "name": "Cisco L800G OSFP LPO",
       "classification": "800G リニアプラガブル光モジュール（DSPレス）",
       "deployment": "Nexus 9364E-SG2X / Silicon One 800Gスイッチ",
-      "description": "Cisco Silicon Photonics採用の800G Linear Pluggable Optics（LPO）。モジュール側のPAM4 DSPを省き信号等化処理をホスト側Silicon Oneプラットフォームへ移管することで、モジュール消費電力約50%減・システム消費電力約30%減を実現（PSODCN-2246 slide 12）。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref776\">[776]</a> <a class=\"ref\" href=\"#ref752\">[752]</a>",
+      "description": "Cisco Silicon Photonics採用の800G Linear Pluggable Optics（LPO、Q3 2026発表）。モジュール側のPAM4 DSPを省き信号等化処理をホスト側Cisco Silicon Oneプラットフォームの100G SerDesへ移管することで、モジュール消費電力約50%減・システム消費電力約30%減を実現（PSODCN-2246 slide 12、BRKOPT-2699 pp.65, 67-68, 71）。対応製品互換マトリクスおよび公式LPOデータシート所在は未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref776\">[776]</a> <a class=\"ref\" href=\"#ref752\">[752]</a> <a class=\"ref\" href=\"#ref801\">[801]</a> <a class=\"ref\" href=\"#ref802\">[802]</a>",
       "index_category": "board",
       "index_group": "tech-optical",
-      "caveat": false
+      "caveat": true
     }
   ]
 }
