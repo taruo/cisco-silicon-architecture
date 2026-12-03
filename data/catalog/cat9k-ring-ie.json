@@ -289,6 +289,18 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2597",
+      "evidence": "official",
+      "name": "Cisco Industrial Ethernet 5000 Series（IE-5000-12S12P-10G / IE-5000-16S12P）",
+      "classification": "産業用1RUファンレス集約 L2/L3スイッチ",
+      "deployment": "IE-5000-12S12P-10G / IE-5000-16S12P",
+      "description": "2024-01-12更新の公式データシート（ref849）に基づく1RUファンレス（-40°C〜+75°C）・28ポートの産業用集約スイッチ（EoL発表済み、後継推奨はCatalyst IE9300）。12×FE/GE SFP＋12×FE/GE銅線PoE/PoE+（単一250W PSU時165W / デュアル250W PSU時360W）に加え、IE-5000-12S12P-10Gは4×1G/10G SFP/SFP+アップリンク（転送64 Gbps / スイッチング128 Gbps / 95.238 Mpps、SFP+ヒーター内蔵で-40°C対応）、IE-5000-16S12Pは4×1GE SFPアップリンク（転送28 Gbps / スイッチング56 Gbps / 41.67 Mpps）を搭載。共通で1GB DRAM、256MBオンボードFlash＋1GB着脱式SDカード（SD-IE-1GB=）、16,000 Unicast MAC、1,000 IGMP、1,005 VLAN、1,000 IPv4 MACセキュリティACE、出力キュー4本、OCXO（恒温槽付水晶発振器）・GPSアンテナ入力・IRIG-B（アナログ/TTL）・IEEE 1588v2 PTP（Power/Defaultプロファイル）、MACsec（15.2(5)EA以降・アップリンク/ダウンリンク）、PRP/HSR/MRP/REP、10GEアップリンク経由Horizontal Stacking、ACT2/Secure Bootを備える。搭載スイッチングASIC・CPU物理SKUはデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref849\">[849]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }
