@@ -152,7 +152,7 @@
       "name": "Flanker Queue Driver",
       "classification": "キュードライバ",
       "deployment": "F3 12×40G",
-      "description": "6インスタンス。QUEUE列。同じSoCの機能で独立ASIC数ではない。",
+      "description": "6インスタンス。QUEUE列。同じSoCの機能であり、独立ASIC数は不明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref325\">[325]</a>",
       "index_category": "diagnostic",
       "index_group": "datacenter",

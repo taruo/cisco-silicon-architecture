@@ -116,7 +116,7 @@
       "name": "STARSCREAM / MEGATRON",
       "classification": "シャーシ識別",
       "deployment": "ASR 9912 / 9922",
-      "description": "Cisco技術文書220131のCSCwb64255説明でStarscream＝9912、Megatron＝9922を確認。単体ASICのコード名ではない。",
+      "description": "Cisco技術文書220131のCSCwb64255説明でStarscream＝9912、Megatron＝9922を確認。単体ASICのコード名は不明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref65\">[65]</a> <a class=\"ref\" href=\"#ref385\">[385]</a>",
       "index_category": "board",
       "index_group": "carrier",

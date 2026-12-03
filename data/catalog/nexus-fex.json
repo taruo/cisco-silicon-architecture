@@ -68,7 +68,7 @@
       "name": "PRINCETON / WOODSIDE",
       "classification": "FEX ASIC / pri・woo（別機種）",
       "deployment": "N2K-C2248TP-E-1GE / B22",
-      "description": "2248TP-EはPrinceton/pri、B22はWoodside/woo。別機種の識別であり同一ダイや同義語ではない。",
+      "description": "2248TP-EはPrinceton/pri、B22はWoodside/woo。別機種の識別名（同一ダイか否かは未解明）。",
       "citations": "公式・一次資料 <a href=\"#ref262\">[262]</a> <a class=\"ref\" href=\"#ref701\">[701]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",

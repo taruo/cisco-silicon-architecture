@@ -44,7 +44,7 @@
       "name": "Primary / Golden",
       "classification": "FPGAイメージ領域",
       "deployment": "Nexus 9000",
-      "description": "主・予備のイメージ。二つの物理FPGAを意味しない。",
+      "description": "主・予備のイメージ。物理FPGAが2個か否かは不明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref304\">[304]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",

@@ -198,7 +198,7 @@
       "id": "entry-0217",
       "evidence": "official",
       "name": "ESP100-X / ESP200-X",
-      "classification": "ESP基板（ASIC名ではない）",
+      "classification": "ESP基板（ASIC名は不明）",
       "deployment": "ASR1000",
       "description": "ESP100-Xは第3世代QFP×1、ESP200-Xは×2。暗号モジュール内蔵。Catalyst 8500 QFP 3.0とのダイ同一性は未確認。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref22\">[22]</a>",

@@ -199,7 +199,7 @@
       "name": "PSE / SPP",
       "classification": "パケット処理ASIC機能",
       "deployment": "CRS-1/3",
-      "description": "PSEはPacket Switch Engine機能識別。CRS-1のSPP、CRS-3のPogoを区別。公式CLI pseは物理部品番号ではない。",
+      "description": "PSEはPacket Switch Engine機能識別。CRS-1のSPP、CRS-3のPogoを区別。公式CLI pseの物理部品番号は不明。",
       "citations": "<a class=\"ref\" href=\"#ref373\">[373]</a> <a class=\"ref\" href=\"#ref599\">[599]</a> <a class=\"ref\" href=\"#ref604\">[604]</a>",
       "evidence": "official",
       "index_category": "function",

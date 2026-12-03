@@ -80,7 +80,7 @@
       "name": "Warp SPAN",
       "classification": "低遅延複製",
       "deployment": "Monticello CR",
-      "description": "資料上約50ns。通常のL2/L3転送遅延ではない。",
+      "description": "資料上約50ns。L1スイッチング遅延（通常のL2/L3転送遅延とは別指標）。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref309\">[309]</a>",
       "index_category": "other",
       "index_group": "datacenter",

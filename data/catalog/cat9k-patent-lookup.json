@@ -140,7 +140,7 @@
       "name": "FMAN-FP",
       "classification": "Forward Manager – Forwarding Plane",
       "deployment": "Catalyst 9000",
-      "description": "FEDのハードウェア情報を管理するソフトウェア側のオブジェクト処理。物理ASICではない。",
+      "description": "FEDのハードウェア情報を管理するソフトウェア側のオブジェクト処理。物理ASICか否かは不明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref368\">[368]</a>",
       "index_category": "other",
       "index_group": "tech-uadp",

@@ -103,7 +103,7 @@
       "name": "TCAM subsystem",
       "classification": "検索メモリ・機能",
       "deployment": "Catalyst 3550",
-      "description": "2005年Cisco RST-3041 slide 31にport ASIC 4個/TCAM、GE 1ポート/ASIC、FE 12ポート/ASICの構成例。全SKU共通とは限らない。",
+      "description": "2005年Cisco RST-3041 slide 31にport ASIC 4個/TCAM、GE 1ポート/ASIC、FE 12ポート/ASICの構成例。全SKU共通か否かは未確認。",
       "citations": "<a class=\"ref\" href=\"#ref522\">[522]</a>",
       "evidence": "other",
       "index_category": "function",

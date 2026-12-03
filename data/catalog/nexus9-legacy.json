@@ -116,7 +116,7 @@
       "name": "LSE2",
       "classification": "ACIスケーラビリティ分類（物理ASIC名は不明）",
       "deployment": "93108TC-FX、93180YC-FX、9348GC-FXP、93600CD-GX、9364C-GX",
-      "description": "ACIのスケール分類であり、全製品共通の単一ダイ名とは限らない。APIC 5.0の表ではN9K-C9336C-FX2とN9K-C93360YC-FX2はスケール上LSEに分類されるが、LSE2のプラットフォーム機能をサポートする。スケール分類と機能・物理ASICの対応を区別する。",
+      "description": "ACIのスケール分類であり、全製品共通の単一ダイか否かは未解明。APIC 5.0の表ではN9K-C9336C-FX2とN9K-C93360YC-FX2はスケール上LSEに分類されるが、LSE2のプラットフォーム機能をサポートする。スケール分類と機能・物理ASICの対応は別途確認が必要。",
       "citations": "公式・一次資料 <a href=\"#ref272\">[272]</a>",
       "index_category": "other",
       "index_group": "datacenter",
