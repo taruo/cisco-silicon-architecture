@@ -164,7 +164,7 @@
       "name": "CN7240-AAP",
       "classification": "Cavium OCTEON III",
       "deployment": "WLC3504",
-      "description": "8コア、1.5 GHz。公式設置ガイドのProcessor欄および起動ログで確認。",
+      "description": "8コア、1.5 GHz。公式設置ガイド（ref186）のProcessor欄および起動ログ（ref46）で確認。Control/Data Plane 8GB DDR4、Boot Flash 8MB SPI NOR、Bulk Flash 32GB eMMCを搭載。",
       "citations": "公式・一次資料 <a href=\"#ref186\">[186]</a> <a href=\"#ref46\">[46]</a>",
       "index_category": "silicon",
       "index_group": "wireless",
