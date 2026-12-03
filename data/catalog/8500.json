@@ -129,7 +129,7 @@
       "classification": "SNP搭載 第2世代セキュアルータ群",
       "deployment": "ブランチ・WANアグリゲーション（IOS XE / 一部MX OS）",
       "description": "SNP搭載のC8130〜8161-G2、C8231・8235-E-G2（1×NIMモジュラー）、C8255-G2、C8335〜8375-E-G2、C8455・8475-G2（32/64GB DRAM・64GB M.2拡張可）。C-NIM-WAN-2X/4S（256-bit WAN MACsec）および一部-MX（Meraki管理）モデルを展開。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref756\">[756]</a>",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref756\">[756]</a> <a class=\"ref\" href=\"#ref790\">[790]</a> <a class=\"ref\" href=\"#ref793\">[793]</a> <a class=\"ref\" href=\"#ref794\">[794]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
@@ -166,6 +166,30 @@
       "deployment": "Cisco 8300 Series Secure Routers（IOS XE 17.18.1a+ / Meraki MX）",
       "description": "中央SoC統合設計（PQC readiness・AI/MLハードウェアアクセラレーション内蔵）を採用する1RU筐体群。C8375-E-G2（モジュラー：1×SM＋1×NIM＋1×PIM、2×10G SFP+＋4×2.5G mGig 2×UPoE+、DRAM 16GB/最大32GB、代表電力55W）とC8355-G2 / -MX（固定型：4×10G SFP+＋4×5G mGig UPoE+＋2×1G＋1×PIM、DRAM 16GB固定、代表電力45W）。両機種ともForwarding 38Gbps（512B）・IPsec 20Gbps（512B）・2M IPv4/IPv6経路・最大4,000 IPsecトンネル（IOS XE 26.2.1+）、SD-WAN 12Gbps（C8375-E-G2）/ 8.7Gbps（C8355-G2）、Threat Protection 7Gbps / 3.9Gbps（EMIX）。C-SM-16P4M2X（UADP ASIC搭載22ポートスイッチモジュール）に対応。データシートはSoC物理ベンダー/型番・CPUコア数を非明記。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref790\">[790]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2562",
+      "evidence": "official",
+      "name": "Cisco 8100 Series Secure Routers（C8130-G2〜C8161-G2）",
+      "classification": "SNP/SoC統合 小規模ブランチ向け第2世代セキュアルータ",
+      "deployment": "Cisco 8100 Series Secure Routers（IOS XE 17.18.1+ / 26.1.1+ / SD-WAN）",
+      "description": "中央System-on-Chip（SoC）統合設計（PQC readiness・AI/ML・ハードウェア暗号アクセラレーション内蔵）を採用する小規模ブランチ向け固定型全11モデル群（ファンレスモデル含む）。C8130-G2 / C8131-G2（6×1GE）、C8130H-G2（5×1GE＋1×10G BASE-T）、C8130-VAI-G2 / -VAP-G2（5×1GE＋1×XGSPON/10G BASE-T＋RJ-11 DSL）はForwarding 1.9 Gbps（512B）、C8140-G2（10×1GE）、C8151-G2（10×1GE＋1×PIM）、C8161-G2（10×1GE＋4PoE/2PoE+最大80W＋1×PIM）、C8151-CVAI-G2 / -CVAP-G2 / C8151H-C-G2（5G RedCap内蔵・dual nano SIM）はForwarding 5.6 Gbps（512B）。全モデルIPsec 1.5 Gbps（512B）・SD-WAN 900 Mbps（512B）・最大250 IPsecトンネル、C8131/8151/8161系はThreat Protection 1 Gbps（EMIX）・500K IPv4/IPv6経路（C8130/8140系は280K IPv4/260K IPv6）、代表電力16W〜27W。データシートはSoC物理ベンダー/型番・CPUコア数・DRAM容量を非明記。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref793\">[793]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2563",
+      "evidence": "official",
+      "name": "Cisco 8400 Series Secure Routers（C8455-G2 / C8455-G2-MX / C8475-G2）",
+      "classification": "SNP/SoC統合 キャンパスエッジ向け第2世代セキュアルータ",
+      "deployment": "Cisco 8400 Series Secure Routers（IOS XE 17.15.3+ / Meraki MX 19.2+）",
+      "description": "中央System-on-Chip（Secure Networking Processor）統合設計（PQC readiness・AI/MLハードウェアアクセラレーション内蔵）を採用する1RUキャンパスエッジ向け固定型筐体群。C8455-G2 / C8455-G2-MX（8×1G SFP＋2×1/10G SFP+＋2×10/25G SFP28、Forwarding 67 Gbps・IPsec 31 Gbps・SD-WAN 15.5 Gbps・Security 9.5 Gbps EMIX）およびC8475-G2（8×1G SFP＋8×1/10G SFP+＋4×10/25G SFP28、Forwarding 91 Gbps・IPsec 45 Gbps・SD-WAN 21.7 Gbps・Security 10.9 Gbps EMIX）。両機種ともDRAM 32GB標準（64GBはIOS XE 17.18.3+対応）、M.2ストレージ64GB標準（600GB/2TB選択可）、IPv4/IPv6経路最大5.8M、IPsecトンネル最大6K（IOS XE 26.2.1+；以前は3.5K）。データシートはSoC物理ベンダー/型番・CPUコア数・製造プロセスを非明記。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref794\">[794]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
