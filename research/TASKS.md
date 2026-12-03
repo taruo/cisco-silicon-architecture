@@ -5,6 +5,8 @@
 
 ## 次回着手
 
+**自動調査第16回（2026-12-03 JST）: E11未確認出典5件を実アクセス確認（`ref147/239/295/297`＝`accessible`・日付/locator補完、`ref366`＝HTTP 503で`unavailable`）、`T15`（FIPS #2341 `ref157` のDoppler世代境界確認・`DOPPLER A/B/C/F` 留保維持で`DONE`化）、`T17`/`T20`（`ref711` C9550・`ref777` 8200・`ref784` 8100の一次資料本文再照合と`verified_at`更新）を実施。新規調査として`C9610R / C9610-SUP-3（E100×4）/ SUP-3XL（K100×4）`（`ref787`・`entry-2558`・`relation-0082/0083`）および`Cisco Secure Firewall 1200 Series`（`ref788`・`entry-2559`）を追加し、新規課題`T30`・`T31`を登録。1,579記録・788出典（accessible 518 / not_checked 259 / redirected 6 / unavailable 3 / restricted 2）・143図・110識別子・83関係。DOPPLER A/B/C/FとT12 HOLDは維持。**
+
 **自動調査第15回（2026-12-03 JST・小規模）: T27をPARTIAL化（non-publicホスト5件ref25/271/328/391/437をwww.cisco.com同一パスへ訂正、HTTP 200確認、本文未照合）、T26をPARTIAL化（ref786本文再取得で102.4T表記・SGE2表記ゆれ確認）。新規出典・新規カタログ記録なし（G300/P200/8223は既収録のため新規調査は追加せず）。新規課題T28/T29登録。DOPPLER A/B/C/FとT12 HOLDは維持。**
 
 **自動調査第14回（2026-12-03 JST）: T20の8501-SYS-MT ASICをCiscoブログref785で部分解消（entry-2557）、新規調査としてN9364E-SG2データシートref786（entry-2556：-Q/-O別CPU・電力・バッファ、102.4T表記）を追加、ref285を公開www.cisco.comへ訂正し白書本文でG200記載を確認（accessible）。新規課題T25〜T27登録。1,577記録・786出典・143図。DOPPLER A/B/C/FとT12 HOLDは維持。**
@@ -99,9 +101,9 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T12 | — | HOLD | MDS/UCS独立章。ユーザーの解除指示があるまで着手しない。既存関連記録は保持 |
 | T13 | P2 | PARTIAL | 2026-12-03 NIST CAVP検索で XGStub=AES 2057（Cisco「Cat4K ASIC Algorithm Implementation」2012-06-13、ref782）、Radian=AES 1589（Broadcom「Radian-MACSec10G/40G-AES」2011-03-08、登録者はCisco以外、ref783）を確認し entry-0488/0415/0505/0414/0138 に反映。#2116 p.18の対応付けに依存するため物理ダイ同一性は未確定。モード詳細・動作環境の個別証明ページ確認はT19へ |
 | T14 | P3 | PARTIAL | 2026-12-03再照合でref236 PDF（p.1-1 Cisco 2800 FIO ASIC-A、pp.1-11〜14で1800/1841にFIO表記なし）およびref313 PDF（pp.3–15, Table 3：X9636C-R/Q-R・Jericho・24GB GDDR5・VOQ・検索資源）の抽出本文を確認・更新済み。ref252はCloudflare JSチャレンジ（restricted）のため本文未検証。英語公式2800データシート探索、ref252実機ログ照合、ref313のCisco原本URL探索が残る |
-| T15 | P3 | TODO | FIPS #2341（3650/3850）p.5はDoppler ASICを「NG3K/NGWCの最重要部品」と記述するが、Doppler A/B/C/F等の物理世代対応は記載なし。FIPS文書の世代記述と既存Doppler記録の境界条件を再点検（DOPPLER A/B/C/F留保は維持） |
+| T15 | P3 | DONE | 2026-12-03確認：FIPS #2341（3650/3850、`ref157`）p.5の「NG3K/NGWCの最重要部品」記述と `entry-0037/0038/0039/0051/1077` の記述境界を照合済み（Doppler A/B/C/F物理世代対応は非記載のため未確定・留保維持） |
 | T16 | P2 | TODO | N9K-X9836E-SP2R-O（ref775 Table 1は288MB＋32GB、ref776 slide 11はP200単位144MB＋16GB on-chip HBM3と記載）およびN9K-C9808-FM-Bの物理P200／ファブリックASICダイ個数・内部配線・基板コードの一次資料確定（現時点はダイ数推定を留保） |
-| T17 | P2 | TODO | Cisco C9550（ref711：AMD 4C 3.8GHz / 8C 3.3GHz x86詳細発注SKU・外付けPHY/MACsec位置・PQC実装境界）およびCisco 8200（ref777：8201〜8223の個別Intel/AMD CPU SKU・8212-48FH-M採用Silicon One世代）の一次資料照合 |
+| T17 | P2 | PARTIAL | 2026-12-03：ref711（C9550：24L4CD/48L4CD/32C=E104×1・AMD 3.8GHz 4C DDR5、96L4D=E100×1、64C-XL=K100×1・AMD 3.3GHz 8C DDR5、Full Stack PQC）およびref777（8200：8201–8223 PID・CPU、8212-48FH-M=19.2T MACsec/HBM・Intel 6CだがASIC世代名非明記）の本文再照合完了。残件：AMD/Intel CPU個別発注SKU、外付けPHY/MACsec位置、PQC実装境界、8212-48FH-M採用Silicon One世代の一次資料確定 |
 | T18 | P2 | TODO | N9100 NS4（ref776 slide 10のNVIDIA Spectrum 4採用系列）の正式データシート・PID一覧・NX-OS/SONiC構成・Spectrum-X関連SKU境界、およびCisco L800G OSFP LPO（ref776 slide 12）の対応製品互換マトリクス確認 |
 | T19 | P2 | TODO | 2026-12-03：ref782のGET=HTTP 200を再確認（HEADは404、検索ページがJS描画のため証明詳細は本文から未取得）。 CAVP AES 2057（Cat4K ASIC）・AES 1589（Broadcom Radian）の証明詳細ページ（対応モード、Operating Environment、証明日）を取得し、FIPS #2116・Sup2T/6800系FIPS文書が引くCAVP番号と照合。ref782/783は検索結果一覧のみで、同番号の他社登録を除外した確認に留まる。Cat4K ASICとXGStubの名称層（CAVP実装名 vs FIPS Hardware欄 vs 環境モニタ名）の対応表を作成（物理ダイ同一性は断定しない） |
 | T20 | P2 | PARTIAL | 2026-12-03（自動調査第14回）：8501-SYS-MTのASIC世代はCiscoブログref785（2024-10-16）の「OCP-inspired Cisco 8501 … Silicon One G200」記載で部分解消（entry-2557）。データシート本文にASIC名が無い点は不変。 2026-12-03：ref784再取得で8122-64EH-O/8122x-64EF-OのG200・112G SerDes・HBMなし（Table 5）と公式PID表記を確認、PID別ホストCPU/DRAM/代表電力をentry-2555へ追加。8501-SYS-MTとDPU機のASIC型番は本文に明示なく未解決。残件：Cisco 8100 Series（ref784）：8501-SYS-MT（51.2T 4RU・FBOSS・SONiC非対応）の搭載ASIC型番、8102-28FH-DPU-O のDPU部品と接続、8122-64EH-O（QSFP-DD800）と8122x-64EF-O（OSFP800）のASIC世代G200/G200X表記差、8102-64H-O/8101-32FH-OのQ200/Q100対応を一次資料で確定。二次要約に8122-64EHF-O表記が混在するため公式PID表記を優先して正規化 |
@@ -114,6 +116,8 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T28 | P3 | TODO | 2026-12-03（自動調査第15回）：T27の5件はwww.cisco.com同一パスでHTTP 200だが、curl GET本文は約1.5〜5KBの短い応答でJS描画前の殻の可能性があり、キーワード照合は未達（本文未照合）。ブラウザ描画またはCisco公式の静的版（PDF等）で ref25（FEDポート／Dopplerレジスタ）・ref271（NORTH STAR/T2/ALE/NFE）・ref328・ref391・ref437 の記載を実本文照合し、publication_date/locatorを補完。未照合のうちは本文根拠として扱わない |
 | T29 | P3 | TODO | N9164E-NS4-O：ref781（設置ガイド目次）以外のデータシート本文URLを推測（nexus-n9164e-ns4-switch-ds.html 等4案）したがすべて404。Ciscoのデータシート所在をCisco Live 2026資料・製品ページ・Nexus 9000 AI networking白書の公式リンクから特定（URL推測で出典登録しない）。T21の前提 |
 | T27 | P3 | PARTIAL | 2026-12-03（自動調査第15回）：ref25/271/328/391/437をwww.cisco.com同一パスへ訂正（5件ともcurl.exe -sILでHTTP 200、access_status=accessible、verified_at=2026-12-03）。ただし本文照合は未達でT28へ。ref437は旧team-development URLで2026-11-29にaccessible記録済だったが公開ホストへ統一。 元の課題：data/sources.jsonにnon-publicホスト（team-development.cisco.com）URLが残る5件（ref25/271/328/391/437、ref285は今回www.cisco.comへ訂正済み）。同一パスの公開URLがHTTP 200か確認し、本文照合の上でURL/html/access_statusを更新。応答のないホストを accessible にしない。パス不一致は削除せず alias/メモで保持
+| T30 | P2 | TODO | Cisco C9610R / C9610-SUP-3 / C9610-SUP-3XL（entry-2558, ref787）：Intel 2.0-GHz 8コアx86 CPUの個別発注SKU、外付けPHY/MACsec位置、C9610-LC-32CD / C9610-LC-40YL4CDの基板コードとC9600X/C9600系LCとのハードウェア差異、C9550（AMD DDR5）とC9610 SUP-3（Intel DDR4）の制御プレーン世代差の一次資料確認 |
+| T31 | P2 | TODO | Cisco Secure Firewall 1200 Series（entry-2559, ref788）：データシートは「efficient network processor」のみ記載。1210CE/1210CP/1220CX/1230/1240/1250に搭載されるARM SoC／NPUの物理型番・CPUコア数・DRAM容量・内蔵スイッチ/インライン暗号ブロックの境界を一次資料または実機情報で確定 |
 
 ## C. 検証残件
 

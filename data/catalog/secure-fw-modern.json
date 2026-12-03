@@ -169,6 +169,18 @@
       "index_category": "board",
       "index_group": "security",
       "caveat": true
+    },
+    {
+      "id": "entry-2559",
+      "evidence": "official",
+      "name": "Cisco Secure Firewall 1200 Series（1210CE / 1210CP / 1220CX / 1230 / 1240 / 1250）",
+      "classification": "分散拠点向けネットワークプロセッサ／ARM SoC搭載ファイアウォール",
+      "deployment": "Cisco Secure Firewall 1200 Series（FTD / ASA）",
+      "description": "コンパクトモデル1210CE/1210CP（FW 6.5 Gbps・TLS 1.0 Gbps・8×1GbE・1210CPは4×PoE最大120W）・1220CX（FW 9.0 Gbps・TLS 1.5 Gbps・8×1GbE+2×10G SFP+、480GB内蔵SSD）および1Uモデル1230/1240/1250（FW 13/18/24 Gbps・TLS 2.5/3.2/4.1 Gbps・1250は8×2.5GBASE-T+4×10G SFP+、960GB着脱式SSD）。FTD・ASA両対応でMulti-Instance非対応、Trustworthy Technologies（hardware root of trust）搭載。データシートは「efficient network processor」とのみ記載し、ARM SoC物理型番・CPUコア数・DRAM容量は非明記のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref788\">[788]</a> <a class=\"ref\" href=\"#ref597\">[597]</a>",
+      "index_category": "board",
+      "index_group": "security",
+      "caveat": true
     }
   ]
 }
