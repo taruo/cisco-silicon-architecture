@@ -253,6 +253,30 @@
       "index_category": "silicon",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2565",
+      "evidence": "official",
+      "name": "Cisco Wireless 9178I（CW9178I）",
+      "classification": "Wi-Fi 7（802.11be）エンタープライズAP",
+      "deployment": "Cisco Wireless 9178 Series（IOS XE 17.15.2以降 / Catalyst 9800）",
+      "description": "2026-08-10更新の公式データシート（ref797）に基づく内蔵アンテナ型Wi-Fi 7 AP。4×4（6GHz 320MHz・5GHz 160MHz・2.4GHz 20MHz）構成で、FRA（Flexible Radio Assignment）によるQuad-radio動作時最大24 Gbps PHY（Tri-radio時最大18 Gbps、5GHz×2+6GHz時最大23 Gbps）に対応。Dual 10G Multigigabit Ethernet（RJ-45）アップリンク、BLE 5.3（BLE 6アップグレード対応）およびUWB無線、USB 2.0（9W）を備え、フル4×4 Quad-radio動作には802.3bt UPOEが必要（802.3at PoE+時は2×2へ縮退）。ホストCPU・DRAM・Wi-Fi 7 SoCの物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref797\">[797]</a> <a class=\"ref\" href=\"#ref757\">[757]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
+    },
+    {
+      "id": "entry-2566",
+      "evidence": "official",
+      "name": "Cisco Wireless 9176 Series（CW9176I / CW9176D1 / CW9176ISEC）",
+      "classification": "Wi-Fi 7（802.11be）エンタープライズAP",
+      "deployment": "Cisco Wireless 9176 Series",
+      "description": "2026年公式データシート（ref798）に基づくWi-Fi 7 Tri-radio AP群（無指向性CW9176I、指向性CW9176D1、専用4バンドスキャン無線付きCW9176ISEC）。4×4 320MHz（6GHz）・4×4 160MHz（5GHz）・4×4 20MHz（2.4GHz）で最大18 Gbps PHY（5GHz×2+6GHz時最大23 Gbps）、10G Multigigabit Ethernetアップリンク×1、統合UWBおよびBLE無線を搭載（CW9176ISECのCleanAir Pro機能はentry-2526参照）。ホストCPU・DRAM・Wi-Fi 7 SoCの物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref798\">[798]</a> <a class=\"ref\" href=\"#ref757\">[757]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
