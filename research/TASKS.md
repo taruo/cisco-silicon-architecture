@@ -5,6 +5,8 @@
 
 ## 次回着手
 
+**自動調査第16回（2026-12-03 JST・極小規模）: T29をPARTIAL化（データシートURLは未特定、製品索引の301移転を確認）、新規課題T30登録。新規出典・カタログ記録なし、一次資料本文照合は未達。DOPPLER A/B/C/FとT12 HOLDは維持。**
+
 **自動調査第15回（2026-12-03 JST・小規模）: T27をPARTIAL化（non-publicホスト5件ref25/271/328/391/437をwww.cisco.com同一パスへ訂正、HTTP 200確認、本文未照合）、T26をPARTIAL化（ref786本文再取得で102.4T表記・SGE2表記ゆれ確認）。新規出典・新規カタログ記録なし（G300/P200/8223は既収録のため新規調査は追加せず）。新規課題T28/T29登録。DOPPLER A/B/C/FとT12 HOLDは維持。**
 
 **自動調査第14回（2026-12-03 JST）: T20の8501-SYS-MT ASICをCiscoブログref785で部分解消（entry-2557）、新規調査としてN9364E-SG2データシートref786（entry-2556：-Q/-O別CPU・電力・バッファ、102.4T表記）を追加、ref285を公開www.cisco.comへ訂正し白書本文でG200記載を確認（accessible）。新規課題T25〜T27登録。1,577記録・786出典・143図。DOPPLER A/B/C/FとT12 HOLDは維持。**
@@ -112,7 +114,8 @@ E08-A/C完了（全141図個別レビュー、修正119、キャプション確�
 | T25 | P2 | TODO | Cisco 8501-SYS-MT（entry-2557, ref784/785）：G200とG200_Xの区別、ダイ個数、基板コード、SCM（System Control Module）CPU SKU、FBOSS/SAI構成、OCP契約仕様書の所在を一次資料で確認。ブログはPID末尾（-SYS-MT）を明示せず、OCP資料は未取得。8122-64EH/EHF（ブログ表記）と8122-64EH-O/8122x-64EF-O（データシート表記）の呼称対応も照合
 | T26 | P2 | PARTIAL | 2026-12-03：ref786本文再取得で「102.4 Tbps of switch bandwidth」「256MB on-die packet buffer」、-Q=Broadwell 4-core 2.4GHz／-O=8-core 2GHz、重量表のN9364E-SGE2表記ゆれ、本文にG200の語なし（「Silicon One technology」のみ）を確認。64×800G=51.2T片方向の2倍=102.4Tという算術整合は記録したが、データシートは全二重換算と明記せず定義は未確定。残件：N9364E-SG2-Q/-O（entry-2556, ref786）：データシートの「102.4 Tbps of switch bandwidth」（双方向換算か）とASIC 51.2T表記の定義差、-Q=Broadwell 4-core 2.4GHz／-O=Broadwell 8-core 2GHzの設計理由、重量表のN9364E-SGE2表記ゆれ、N9364E-SG2X（entry-2507, G200_X）とのマスク/基板差を一次資料で確認。同ASIC名と同一ダイは断定しない
 | T28 | P3 | TODO | 2026-12-03（自動調査第15回）：T27の5件はwww.cisco.com同一パスでHTTP 200だが、curl GET本文は約1.5〜5KBの短い応答でJS描画前の殻の可能性があり、キーワード照合は未達（本文未照合）。ブラウザ描画またはCisco公式の静的版（PDF等）で ref25（FEDポート／Dopplerレジスタ）・ref271（NORTH STAR/T2/ALE/NFE）・ref328・ref391・ref437 の記載を実本文照合し、publication_date/locatorを補完。未照合のうちは本文根拠として扱わない |
-| T29 | P3 | TODO | N9164E-NS4-O：ref781（設置ガイド目次）以外のデータシート本文URLを推測（nexus-n9164e-ns4-switch-ds.html 等4案）したがすべて404。Ciscoのデータシート所在をCisco Live 2026資料・製品ページ・Nexus 9000 AI networking白書の公式リンクから特定（URL推測で出典登録しない）。T21の前提 |
+| T29 | P3 | PARTIAL | 2026-12-03（自動調査第16回）：データシート直下URL nexus-9164e-ns4-switch-ds.html もcurl.exe -sILで404（推測URLは出典登録しない）。Nexus 9000系の製品索引 /c/en/us/products/switches/nexus-9000-series-switches/index.html は301で /site/us/en/products/networking/cloud-networking-switches/nexus-9000-switches/index.html へ移転（最終200、本文未照合）。Web検索要約は160MB on-die buffer・NX-OS/Hyperfabric対応等を述べるが一次資料未確認のため本文へ反映しない。 元の課題：N9164E-NS4-O：ref781（設置ガイド目次）以外のデータシート本文URLを推測（nexus-n9164e-ns4-switch-ds.html 等4案）したがすべて404。Ciscoのデータシート所在をCisco Live 2026資料・製品ページ・Nexus 9000 AI networking白書の公式リンクから特定（URL推測で出典登録しない）。T21の前提 |
+| T30 | P3 | TODO | Cisco公式URLの移転：/c/en/us/products/switches/nexus-9000-series-switches/index.html は /site/us/en/products/networking/cloud-networking-switches/nexus-9000-switches/index.html へ301（2026-12-03確認）。data/sources.jsonで旧 /c/en/us/products/switches/ 系URLを持つ出典を列挙し、各々curl.exe -sILで最終URLを確認、access_statusをredirectedへ更新するか判断（最終URL本文照合まではaccessibleに変更しない）。製品索引ページを一次資料として使う際は移転後URLをalias記録 |
 | T27 | P3 | PARTIAL | 2026-12-03（自動調査第15回）：ref25/271/328/391/437をwww.cisco.com同一パスへ訂正（5件ともcurl.exe -sILでHTTP 200、access_status=accessible、verified_at=2026-12-03）。ただし本文照合は未達でT28へ。ref437は旧team-development URLで2026-11-29にaccessible記録済だったが公開ホストへ統一。 元の課題：data/sources.jsonにnon-publicホスト（team-development.cisco.com）URLが残る5件（ref25/271/328/391/437、ref285は今回www.cisco.comへ訂正済み）。同一パスの公開URLがHTTP 200か確認し、本文照合の上でURL/html/access_statusを更新。応答のないホストを accessible にしない。パス不一致は削除せず alias/メモで保持
 
 ## C. 検証残件
