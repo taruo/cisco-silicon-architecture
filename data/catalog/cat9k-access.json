@@ -217,6 +217,18 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2595",
+      "evidence": "official",
+      "name": "Cisco Catalyst 1000 Series Switches（C1000 / C1000FE）",
+      "classification": "製品ファミリー / 固定型L2アクセス",
+      "deployment": "C1000-8T-2G-L〜C1000-48FP-4X-L / C1000FE-24T-4G-L〜48P-4G-L（全27モデル）",
+      "description": "ARM v7 800 MHz CPU、DRAM 512 MB、Flash 256 MB搭載の固定型L2アクセススイッチ（Cisco IOS、一部ファンレス対応）。転送帯域は8ポート機10 Gbps・16ポート機18 Gbps・24ポート機（FE 6.4 / 1G 28 / 10G 64 Gbps）・48ポート機（FE 8.8 / 1G 52 / 10G 88 Gbps）、スイッチング帯域は20〜176 Gbps（14.88〜130.94 Mpps）。Unicast MAC 16,000、IPv4直接経路542/間接256、IPv4/MAC・IPv6 ACE各600（FE機は384/256）。スイッチングASIC物理型番・バッファ容量はデータシート非記載。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref844\">[844]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

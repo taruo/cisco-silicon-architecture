@@ -277,6 +277,18 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2596",
+      "evidence": "official",
+      "name": "Cisco Industrial Ethernet 4010 Series（IE-4010-16S12P / IE-4010-4S24P）",
+      "classification": "産業用1RUファンレス固定型 L2/L3スイッチ",
+      "deployment": "IE-4010-16S12P / IE-4010-4S24P",
+      "description": "1RUファンレス（-40°C〜+75°C）・28ギガビットEthernet構成の産業用アクセススイッチ（Cisco IOS）。DRAM 1 GB、オンボードFlash 128 MB＋着脱式1 GB SDカード（SD-IE-1GB=同梱）。転送帯域28 Gbps（ラインレート/ノンブロッキング）、スイッチング帯域56 Gbps（全二重）、41.67 Mpps（64バイト）、出力キュー4本、Unicast MAC 16,000、VLAN/IGMP/セキュリティACE各1,000、双方向NAT対応。MACsec（PSK/CA MKA）、TrustSec（SGT/SGACL）、REP/PRP/HSR/MRP、IEEE 1588v2 PTP（Power/Defaultプロファイル）対応。搭載ASIC・CPU物理SKUはデータシート非記載。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref845\">[845]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

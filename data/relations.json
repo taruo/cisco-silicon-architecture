@@ -925,6 +925,18 @@
       "label": "Intel Atom C3958",
       "kind": "cpu",
       "scope": "Goldmont 16C SoC"
+    },
+    {
+      "id": "c1000-series",
+      "label": "Cisco Catalyst 1000 Series",
+      "kind": "product_family",
+      "scope": "C1000 / C1000FE 全27モデル"
+    },
+    {
+      "id": "arm-v7-800mhz",
+      "label": "ARM v7 800 MHz CPU",
+      "kind": "cpu",
+      "scope": "C1000 制御プレーンCPU"
     }
   ],
   "relations": [
@@ -2699,6 +2711,22 @@
         "ref841"
       ],
       "note": "NIST FIPS 140-3 #5069（ref841 Table 2）でFPR-1140/FPR-1150双方のIntel Atom C3958 (Goldmont)搭載を明記"
+    },
+    {
+      "id": "relation-0108",
+      "subject": "c1000-series",
+      "predicate": "uses",
+      "object": "arm-v7-800mhz",
+      "role": "制御プレーンCPU（512MB DRAM / 256MB Flash）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2595"
+      ],
+      "source_ids": [
+        "ref844"
+      ],
+      "note": "Cisco Catalyst 1000公式データシート（ref844）で全モデル共通のARM v7 800 MHz CPU搭載を明記"
     }
   ]
 }
