@@ -301,6 +301,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2575",
+      "evidence": "official",
+      "name": "Cisco Wireless 9179F Access Point（CW9179F）",
+      "classification": "Wi-Fi 7（802.11be）高密度・スタジアム向けアクセスポイント",
+      "deployment": "Cisco Wireless CW9179F（屋内/屋外変換対応）",
+      "description": "2026-04-06更新の公式データシート（ref813）に基づく大規模公共施設・スタジアム向けWi-Fi 7認定AP。Quad radioモードで最大24 Gbps PHY（6GHz 4×4 320MHz＋5GHz 4×4＋4×4 160MHz＋2.4GHz 4×4 20MHz）、Tri radioモードで最大18 Gbps PHYを実現。ソフトウェア設定可能な指向性アンテナ（boresight / wide / front & back）と特許取得環境パックによる屋内/屋外変換（屋外6GHz対応）、Dual 10G Multigigabit Ethernet（リンク/電源冗長）、AFC対応内蔵GNSS/GPS、加速度センサー、BLE、IOS XE 17.18.1以降を搭載。ホストCPU・DRAM/Flash容量・Wi-Fi 7 SoC物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref813\">[813]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
