@@ -92,7 +92,7 @@
       "name": "CN6635 → 4431 / CN6645 → 4451",
       "classification": "型番対応候補",
       "deployment": "4431 / 4451-X",
-      "description": "FIPS表は組合せを掲載するが、個別対応の詳細は未確定。",
+      "description": "ISR 4431 / 4451-X FIPS 140-2 Security Policy（ref244, v0.4, 2015-06-10）のTable 8（p.15）およびSection 7.4.1（p.16）では、「OCTEON II CN6600 Series Die (CN6635 and CN6645)」（AES #2345 / HMAC #1454 / SHS #2022 / Triple-DES #1468）および「Marvell 88E1340」（AES #1024/1275）がISR 4431/4451-X共通表として一括記載されており、4431と4451-Xへの個別割り当ては同資料で分離明記されていない。",
       "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref244\">[244]</a>",
       "index_category": "other",
       "index_group": "enterprise",
