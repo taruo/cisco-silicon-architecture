@@ -104,7 +104,7 @@
       "name": "STARDUST",
       "classification": "認証動作環境識別",
       "deployment": "SEC",
-      "description": "NIST CAVP C1673（2020-04-02）はImplementation Name=UADP SEC、Version=1.0、Type=FIRMWARE、Operating Environment=Stardust 2.28.10とは別枠で登録されている。STARDUSTは同認証の動作環境識別であり、物理ダイ名・IOSデバッグイメージ名との対応は未確定。",
+      "description": "NIST CAVP Validation #32405（ref98, Vendor: Cisco Systems C1673, First Validated: 2020-04-02）はImplementation Name=UADP SEC、Version=1.0、Type=FIRMWARE、Description=「SEC block is embedded within proprietary ASICs that are utilized within Cisco hardware platforms」、Operating Environment=Stardust 2.28.10として登録（検証アルゴリズム：AES-CBC/ECB/GCM/GMAC/XPN, Counter DRBG, HMAC-SHA-1, SHA-1）。STARDUSTは同認証の動作環境識別であり、物理ダイ名・IOSデバッグイメージ名との対応は未確定。",
       "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref98\">[98]</a>",
       "index_category": "diagnostic",
       "index_group": "tech-crypto",

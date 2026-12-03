@@ -68,7 +68,7 @@
       "name": "PowerPC 405",
       "classification": "CPUコア表記",
       "deployment": "3750-X",
-      "description": "同STではデュアルコア405と記載。3560-Xの465表記と異なるため、正確なCPU型番の判断には追加資料が必要。 公開実機ログではWS-C3750X-24P-S（V03、基板73-12551-06）にPowerPC405表記、256MiB DRAM。WS-C3750X-12S-Sにも同表記、512MiB。IOS表示上のCPU系列を補強するが、物理チップのYETI-2との対応、コア数、クロックは未確定。",
+      "description": "Common Criteria ST（ref155, v1.0, 2016-03-11, EDCS-1513341）のTable 5（p.13）では3750-Xを「PowerPC_405 (dual core)」と記載する一方、Section 1.6.2（p.15）では「The 3750 contains PowerPC405 at 250 MHz」と記載しており（2960CX/2960X/2960XR/3560CX/3560XはDual core APM86392 PPC465 600 MHz）、同ST内でも3750/3750-Xのコア数表記に差異がある。公開実機ログではWS-C3750X-24P-S（V03、基板73-12551-06）およびWS-C3750X-12S-SでPowerPC405表記（256MiB/512MiB DRAM）を確認するが、物理チップのYETI-2との対応や正確なコア数・クロックは未確定。",
       "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref155\">[155]</a> <a class=\"ref\" href=\"#ref630\">[630]</a> <a class=\"ref\" href=\"#ref631\">[631]</a>",
       "index_category": "function",
       "index_group": "campus",

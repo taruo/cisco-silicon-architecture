@@ -253,6 +253,30 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2583",
+      "evidence": "official",
+      "name": "Cisco Catalyst IE3200 Rugged Series（IE-3200-8T2S-E / IE-3200-8P2S-E）",
+      "classification": "産業用固定型 L2/L3スイッチ群",
+      "deployment": "IE-3200-8T2S-E（非PoE）、IE-3200-8P2S-E（PoE/PoE+ 最大240W）",
+      "description": "2026-11-10更新の公式データシート（ref823）に基づく産業用ファンレス（-40〜+75℃）DINレール固定型スイッチ群。IEM拡張スロットを持たない固定10ポート構成（10/100/1000 RJ45×8＋100/1000 SFP×2）で、2GB DRAM・1.5GB User Accessible Flash（任意4GB/16GB SDカード）・8キュー・256 VLAN・128 STP・1K IGMP・3K ACEs（PACL/VACL/RACL）・8,996Bジャンボフレーム・全ポート/全パケット長ラインレート転送を備える。Unicast MAC上限はIE-3200-8T2S-Eが8K、IE-3200-8P2S-Eが16Kと機種間で差があり、MACsec-128およびFIPS 140-2に対応する。IOS XEリリースノート（ref762）ではMarvell Poncat3搭載系列として扱われるが、商用ASIC型番およびCPU物理SKUはデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref823\">[823]</a> <a class=\"ref\" href=\"#ref762\">[762]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2584",
+      "evidence": "official",
+      "name": "Cisco Catalyst IE3100 Rugged Series（IE-3100 / IE-3105）",
+      "classification": "産業用コンパクト固定型 L2/L3スイッチ群",
+      "deployment": "IE-3100-4T2S-E / 8T2C-E / 8T4S-E / 18T2C-E / 18T2C-CC-E / 4P2S-E / 8P2C-E / 3P1U2S-E / 6P2U2C-E、IE-3105-8T2C-E / 18T2C-E",
+      "description": "2026-11-20更新の公式データシート（ref824）に基づく産業用コンパクトDINレールスイッチ群（全11モデル、うちIE-3100-18T2C-CC-Eは防湿コーティング対応）。6/10/12/20ポート構成を展開し、PoE/4PPoE対応機種（120W/240W、4PPoEはIOS XE 17.18.1+で対応）を含む。64Bパケット計測の転送レート/帯域は6ポート機が8.928 Mpps（6 Gbps）、10ポート機が14.88 Mpps（10 Gbps）、12ポート機が17.856 Mpps（12 Gbps）、20ポート機が29.76 Mpps（20 Gbps）。共通で8出力キュー・8,000 Unicast MAC・512 IGMP・256 VLAN・2,000 IPv4間接経路・128 STP・2GB DRAM・1.5GB User Accessible Flash（任意1/4/16GB SDカード）を備える。データシートにMACsec記載はなく、搭載ASIC（Poncat3採用有無）およびCPU物理型番も非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref824\">[824]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }
