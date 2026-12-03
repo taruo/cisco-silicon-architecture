@@ -991,6 +991,54 @@
       "label": "Cisco Catalyst IR8340",
       "kind": "product_family",
       "scope": "IR8340-K9 変電所・産業用統合ルータ/スイッチ"
+    },
+    {
+      "id": "fp4100-series",
+      "label": "Cisco Firepower 4100 Series",
+      "kind": "product_family",
+      "scope": "FPR-4112 / 4115 / 4125 / 4145 1RU NGFW/ASA"
+    },
+    {
+      "id": "fp9300-series",
+      "label": "Cisco Firepower 9300 Series",
+      "kind": "product_family",
+      "scope": "FPR-9300 3RUモジュラーNGFW/ASA（SM-40/48/56）"
+    },
+    {
+      "id": "amd-epyc-7272",
+      "label": "AMD EPYC 7272 (Zen 2)",
+      "kind": "cpu",
+      "scope": "12コア Zen 2 x86 CPU（FPR-3105 / 3110）"
+    },
+    {
+      "id": "amd-epyc-7282",
+      "label": "AMD EPYC 7282 (Zen 2)",
+      "kind": "cpu",
+      "scope": "16コア Zen 2 x86 CPU（FPR-3120）"
+    },
+    {
+      "id": "amd-epyc-7352",
+      "label": "AMD EPYC 7352 (Zen 2)",
+      "kind": "cpu",
+      "scope": "24コア Zen 2 x86 CPU（FPR-3130）"
+    },
+    {
+      "id": "amd-epyc-7452",
+      "label": "AMD EPYC 7452 (Zen 2)",
+      "kind": "cpu",
+      "scope": "32コア Zen 2 x86 CPU（FPR-3140）"
+    },
+    {
+      "id": "amd-epyc-7543",
+      "label": "AMD EPYC 7543 (Zen 3)",
+      "kind": "cpu",
+      "scope": "32コア Zen 3 x86 CPU（FPR-4215）"
+    },
+    {
+      "id": "amd-epyc-7763",
+      "label": "AMD EPYC 7763 (Zen 3)",
+      "kind": "cpu",
+      "scope": "64コア Zen 3 x86 CPU（FPR-4225 / 4245）"
     }
   ],
   "relations": [
@@ -2893,6 +2941,158 @@
         "ref862"
       ],
       "note": "Catalyst IR8300公式データシート（ref862）でCisco Quantum Flow Processor (QFP)搭載を明記（具体世代コードは非記載）"
+    },
+    {
+      "id": "relation-0116",
+      "subject": "sf3100-series",
+      "predicate": "uses",
+      "object": "nitrox-v",
+      "role": "ハードウェア暗号アクセラレータ（IPsec/VPNオフロード）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2587"
+      ],
+      "source_ids": [
+        "ref864"
+      ],
+      "note": "NIST FIPS 140-3 #4979（ref864 Table 2）でFPR-3105〜3140全機種のMarvell Semiconductor NITROX-V搭載を証明"
+    },
+    {
+      "id": "relation-0117",
+      "subject": "sf3100-series",
+      "predicate": "uses",
+      "object": "amd-epyc-7272",
+      "role": "ホスト/データプレーンCPU（FPR-3105 / FPR-3110）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2587"
+      ],
+      "source_ids": [
+        "ref864"
+      ],
+      "note": "NIST FIPS 140-3 #4979（ref864 pp.6, 16）でFPR-3105/3110のAMD EPYC 7272 (Zen2)搭載を証明（3120=7282, 3130=7352, 3140=7452）"
+    },
+    {
+      "id": "relation-0118",
+      "subject": "sf4200-series",
+      "predicate": "uses",
+      "object": "amd-epyc-7763",
+      "role": "ホスト/データプレーンCPU（FPR-4225: 1基 / FPR-4245: 2基; 4215はEPYC 7543）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2589"
+      ],
+      "source_ids": [
+        "ref866",
+        "ref867"
+      ],
+      "note": "NIST FIPS 140-3 #5071/#5067（ref866/ref867 pp.6, 16）でFPR-4215=EPYC 7543、FPR-4225/4245=EPYC 7763 (Zen 3)およびNitrox V CNN5560-900BG676-C45-G搭載を証明"
+    },
+    {
+      "id": "relation-0119",
+      "subject": "fp4100-series",
+      "predicate": "uses",
+      "object": "cn5560",
+      "role": "暗号アクセラレータ（FPR-4115/4125/4145; 4112はCN3550）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2603",
+        "entry-0162",
+        "entry-0163"
+      ],
+      "source_ids": [
+        "ref82",
+        "ref868"
+      ],
+      "note": "FTD 7.4 Common Criteria ST（ref82 Table 4/5）および公式データシート（ref868）"
+    },
+    {
+      "id": "relation-0120",
+      "subject": "fp9300-series",
+      "predicate": "uses",
+      "object": "cn5560",
+      "role": "暗号アクセラレータ（SM-48/SM-56; SM-40はCN3550）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2604",
+        "entry-0162",
+        "entry-0163"
+      ],
+      "source_ids": [
+        "ref82",
+        "ref869"
+      ],
+      "note": "FTD 7.4 Common Criteria ST（ref82 Table 4/5）および公式データシート（ref869）"
+    },
+    {
+      "id": "relation-0121",
+      "subject": "sf3100-series",
+      "predicate": "uses",
+      "object": "amd-epyc-7282",
+      "role": "ホスト/データプレーンCPU（FPR-3120）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2587"
+      ],
+      "source_ids": [
+        "ref864"
+      ],
+      "note": "NIST FIPS 140-3 #4979（ref864 pp.6, 16）でFPR-3120のAMD EPYC 7282 (Zen2)搭載を証明"
+    },
+    {
+      "id": "relation-0122",
+      "subject": "sf3100-series",
+      "predicate": "uses",
+      "object": "amd-epyc-7352",
+      "role": "ホスト/データプレーンCPU（FPR-3130）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2587"
+      ],
+      "source_ids": [
+        "ref864"
+      ],
+      "note": "NIST FIPS 140-3 #4979（ref864 pp.6, 16）でFPR-3130のAMD EPYC 7352 (Zen2)搭載を証明"
+    },
+    {
+      "id": "relation-0123",
+      "subject": "sf3100-series",
+      "predicate": "uses",
+      "object": "amd-epyc-7452",
+      "role": "ホスト/データプレーンCPU（FPR-3140）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2587"
+      ],
+      "source_ids": [
+        "ref864"
+      ],
+      "note": "NIST FIPS 140-3 #4979（ref864 pp.6, 16）でFPR-3140のAMD EPYC 7452 (Zen2)搭載を証明"
+    },
+    {
+      "id": "relation-0124",
+      "subject": "sf4200-series",
+      "predicate": "uses",
+      "object": "amd-epyc-7543",
+      "role": "ホスト/データプレーンCPU（FPR-4215）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2589"
+      ],
+      "source_ids": [
+        "ref866",
+        "ref867"
+      ],
+      "note": "NIST FIPS 140-3 #5071/#5067（ref866/ref867 pp.6, 16）でFPR-4215のAMD EPYC 7543 (Zen 3)搭載を証明"
     }
   ]
 }
