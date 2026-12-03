@@ -3,7 +3,7 @@
   "figure_count": 143,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 2,
-    "no_access_confirmed_reference_in_metadata": 8,
+    "no_access_confirmed_reference_in_metadata": 7,
     "quantitative_labels_review_required": 66
   },
   "review_status": {
@@ -2722,7 +2722,7 @@
       ],
       "reference_status_from_metadata": {
         "ref326": "accessible",
-        "ref329": "not_checked"
+        "ref329": "accessible"
       },
       "viewbox": "0 0 760 238",
       "labels": [
@@ -3620,7 +3620,7 @@
         "ref247"
       ],
       "reference_status_from_metadata": {
-        "ref242": "not_checked",
+        "ref242": "accessible",
         "ref247": "not_checked"
       },
       "viewbox": "0 0 760 295",
@@ -3634,9 +3634,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "af6873b33ccbef6bf9be6bc7c4b0e4b7a261e14cadab41a69f050774287dcc49",
       "review_status": "edited_against_repository",
       "review_note": "物理分離と機能対応を区別。",
@@ -3662,7 +3660,7 @@
       ],
       "reference_status_from_metadata": {
         "ref241": "accessible",
-        "ref242": "not_checked"
+        "ref242": "accessible"
       },
       "viewbox": "0 0 760 295",
       "labels": [
@@ -4978,7 +4976,7 @@
       "reference_status_from_metadata": {
         "ref63": "not_checked",
         "ref69": "accessible",
-        "ref77": "not_checked"
+        "ref77": "accessible"
       },
       "viewbox": "0 0 760 171",
       "labels": [
@@ -5282,7 +5280,7 @@
       ],
       "reference_status_from_metadata": {
         "ref71": "accessible",
-        "ref73": "not_checked",
+        "ref73": "accessible",
         "ref76": "accessible"
       },
       "viewbox": "0 0 760 256",

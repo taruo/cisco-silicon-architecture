@@ -517,6 +517,18 @@
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true
+    },
+    {
+      "id": "entry-2564",
+      "evidence": "official",
+      "name": "Cisco N9300-GX2 Series（N9K-C9364D-GX2A / N9348D-GX2A / N9332D-GX2B / N9332D-GX2B-M）",
+      "classification": "Nexus 9300 400G固定型スイッチ（Cloud Scale）",
+      "deployment": "Nexus 9300-GX2",
+      "description": "2026-07-16更新の公式データシート（ref796）で確認した400G QSFP-DD固定型スイッチ群。N9K-C9364D-GX2A（2RU・64×400G QSFP-DD + 2×1/10G SFP+・51.2 Tbps・8.35 bpps・32GBメモリ）、N9K-C9348D-GX2A（2RU・48×400G QSFP-DD + 2×1/10G SFP+・38.4 Tbps・8.35 bpps・32GBメモリ）、N9K-C9332D-GX2B（1RU・32×400G QSFP-DD + 2×1/10G SFP+・25.6 Tbps・4.17 bpps・32GBメモリ）、N9K-C9332D-GX2B-M（1RU・32×400G QSFP-DD + 2×1/10G SFP+・25.6 Tbps・4.17 bpps・64GBメモリ・ワイヤレートMACsec暗号対応）の全4モデルで120MBバッファ・6コアCPU・128GB SSDを搭載。データシートはCloud Scale ASICの具体世代コードやCPU物理SKUを明記していないため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref796\">[796]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
     }
   ]
 }
