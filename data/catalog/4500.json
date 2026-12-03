@@ -284,7 +284,7 @@
       "name": "XGSTUB",
       "classification": "MACsec実装・センサー識別名",
       "deployment": "4500系",
-      "description": "FIPS/CAVPで暗号実装、環境モニタリングでXgstub A/Bとラインカード上の識別名を確認。 NIST CAVP検索（ref782）ではAES 2057の登録名は Cisco Systems, Inc. の「Cat4K ASIC Algorithm Implementation」（2012-06-13）で、名称は“XGStub”ではなく“Cat4K ASIC”。FIPS #2116 p.18がXGStub ASICにCAVP 2057を対応付ける記述に依存するため、CAVP名・FIPS Hardware欄名・環境モニタ名の同一物理ダイ性は未確認。",
+      "description": "FIPS/CAVPで暗号実装、環境モニタリングでXgstub A/Bとラインカード上の識別名を確認。 NIST CAVP検索（ref782）ではAES 2057の登録名は Cisco Systems, Inc. の「Cat4K ASIC Algorithm Implementation」（2012-06-13）で、名称は“XGStub”ではなく“Cat4K ASIC”。FIPS #2116 p.18がXGStub ASICにCAVP 2057を対応付ける記述に依存するため、CAVP名・FIPS Hardware欄名・環境モニタ名の同一物理ダイ性は未確認。 静的CAVP証明書ページ（ref93、GET=200/HEAD=404）でVersion 2.1・Type=HARDWARE・AES-ECB/AES-GCM対応を直接確認。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref87\">[87]</a> <a class=\"ref\" href=\"#ref93\">[93]</a> <a class=\"ref\" href=\"#ref198\">[198]</a> <a class=\"ref\" href=\"#ref782\">[782]</a>",
       "index_category": "other",
       "index_group": "campus",
