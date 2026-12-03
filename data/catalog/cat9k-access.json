@@ -193,6 +193,30 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2585",
+      "evidence": "official",
+      "name": "Cisco Catalyst 1300 / 1300X Series Switches",
+      "classification": "製品ファミリー / 固定型アクセス・アグリゲーション",
+      "deployment": "C1300-8T-E-2G〜C1300-48FP-4X / 24XS / C1300X-24T-4X〜48NGU-4X",
+      "description": "ARM dual-core 1.5 GHz CPU、DRAM 1GB DDR4（C1300）/ 2GB DDR4（C1300X）、Flash 512MB（C1300）〜1GB SLC（C1300X）を搭載。動的共有パケットバッファはモデルにより1.5MB（8〜48P一般1G/4X機）・3MB（48MGP-4X / 12XT-2X / 12XS / 16XTS / C1300X 24/48ポート）・8MB（24XS / 24XT / 24XTS / C1300X-48NGU-4X）。MACテーブルは1G機種16,000アドレス・10G/C1300X機種最大32,000ルール、スイッチング容量20〜480 Gbps（14.88〜357.14 mpps）、Chip guard/Boot integrity対応。スイッチングASICおよびSoCの物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref825\">[825]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2586",
+      "evidence": "official",
+      "name": "Cisco Catalyst 1200 Series Switches",
+      "classification": "製品ファミリー / 固定型アクセス",
+      "deployment": "C1200-8T-D〜C1200-48P-4X",
+      "description": "Dual-core ARM 1.4 GHz CPU、DRAM 1GB DDR4、Flash 512MBを搭載。動的共有パケットバッファは8/16/24ポート機が1.5MB、48ポート機（C1200-48T-4G / 48P-4G / 48T-4X / 48P-4X）が3MB。MACテーブルは8,000アドレス、スイッチング容量16〜176 Gbps（11.90〜130.94 mpps）、Chip guard/Boot integrity対応。スイッチングASICおよびSoCの物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref826\">[826]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

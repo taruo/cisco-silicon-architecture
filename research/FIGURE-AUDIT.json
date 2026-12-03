@@ -2309,8 +2309,8 @@
       ],
       "reference_status_from_metadata": {
         "ref3": "accessible",
-        "ref190": "not_checked",
-        "ref191": "not_checked",
+        "ref190": "accessible",
+        "ref191": "accessible",
         "ref192": "not_checked",
         "ref194": "not_checked",
         "ref193": "accessible"

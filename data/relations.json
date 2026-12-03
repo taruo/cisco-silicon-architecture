@@ -805,6 +805,36 @@
       "label": "IEM-3300",
       "kind": "module_pid",
       "scope": "IEM-3300-4MU/8T/8P/8S/16T/16P/6T2S/14T2S"
+    },
+    {
+      "id": "wlc3504",
+      "label": "Cisco 3504 WLC",
+      "kind": "product_pid",
+      "scope": "AIR-CT3504-K9"
+    },
+    {
+      "id": "cn7240-aap",
+      "label": "Cavium CN7240-AAP",
+      "kind": "part_number",
+      "scope": "OCTEON III 8-core 1.5GHz"
+    },
+    {
+      "id": "ie3400-series",
+      "label": "Catalyst IE3400",
+      "kind": "product_family",
+      "scope": "IE-3400-8T2S / 8P2S"
+    },
+    {
+      "id": "ie3500-series",
+      "label": "Catalyst IE3500",
+      "kind": "product_family",
+      "scope": "IE-3500 / IE-3505"
+    },
+    {
+      "id": "iem-3500-modules",
+      "label": "IEM-3500",
+      "kind": "module_pid",
+      "scope": "IEM-3500拡張8種"
     }
   ],
   "relations": [
@@ -2369,6 +2399,56 @@
         "ref817"
       ],
       "note": "IE3300データシート（ref819 Table 3/5）でIEM-3300拡張8種を明記。IE-3400にも装着可だがSGT/SGACL非対応"
+    },
+    {
+      "id": "relation-0096",
+      "subject": "wlc3504",
+      "predicate": "uses",
+      "object": "cn7240-aap",
+      "role": "Control/Data Planeプロセッサ（8コア1.5GHz、8GB DDR4、8MB NOR + 32GB eMMC）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0200"
+      ],
+      "source_ids": [
+        "ref186",
+        "ref46"
+      ],
+      "note": "Cisco 3504 WLC公式設置ガイド（ref186）および起動ログ（ref46）で確認"
+    },
+    {
+      "id": "relation-0097",
+      "subject": "ie3400-series",
+      "predicate": "supports",
+      "object": "iem-3300-modules",
+      "role": "DINレール拡張モジュール（最大26ポート、SGT/SGACL非対応制限あり）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2577"
+      ],
+      "source_ids": [
+        "ref817",
+        "ref819"
+      ],
+      "note": "IE3400データシート（ref817）でIEM-3300装着互換とSGT/SGACL制限を明記"
+    },
+    {
+      "id": "relation-0098",
+      "subject": "ie3500-series",
+      "predicate": "supports",
+      "object": "iem-3500-modules",
+      "role": "DINレール拡張モジュール（8種・最大27ポート）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2581"
+      ],
+      "source_ids": [
+        "ref821"
+      ],
+      "note": "IE3500データシート（ref821）でIEM-3500拡張8種を明記"
     }
   ]
 }
