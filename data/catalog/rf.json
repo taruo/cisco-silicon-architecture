@@ -229,6 +229,30 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2591",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9162I Access Point（CW9162I）",
+      "classification": "Wi-Fi 6E Tri-band 2×2:2 アクセスポイント（Qualcomm IPQ6010搭載）",
+      "deployment": "Catalyst / Meraki クラウド管理切替対応 AP（内蔵無指向性アンテナ）",
+      "description": "公式データシート（ref835, 2026-09-01更新）に基づくWi-Fi 6E Tri-band（2.4GHz 2×2:2 / 5GHz 2×2:2 / 6GHz 2×2:2、最大PHY 3.9 Gbps、6GHz 160MHz対応）アクセスポイント。2048 MB DRAM・1024 MB Flash、1× 100M/1G/2.5G mGig RJ-45、USB 2.0（4.5W）、BLE 5.1、CleanAir Proを搭載し、IOS XE 17.9.2/17.10.1以降に対応。802.3bt UPOE / 802.3at PoE+（25.5W）で全2×2無線＋2.5G＋USBが有効、802.3af PoE（13.3W）では2.4GHz無効・5GHz/6GHz 1×1・1G・USB無効に縮退。CPU/SoCは17.12 Security Target（ref85 p.20）によりIPQ6010（ARMv8）を確認済み（全リビジョン共通性は留保）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref835\">[835]</a> <a class=\"ref\" href=\"#ref85\">[85]</a><div class=\"related\">搭載SoC・機能：<a href=\"#entry-0457\">IPQ6010</a> / <a href=\"#entry-0458\">CleanAir Pro</a></div>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
+    },
+    {
+      "id": "entry-2592",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9163E Access Point（CW9163E）",
+      "classification": "屋外IP67 Wi-Fi 6E Tri-band 2×2:2 アクセスポイント（AFC/GNSS対応）",
+      "deployment": "Catalyst / Meraki クラウド管理切替対応 屋外AP（4×N型SIA外部アンテナ）",
+      "description": "公式データシート（ref836, 2026-09-01更新）に基づく屋外用（IP67、-40〜65℃非太陽光ディレーティング / -40〜55℃太陽光時）Wi-Fi 6E Tri-band（2.4GHz/5GHz/6GHz 各2×2:2、最大PHY 3.9 Gbps）アクセスポイント。専用トライバンドスキャニング無線（CleanAir Pro）およびIoT無線（BLE 5.1 / IEEE 802.15.1・802.15.4）、内蔵GPSアンテナ＋RP-SMA外部GNSS/GPS（L1/L5）によるAFC（6GHz標準電力屋外運用）に対応。4× N型外部アンテナ端子（SIA自己識別アンテナ対応）、2048 MB DRAM・1024 MB Flash、1× 2.5G mGig RJ-45を搭載し、IOS XE 17.12.3以降に対応（PoE+ 25.5Wで2×2・2.5G / PoE 14.0Wで1×1・1G）。CPU/SoC物理型番はデータシート非記載のため未確認。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref836\">[836]</a><div class=\"related\">関連機能：<a href=\"#entry-0458\">CleanAir Pro</a></div>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
