@@ -3,7 +3,7 @@
   "figure_count": 143,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 3,
-    "no_access_confirmed_reference_in_metadata": 4,
+    "no_access_confirmed_reference_in_metadata": 3,
     "quantitative_labels_review_required": 66
   },
   "review_status": {
@@ -4730,9 +4730,9 @@
       ],
       "reference_status_from_metadata": {
         "ref127": "accessible",
-        "ref133": "not_checked",
+        "ref133": "accessible",
         "ref134": "accessible",
-        "ref136": "not_checked",
+        "ref136": "accessible",
         "ref137": "accessible"
       },
       "viewbox": "0 0 760 341",
@@ -5055,7 +5055,7 @@
         "ref140"
       ],
       "reference_status_from_metadata": {
-        "ref140": "not_checked"
+        "ref140": "accessible"
       },
       "viewbox": "0 0 760 160",
       "labels": [
@@ -5100,9 +5100,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "2e6bec6a9cc29661800683f87553bd1dcd44399fa1a761150f84ba47e695031a",
       "review_status": "edited_against_repository",
       "review_note": "TCAMブロック配分とエントリ容量・物理アドレスを区別。",
@@ -6753,7 +6751,7 @@
       "reference_status_from_metadata": {
         "ref86": "accessible",
         "ref87": "accessible",
-        "ref97": "not_checked",
+        "ref97": "accessible",
         "ref98": "accessible"
       },
       "viewbox": "0 0 760 266",
@@ -6807,14 +6805,14 @@
       ],
       "reference_status_from_metadata": {
         "ref90": "accessible",
-        "ref91": "not_checked",
+        "ref91": "accessible",
         "ref92": "accessible",
         "ref93": "accessible",
         "ref94": "accessible",
         "ref95": "accessible",
-        "ref97": "not_checked",
+        "ref97": "accessible",
         "ref98": "accessible",
-        "ref99": "not_checked"
+        "ref99": "accessible"
       },
       "viewbox": "0 0 760 341",
       "labels": [
