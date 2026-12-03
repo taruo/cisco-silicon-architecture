@@ -356,7 +356,7 @@
       "name": "Cisco 8100 Series 固定機PID一覧（8102-64H-O / 8101-32FH-O / 8122-64EH-O / 8501-SYS-MT / 8102-28FH-DPU-O）",
       "classification": "Q200 / G200搭載Cisco 8100 Series（製品PID層）",
       "deployment": "Cisco 8100（SONiC / IOS XR / FBOSS）",
-      "description": "Cisco公式データシートTable 1：8102-64H-O（6.4T・2RU・64×100G QSFP28）、8101-32FH-O/-C01（12.8T・1RU・32×400G QSFP-DD）、8122-64EH-O（51.2T・2RU・64×800G QSFP-DD800、G200・112G SerDes・HBMなし）、8122x-64EF-O（OSFP800、既存記録entry-2517）、8501-SYS-MT（51.2T・4RU・64×800G OSFP800・SONiC非対応でFBOSS搭載）、8102-28FH-DPU-O（12.8T・2RU・28×400G＋8 DPU 1.6T）。本文はQ200（7nm）/G200（5nm）をHBMなしの8100系ASICと記述するが、8501-SYS-MTとDPU機の搭載ASIC型番・DPU部品は本文に明示がなく未確定。二次的な検索要約が8122のOSFP版を“8122-64EHF-O”と表記する例があるが、公式データシートの表記は8122x-64EF-O。",
+      "description": "Cisco公式データシートTable 1：8102-64H-O（6.4T・2RU・64×100G QSFP28）、8101-32FH-O/-C01（12.8T・1RU・32×400G QSFP-DD）、8122-64EH-O（51.2T・2RU・64×800G QSFP-DD800、G200・112G SerDes・HBMなし）、8122x-64EF-O（OSFP800、既存記録entry-2517）、8501-SYS-MT（51.2T・4RU・64×800G OSFP800・SONiC非対応でFBOSS搭載）、8102-28FH-DPU-O（12.8T・2RU・28×400G＋8 DPU 1.6T）。本文はQ200（7nm）/G200（5nm）をHBMなしの8100系ASICと記述するが、8501-SYS-MTとDPU機の搭載ASIC型番・DPU部品は本文に明示がなく未確定。二次的な検索要約が8122のOSFP版を“8122-64EHF-O”と表記する例があるが、公式データシートの表記は8122x-64EF-O。 8102-28FH-DPU-OはTable 3・発注表で「4 slots supporting DPU complexes each with 400G data bandwidth to the switch ASIC」「without HBM」と明記される一方、個別DPUベンダー型番・スイッチASIC型番はデータシート本文非記載のため留保。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref784\">[784]</a> <a class=\"ref\" href=\"#ref755\">[755]</a>",
       "index_category": "board",
       "index_group": "carrier",

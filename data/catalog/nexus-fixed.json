@@ -373,6 +373,30 @@
       "index_category": "other",
       "index_group": "datacenter",
       "caveat": false
+    },
+    {
+      "id": "entry-2570",
+      "evidence": "official",
+      "name": "Cisco Nexus 3550-T（Xilinx Virtex UltraScale+ VU35P FPGA＋8GB HBM）",
+      "classification": "FPGA中心・超低遅延プログラマブルスイッチ（製品・物理FPGA層）",
+      "deployment": "Cisco Nexus 3550-T（1RU）",
+      "description": "Cisco公式データシート（ref805、Updated: 2021-12-17）で確認した1RU超低遅延プログラマブルスイッチ。全48×SFP28ポート（25G/10G/1G）が中央のXilinx Virtex UltraScale+ VU35P FPGA（-3スピードグレード、オンボード8GB HBM搭載）へ直結し、管理CPUとしてIntel Atom 8コア（最大1.7GHz）x86プロセッサを搭載。FDKによるカスタムL2/L3/NAT・金融取引向けFPGAアプリケーション実装に対応。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref805\">[805]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": false
+    },
+    {
+      "id": "entry-2571",
+      "evidence": "official",
+      "name": "Cisco Nexus 3550-F（L1 Matrix＋モジュラー FPGA N35-F-KU115 / x86 N35-F-SKL）",
+      "classification": "L1マトリクス・モジュラーFPGAスイッチ（旧ExaLINK Fusion系）",
+      "deployment": "Cisco Nexus 3550-F",
+      "description": "Cisco公式データシート（ref806 2021-07-14更新・ref807 2021-12-17更新）で確認したモジュラーL1マトリクス／プログラマブルL2アプリケーションプラットフォーム。外部ラインカードベイ（16×SFP+ N35-F-16P / 4×QSFP+ N35-F-4Q）に加え、L2 Mux・カスタムアプリ向けに内部ベイへ高密度FPGAモジュール（N35-F-KU115：Xilinx Kintex UltraScale KU115）およびx86 CPUモジュール（N35-F-SKL）を複数搭載可能。N35-F-SKLの個別Xeon型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref806\">[806]</a> <a class=\"ref\" href=\"#ref807\">[807]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
     }
   ]
 }
