@@ -548,8 +548,8 @@
       "name": "LS12800H2R / LS6400H1（Cloud Scale H2R / H1 ASIC）",
       "classification": "Cloud Scale 第4世代相当 400G/HBM ASIC",
       "deployment": "Nexus 9300-H2R / Nexus 9300-H1",
-      "description": "Cisco Live 2026 BRKDCN-3939（ref800 pp.13, 18, 27, 29, 39-41）で解説されたCloud Scale H系ASIC。LS12800H2Rは12.8T単一チップ（2 slice pairs of 8×400G = 3.2T×4 slices）、40MB/slice pair（計80MB）オンダイ共有バッファに加え8GB off-die HBM深バッファ、14K共有Classification TCAM ACEs/slice、全ポートMACsecを備えN9K-C9332D-H2Rに搭載。LS6400H1は6.4T単一チップ（2 slices of 8×400G = 3.2T×2 slices）、40MB/slice pair共有バッファ、14K共有ACEs/sliceを備えNexus 9300-H1 ToRに搭載。物理パッケージ型番・製造プロセスは非公開。 H1採用実機としてN9K-C9364C-H1（entry-2504、ref808）およびN9K-C93400LD-H1（entry-2505）を確認済み。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref800\">[800]</a> <a class=\"ref\" href=\"#ref803\">[803]</a> <a class=\"ref\" href=\"#ref808\">[808]</a>",
+      "description": "Cisco Live 2026 BRKDCN-3939（ref800 pp.13, 18, 27, 29, 39-41）で解説されたCloud Scale H系ASIC。LS12800H2Rは12.8T単一チップ（2 slice pairs of 8×400G = 3.2T×4 slices）、40MB/slice pair（計80MB）オンダイ共有バッファに加え8GB off-die HBM深バッファ、14K共有Classification TCAM ACEs/slice、全ポートMACsecを備えN9K-C9332D-H2Rに搭載。LS6400H1は6.4T単一チップ（2 slices of 8×400G = 3.2T×2 slices）、40MB/slice pair共有バッファ、14K共有ACEs/sliceを備えNexus 9300-H1 ToRに搭載。物理パッケージ型番・製造プロセスは非公開。H1採用実機としてN9K-C9364C-H1（entry-2504、ref808）およびN9K-C93400LD-H1（entry-2505、ref814）を確認済み。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref800\">[800]</a> <a class=\"ref\" href=\"#ref803\">[803]</a> <a class=\"ref\" href=\"#ref808\">[808]</a> <a class=\"ref\" href=\"#ref814\">[814]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": true

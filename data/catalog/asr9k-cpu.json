@@ -44,8 +44,8 @@
       "name": "Jasper Forest",
       "classification": "Xeon系列",
       "deployment": "RSP440",
-      "description": "4コア2.27 GHz級。正確なSKU未特定",
-      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref76\">[76]</a>",
+      "description": "4コア2.27 GHz級。BRKARC-2003（ref815 p.28）でRSP440および9912/9922-RPのIntel x86 4-core 2.27 GHz・RAM（RSP440-TR 6GB / RSP440-SE 12GB）を確認。ただし同資料にJasper Forestのコード名や正確なXeon SKUの明記はなく、正確なSKUは未特定。",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref76\">[76]</a> <a class=\"ref\" href=\"#ref815\">[815]</a>",
       "index_category": "silicon",
       "index_group": "carrier",
       "caveat": true

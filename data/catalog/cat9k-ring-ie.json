@@ -188,8 +188,20 @@
       "name": "Cisco Catalyst IE9300 Rugged Series（IE-9310 / IE-9320）",
       "classification": "産業用1RUファンレス L2/L3スイッチ群",
       "deployment": "IE-9310-26S2C / 16P8S4X、IE-9320-26S2C / 22S2C4X / 24P4S / 24T4X / 24P4X / 16P8U4X",
-      "description": "2026-11-10更新の公式データシート（ref812）に基づく産業用1RU対流冷却（-40〜75℃）スイッチ群。全28ポート構成（1G SFP/RJ45・2.5G 4PPoE 90W・1/10G SFP+アップリンク）で、転送帯域28 / 64 / 76 Gbps（全二重スイッチング帯域56 / 128 / 152 Gbps）、4GB DRAM・8GBオンボードFlash（SD/USB拡張可）、8 egressキュー/ポート、MACsec-256、ユニキャストMAC 24,000・IPv4間接7,000/直接8,192経路を備える。IE-9320-26S2C / IE-9320-22S2C4X / IE-9310-16P8S4XはPRP/HSR対応。搭載ASICの物理型番・DopplerリビジョンおよびCPU SKUはデータシート非記載のため留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref812\">[812]</a> <a class=\"ref\" href=\"#ref354\">[354]</a>",
+      "description": "2026-11-10更新の公式データシート（ref812）に基づく産業用1RU対流冷却（-40〜75℃）スイッチ群。全28ポート構成（1G SFP/RJ45・2.5G 4PPoE 90W・1/10G SFP+アップリンク）で、転送帯域28 / 64 / 76 Gbps（全二重スイッチング帯域56 / 128 / 152 Gbps）、4GB DRAM・8GBオンボードFlash（SD/USB拡張可）、8 egressキュー/ポート、MACsec-256、ユニキャストMAC 24,000・IPv4間接7,000/直接8,192経路を備える。IE-9320-26S2C / IE-9320-22S2C4X / IE-9310-16P8S4XはPRP/HSR対応。搭載ASICの物理型番・DopplerリビジョンおよびCPU SKUはデータシート非記載のため留保。 なおCisco IoTポートフォリオ資料（ref816 p.9）でCatalyst IE9300のUADP ASIC採用が明記されている。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref812\">[812]</a> <a class=\"ref\" href=\"#ref354\">[354]</a> <a class=\"ref\" href=\"#ref816\">[816]</a>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
+    },
+    {
+      "id": "entry-2577",
+      "evidence": "official",
+      "name": "Cisco Catalyst IE3400 Rugged Series（IE-3400 / IEM-3400）",
+      "classification": "産業用モジュラー型スイッチ（Catalyst IE）",
+      "deployment": "Cisco Catalyst IE3400 Rugged Series（IE-3400-8T2S / IE-3400-8P2S）",
+      "description": "2026-11-10更新の公式データシート（ref817）およびIoTポートフォリオ資料（ref816 p.6）に基づくDINレール型産業用モジュラースイッチ。基本筐体は10ポート（8×1GE銅線＋2×100/1000 SFP、IE-3400-8P2SはPoE/PoE+ 240W）で、IEM-3400-8T=/8S=/8P=拡張モジュールにより最大26ポート・PoE+計480Wへ拡張可能（IEM-3300-*拡張も装着可だがSGT/SGACL等の高度セキュリティ機能は非対応）。全ポート・全パケットサイズでラインレート転送、8キュー、ユニキャストMAC 16K、PACL/VACL/RACL 3K、4GB DRAM、1.5GBユーザー利用可能Flash、SDカード（4GB/16GB）、MACsec-128、FIPS 140-2、Full FNF、Cyber Vision対応。データシートは搭載ASIC/UADP世代およびCPU物理SKUを非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref817\">[817]</a> <a class=\"ref\" href=\"#ref816\">[816]</a>",
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
