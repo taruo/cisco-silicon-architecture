@@ -859,6 +859,24 @@
       "label": "Qualcomm IPQ8076",
       "kind": "cpu",
       "scope": "Wi-Fi 6E ARMv8 SoC"
+    },
+    {
+      "id": "sf4200-series",
+      "label": "Secure Firewall 4200 (4215 / 4225 / 4245)",
+      "kind": "product_family",
+      "scope": "1RU NGFW (Datapath FPGA + x86 + Nitrox V)"
+    },
+    {
+      "id": "nitrox-v",
+      "label": "Nitrox V",
+      "kind": "asic_family",
+      "scope": "Secure Firewall 3100 / 4200 暗号アクセラレータ系列"
+    },
+    {
+      "id": "cw9164-series",
+      "label": "Catalyst 9164 (CW9164I)",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6E Tri-band (2x2+4x4+4x4) AP"
     }
   ],
   "relations": [
@@ -2510,6 +2528,60 @@
         "ref85"
       ],
       "note": "Cisco 17.12 ST（ref85 p.19）でCW9166のCPU IPQ8076 ARMv8を明記"
+    },
+    {
+      "id": "relation-0101",
+      "subject": "sf4200-series",
+      "predicate": "uses",
+      "object": "flow-offload-engine",
+      "role": "統合Datapath FPGA（Flow Offload & Crypto Engine）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2589",
+        "entry-2309"
+      ],
+      "source_ids": [
+        "ref827",
+        "ref592"
+      ],
+      "note": "BRKSEC-2239（ref827 p.11）でIntegrated Datapath FPGA w/Flow Offload and Crypto Enginesを明記"
+    },
+    {
+      "id": "relation-0102",
+      "subject": "sf4200-series",
+      "predicate": "uses",
+      "object": "nitrox-v",
+      "role": "VPN暗号ハードウェアアクセラレータ",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2589",
+        "entry-2311"
+      ],
+      "source_ids": [
+        "ref594",
+        "ref827"
+      ],
+      "note": "公式10.xガイド（ref594）でFPGAとNitrox Vによる暗号高速化、BRKSEC-2239（ref827 p.10）で1〜4基搭載を明記"
+    },
+    {
+      "id": "relation-0103",
+      "subject": "cw9164-series",
+      "predicate": "uses",
+      "object": "ipq8076",
+      "role": "Wi-Fi 6E制御SoC（ARMv8）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2590",
+        "entry-0455"
+      ],
+      "source_ids": [
+        "ref833",
+        "ref85"
+      ],
+      "note": "Cisco 17.12 ST（ref85）でCW9164のCPU IPQ8076を明記"
     }
   ]
 }
