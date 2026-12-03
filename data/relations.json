@@ -877,6 +877,18 @@
       "label": "Catalyst 9164 (CW9164I)",
       "kind": "product_family",
       "scope": "Wi-Fi 6E Tri-band (2x2+4x4+4x4) AP"
+    },
+    {
+      "id": "cw9162-series",
+      "label": "Catalyst 9162 (CW9162I)",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6E Tri-band 2x2:2 AP"
+    },
+    {
+      "id": "ipq6010",
+      "label": "Qualcomm IPQ6010",
+      "kind": "cpu",
+      "scope": "Wi-Fi 6E ARMv8 SoC"
     }
   ],
   "relations": [
@@ -2582,6 +2594,24 @@
         "ref85"
       ],
       "note": "Cisco 17.12 ST（ref85）でCW9164のCPU IPQ8076を明記"
+    },
+    {
+      "id": "relation-0104",
+      "subject": "cw9162-series",
+      "predicate": "uses",
+      "object": "ipq6010",
+      "role": "Wi-Fi 6E制御SoC（ARMv8）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2591",
+        "entry-0457"
+      ],
+      "source_ids": [
+        "ref835",
+        "ref85"
+      ],
+      "note": "Cisco 17.12 ST（ref85 p.20）でCW9162IのCPU IPQ6010 ARMv8を明記"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "figure_count": 143,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 3,
-    "no_access_confirmed_reference_in_metadata": 3,
+    "no_access_confirmed_reference_in_metadata": 2,
     "quantitative_labels_review_required": 66
   },
   "review_status": {
@@ -3744,9 +3744,9 @@
         "ref253"
       ],
       "reference_status_from_metadata": {
-        "ref248": "not_checked",
-        "ref249": "not_checked",
-        "ref250": "not_checked",
+        "ref248": "accessible",
+        "ref249": "accessible",
+        "ref250": "accessible",
         "ref252": "restricted",
         "ref253": "not_checked"
       },
@@ -3764,9 +3764,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 0,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "1316c0e19751a6632aee380e78f6330e282df08bca2a1a547d344d2246e1015b",
       "review_status": "edited_against_repository",
       "review_note": "DSPと基板の物理配線と読める線を除去。",
