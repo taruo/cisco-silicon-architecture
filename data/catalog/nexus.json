@@ -512,8 +512,8 @@
       "name": "Cisco N9300-FX3 Series（N9K-C93180YC-FX3 / N93108TC-FX3 / N93108TC-FX3P / N9348GC-FX3 / N9348GC-FX3PH）",
       "classification": "Cloud Scale Single-slice 1RUアクセススイッチ群",
       "deployment": "Cisco Nexus 9300-FX3（NX-OS / ACI / Hyperfabric）",
-      "description": "Cisco Cloud Scale技術に基づくSingle-slice forwarding engine（ACL 5,000 ingress / 2,000 egress）と40MBシステムバッファ、4コアCPU、128GB SSDを搭載する1RU固定型群。N93180YC-FX3（48×1/10/25G SFP28＋6×40/100G QSFP28、16GB DRAM、GPS 1PPS/10MHz）、N93108TC-FX3（48×10G BASE-T＋6×40/100G、32GB DRAM）、N93108TC-FX3P（48×mGig PoE/UPoE＋6×40/100G、16GB DRAM）、N9348GC-FX3（48×1G BASE-T＋4×25G＋2×100G、32GB DRAM）、N9348GC-FX3PH（40×1G＋8×10/100M半二重＋4×25G＋2×100G、32GB DRAM、最大3000W PoE++）。最大1.792M IPv4 LPM/Host、896K IPv6 LPM、512K MAC、16K VRF、FEX最大16台（93180YC-FX3 / 93108TC-FX3Pのみ）。データシートはCloud Scaleの具体世代コードおよびx86 CPU SKUを非明記（Table 5ファン表にN9K-C9348GC-FX3Pの誤記あり）。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref789\">[789]</a>",
+      "description": "Cisco Cloud Scale ASIC「LS1800FX3」（1.8T・1 slice×18×100G・MACsec内蔵・40MB/slice共有バッファ・Classification TCAM 5K ingress / 2K egress ACEs/slice、BRKDCN-3939 pp.14, 26, 30）を搭載する1RU固定型群（N9K-X9736C-FX3も同ASIC採用）。N93180YC-FX3（48×1/10/25G SFP28＋6×40/100G QSFP28、16GB DRAM、GPS 1PPS/10MHz）、N93108TC-FX3（48×10G BASE-T＋6×40/100G、32GB DRAM）、N93108TC-FX3P（48×mGig PoE/UPoE＋6×40/100G、16GB DRAM）、N9348GC-FX3（48×1G BASE-T＋4×25G＋2×100G、32GB DRAM）、N9348GC-FX3PH（40×1G＋8×10/100M半二重＋4×25G＋2×100G、32GB DRAM、最大3000W PoE++）。4コアCPU、128GB SSD、最大1.792M IPv4 LPM/Host、896K IPv6 LPM、512K MAC、16K VRF、FEX最大16台（93180YC-FX3 / 93108TC-FX3Pのみ）。x86 CPU物理SKUおよびTable 5ファン表のN9K-C9348GC-FX3P表記ゆれは留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref789\">[789]</a> <a class=\"ref\" href=\"#ref800\">[800]</a>",
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true
@@ -524,9 +524,33 @@
       "name": "Cisco N9300-GX2 Series（N9K-C9364D-GX2A / N9348D-GX2A / N9332D-GX2B / N9332D-GX2B-M）",
       "classification": "Nexus 9300 400G固定型スイッチ（Cloud Scale）",
       "deployment": "Nexus 9300-GX2",
-      "description": "2026-07-16更新の公式データシート（ref796）で確認した400G QSFP-DD固定型スイッチ群。N9K-C9364D-GX2A（2RU・64×400G QSFP-DD + 2×1/10G SFP+・51.2 Tbps・8.35 bpps・32GBメモリ）、N9K-C9348D-GX2A（2RU・48×400G QSFP-DD + 2×1/10G SFP+・38.4 Tbps・8.35 bpps・32GBメモリ）、N9K-C9332D-GX2B（1RU・32×400G QSFP-DD + 2×1/10G SFP+・25.6 Tbps・4.17 bpps・32GBメモリ）、N9K-C9332D-GX2B-M（1RU・32×400G QSFP-DD + 2×1/10G SFP+・25.6 Tbps・4.17 bpps・64GBメモリ・ワイヤレートMACsec暗号対応）の全4モデルで120MBバッファ・6コアCPU・128GB SSDを搭載。データシートはCloud Scale ASICの具体世代コードやCPU物理SKUを明記していないため留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref796\">[796]</a>",
+      "description": "2026-07-16更新の公式データシート（ref796）およびBRKDCN-3939（ref800 pp.13, 18, 26, 29, 39）で確認した400G QSFP-DD固定型スイッチ群。N9K-C9364D-GX2A（2RU・64×400G QSFP-DD + 2×1/10G SFP+・51.2 Tbps・8.35 bpps・32GBメモリ）およびN9K-C9348D-GX2A（2RU・48×400G・38.4 Tbps）はCloud Scale「LS25600GX2A」（25.6T・4 slice pairs of 8×400G = 8×3.2T slices・30MB/slice pair計120MBバッファ・6K ingress/3K egress ACEs/slice）を搭載。N9K-C9332D-GX2B（1RU・32×400G・25.6 Tbps・4.17 bpps・32GBメモリ）およびN9K-C9332D-GX2B-M（64GBメモリ・ワイヤレートMACsec対応）はCloud Scale「LS12800GX2B」（12.8T・2 slice pairs of 8×400G = 4×3.2T slices・60MB/slice pair計120MBバッファ）を搭載。全モデル6コアCPU・128GB SSD搭載。CPU物理SKUと-M外付けMACsec PHY構成差は留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref796\">[796]</a> <a class=\"ref\" href=\"#ref800\">[800]</a>",
       "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2567",
+      "evidence": "official",
+      "name": "Cisco N9300-H2 Series（N9K-C9332D-H2R / N9348C8D-H2）",
+      "classification": "Nexus 9300 深バッファ400G/100G固定型スイッチ",
+      "deployment": "Cisco Nexus 9300-H2（NX-OS 10.4(1) / ACI 6.1(3)）",
+      "description": "2026-11-03更新の公式データシート（ref803）で確認したNexus 9000固定型初の深バッファ対応スイッチ群。N9K-C9332D-H2R（1RU・32×400G QSFP-DD＋2×10G SFP+・25.6 Tbps・4.98 bpps）はCloud Scale「LS12800H2R」ASIC、80MBオンダイバッファ＋8GB off-die HBM、全ポートMACsec、6コアCPU、32GB（最大64GB）DRAM、128GB SSD、2000W PSU（代表1015W / 最大1900W）を搭載。N9348C8D-H2（1RU・48×100G SFP-DD＋8×400G QSFP-DD・25.6 Tbps・4.98 bpps）は8コアCPU、32GB（最大64GB）DRAM、128GB SSD、1100W PSUを搭載。両機種とも最大2M共有転送テーブル、56,000共有ACL、Class C PTP対応。N9348C8D-H2の搭載ASIC具体コードおよびCPU物理SKUは非明記のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref803\">[803]</a> <a class=\"ref\" href=\"#ref800\">[800]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2568",
+      "evidence": "official",
+      "name": "LS12800H2R / LS6400H1（Cloud Scale H2R / H1 ASIC）",
+      "classification": "Cloud Scale 第4世代相当 400G/HBM ASIC",
+      "deployment": "Nexus 9300-H2R / Nexus 9300-H1",
+      "description": "Cisco Live 2026 BRKDCN-3939（ref800 pp.13, 18, 27, 29, 39-41）で解説されたCloud Scale H系ASIC。LS12800H2Rは12.8T単一チップ（2 slice pairs of 8×400G = 3.2T×4 slices）、40MB/slice pair（計80MB）オンダイ共有バッファに加え8GB off-die HBM深バッファ、14K共有Classification TCAM ACEs/slice、全ポートMACsecを備えN9K-C9332D-H2Rに搭載。LS6400H1は6.4T単一チップ（2 slices of 8×400G = 3.2T×2 slices）、40MB/slice pair共有バッファ、14K共有ACEs/sliceを備えNexus 9300-H1 ToRに搭載。物理パッケージ型番・製造プロセスは非公開。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref800\">[800]</a> <a class=\"ref\" href=\"#ref803\">[803]</a>",
+      "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": true
     }

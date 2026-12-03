@@ -344,8 +344,8 @@
       "name": "Cisco 8200 Series 制御CPU・8212-48FH-M",
       "classification": "8200固定型制御CPU・19.2T機種仕様",
       "deployment": "Cisco 8201 / 8202 / 8212 / 8223",
-      "description": "8201-24H8FH（5.6T）/ 8201-32FH（12.8T）/ 8202-32FH-M（12.8T MACsec）はIntel 4コア2.4GHz・32/64GB DRAM、8212-48FH-M（19.2T、2RU、24×800G/48×400G MACsec）はIntel 6コアx86・64GB DRAM・128GB SSD、8223-64E/64EF（51.2T P200）はAMD 8コア・64GB DRAM・128GB SSDを搭載。個別Intel/AMD発注型番はデータシート非明記のため留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref777\">[777]</a>",
+      "description": "8201-24H8FH（5.6T Q200）/ 8201-32FH（12.8T Q200）/ 8202-32FH-M（12.8T Q200 MACsec）はIntel Broadwell 4コア2.4GHz・32/64GB DRAM、8212-48FH-M（19.2T、2RU、24×QSFP-DD800 / 48×QSFP56-DD、全ポートMACsec・ZR/ZR+/Bright ZR+対応）はCisco Silicon One P100（6 slice、2 IFG/slice、100G SerDes、HBM、HCAM SRAM）およびIntel Broadwell 6コアx86・64GB DRAM・128GB SSDを搭載（BRKSPG-2944 pp.15, 23-25）、8223-64E/64EF（51.2T P200）はAMD 8コア・64GB DRAM・128GB SSDを搭載。個別Intel/AMD発注型番はデータシート非明記のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref777\">[777]</a> <a class=\"ref\" href=\"#ref799\">[799]</a>",
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true

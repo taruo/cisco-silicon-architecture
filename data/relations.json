@@ -661,6 +661,66 @@
       "label": "C9610-SUP-3XL",
       "kind": "module_pid",
       "scope": "C9610R向けスーパーバイザ（Silicon One K100×4）"
+    },
+    {
+      "id": "8212-48fh-m",
+      "label": "8212-48FH-M",
+      "kind": "product_pid",
+      "scope": "Cisco 8200 Series 19.2T 2RU固定型ルータ"
+    },
+    {
+      "id": "ls1800fx3",
+      "label": "LS1800FX3",
+      "kind": "asic_family",
+      "scope": "Cloud Scale 1.8T 1-slice ASIC (MACsec内蔵)"
+    },
+    {
+      "id": "ls12800gx2b",
+      "label": "LS12800GX2B",
+      "kind": "asic_family",
+      "scope": "Cloud Scale 12.8T 4-slice ASIC"
+    },
+    {
+      "id": "ls25600gx2a",
+      "label": "LS25600GX2A",
+      "kind": "asic_family",
+      "scope": "Cloud Scale 25.6T 8-slice ASIC"
+    },
+    {
+      "id": "ls12800h2r",
+      "label": "LS12800H2R",
+      "kind": "asic_family",
+      "scope": "Cloud Scale 12.8T 4-slice ASIC (8GB off-die HBM対応)"
+    },
+    {
+      "id": "n9k-c9332d-h2r",
+      "label": "N9K-C9332D-H2R",
+      "kind": "product_pid",
+      "scope": "Nexus 9300-H2R 32×400G 深バッファスイッチ"
+    },
+    {
+      "id": "p100",
+      "label": "Silicon One P100",
+      "kind": "asic_family",
+      "scope": "19.2T/28.8T Pシリーズ転送ASIC（6-slice・100G SerDes・HBM）"
+    },
+    {
+      "id": "n9k-c93180yc-fx3",
+      "label": "N9K-C93180YC-FX3",
+      "kind": "product_pid",
+      "scope": "Nexus 9300-FX3 48×25G＋6×100G 1RUスイッチ"
+    },
+    {
+      "id": "n9k-c9332d-gx2b",
+      "label": "N9K-C9332D-GX2B",
+      "kind": "product_pid",
+      "scope": "Nexus 9300-GX2B 32×400G 1RUスイッチ"
+    },
+    {
+      "id": "n9k-c9364d-gx2a",
+      "label": "N9K-C9364D-GX2A",
+      "kind": "product_pid",
+      "scope": "Nexus 9300-GX2A 64×400G 2RUスイッチ"
     }
   ],
   "relations": [
@@ -2025,6 +2085,91 @@
         "ref787"
       ],
       "note": "C9610公式DSに「four Cisco Silicon One K100 or E100 ASICs」およびSUP-3XLのK100/HBM2E記載"
+    },
+    {
+      "id": "relation-0084",
+      "subject": "8212-48fh-m",
+      "predicate": "uses",
+      "object": "p100",
+      "role": "19.2T 6-slice 転送ASIC（100G SerDes・HBM・MACsec）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2552"
+      ],
+      "source_ids": [
+        "ref799"
+      ],
+      "note": "Cisco Live EMEA 2025 BRKSPG-2944 pp.23-25で8212-48FH-MのP100搭載を明記"
+    },
+    {
+      "id": "relation-0085",
+      "subject": "n9k-c9332d-h2r",
+      "predicate": "uses",
+      "object": "ls12800h2r",
+      "role": "12.8T Cloud Scale転送ASIC（80MBオンダイ＋8GB off-die HBM）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2567",
+        "entry-2568"
+      ],
+      "source_ids": [
+        "ref800",
+        "ref803"
+      ],
+      "note": "BRKDCN-3939 pp.13, 40-41でN9K-C9332D-H2RのLS12800H2R搭載を明記"
+    },
+    {
+      "id": "relation-0086",
+      "subject": "n9k-c93180yc-fx3",
+      "predicate": "uses",
+      "object": "ls1800fx3",
+      "role": "1.8T Single-slice Cloud Scale ASIC（40MBバッファ・MACsec内蔵）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2560"
+      ],
+      "source_ids": [
+        "ref789",
+        "ref800"
+      ],
+      "note": "BRKDCN-3939 pp.14, 26, 30で9300-FX3のLS1800FX3搭載を明記"
+    },
+    {
+      "id": "relation-0087",
+      "subject": "n9k-c9332d-gx2b",
+      "predicate": "uses",
+      "object": "ls12800gx2b",
+      "role": "12.8T Cloud Scale ASIC（4×3.2T slices・120MBバッファ）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2564"
+      ],
+      "source_ids": [
+        "ref796",
+        "ref800"
+      ],
+      "note": "BRKDCN-3939 pp.13, 29で9300-GX2BのLS12800GX2B搭載を明記"
+    },
+    {
+      "id": "relation-0088",
+      "subject": "n9k-c9364d-gx2a",
+      "predicate": "uses",
+      "object": "ls25600gx2a",
+      "role": "25.6T Cloud Scale ASIC（8×3.2T slices・120MBバッファ）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2564"
+      ],
+      "source_ids": [
+        "ref796",
+        "ref800"
+      ],
+      "note": "BRKDCN-3939 pp.13, 29で9300-GX2AのLS25600GX2A搭載を明記"
     }
   ]
 }
