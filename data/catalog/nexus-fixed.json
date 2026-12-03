@@ -397,6 +397,18 @@
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true
+    },
+    {
+      "id": "entry-2572",
+      "evidence": "official",
+      "name": "Cisco Nexus 3550-H（Hydra 160 / 144・Layer 1 Matrix）",
+      "classification": "高密度Layer 1電気マトリクススイッチ（Tap / Patch / Fanout）",
+      "deployment": "Cisco Nexus 3550-H（Hydra 160 / 144）",
+      "description": "Cisco公式データシート（ref809, 2021-07-09更新）に基づく1RU高密度Layer 1電気マトリクススイッチ。Hydra 160（20×QSFP-DD・160×10Gレーン、QSFP後方互換）および144（36×QSFP・144×10Gレーン）の2構成を展開し、全ポート1:1/1:NのTap・Patch・Fanoutを能動信号再生付きで5ns未満（最小3.2ns）で中継する。管理系はNexus 3550-F準拠のx86管理CPU＋1G/10G管理IF＋データプレーン10Gbps接続＋PPS/GPS時刻同期を搭載。L1クロスポイントICおよびx86管理CPUの物理型番はデータシート非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref809\">[809]</a>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
     }
   ]
 }

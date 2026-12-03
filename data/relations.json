@@ -745,6 +745,42 @@
       "label": "N35-F-KU115 (Kintex UltraScale KU115)",
       "kind": "fpga",
       "scope": "Nexus 3550-F 内部高密度FPGAモジュール"
+    },
+    {
+      "id": "fp9300-sm40",
+      "label": "Firepower 9300 SM-40",
+      "kind": "module_pid",
+      "scope": "54 Gbpsセキュリティモジュール"
+    },
+    {
+      "id": "fp9300-sm48-56",
+      "label": "Firepower 9300 SM-48 / SM-56",
+      "kind": "module_pid",
+      "scope": "64/70 Gbpsセキュリティモジュール"
+    },
+    {
+      "id": "cn3550",
+      "label": "Cavium CN3550 (NITROX III)",
+      "kind": "part_number",
+      "scope": "暗号アクセラレータ"
+    },
+    {
+      "id": "cn5560",
+      "label": "Cavium CN5560 (NITROX-V GC)",
+      "kind": "part_number",
+      "scope": "暗号アクセラレータ"
+    },
+    {
+      "id": "c9350-series",
+      "label": "Cisco C9350 Series",
+      "kind": "product_family",
+      "scope": "全16モデル（A100/L 1または2基搭載）"
+    },
+    {
+      "id": "a100l",
+      "label": "Silicon One A100/L",
+      "kind": "asic_family",
+      "scope": "表記上の識別子（物理ダイ同一性を意味しない）"
     }
   ],
   "relations": [
@@ -2227,6 +2263,54 @@
         "ref807"
       ],
       "note": "Nexus 3550-F公式データシート（ref806/807）でN35-F-KU115内部FPGAモジュール搭載を明記"
+    },
+    {
+      "id": "relation-0091",
+      "subject": "fp9300-sm40",
+      "predicate": "uses",
+      "object": "cn3550",
+      "role": "暗号アクセラレータ（Xeon Gold 6138と併用）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0162"
+      ],
+      "source_ids": [
+        "ref82"
+      ],
+      "note": "FTD 7.4 ST（ref82 Table 4, p.12）でSM-40へのCN3550 (NITROX III)搭載を明記"
+    },
+    {
+      "id": "relation-0092",
+      "subject": "fp9300-sm48-56",
+      "predicate": "uses",
+      "object": "cn5560",
+      "role": "暗号アクセラレータ（Xeon Platinum 8160/8176と併用）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-0163"
+      ],
+      "source_ids": [
+        "ref82"
+      ],
+      "note": "FTD 7.4 ST（ref82 Table 4, p.12）でSM-48/SM-56へのCN5560 (NITROX V)搭載を明記"
+    },
+    {
+      "id": "relation-0093",
+      "subject": "c9350-series",
+      "predicate": "uses",
+      "object": "a100l",
+      "role": "データプレーンASIC（1または2基、最大1.3 Tbps・3 Bpps）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2574"
+      ],
+      "source_ids": [
+        "ref811"
+      ],
+      "note": "C9350公式データシート（ref811 Table 12）で1 or 2x A100/L搭載を明記"
     }
   ]
 }
