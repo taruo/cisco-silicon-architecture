@@ -8,7 +8,7 @@
       "name": "CONSTELLATION / CONSTELLATION+",
       "classification": "システム／バス識別名",
       "deployment": "Catalyst 6000/6500・7600",
-      "description": "Constellation busとCWANは公式確認。筐体プロジェクト名および+の区別は未確定。",
+      "description": "Catalyst 6500/7600向け日本語公式Sup32 PISAメッセージガイド（ref150 Acronyms）で CWAN（Constellation WAN）、CWPA（Constellation WAN Port Adapter）、CWSLC（Constellation WAN SiByte Line Card）、CWTLC（Constellation WAN Toaster Line Card）の正式展開を確認。またref151で %CWTLC-5-BUS_SEQ_ERR（Constellation bus Sequence Error）、%HYPERION-5-BUS_SEQ_ERR、および %C6KENV-2-C2PLUSWITHNODB（constellation 2 plus module）を確認済み。筐体プロジェクト名および + の物理差は未確定。",
       "citations": "部分確認／未確定 <a href=\"#ref150\">[150]</a> <a href=\"#ref151\">[151]</a>",
       "index_category": "other",
       "index_group": "campus",
