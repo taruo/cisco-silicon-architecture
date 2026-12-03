@@ -121,6 +121,30 @@
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
+    },
+    {
+      "id": "entry-2601",
+      "evidence": "official",
+      "name": "Cisco Catalyst IR8140H Heavy Duty Series Router（IR8140H-K9 / IR8140H-P-K9）",
+      "classification": "屋外IP67・モジュール式産業用ルータ（IOS XE）",
+      "deployment": "IR8140H-K9 / IR8140H-P-K9 / IRMH-SUP-SP",
+      "description": "公式データシート（ref861, 2026-10-12更新）に基づく、屋外変電所・スマートシティ向けIP67防水防塵・ポール/壁掛型モジュール式5G/マルチアクセス産業用ルータ。交換・アップグレード可能なCPU/Supervisorモジュール（IRMH-SUP-SP：1×10/100/1000BASE-T Copper [IR8140H-P-K9のみPoE対応] ＋ 1×10/100/1000 SFP、Edge Compute用100 GB SSDオプション）、60W AC電源（IRMH-PWR60W-AC）、スマート充電BBU（最大3×4Ah=12Ah）、UIMスロット（LTE Cat7 / 5G Sub-6 / 5G RedCap / Wi-SUN WPAN）で構成される。マルチコアプロセッサ、Trust Anchor Module（ACT2チップセット）、IEEE 802.1AR、ハードウェア暗号化アクセラレーション（IPsec：FlexVPN/DMVPN/GETVPN）、GPS/GNSSを内蔵。IOS XE 17.5.1+統合イメージ（Autonomous/SD-WAN）対応、スループットライセンスはDefault T0=30 Mbps / Performance T1=200 Mbps / Boost T2=Uncapped。CPU物理型番・コア数、および公式HIG未取得に伴うDRAM/Flash容量は留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref861\">[861]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2602",
+      "evidence": "official",
+      "name": "Cisco Catalyst IR8340 Rugged Series Router（IR8340-K9）",
+      "classification": "変電所・産業用統合ルータ/スイッチ（UADP + QFP / IOS XE）",
+      "deployment": "IR8340-K9",
+      "description": "公式データシート（ref862, 2026-10-12更新）および公式ハードウェア設置ガイド（ref863, 2025-03-05更新）に基づくIEC 61850-3 / IEEE 1613準拠の変電所・産業用統合ルーティング＆スイッチングプラットフォーム。データシートにCisco Unified Access Data Plane（UADP）ASICおよびCisco Quantum Flow Processor（QFP）搭載とデータプレーン・制御プレーン・サービスプレーン別のマルチコアプロファイル設定対応を明記。ハードウェア暗号化アクセラレーション（IPsec＋SSL、最大2 Gbps IPsec、1,000 IKEv2トンネル、Tier 0=25M / Tier 1=200M・400M HSEC / Tier 2=500M・2G HSEC）を備える。内蔵14×1GE（WAN 2×コンボ＋LAN 12×1GE [4×RJ-45 UPOE/PoE+最大120W＋4×コンボ＋4×SFP]）、WAN/LAN MACsec 802.1AE、REP/HSR/PRP保護、4スロット（2×NIM＋2×PIM：5G Sub-6/LTE・RS232/T1E1）、IRM-TIMING-MOD（PTP IEEE 1588 v2/8275.1/8265.1・GNSS・IRIG-B・SyncE・Stratum 3E OCXO・PRTC-A <=100ns）、FRU mSATA 100 GB SSD（IRM-SSD-100G、非ホットスワップ）＋SDカードスロットを搭載。IOS XE 17.7.1+（Timing Moduleは17.8.1+）。UADP/QFP具体世代・ホストCPU型番・DRAM容量は非記載のため留保。",
+      "citations": "公式データシート・設置ガイド <a class=\"ref\" href=\"#ref862\">[862]</a> <a class=\"ref\" href=\"#ref863\">[863]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }

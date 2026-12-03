@@ -973,6 +973,24 @@
       "label": "Cisco Catalyst IR1800",
       "kind": "product_family",
       "scope": "IR1821 / IR1831 / IR1833 / IR1835 車載・産業用ルータ"
+    },
+    {
+      "id": "qfp-family",
+      "label": "Cisco Quantum Flow Processor (QFP)",
+      "kind": "asic_family",
+      "scope": "Cisco QFP データプレーンプロセッサ系列"
+    },
+    {
+      "id": "ir8140h-series",
+      "label": "Cisco Catalyst IR8140H",
+      "kind": "product_family",
+      "scope": "IR8140H-K9 / IR8140H-P-K9 屋外IP67モジュール式ルータ"
+    },
+    {
+      "id": "ir8340-series",
+      "label": "Cisco Catalyst IR8340",
+      "kind": "product_family",
+      "scope": "IR8340-K9 変電所・産業用統合ルータ/スイッチ"
     }
   ],
   "relations": [
@@ -2827,6 +2845,54 @@
         "ref858"
       ],
       "note": "Catalyst IR1800公式データシート（ref858）でCisco Trust Anchor Technology対応を明記（物理チップ型番は非記載）"
+    },
+    {
+      "id": "relation-0113",
+      "subject": "ir8140h-series",
+      "predicate": "uses",
+      "object": "tam-act2",
+      "role": "ハードウェア・ソフトウェア真正性検証（Trust Anchor Module ACT2チップセット）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2601"
+      ],
+      "source_ids": [
+        "ref861"
+      ],
+      "note": "Catalyst IR8100 Heavy Duty公式データシート（ref861）でTrust Anchor Module (ACT2 chipset)搭載を明記"
+    },
+    {
+      "id": "relation-0114",
+      "subject": "ir8340-series",
+      "predicate": "uses",
+      "object": "uadp-family",
+      "role": "統合スイッチング・データプレーン処理（UADP ASIC）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2602"
+      ],
+      "source_ids": [
+        "ref862"
+      ],
+      "note": "Catalyst IR8300公式データシート（ref862）でCisco UADP ASIC搭載を明記（具体世代コードは非記載）"
+    },
+    {
+      "id": "relation-0115",
+      "subject": "ir8340-series",
+      "predicate": "uses",
+      "object": "qfp-family",
+      "role": "WANルーティング・暗号化・サービス処理（Quantum Flow Processor）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2602"
+      ],
+      "source_ids": [
+        "ref862"
+      ],
+      "note": "Catalyst IR8300公式データシート（ref862）でCisco Quantum Flow Processor (QFP)搭載を明記（具体世代コードは非記載）"
     }
   ]
 }
