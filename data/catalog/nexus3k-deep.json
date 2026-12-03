@@ -92,7 +92,7 @@
       "name": "Core i3-3227U",
       "classification": "制御CPU",
       "deployment": "3548P-XL",
-      "description": "Cisco Live図面に型番記載。図の2.50GHz表記はCPU公称仕様として採用しない。",
+      "description": "Cisco Live図面に型番記載。図の2.50GHz表記がCPU公称仕様か否かは未確認。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref309\">[309]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",

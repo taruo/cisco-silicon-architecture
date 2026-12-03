@@ -7,7 +7,7 @@
       "name": "Silicon One",
       "classification": "公開アーキテクチャ／シリコン系列",
       "deployment": "Cisco 8000 / Nexus / Catalyst等",
-      "description": "共通のプログラマブル設計・SDKにより、異なる用途のデバイスを展開。2014–15年の社内検討、2016年Leaba買収、2019年Q100発表。単一の物理チップを全製品で使う意味ではない。",
+      "description": "共通のプログラマブル設計・SDKにより、異なる用途のデバイスを展開。2014–15年の社内検討、2016年Leaba買収、2019年Q100発表。単一の物理チップを全製品で使うかは機種により異なる。",
       "citations": "<a class=\"ref\" href=\"#ref505\">[505]</a> <a class=\"ref\" href=\"#ref507\">[507]</a> <a class=\"ref\" href=\"#ref501\">[501]</a>",
       "evidence": "official",
       "index_category": "architecture",

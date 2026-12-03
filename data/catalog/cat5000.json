@@ -199,7 +199,7 @@
       "name": "LTL / CBL",
       "classification": "転送論理機能",
       "deployment": "Catalyst 5000/5500",
-      "description": "Local Target Logic（宛先インデックスからポート選択）/ Color Blocking Logic（VLAN入出力・STP遮断）。書籍の論理機能で、物理ダイ名とは断定しない。",
+      "description": "Local Target Logic（宛先インデックスからポート選択）/ Color Blocking Logic（VLAN入出力・STP遮断）。書籍の論理機能で、物理ダイ名か否かは未解明。",
       "citations": "<a class=\"ref\" href=\"#ref519\">[519]</a>",
       "evidence": "other",
       "index_category": "function",

@@ -488,7 +488,7 @@
       "name": "CN2460",
       "classification": "Cavium NITROX",
       "deployment": "ESP40",
-      "description": "FIPS文書の型番。別構成図はCN2430と表記。全基板共通とは断定しない。",
+      "description": "FIPS文書の型番。別構成図はCN2430と表記。全基板共通か否かは未解明。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref221\">[221]</a> <a class=\"ref\" href=\"#ref219\">[219]</a>",
       "index_category": "silicon",
       "index_group": "enterprise",

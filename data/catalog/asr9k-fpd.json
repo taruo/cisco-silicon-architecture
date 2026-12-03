@@ -128,7 +128,7 @@
       "name": "WEAPONX-2 / WEAPONX-4",
       "classification": "ラインカード識別",
       "deployment": "MOD80 / MOD160",
-      "description": "53bitsではWeaponX-2＝MOD80、WeaponX-4＝MOD160。物理チップ名ではない。Cisco一次資料の名称照合は未完。",
+      "description": "53bitsではWeaponX-2＝MOD80、WeaponX-4＝MOD160。物理チップ名は不明。Cisco一次資料の名称照合は未完。",
       "citations": "実機・二次資料 <a class=\"ref\" href=\"#ref384\">[384]</a>",
       "index_category": "board",
       "index_group": "carrier",

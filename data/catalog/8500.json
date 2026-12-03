@@ -104,7 +104,7 @@
       "name": "CoMIRA / Questa Sim 10.7",
       "classification": "暗号IP検証環境",
       "deployment": "C8500-12X4QC",
-      "description": "物理ASIC名ではない。RTL搭載先未特定",
+      "description": "物理ASIC名は不明。RTL搭載先未特定",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref83\">[83]</a>",
       "index_category": "other",
       "index_group": "enterprise",

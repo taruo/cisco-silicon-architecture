@@ -128,7 +128,7 @@
       "name": "X7121M / CDR5M PHY<div class=\"related\"><a href=\"#cat9k-phy-crypto\">関連詳細</a></div>",
       "classification": "Marvell Alaska C PHY / 88X7121M C0",
       "deployment": "C9500X",
-      "description": "9500XのCC評価構成でCDR5MとX7121M C0が対応。NISTの400G MACsec Engine認証にも同じ型番が記載される。全基板リビジョンのBOMを保証しない。",
+      "description": "9500XのCC評価構成でCDR5MとX7121M C0が対応。NISTの400G MACsec Engine認証にも同じ型番が記載される。全基板リビジョンのBOMは未確認。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref79\">[79]</a> <a class=\"ref\" href=\"#ref356\">[356]</a> <a class=\"ref\" href=\"#ref357\">[357]</a>",
       "index_category": "silicon",
       "index_group": "tech-uadp",

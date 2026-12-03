@@ -295,7 +295,7 @@
       "name": "CN1010",
       "classification": "Nitrox Lite暗号アクセラレータ候補",
       "deployment": "ASA5510 / 5520 / 5540 / 5550",
-      "description": "Community fact sheetの割当。CPU型番候補と同様、全製造ロットを確認したものではない。",
+      "description": "Community fact sheetの割当。CPU型番候補と同様、全製造ロットの構成は未確認。",
       "citations": "<a class=\"ref\" href=\"#ref590\">[590]</a>",
       "evidence": "other",
       "index_category": "silicon",

@@ -343,7 +343,7 @@
       "name": "BELLAGIO2",
       "classification": "アービタ診断識別",
       "deployment": "Cisco NX-OS / MDS 9000（Nexus 7000実装未確定）",
-      "description": "OL-24426-01 p.2-73はアービタの致命的割込み・MBIST異常を記載。MDS公式116400ではActive Supervisor上のGrant arbiterとして明記。旧NX-OS共通メッセージ集への収録はN7Kの特定Supervisorでの搭載証拠ではない。物理型番・N7KのPID未確定。",
+      "description": "OL-24426-01 p.2-73はアービタの致命的割込み・MBIST異常を記載。MDS公式116400ではActive Supervisor上のGrant arbiterとして明記。旧NX-OS共通メッセージ集に収録（N7K特定Supervisorへの実搭載有無は不明）。物理型番・N7KのPID未確定。",
       "citations": "<a class=\"ref\" href=\"#ref613\">[613]</a> <a class=\"ref\" href=\"#ref614\">[614]</a>",
       "evidence": "official",
       "index_category": "diagnostic",
