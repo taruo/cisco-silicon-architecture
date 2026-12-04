@@ -1375,6 +1375,24 @@
       "label": "BCM82757",
       "kind": "phy",
       "scope": "Broadcom BCM82757 MACsec PHY"
+    },
+    {
+      "id": "catalyst-2960l-series",
+      "label": "Catalyst 2960-L Series",
+      "kind": "product_family",
+      "scope": "WS-C2960L-8TS-LL 〜 48PQ-LL / SM-LL"
+    },
+    {
+      "id": "qfp-3-0",
+      "label": "Cisco QFP 3.0",
+      "kind": "asic_family",
+      "scope": "3rd Gen Quantum Flow Processor (224 PPE / 896 threads / 16 Crypto Engines)"
+    },
+    {
+      "id": "c8500-20x6c",
+      "label": "C8500-20X6C",
+      "kind": "product_family",
+      "scope": "Cisco Catalyst 8500-20X6C (3RU 100G Edge)"
     }
   ],
   "relations": [
@@ -4325,6 +4343,71 @@
         "ref883"
       ],
       "note": "NIAP CC VID11642 p.15: C8500L-8S4X に Broadcom BCM82757/BCM54194 を明記。"
+    },
+    {
+      "id": "relation-0180",
+      "subject": "catalyst-2960l-series",
+      "predicate": "uses",
+      "object": "arm-v7-800mhz",
+      "role": "制御CPU (512MB DRAM / 256MB Flash)",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2625"
+      ],
+      "source_ids": [
+        "ref922"
+      ],
+      "note": "Catalyst 2960-L DS: 全モデル ARMv7 800 MHz CPU 搭載を明記。"
+    },
+    {
+      "id": "relation-0181",
+      "subject": "c8500-20x6c",
+      "predicate": "uses",
+      "object": "qfp-3-0",
+      "role": "データプレーンASIC (320Mb sTCAM)",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref919",
+        "ref920"
+      ],
+      "note": "BRKARC-2885 pp.9, 17: C8500-20X6C に 4x 3rd Gen QFP (QFP ASIC 0-3) を明記。"
+    },
+    {
+      "id": "relation-0182",
+      "subject": "c8500-12x-12x4qc",
+      "predicate": "uses",
+      "object": "qfp-3-0",
+      "role": "データプレーンASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref919"
+      ],
+      "note": "BRKARC-2885 pp.18-19: C8500-12X4QC / C8500-12X に 1x 3rd Gen QFP を明記。"
+    },
+    {
+      "id": "relation-0183",
+      "subject": "c8500l-8s4x",
+      "predicate": "uses",
+      "object": "intel-qat",
+      "role": "IPsec暗号オフロード (DPDK併用)",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref919"
+      ],
+      "note": "BRKARC-2885 p.34: C8500L-8S4X ブロック図に DPDK + Intel QAT を明記。"
     }
   ]
 }

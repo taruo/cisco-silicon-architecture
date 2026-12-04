@@ -97,6 +97,18 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2625",
+      "evidence": "official",
+      "name": "Cisco Catalyst 2960-L Series Switches（WS-C2960L-8TS-LL 〜 WS-C2960L-48PQ-LL / SM-LL）",
+      "classification": "ARMv7 800 MHz搭載 固定型ギガビットアクセススイッチ（IOS LAN Lite）",
+      "deployment": "WS-C2960L-8TS/8PS/16TS/16PS/24TS/24PS/24TQ/24PQ/48TS/48PS/48TQ/48PQ-LL / Smart Managed (-SM-LL)",
+      "description": "公式データシート（ref922, 2020-08-12更新）に基づく、ブランチ・IoT・中小規模向けの固定型ファンレス（一部モデル・最大45℃）ギガビットイーサネットスイッチ群。全モデル共通で **ARMv7 800 MHz CPU・512 MB DRAM・256 MB Flash** を搭載し、転送帯域は 10 Gbps（8p）/ 18 Gbps（16p）/ 28 Gbps（24p 1G）/ 64 Gbps（24p 10G）/ 52 Gbps（48p 1G）/ 88 Gbps（48p 10G）、スイッチング帯域は 20〜176 Gbps。固定 2×/4× 1G SFP または 4× 10G SFP+ アップリンク、最大 370W PoE+、16,000 ユニキャストMAC、512 IPv4直接 / 256間接経路、384 IPv4/MACセキュリティACEに対応し、Bluetooth Over-the-Air 管理用USB-Aポートを備える。スイッチングASIC物理型番・パケットバッファ容量および後継 Catalyst 1000（entry-2595：同じく ARMv7 800 MHz / 512 MB DRAM / 256 MB Flash）との基板共通性はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref922\">[922]</a><div class=\"related\">関連：<a href=\"#entry-2595\">Catalyst 1000</a> / <a href=\"#entry-2623\">Catalyst 2960-X/XR</a></div>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }
