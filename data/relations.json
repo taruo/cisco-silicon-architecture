@@ -1429,6 +1429,24 @@
       "label": "Intel DPDK",
       "kind": "architecture",
       "scope": "Linuxユーザ空間高速パケット処理フレームワーク（ISR 1100/1100X, C8300/C8200, C8500L等）"
+    },
+    {
+      "id": "c1100-isr-series",
+      "label": "Cisco 1000 Series ISRs (C1100)",
+      "kind": "product_family",
+      "scope": "コンパクトWANブランチエッジルータ（C1101〜C1161）"
+    },
+    {
+      "id": "n9300-ex-series",
+      "label": "Cisco N9300-EX Series",
+      "kind": "product_family",
+      "scope": "N9K-C93180YC-EX / N9K-C93108TC-EX / N9K-C93180LC-EX"
+    },
+    {
+      "id": "ls1800ex",
+      "label": "LS1800 EX",
+      "kind": "asic_family",
+      "scope": "第1世代 Cloud Scale ASIC（2スライス・40MBバッファ）"
     }
   ],
   "relations": [
@@ -4531,6 +4549,40 @@
         "ref932"
       ],
       "note": "N9K-C9336C-FX2-E (ref931: 6×35CFMファン, FCポート9-36限定) vs N9K-C9336C-FX2 (ref932: 3×65CFMファン) の物理差を反映。"
+    },
+    {
+      "id": "relation-0189",
+      "subject": "c1100-isr-series",
+      "predicate": "uses",
+      "object": "marvell-armada-a72",
+      "role": "全14機種プロセッサおよび IC2M Rel5a 暗号動作環境",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2629"
+      ],
+      "source_ids": [
+        "ref936",
+        "ref937"
+      ],
+      "note": "NIAP/CC VID11643 ST/VR により C1101〜C1161 全14機種の Marvell Armada (Cortex-A72) 搭載を確定。"
+    },
+    {
+      "id": "relation-0190",
+      "subject": "n9300-ex-series",
+      "predicate": "uses",
+      "object": "ls1800ex",
+      "role": "第1世代 Cloud Scale 転送ASIC（2スライス・40MBバッファ）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2631",
+        "entry-0732"
+      ],
+      "source_ids": [
+        "ref939"
+      ],
+      "note": "N93180YC-EX / N93108TC-EX / N93180LC-EX の Cloud Scale 2転送スライス構成（ref939 Table 3）。"
     }
   ]
 }
