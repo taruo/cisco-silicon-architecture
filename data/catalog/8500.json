@@ -152,8 +152,8 @@
       "name": "C8650-G2",
       "classification": "QFP 3.0搭載 3RU G2セキュアルータ",
       "deployment": "Cisco 8600 Series Secure Routers（IOS XE）",
-      "description": "QFP 3.0搭載の3RU DC/エッジ向けセキュアルータ。20×1/10G SFP+＋6×40/100G QSFP28、64GB DRAM、480GB SSD、32GB eUSB bootflash、PQCレディ・ハードウェアMACsec統合。Silicon One Q200搭載のCisco 8608（IOS XR）とは別系統。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref757\">[757]</a>",
+      "description": "2026-06-02作成の公式データシートPDF（ref888）およびHIG（ref889, 2026-10-12更新）に基づく、第3世代 Cisco QuantumFlow Processor（QFP）ASICを4基（Four dedicated QuantumFlow Processor ASICs）搭載する3RU DC/エッジ向けセキュアルータ（最小IOS XE 26.1.2 / Catalyst SD-WAN 26.1.2）。20×1/10G SFP+＋6×40/100G QSFP28（全内蔵ポートMACsec対応）、64GB DRAM（デフォルト）、480GB SSD（デフォルト）、32GB eUSB bootflash、N+2冗長PSU（1100W AC / 950W DC）を備え、Forwarding最大540 Gbps（512B）・IPsec最大225 Gbps（512B）・SD-WAN（IPsec+QoS+DPI+FNF）最大80 Gbps（512B）、16M IPv4/IPv6経路、12,000 SD-WAN IPsecトンネル、4,000 ACL / 380,000 ACE、32M NAT、8,000 VRF、NEBS GR-1089/GR-63に対応。PQCレディ・ハードウェア暗号統合。データシート・HIGはホストCPU物理SKUおよびQFPの「QFP 3.0」番号表記を非明記（第3世代QFP表記のみ）、Silicon One Q200搭載のCisco 8608（IOS XR）とは別系統。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref757\">[757]</a> <a class=\"ref\" href=\"#ref888\">[888]</a> <a class=\"ref\" href=\"#ref889\">[889]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
@@ -176,8 +176,8 @@
       "name": "Cisco 8100 Series Secure Routers（C8130-G2〜C8161-G2）",
       "classification": "SNP/SoC統合 小規模ブランチ向け第2世代セキュアルータ",
       "deployment": "Cisco 8100 Series Secure Routers（IOS XE 17.18.1+ / 26.1.1+ / SD-WAN）",
-      "description": "中央System-on-Chip（SoC）統合設計（PQC readiness・AI/ML・ハードウェア暗号アクセラレーション内蔵）を採用する小規模ブランチ向け固定型全11モデル群（ファンレスモデル含む）。C8130-G2 / C8131-G2（6×1GE）、C8130H-G2（5×1GE＋1×10G BASE-T）、C8130-VAI-G2 / -VAP-G2（5×1GE＋1×XGSPON/10G BASE-T＋RJ-11 DSL）はForwarding 1.9 Gbps（512B）、C8140-G2（10×1GE）、C8151-G2（10×1GE＋1×PIM）、C8161-G2（10×1GE＋4PoE/2PoE+最大80W＋1×PIM）、C8151-CVAI-G2 / -CVAP-G2 / C8151H-C-G2（5G RedCap内蔵・dual nano SIM）はForwarding 5.6 Gbps（512B）。全モデルIPsec 1.5 Gbps（512B）・SD-WAN 900 Mbps（512B）・最大250 IPsecトンネル、C8131/8151/8161系はThreat Protection 1 Gbps（EMIX）・500K IPv4/IPv6経路（C8130/8140系は280K IPv4/260K IPv6）、代表電力16W〜27W。データシートはSoC物理ベンダー/型番・CPUコア数・DRAM容量を非明記。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref793\">[793]</a>",
+      "description": "中央System-on-Chip（SoC）統合設計（PQC readiness・AI/ML・ハードウェア暗号アクセラレーション内蔵）を採用する小規模ブランチ向け固定型全11モデル群（ファンレスモデル含む）。C8130-G2 / C8131-G2（6×1GE）、C8130H-G2（5×1GE＋1×10G BASE-T）、C8130-VAI-G2 / -VAP-G2（5×1GE＋1×XGSPON/10G BASE-T＋RJ-11 DSL）はForwarding 1.9 Gbps（512B）、C8140-G2（10×1GE）、C8151-G2（10×1GE＋1×PIM）、C8161-G2（10×1GE＋4PoE/2PoE+最大80W＋1×PIM）、C8151-CVAI-G2 / -CVAP-G2 / C8151H-C-G2（5G RedCap内蔵・dual nano SIM）はForwarding 5.6 Gbps（512B）。全モデルIPsec 1.5 Gbps（512B）・SD-WAN 900 Mbps（512B）・最大250 IPsecトンネル、C8131/8151/8161系はThreat Protection 1 Gbps（EMIX）・500K IPv4/IPv6経路（C8130/8140系は280K IPv4/260K IPv6）、代表電力16W〜27W。データシートはSoC物理ベンダー/型番・CPUコア数・DRAM容量を非明記。 2026-04-24更新の公式HW設置ガイド（ref890 Table 1）により、DRAM/Flash容量が確定：C8130-G2 / C8140-G2 / C8130-VAI-G2 / C8130-VAP-G2 は 4 GB DRAM / 16 GB Flash、C8131-G2 / C8151-G2 / C8161-G2 / C8151-CVAI-G2 / C8151-CVAP-G2 は 8 GB DRAM / 16 GB Flash（USB Type-C 3.0対応、電源30W/66Wまたは150W、PIM P-5GS6-R16SA-GL / P-LTEA7-NA/JP/EAL対応。なお C8130H-G2 / C8151H-C-G2 は ref890 Table 1 非記載）。SoC物理ベンダー/型番・CPUコア数はDS・HIGともに非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref793\">[793]</a> <a class=\"ref\" href=\"#ref890\">[890]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
