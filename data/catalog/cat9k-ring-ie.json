@@ -349,6 +349,18 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2628",
+      "evidence": "official",
+      "name": "Cisco Industrial Ethernet 1000 Series Switches（IE-1000-4T1T-LM / 6T2T-LM / 4P2S-LM / 8P2S-LM）",
+      "classification": "ライトマネージド DINレール型産業用イーサネットスイッチ（Web GUI管理）",
+      "deployment": "IE-1000-4T1T-LM / IE-1000-6T2T-LM / IE-1000-4P2S-LM / IE-1000-8P2S-LM",
+      "description": "公式データシート（ref925, 2023-05-03更新, Table 1 & Table 3）に基づく、工場・小規模産業用途向けのコンパクト DIN レール型ライトマネージド（Web GUIベース）産業用スイッチ群。IE-1000-4T1T-LM（5ポート FE、4.2W）、IE-1000-6T2T-LM（8ポート FE、5.3W）、IE-1000-4P2S-LM（4×FE PoE/PoE+ [120W]＋2×GE SFP、非PoE時 8.6W / PoE時 72〜140.4W）、IE-1000-8P2S-LM（8×FE PoE/PoE+ [180W]＋2×GE SFP、非PoE時 10.6W / PoE時 134.4〜205.2W）の4機種を展開。ハードウェア仕様として全機種共通で **128 MB DDR2（ECCなし）** および **160 MB オンボードフラッシュメモリ** を搭載する。スイッチングASICおよびメインCPUの物理ベンダー・型番はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref925\">[925]</a><div class=\"related\">関連：<a href=\"#entry-2622\">IE 2000</a> / <a href=\"#entry-2624\">IE 3000</a></div>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }

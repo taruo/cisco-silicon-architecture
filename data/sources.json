@@ -14766,5 +14766,37 @@
     "evidence_scope": "IE-3010-24TC / IE-3010-16S-8PC の 8 Gbps スイッチングファブリック、6.5 Mpps（64B）、256 MB DDR2 SDRAM、着脱式 1 GB SD Flash（128 MB 有効）、LAN Base 2,000 MAC / IP Services 3,000 MAC・3,000 ユニキャスト経路、冗長AC/DC電源仕様。",
     "locator": "Document ID 1472250951207571, Table 2 & Table 3, Updated: 2016-08-26",
     "updated_at": "2016-08-26"
+  },
+  {
+    "id": "ref924",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/datasheet-c78-742282.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco N9300-FX2 Series Switches Data Sheet</a> — N9K-C9336C-FX2 / FX2-E / 93240YC-FX2 / 93360YC-FX2 / 93216TC-FX2・4コアCPU・24GB・128GB SSD・40MBバッファ",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/nexus-9000-series-switches/datasheet-c78-742282.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "datasheet",
+    "publication_date": "2026-10-09",
+    "archive_url": null,
+    "verified_at": "2026-12-04",
+    "access_status": "accessible",
+    "reference_label": "Cisco N9300-FX2 Series Switches Data Sheet",
+    "evidence_scope": "N9K-C9336C-FX2 / N9K-C9336C-FX2-E / N9K-C93240YC-FX2 / N9K-C93360YC-FX2 / N9K-C93216TC-FX2 の Cloud Scale 採用、4コアCPU、24 GB（または最大24 GB）メモリ、128 GB SSD、40 MB システムバッファ、16/32G FC/FCoE（9336C-FX2-E / 93360YC-FX2）および消費電力・電源仕様。",
+    "locator": "Table 2: Cisco N9300-FX2 Series Switches specifications, Updated: 2026-10-09",
+    "updated_at": "2026-10-09"
+  },
+  {
+    "id": "ref925",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/industrial-ethernet-1000-series-switches/datasheet-c78-737277.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Industrial Ethernet 1000 Series Switches Data Sheet</a> — IE-1000-4T1T-LM / 6T2T-LM / 4P2S-LM / 8P2S-LM・128MB DDR2・160MB Flash",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/industrial-ethernet-1000-series-switches/datasheet-c78-737277.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "datasheet",
+    "publication_date": "2023-05-03",
+    "archive_url": null,
+    "verified_at": "2026-12-04",
+    "access_status": "accessible",
+    "reference_label": "Cisco Industrial Ethernet 1000 Series Switches Data Sheet",
+    "evidence_scope": "IE-1000-4T1T-LM / 6T2T-LM / 4P2S-LM / 8P2S-LM のポート構成、PoE/PoE+ 予算（120W/180W）、128 MB DDR2（ECCなし）、160 MB オンボードフラッシュ、消費電力および DIN レール電源仕様。",
+    "locator": "Table 1 & Table 3: Product specifications, Updated: 2023-05-03",
+    "updated_at": "2023-05-03"
   }
 ]
