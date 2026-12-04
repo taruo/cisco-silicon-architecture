@@ -1393,6 +1393,18 @@
       "label": "C8500-20X6C",
       "kind": "product_family",
       "scope": "Cisco Catalyst 8500-20X6C (3RU 100G Edge)"
+    },
+    {
+      "id": "n9300-fx2-series",
+      "label": "N9300-FX2 Series",
+      "kind": "product_family",
+      "scope": "Cisco Nexus 9300-FX2 (C9336C-FX2 / C9336C-FX2-E / C93240YC-FX2 / C93360YC-FX2 / C93216TC-FX2)"
+    },
+    {
+      "id": "ls3600fx2",
+      "label": "LS3600FX2",
+      "kind": "asic_family",
+      "scope": "Cloud Scale 3.6T ASIC (2 slices x 18x100G, 20MB/slice)"
     }
   ],
   "relations": [
@@ -3528,9 +3540,10 @@
         "entry-2607"
       ],
       "source_ids": [
-        "ref878"
+        "ref878",
+        "ref901"
       ],
-      "note": "公式データシート（ref878）で8608-SC0-128が12.8T Q200 NPU（7nm, 108MB SRAM/8GB HBM）を1基搭載（シャーシ最大2 SC冗長）と明記"
+      "note": "ref878およびBRKSPG-3003 (ref901 pp.35-37): 8608-SC0-128 Switch Card 上に 12.8T Q200 (6 slice x 2 IFG/slice) を搭載。"
     },
     {
       "id": "relation-0130",
@@ -4308,9 +4321,10 @@
         "entry-0032"
       ],
       "source_ids": [
-        "ref916"
+        "ref916",
+        "ref155"
       ],
-      "note": "2960-X / 2960-XR 公式データシート Table 12: APM86392 600 MHz dual core。"
+      "note": "2960-X DS (ref916 Table 12) および Cat2K/3K CC ST (ref155 pp.12, 15): APM86392 600 MHz dual core 搭載。"
     },
     {
       "id": "relation-0178",
@@ -4408,6 +4422,24 @@
         "ref919"
       ],
       "note": "BRKARC-2885 p.34: C8500L-8S4X ブロック図に DPDK + Intel QAT を明記。"
+    },
+    {
+      "id": "relation-0184",
+      "subject": "n9300-fx2-series",
+      "predicate": "uses",
+      "object": "ls3600fx2",
+      "role": "スイッチングASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2627",
+        "entry-0734"
+      ],
+      "source_ids": [
+        "ref924",
+        "ref800"
+      ],
+      "note": "N9300-FX2 DS (ref924) および BRKDCN-3939 (ref800 pp.56-57): 全機種に単一 LS3600FX2 (2 slices, 40MB) を搭載。"
     }
   ]
 }

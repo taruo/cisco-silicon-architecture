@@ -224,8 +224,8 @@
       "name": "LS3600 FX2",
       "classification": "Cloud Scale ASIC",
       "deployment": "C9336C-FX2、C93240YC-FX2、C93360YC-FX2、C93216TC-FX2",
-      "description": "3.6T、2 slices、16nm、40MB。",
-      "citations": "公式・一次資料 <a href=\"#ref278\">[278]</a> <a href=\"#ref279\">[279]</a>",
+      "description": "Cloud Scale 世代の **3.6 Tbps** ASIC（**2 slices × 18×100G** = 36×100G、16nm）。BRKDCN-3939（ref800 pp.13, 26, 30, 35, 37, 56-57）により、イグレス共有バッファ **20 MB/slice（計 40 MB）**、フローテーブル **32K エントリ/slice**、イグレス ACL **2K ACEs/slice** を備え、N9K-C9336C-FX2 / N9K-C93240YC-FX2 / N9K-C93360YC-FX2 / N9K-C93216TC-FX2（N9300-FX2 系列）に単一搭載されることを確認。",
+      "citations": "公式・一次資料 <a href=\"#ref278\">[278]</a> <a href=\"#ref279\">[279]</a> <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">採用製品：<a href=\"#entry-2627\">N9300-FX2 Series</a></div>",
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": false
@@ -500,8 +500,8 @@
       "name": "N9K-C9336C-FX2",
       "classification": "物理ASIC配置",
       "deployment": "Nexus 9336C-FX2",
-      "description": "LS3600FX2×1、2 slices。TAHUSDのバッファ診断でポートとsliceの対応を確認可能。",
-      "citations": "公式・一次資料 <a href=\"#ref302\">[302]</a>",
+      "description": "LS3600FX2×1、2 slices（slice間インターコネクト接続あり）。TAHUSDのバッファ診断でポートとsliceの対応を確認可能（ref302）。BRKDCN-3939（ref800 pp.56-57, 92）でも N9K-C9336C-FX2 の LS3600FX2 構成および slice インターコネクト経由転送を記載。",
+      "citations": "公式・一次資料 <a href=\"#ref302\">[302]</a> <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">関連：<a href=\"#entry-2627\">N9300-FX2 Series</a></div>",
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": false
@@ -562,6 +562,18 @@
       "deployment": "Cisco Nexus 9300-GX（NX-OS 9.3.3+ / ACI 14.2(2e/3)+ / Nexus Hyperfabric）",
       "description": "2026-10-09更新の公式データシート（ref893）およびBRKDCN-3939（ref800 pp.14, 30, 39）に基づくCloud Scale LS6400GX搭載の400G対応固定型スイッチ群。N9K-C9316D-GX（1RU・16×400G QSFP-DD・12.8 Tbps・4.3 bpps・1100W PSU×2、代表420W/最大1010W）、N9K-C93600CD-GX（1RU・28×100G QSFP28＋8×400G QSFP-DD・12 Tbps・4.0 bpps・1100W PSU×2、代表586W/最大1071W）、N9K-C9364C-GX（2RU・64×100G QSFP28・12.8 Tbps・4.3 bpps・2000W PSU×2、代表811W/最大1622W）の3機種を展開。全機種とも4コアCPU・32GBシステムメモリ（C9364C-GXは最大32GB表記）・128GB SSD・80MBシステムバッファを備え、単一チップによるACI Spine/Leaf両対応、896K IPv4 LPM/Host、512K MAC、20K ingress / 8K egress ACL（5K/2K per slice）をサポート。4コアCPUの物理発注SKUおよびC9364C-GX/C9316D-GX/C93600CD-GX間のLS6400GX物理ダイ数（2基等）の一次資料明記境界は留保。 BRKDCN-3939（ref800 pp.14, 26, 30）とデータシート（ref893）の突合により、LS6400GX は **4 slice × 4×400G（16×400G = 片方向 6.4 Tbps / 全二重 12.8 Tbps）**、**20 MB/slice 専用バッファ（合計 80 MB）**、2K egress ACE/slice 構成であり、3機種とも **1× LS6400GX** 単一ASIC実装であることが裏付けられる（4コアCPUの物理発注SKUは非記載のため留保）。 なお N9K-C9316D-GX 公式HW設置ガイド（ref921, 2026-07-24更新 pp.7-10）により、既定動作ロールが Spine であり Leaf 変更時は自動再起動を伴うこと、6×デュアルロータファン（NXA-FAN-35CFM-PI/PE、2ロータ以上故障で2分後シャットダウン）および 2×1100W AC PSU（NXA-PAC-1100W-PI3/PE3）構成であることを確認（同ガイドにも4コアx86 CPUの個別SKUは非記載）。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref893\">[893]</a> <a class=\"ref\" href=\"#ref800\">[800]</a> <a class=\"ref\" href=\"#ref921\">[921]</a><div class=\"related\">関連ASIC：<a href=\"#entry-0737\">LS6400 GX</a></div>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2627",
+      "evidence": "official",
+      "name": "Cisco N9300-FX2 Series Switches（N9K-C9336C-FX2 / C9336C-FX2-E / C93240YC-FX2 / C93360YC-FX2 / C93216TC-FX2）",
+      "classification": "Cloud Scale LS3600FX2搭載 固定型データセンタースイッチ",
+      "deployment": "N9K-C9336C-FX2 / N9K-C9336C-FX2-E / N9K-C93240YC-FX2 / N9K-C93360YC-FX2 / N9K-C93216TC-FX2",
+      "description": "公式データシート（ref924, 2026-10-09更新, Table 2）および BRKDCN-3939（ref800 pp.13, 37, 56-57）に基づく Cloud Scale 世代固定型スイッチ群。全5機種で単一 **LS3600FX2** ASIC（3.6 Tbps・2 slices × 18×100G、7.2 Tbps 双方向・2.4+ Bpps、**20 MB/slice = 計 40 MB システムバッファ**）、**4コアCPU**、**24 GB**（一部モデル最大24 GB）システムメモリ、**128 GB SSD** を搭載する。N9K-C9336C-FX2 / FX2-E は 36×40/100G QSFP28（1〜36全ポートブレイクアウト対応・FX2-E は 16/32G FC/FCoE 対応）、N9K-C93240YC-FX2 は 48×1/10/25G SFP28＋12×QSFP28、N9K-C93360YC-FX2 は 96×1/10/25G SFP28＋12×QSFP28（16/32G FC/FCoE 対応）、N9K-C93216TC-FX2 は 96×100M/1/10GBASE-T＋12×QSFP28 を備える。4コアCPUの物理発注SKUはデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref924\">[924]</a> / Cisco Live <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">搭載ASIC：<a href=\"#entry-0734\">LS3600 FX2</a></div>",
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true
