@@ -313,6 +313,18 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2622",
+      "evidence": "official",
+      "name": "Cisco Industrial Ethernet 2000 Series Switches（IE-2000-* / IE-2000 IP67）",
+      "classification": "産業用固定型L2アクセススイッチ（DINレール / IP67 M12・IOS）",
+      "deployment": "IE-2000-4TS/8TC/16TC/16PTC-* / IE-2000-8T67/16T67/24T67-B",
+      "description": "公式データシート（ref912 2023-11-22更新・ref913 2023-05-03更新）に基づく産業用高耐久性L2固定型アクセススイッチ群（DINレール型4/8/16 FE＋2×GE/FEコンボ、およびIP67 M12型8/16/24ポート）。全モデル共通で **256 MB DRAM（ECC対応）**、**64 MB オンボードFlash**（＋着脱式 **1 GB SDフラッシュカード** 対応）、専用 **IEEE 1588v2 FPGA**、**2 MB Egress Buffer**、**8,000 ユニキャストMACアドレス**を搭載。ラインレート転送（FEモデル 7.6 Gbps / 5.66 Mpps、IP67モデル 6.5 Mpps）、ハードウェア処理による 1:1 静的L2NAT、デュアルDC電源・アラームリレーを備える。スイッチングASICおよびメインCPUの物理ベンダー・型番はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref912\">[912]</a> <a class=\"ref\" href=\"#ref913\">[913]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }

@@ -1309,6 +1309,48 @@
       "label": "Intel Xeon D-2168NT",
       "kind": "cpu",
       "scope": "Intel Xeon D-2168NT (Skylake)"
+    },
+    {
+      "id": "88-lc1-12th24fh-e",
+      "label": "88-LC1-12TH24FH-E",
+      "kind": "module_pid",
+      "scope": "Cisco 8800 P100 12Tbps Line Card"
+    },
+    {
+      "id": "88-lc1-52y8h-em",
+      "label": "88-LC1-52Y8H-EM",
+      "kind": "module_pid",
+      "scope": "Cisco 8800 P100 3.7Tbps MACsec Line Card"
+    },
+    {
+      "id": "8808-fc1",
+      "label": "8808-FC1",
+      "kind": "module_pid",
+      "scope": "Cisco 8808 Fabric Card (Gen3)"
+    },
+    {
+      "id": "intel-qat",
+      "label": "Intel QuickAssist (QAT)",
+      "kind": "asic_family",
+      "scope": "Intel QuickAssist Technology crypto/compression offload engine"
+    },
+    {
+      "id": "ncs560-series",
+      "label": "Cisco NCS 560 Series",
+      "kind": "product_family",
+      "scope": "NCS 560-4 / 560-7 / N560-RSP4 / RSP4-E"
+    },
+    {
+      "id": "ie-2000-series",
+      "label": "Cisco IE 2000 Series",
+      "kind": "product_family",
+      "scope": "IE-2000 / IE-2000 IP67"
+    },
+    {
+      "id": "ieee-1588v2-fpga",
+      "label": "IEEE 1588v2 FPGA",
+      "kind": "fpga",
+      "scope": "IE-2000 dedicated IEEE 1588v2 PTP FPGA"
     }
   ],
   "relations": [
@@ -4047,6 +4089,120 @@
         "ref883"
       ],
       "note": "NIAP CC VID11642 pp.15-16: C8300-2N2S-4T2X は Intel Xeon D-2168NT (Skylake) を搭載。"
+    },
+    {
+      "id": "relation-0167",
+      "subject": "88-lc1-12th24fh-e",
+      "predicate": "uses",
+      "object": "p100",
+      "role": "パケット転送ASIC（4基/LC）",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2617"
+      ],
+      "source_ids": [
+        "ref799"
+      ],
+      "note": "BRKSPG-2944 pp.40-41, 51: 88-LC1-12TH24FH-E は 4×Silicon One P100 を搭載。"
+    },
+    {
+      "id": "relation-0168",
+      "subject": "88-lc1-52y8h-em",
+      "predicate": "uses",
+      "object": "p100",
+      "role": "パケット転送ASIC（2基/LC）",
+      "quantity": 2,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2617"
+      ],
+      "source_ids": [
+        "ref799"
+      ],
+      "note": "BRKSPG-2944 pp.42-43: 88-LC1-52Y8H-EM は 2×Silicon One P100＋外付けMACsecブロックを搭載。"
+    },
+    {
+      "id": "relation-0169",
+      "subject": "8808-fc1",
+      "predicate": "uses",
+      "object": "p100",
+      "role": "ファブリックエレメント（P100構成時）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2073"
+      ],
+      "source_ids": [
+        "ref799"
+      ],
+      "note": "BRKSPG-2944 p.47: 8808-FC1 の Fabric Element として Silicon One P100（または Q200）を採用。"
+    },
+    {
+      "id": "relation-0170",
+      "subject": "c8300-series",
+      "predicate": "uses",
+      "object": "intel-qat",
+      "role": "暗号・IPsecオフロードエンジン",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2620"
+      ],
+      "source_ids": [
+        "ref914"
+      ],
+      "note": "Catalyst 8300/8200 Architecture White Paper (ref914): DPDK + Intel QAT によるCEF/IPsecオフロード。"
+    },
+    {
+      "id": "relation-0171",
+      "subject": "c8200-series",
+      "predicate": "uses",
+      "object": "intel-qat",
+      "role": "暗号・IPsecオフロードエンジン",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2609"
+      ],
+      "source_ids": [
+        "ref914"
+      ],
+      "note": "Catalyst 8300/8200 Architecture White Paper (ref914): DPDK + Intel QAT によるCEF/IPsecオフロード。"
+    },
+    {
+      "id": "relation-0172",
+      "subject": "ncs560-series",
+      "predicate": "uses",
+      "object": "qumranmx",
+      "role": "転送ASIC（N560-RSP4 / RSP4-E、show controllers npu resources: Qumran）",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2621"
+      ],
+      "source_ids": [
+        "ref910",
+        "ref911"
+      ],
+      "note": "NCS 560 System Monitoring CG (ref910) の Asic Type: Qumran および BRKSPG-2900 (ref911) の Qumran-MX 記載。"
+    },
+    {
+      "id": "relation-0173",
+      "subject": "ie-2000-series",
+      "predicate": "uses",
+      "object": "ieee-1588v2-fpga",
+      "role": "IEEE 1588v2 PTPハードウェア処理FPGA",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2622"
+      ],
+      "source_ids": [
+        "ref912",
+        "ref913"
+      ],
+      "note": "IE 2000 / IE 2000 IP67 公式データシート (ref912/ref913): 全モデル IEEE 1588v2 FPGA を搭載。"
     }
   ]
 }
