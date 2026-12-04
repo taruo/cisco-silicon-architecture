@@ -1039,6 +1039,36 @@
       "label": "AMD EPYC 7763 (Zen 3)",
       "kind": "cpu",
       "scope": "64コア Zen 3 x86 CPU（FPR-4225 / 4245）"
+    },
+    {
+      "id": "intel-atom-c3708",
+      "label": "Intel Atom C3708 (Goldmont)",
+      "kind": "cpu",
+      "scope": "8コア Goldmont x86 SoC（IR8340-K9）"
+    },
+    {
+      "id": "marvell-armada-a72",
+      "label": "Marvell Armada (Cortex-A72)",
+      "kind": "cpu",
+      "scope": "ARM Cortex-A72ベース SoC（IR1821/1831/1833/1835）"
+    },
+    {
+      "id": "ipq8078",
+      "label": "Qualcomm IPQ8078 (ARMv8)",
+      "kind": "cpu",
+      "scope": "Wi-Fi 6 / 6E AP向けARMv8 SoC（C9136I / C9130AX / C9124AX）"
+    },
+    {
+      "id": "c9136-series",
+      "label": "Catalyst 9136I",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6E Tri/Quad-radio アクセスポイント"
+    },
+    {
+      "id": "c9130ax-series",
+      "label": "Catalyst 9130AX",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6 8x8:8 アクセスポイント（C9130AXI / C9130AXE）"
     }
   ],
   "relations": [
@@ -3093,6 +3123,74 @@
         "ref867"
       ],
       "note": "NIST FIPS 140-3 #5071/#5067（ref866/ref867 pp.6, 16）でFPR-4215のAMD EPYC 7543 (Zen 3)搭載を証明"
+    },
+    {
+      "id": "relation-0125",
+      "subject": "ir8340-series",
+      "predicate": "uses",
+      "object": "intel-atom-c3708",
+      "role": "ホストCPU",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2602"
+      ],
+      "source_ids": [
+        "ref870",
+        "ref871"
+      ],
+      "note": "Common Criteria ST/VR（VID11332, ref870 p.18 / ref871 p.11）でIR8340-K9のIntel Atom C3708 (Goldmont)搭載を確認"
+    },
+    {
+      "id": "relation-0126",
+      "subject": "ir1800-series",
+      "predicate": "uses",
+      "object": "marvell-armada-a72",
+      "role": "ホストCPU / SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2600"
+      ],
+      "source_ids": [
+        "ref871"
+      ],
+      "note": "Common Criteria VR（VID11332, ref871 p.11）でIR1821/1831/1833/1835のMarvell Armada (Cortex-A72)搭載を確認"
+    },
+    {
+      "id": "relation-0127",
+      "subject": "c9136-series",
+      "predicate": "uses",
+      "object": "ipq8078",
+      "role": "ホストCPU / Wi-Fi SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2605"
+      ],
+      "source_ids": [
+        "ref875",
+        "ref85"
+      ],
+      "note": "Common Criteria 17.12 ST（VID11456, ref875 p.20 / ref85）でC9136IのQualcomm IPQ8078 ARMv8搭載を確認"
+    },
+    {
+      "id": "relation-0128",
+      "subject": "c9130ax-series",
+      "predicate": "uses",
+      "object": "ipq8078",
+      "role": "ホストCPU / Wi-Fi SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2606"
+      ],
+      "source_ids": [
+        "ref877",
+        "ref875",
+        "ref85"
+      ],
+      "note": "Common Criteria 17.6/17.12 ST（ref877 p.18 / ref875 p.20 / ref85）でC9130AXI/C9130AXEのQualcomm IPQ8078 ARMv8搭載を確認"
     }
   ]
 }
