@@ -193,6 +193,18 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
+    },
+    {
+      "id": "entry-2635",
+      "evidence": "official",
+      "name": "Cisco ASR 900 Series Route Switch Processors（A903-RSP1 / A900-RSP2A / A900-RSP3C）",
+      "classification": "Carrier Ethernet ASIC 搭載 モジュラ型ルートスイッチプロセッサ（IOS XE）",
+      "deployment": "A903-RSP1A-55 / RSP1B-55 / A900-RSP2A-64 / 128 / A900-RSP3C-200-S / 400-S / 400-W（ASR 902/903/907）",
+      "description": "公式データシート（ref944, 2024-06-13更新, Tables 1-2）に基づく Cisco ASR 900 シリーズ（ASR 902 / 903 / 907）向け集中型 Route Switch Processor 群。制御プレーン（IOS XE 実行用メイン CPU）とデータプレーン（HQoS・IPv4/IPv6・MPLS/flex LSP・HVPLS 処理用 Carrier Ethernet ASIC）を物理分離した構造をとり、OIR/ISSU 冗長切替および GNSS / BITS / 10MHz / 1PPS / ToD / SyncE / IEEE 1588-2008 クロック同期を統括する。世代別の最大 I/F スループット・転送性能・メモリ構成は、RSP1A-55（55 Gbps / 65 Mpps・2 GB DRAM・2 GB Flash）、RSP1B-55（55 Gbps / 65 Mpps・4 GB DRAM・2 GB Flash・Large Scale）、RSP2A-64（64 Gbps / 95 Mpps・4 GB DRAM・2 GB Flash・4K キュー）、RSP2A-128（128 Gbps / 180 Mpps・4 GB DRAM・2 GB Flash・8K キュー・10G/OC-48 IM対応）、RSP3C-200-S（240 Gbps / 300 Mpps・8 GB DRAM・8 GB Flash・48K キュー）、RSP3C-400-S / 400-W（480 Gbps / 600 Mpps・8 GB DRAM・8 GB Flash・100G CPAK / 40G QSFP IM対応；-S は ASR 903、-W は ASR 907 用ワイド型）となっている。なお、同データシートには Carrier Ethernet ASIC および制御プレーン CPU の具体ベンダー・物理型番の記載はないため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref944\">[944]</a><div class=\"related\">関連製品：<a href=\"#entry-2135\">PEGASUS (ASR920)</a></div>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }

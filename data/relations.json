@@ -1447,6 +1447,30 @@
       "label": "LS1800 EX",
       "kind": "asic_family",
       "scope": "第1世代 Cloud Scale ASIC（2スライス・40MBバッファ）"
+    },
+    {
+      "id": "n9200-series",
+      "label": "Cisco N9200 Series",
+      "kind": "product_family",
+      "scope": "Nexus 9200固定型データセンタースイッチ群（7モデル）"
+    },
+    {
+      "id": "cw9164i",
+      "label": "Cisco Catalyst 9164I",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6E Tri-band AP（CW9164I）"
+    },
+    {
+      "id": "asr900-rsp-series",
+      "label": "Cisco ASR 900 RSP Series",
+      "kind": "product_family",
+      "scope": "ASR 902/903/907向け集中型RSP（RSP1/RSP2A/RSP3C）"
+    },
+    {
+      "id": "carrier-ethernet-asic",
+      "label": "Carrier Ethernet ASIC (ASR 900)",
+      "kind": "asic_family",
+      "scope": "ASR 900 RSPデータプレーン用Carrier Ethernet転送・HQoS ASIC"
     }
   ],
   "relations": [
@@ -4583,6 +4607,75 @@
         "ref939"
       ],
       "note": "N93180YC-EX / N93108TC-EX / N93180LC-EX の Cloud Scale 2転送スライス構成（ref939 Table 3）。"
+    },
+    {
+      "id": "relation-0191",
+      "subject": "n9200-series",
+      "predicate": "uses",
+      "object": "ls1800fx3",
+      "role": "N92348GC-FX3 単一スライス転送エンジン（5K/2K ACL・40MB共有バッファ）",
+      "quantity": 1,
+      "certainty": "inferred",
+      "entry_ids": [
+        "entry-2633",
+        "entry-2560"
+      ],
+      "source_ids": [
+        "ref941",
+        "ref800"
+      ],
+      "note": "ref941 Table 3 の N92348GC-FX3 単一スライス 5,000 ingress / 2,000 egress ACL・40MBバッファ仕様が ref800 の LS1800FX3 定義と一致（DSは型番名非明記のためinferred）。"
+    },
+    {
+      "id": "relation-0192",
+      "subject": "cw9166-series",
+      "predicate": "uses",
+      "object": "ipq8076",
+      "role": "ホストCPU / 制御SoC（ARMv8）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2634",
+        "entry-0455"
+      ],
+      "source_ids": [
+        "ref875",
+        "ref943"
+      ],
+      "note": "IOS XE 17.12 Common Criteria ST（ref875 p.19）で CW9166I-x / CW9166D1-x の Qualcomm IPQ8076 ARMv8 搭載を確認。"
+    },
+    {
+      "id": "relation-0193",
+      "subject": "cw9164i",
+      "predicate": "uses",
+      "object": "ipq8076",
+      "role": "ホストCPU / 制御SoC（ARMv8）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2634",
+        "entry-0455"
+      ],
+      "source_ids": [
+        "ref875"
+      ],
+      "note": "IOS XE 17.12 Common Criteria ST（ref875 p.19）で CW9164I-x の Qualcomm IPQ8076 ARMv8 搭載を確認。"
+    },
+    {
+      "id": "relation-0194",
+      "subject": "asr900-rsp-series",
+      "predicate": "uses",
+      "object": "carrier-ethernet-asic",
+      "role": "データプレーン転送・HQoS処理ASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2635"
+      ],
+      "source_ids": [
+        "ref944"
+      ],
+      "note": "ref944 Product overview にて RSP1A/1B・RSP2A・RSP3C が制御CPUとは独立した Carrier Ethernet ASIC をデータプレーンに搭載することを明記。"
     }
   ]
 }
