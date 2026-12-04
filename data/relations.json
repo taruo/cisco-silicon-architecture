@@ -1405,6 +1405,30 @@
       "label": "LS3600FX2",
       "kind": "asic_family",
       "scope": "Cloud Scale 3.6T ASIC (2 slices x 18x100G, 20MB/slice)"
+    },
+    {
+      "id": "isr1100-sdwan-series",
+      "label": "Cisco ISR 1100 / 1100X (4G / 6G)",
+      "kind": "product_family",
+      "scope": "SD-WANブランチエッジルータ（x86 SoC + Intel DPDK + QAT）"
+    },
+    {
+      "id": "n9300-fx-series",
+      "label": "Cisco N9300-FX Series",
+      "kind": "product_family",
+      "scope": "Cloud Scale 1RU固定型スイッチ（N9K-C93180YC-FX / C93108TC-FX / C9348GC-FXP）"
+    },
+    {
+      "id": "ls1800fx",
+      "label": "LS1800FX",
+      "kind": "asic_family",
+      "scope": "Cloud Scale ASIC (N9300-FX / X9700-FX, 40MBシステムバッファ, MACsec)"
+    },
+    {
+      "id": "intel-dpdk",
+      "label": "Intel DPDK",
+      "kind": "architecture",
+      "scope": "Linuxユーザ空間高速パケット処理フレームワーク（ISR 1100/1100X, C8300/C8200, C8500L等）"
     }
   ],
   "relations": [
@@ -4440,6 +4464,73 @@
         "ref800"
       ],
       "note": "N9300-FX2 DS (ref924) および BRKDCN-3939 (ref800 pp.56-57): 全機種に単一 LS3600FX2 (2 slices, 40MB) を搭載。"
+    },
+    {
+      "id": "relation-0185",
+      "subject": "isr1100-sdwan-series",
+      "predicate": "uses",
+      "object": "intel-dpdk",
+      "role": "データプレーン高速化フレームワーク",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2629"
+      ],
+      "source_ids": [
+        "ref928"
+      ],
+      "note": "ISR 1100/1100X アーキテクチャ白書 (ref928): x86 SoC 上で Intel DPDK によるユーザ空間パケット処理を実行。"
+    },
+    {
+      "id": "relation-0186",
+      "subject": "isr1100-sdwan-series",
+      "predicate": "uses",
+      "object": "intel-qat",
+      "role": "暗号・圧縮オフロードエンジン",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2629"
+      ],
+      "source_ids": [
+        "ref928"
+      ],
+      "note": "ISR 1100/1100X アーキテクチャ白書 (ref928): Intel QAT による IPsec 暗号・圧縮オフロードを実装。"
+    },
+    {
+      "id": "relation-0187",
+      "subject": "n9300-fx-series",
+      "predicate": "uses",
+      "object": "ls1800fx",
+      "role": "スイッチングASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2630",
+        "entry-0733"
+      ],
+      "source_ids": [
+        "ref930",
+        "ref800"
+      ],
+      "note": "N9300-FX DS (ref930) および BRKDCN-3939 (ref800 p.39): LS1800FX 世代 Cloud Scale ASIC を採用。"
+    },
+    {
+      "id": "relation-0188",
+      "subject": "n9300-fx2-series",
+      "predicate": "uses",
+      "object": "ls3600fx2",
+      "role": "HW設置ガイド対照（FX2 vs FX2-E ファン/PSU/FC制約）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2627"
+      ],
+      "source_ids": [
+        "ref931",
+        "ref932"
+      ],
+      "note": "N9K-C9336C-FX2-E (ref931: 6×35CFMファン, FCポート9-36限定) vs N9K-C9336C-FX2 (ref932: 3×65CFMファン) の物理差を反映。"
     }
   ]
 }

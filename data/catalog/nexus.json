@@ -572,8 +572,20 @@
       "name": "Cisco N9300-FX2 Series Switches（N9K-C9336C-FX2 / C9336C-FX2-E / C93240YC-FX2 / C93360YC-FX2 / C93216TC-FX2）",
       "classification": "Cloud Scale LS3600FX2搭載 固定型データセンタースイッチ",
       "deployment": "N9K-C9336C-FX2 / N9K-C9336C-FX2-E / N9K-C93240YC-FX2 / N9K-C93360YC-FX2 / N9K-C93216TC-FX2",
-      "description": "公式データシート（ref924, 2026-10-09更新, Table 2）および BRKDCN-3939（ref800 pp.13, 37, 56-57）に基づく Cloud Scale 世代固定型スイッチ群。全5機種で単一 **LS3600FX2** ASIC（3.6 Tbps・2 slices × 18×100G、7.2 Tbps 双方向・2.4+ Bpps、**20 MB/slice = 計 40 MB システムバッファ**）、**4コアCPU**、**24 GB**（一部モデル最大24 GB）システムメモリ、**128 GB SSD** を搭載する。N9K-C9336C-FX2 / FX2-E は 36×40/100G QSFP28（1〜36全ポートブレイクアウト対応・FX2-E は 16/32G FC/FCoE 対応）、N9K-C93240YC-FX2 は 48×1/10/25G SFP28＋12×QSFP28、N9K-C93360YC-FX2 は 96×1/10/25G SFP28＋12×QSFP28（16/32G FC/FCoE 対応）、N9K-C93216TC-FX2 は 96×100M/1/10GBASE-T＋12×QSFP28 を備える。4コアCPUの物理発注SKUはデータシート非記載のため留保。",
-      "citations": "公式データシート <a class=\"ref\" href=\"#ref924\">[924]</a> / Cisco Live <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">搭載ASIC：<a href=\"#entry-0734\">LS3600 FX2</a></div>",
+      "description": "公式データシート（ref924, 2026-10-09更新, Table 2）、Cisco Live BRKDCN-3939（ref800 pp.13, 37, 56-57）、および公式HW設置ガイド（ref931, 2026-07-27更新 / ref932, 2026-07-16更新）に基づく Cloud Scale 世代固定型スイッチ群。全5機種で単一 **LS3600FX2** ASIC（3.6 Tbps・2 slices × 18×100G、7.2 Tbps 双方向・2.4+ Bpps、**20 MB/slice = 計 40 MB システムバッファ**）、**4コアCPU**、**24 GB**（一部モデル最大24 GB）システムメモリ、**128 GB SSD** を搭載する。N9K-C9336C-FX2 / FX2-E は 36×40/100G QSFP28（1〜36全ポートブレイクアウト対応）を備え、HW設置ガイド対照により **N9K-C9336C-FX2**（ref932）は **3×ファンモジュール**（NXA-FAN-65CFM-PE/PI 等、各2ロータ）・ポート1–36 QSA 10G/ポート7–32 QSA 1G対応であるのに対し、**N9K-C9336C-FX2-E**（ref931）は **6×ファンモジュール**（NXA-FAN-35CFM-PE/PI 等、各2ロータ）・750W/1100W AC/DC PSU・奥行 24.7 in（8.5 kg）・**16/32G FC トランシーバはポート 9–36 のみ対応**という物理ハードウェア差が確定。N9K-C93240YC-FX2 は 48×1/10/25G SFP28＋12×QSFP28、N9K-C93360YC-FX2 は 96×1/10/25G SFP28＋12×QSFP28（16/32G FC/FCoE 対応）、N9K-C93216TC-FX2 は 96×100M/1/10GBASE-T＋12×QSFP28 を備える。4コアCPUの物理発注SKUは一次資料非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref924\">[924]</a> / 公式HW設置ガイド <a class=\"ref\" href=\"#ref931\">[931]</a> <a class=\"ref\" href=\"#ref932\">[932]</a> / Cisco Live <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">搭載ASIC：<a href=\"#entry-0734\">LS3600 FX2</a></div>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2630",
+      "evidence": "official",
+      "name": "Cisco N9300-FX Series Switches（N9K-C93180YC-FX / N9K-C93108TC-FX / N9K-C9348GC-FXP）",
+      "classification": "Cloud Scale LS1800FX搭載 固定型データセンタースイッチ",
+      "deployment": "N9K-C93180YC-FX / N9K-C93108TC-FX / N9K-C9348GC-FXP",
+      "description": "公式データシート（ref930, 2026-10-09更新, Tables 1-3）および BRKDCN-3939（ref800 p.39）に基づく Cloud Scale **LS1800FX** 世代の1RU固定型スイッチ3機種。全機種とも **40 MB システムバッファ**、**128 GB SSD**、全ポートワイヤレート MACsec 暗号化（ライセンス適用時）、NX-OS（7.0(3)I7(1)+）/ ACI（12.2A / 13.0+）両対応を備える。N9K-C93180YC-FX は 48×1/10/25G SFP28（16/32G Fibre Channel Unified Ports 対応）＋6×40/100G QSFP28（3.6 Tbps・1.2 Bpps・**6コアCPU**・最大 **32 GB** メモリ・4ファン・典型 260W）、N9K-C93108TC-FX は 48×100M/1/10GBASE-T＋6×QSFP28（2.16 Tbps・1.25+ Bpps・**4コアCPU**・**24 GB** メモリ・4ファン・典型 276W）、N9K-C9348GC-FXP は 48×100M/1GBASE-T＋4×1/10/25G SFP28＋2×QSFP28（**4コアCPU**・**24 GB** メモリ・3ファン・典型 178W）を搭載する。CPU物理発注SKUおよび LS1800FX 内部スライス構成の詳細はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref930\">[930]</a> / Cisco Live <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">搭載ASIC：<a href=\"#entry-0733\">LS1800 FX</a></div>",
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true

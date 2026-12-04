@@ -169,6 +169,18 @@
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
+    },
+    {
+      "id": "entry-2629",
+      "evidence": "official",
+      "name": "Cisco 1000 Series ISRs（C111x / C112x / C113x / C116x）および ISR 1100 / 1100X（ISR1100-4G / 6G / 1100X-4G / 6G）",
+      "classification": "ファンレス・コンパクトWANブランチエッジルータ（IOS XE / SD-WAN x86 SoC）",
+      "deployment": "C1111 / C1112 / C1113 / C1116 / C1117 / C1118 / C1121 / C1126 / C1127 / C1131 / C1161 / ISR1100-4G / 6G / ISR1100X-4G / 6G",
+      "description": "公式データシート（ref926, 2026-10-06更新 / ref927, 2024-10-17更新）、アーキテクチャ白書（ref928, 2022-03-02更新）、および公式HW設置ガイド（ref929, 2025-10-29更新）に基づくコンパクトWANエッジルータ群。Cisco 1000 Series ISRs（C111x/C112x/C113x/C116x）は、標準4 GB DRAM / 4 GB Flash（型番末尾 X はアプリホスティング対応 8 GB DRAM / 8 GB Flash；C1131 は 4 GB DRAM / 8 GB Flash、C1131X は 8 GB DRAM / 16 GB Flash）を備え、4または8×1GE LAN（オプション PoE/PoE+）＋GE WAN/SFPコンボ＋LTE/5G PIMまたは内蔵LTE・Trust Anchor モジュールを搭載する（最上位 C1161 は IPv4 1900 Mbps・IPsec 512B 700 Mbps / SD-WAN IPsec 850 Mbps・単一トンネル IMIX 最大 825 Mbps）。一方、SD-WAN専用系譜の ISR 1100 / ISR 1100X（4G/6G）は、アーキテクチャ白書（ref928）により **x86 SoC マルチコアCPU**（ISR 1100X は 4コア・Dynamic Core Allocation により 1コアをコントロールプレーン、残り3コアをサービス/データプレーンへ動的配分）＋ **Intel DPDK**（ユーザ空間高速パケット処理）＋ **Intel QAT エンジン**（暗号・圧縮オフロード）を採用し、非交換式 4 GB DRAM（1100）/ 8 GB DRAM（1100X）、固定デュアル 16 MB シリアルフラッシュ、および 8 GB eMMC pSLC（usable 5.8 GB；ISR 1100X-6G のみ 16 GB ブートフラッシュ）を搭載することが確定。C111x〜C116x の物理 CPU/SoC 型番および ISR 1100/1100X の x86 SoC 個別発注 SKU はこれら一次資料非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref926\">[926]</a> <a class=\"ref\" href=\"#ref927\">[927]</a> / アーキテクチャ白書 <a class=\"ref\" href=\"#ref928\">[928]</a> / 公式HW設置ガイド <a class=\"ref\" href=\"#ref929\">[929]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }
