@@ -325,6 +325,18 @@
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
+    },
+    {
+      "id": "entry-2624",
+      "evidence": "official",
+      "name": "Cisco Industrial Ethernet 3000 Series Switches（IE-3000-4TC / IE-3000-8TC / IEM-3000-*）",
+      "classification": "産業用モジュラ拡張型L2/L3スイッチ（DINレール・IOS）",
+      "deployment": "IE-3000-4TC / 4TC-E / 8TC / 8TC-E / IEM-3000-8TM/8FM/4SM/8SM/4PC/4PC-4TC",
+      "description": "公式データシート（ref917, 2019-03-13更新）に基づくファンレスDINレール産業用スイッチ群。基本筐体は IE-3000-4TC（4×10/100＋2×デュアルパーパス 10/100/1000またはSFP）および IE-3000-8TC（8×10/100＋2×デュアルパーパス）で、-E モデルは Layer 3 IP Services に対応。最大2基の IEM-3000 拡張モジュール（8×10/100銅線・8×100FX・4/8×100M SFP・4×PoE/PoE+ 最大30W/ポート）を増設可能。ワイヤスピードスイッチング（**16 Gbps ファブリック**）、64Bパケット転送レート **6.5 Mpps**、**128 MB DRAM**、着脱交換可能な **64 MB Compact Flash**、MAC上限 8,000（L2）/ 2,000（L3）、最大 3,000 ユニキャスト経路（L3）、IEEE 1588v2 PTP・Resilient Ethernet Protocol（REP）、18–60 VDC冗長電源を備える。スイッチングASICおよびメインCPUの物理ベンダー・型番はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref917\">[917]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
     }
   ]
 }

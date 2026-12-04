@@ -1351,6 +1351,30 @@
       "label": "IEEE 1588v2 FPGA",
       "kind": "fpga",
       "scope": "IE-2000 dedicated IEEE 1588v2 PTP FPGA"
+    },
+    {
+      "id": "qumran-ax",
+      "label": "Qumran-AX",
+      "kind": "asic_family",
+      "scope": "Broadcom StrataDNX Qumran-AX"
+    },
+    {
+      "id": "catalyst-2960x-xr",
+      "label": "Catalyst 2960-X / 2960-XR",
+      "kind": "product_family",
+      "scope": "WS-C2960X-* / WS-C2960XR-* access switches"
+    },
+    {
+      "id": "apm86392",
+      "label": "APM86392",
+      "kind": "cpu",
+      "scope": "AppliedMicro APM86392 PowerPC 465 dual-core 600 MHz"
+    },
+    {
+      "id": "bcm82757",
+      "label": "BCM82757",
+      "kind": "phy",
+      "scope": "Broadcom BCM82757 MACsec PHY"
     }
   ],
   "relations": [
@@ -4203,6 +4227,104 @@
         "ref913"
       ],
       "note": "IE 2000 / IE 2000 IP67 公式データシート (ref912/ref913): 全モデル IEEE 1588v2 FPGA を搭載。"
+    },
+    {
+      "id": "relation-0174",
+      "subject": "ncs540-large-density",
+      "predicate": "uses",
+      "object": "qumran-ax",
+      "role": "転送ASIC (NCS 540 系列共通記述)",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2598"
+      ],
+      "source_ids": [
+        "ref911"
+      ],
+      "note": "BRKSPG-2900 p.11: NCS 540 は Qumran-AX ベースと明記。個別SKUの派生境界は留保。"
+    },
+    {
+      "id": "relation-0175",
+      "subject": "ncs560-series",
+      "predicate": "uses",
+      "object": "qumranmx",
+      "role": "転送ASIC (OP eTCAM 併用)",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2621"
+      ],
+      "source_ids": [
+        "ref911"
+      ],
+      "note": "BRKSPG-2900 p.11: NCS 560 は Qumran-MX + OP eTCAM (2nd Gen eTCAM) ベース。"
+    },
+    {
+      "id": "relation-0176",
+      "subject": "n9300-gx-series",
+      "predicate": "uses",
+      "object": "ls6400gx",
+      "role": "単一Cloud Scale転送ASIC (4 slices × 20 MB = 80 MB)",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2615"
+      ],
+      "source_ids": [
+        "ref800",
+        "ref893"
+      ],
+      "note": "BRKDCN-3939 pp.14, 30 (6.4T uni/12.8T FD, 20MB/slice) と DS (80MB, 単一チップ) が一致。"
+    },
+    {
+      "id": "relation-0177",
+      "subject": "catalyst-2960x-xr",
+      "predicate": "uses",
+      "object": "apm86392",
+      "role": "制御プレーンCPU (600 MHz dual core)",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2623",
+        "entry-0032"
+      ],
+      "source_ids": [
+        "ref916"
+      ],
+      "note": "2960-X / 2960-XR 公式データシート Table 12: APM86392 600 MHz dual core。"
+    },
+    {
+      "id": "relation-0178",
+      "subject": "c8500-12x-12x4qc",
+      "predicate": "uses",
+      "object": "bcm82757",
+      "role": "オンボードMACsec PHY",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "NIAP CC VID11642 p.15: C8500-12X / C8500-12X4QC に Broadcom BCM82757 を明記。"
+    },
+    {
+      "id": "relation-0179",
+      "subject": "c8500l-8s4x",
+      "predicate": "uses",
+      "object": "bcm82757",
+      "role": "オンボードMACsec PHY (BCM54194併用)",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "NIAP CC VID11642 p.15: C8500L-8S4X に Broadcom BCM82757/BCM54194 を明記。"
     }
   ]
 }
