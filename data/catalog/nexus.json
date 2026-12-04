@@ -584,8 +584,20 @@
       "name": "Cisco N9300-FX Series Switches（N9K-C93180YC-FX / N9K-C93108TC-FX / N9K-C9348GC-FXP）",
       "classification": "Cloud Scale LS1800FX搭載 固定型データセンタースイッチ",
       "deployment": "N9K-C93180YC-FX / N9K-C93108TC-FX / N9K-C9348GC-FXP",
-      "description": "公式データシート（ref930, 2026-10-09更新, Tables 1-3）および BRKDCN-3939（ref800 p.39）に基づく Cloud Scale **LS1800FX** 世代の1RU固定型スイッチ3機種。全機種とも **40 MB システムバッファ**、**128 GB SSD**、全ポートワイヤレート MACsec 暗号化（ライセンス適用時）、NX-OS（7.0(3)I7(1)+）/ ACI（12.2A / 13.0+）両対応を備える。N9K-C93180YC-FX は 48×1/10/25G SFP28（16/32G Fibre Channel Unified Ports 対応）＋6×40/100G QSFP28（3.6 Tbps・1.2 Bpps・**6コアCPU**・最大 **32 GB** メモリ・4ファン・典型 260W）、N9K-C93108TC-FX は 48×100M/1/10GBASE-T＋6×QSFP28（2.16 Tbps・1.25+ Bpps・**4コアCPU**・**24 GB** メモリ・4ファン・典型 276W）、N9K-C9348GC-FXP は 48×100M/1GBASE-T＋4×1/10/25G SFP28＋2×QSFP28（**4コアCPU**・**24 GB** メモリ・3ファン・典型 178W）を搭載する。CPU物理発注SKUおよび LS1800FX 内部スライス構成の詳細はデータシート非記載のため留保。",
-      "citations": "公式データシート <a class=\"ref\" href=\"#ref930\">[930]</a> / Cisco Live <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">搭載ASIC：<a href=\"#entry-0733\">LS1800 FX</a></div>",
+      "description": "公式データシート（ref930, 2026-10-09更新, Tables 1-3）、公式HW設置ガイド（ref938, 2026-07-27更新, pp.1-3, 61-65）、および BRKDCN-3939（ref800 p.39）に基づく Cloud Scale **LS1800FX** 世代の1RU固定型スイッチ3機種。全機種とも **40 MB システムバッファ**、**128 GB SSD**、全ポートワイヤレート MACsec 暗号化（ライセンス適用時）、NX-OS（7.0(3)I7(1)+）/ ACI（12.2A / 13.0+）両対応を備える。N9K-C93180YC-FX は 48×1/10/25G SFP28（8/16/32G Fibre Channel Unified Ports 対応）＋6×40/100G QSFP28（3.6 Tbps・1.2 Bpps・**6コアCPU**・最大 **32 GB** メモリ・典型 260W / 最大 425W・1450.16 BTU/hr・17.4 lb）。ref938 により、ファンは **4× NXA-FAN-30CFM-B/F（各2ロータ＝計8ロータ、安全動作に最低3基必須、2基未満で2分後電源遮断）**、1+1冗長電源は 500W AC / 930W DC / 1200W HVAC-HVDC（N9K-PUV-1200W）、2.5W級 `SFP-10G-T-X`/`SFP-10G-OLT20-X` 実装時は隣接ポートをパッシブDAC/空にする制約（ポート17–36は通常1.5W光モジュールで制約なし）が確認された（同ガイドは短奥行19.5inの N9K-C93180YC-FX3S も併記）。N9K-C93108TC-FX は 48×100M/1/10GBASE-T＋6×QSFP28（2.16 Tbps・1.25+ Bpps・**4コアCPU**・**24 GB** メモリ・4ファン・典型 276W）、N9K-C9348GC-FXP は 48×100M/1GBASE-T＋4×1/10/25G SFP28＋2×QSFP28（**4コアCPU**・**24 GB** メモリ・3ファン・典型 178W）を搭載する。CPU物理発注SKUおよび LS1800FX 内部スライス構成（ref800 p.39 は X9700-FX の LS1800FX 搭載を明記する一方、pp.13-14/30 のスライス比較図には LS1800FX 非掲載）の詳細は留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref930\">[930]</a> / 公式HW設置ガイド <a class=\"ref\" href=\"#ref938\">[938]</a> / Cisco Live <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">搭載ASIC：<a href=\"#entry-0733\">LS1800 FX</a></div>",
+      "index_category": "board",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2631",
+      "evidence": "official",
+      "name": "Cisco N9300-EX Series Switches（N9K-C93180YC-EX / N9K-C93108TC-EX / N9K-C93180LC-EX）",
+      "classification": "Cloud Scale LS1800 EX（第1世代）搭載 固定型データセンタースイッチ",
+      "deployment": "N9K-C93180YC-EX / N9K-C93108TC-EX / N9K-C93180LC-EX",
+      "description": "公式データシート（ref939, 2026-07-23更新, Tables 1-7）に基づく第1世代 Cloud Scale テクノロジー（LS1800 EX）採用の 1RU 固定型スイッチ3機種（NX-OS / ACI 両対応）。全機種共通で **4コアCPU・24 GB システムメモリ・64 GB SSD・40 MB システムバッファ**、**2転送スライス**（ACL 4,000 ingress / 2,000 egress per slice ＝ 合計 8,000 ingress / 4,000 egress）、LPM/Host 各 896,000 エントリ、256,000 MAC、64,000 Tetration フローテーブル、AFD＋ETRAP＋DPP インテリジェントバッファ管理、4× NXA-FAN-30CFM-F/B ファン、および 500W/650W AC・930W DC・1200W HVAC/HVDC（N9K-PUV-1200W）電源を備える。N9K-C93180YC-EX は 48×1/10/25G SFP+＋6×40/100G QSFP28（3.6 Tbps・>2.6 Bpps・典型 210W / 最大 470W・ACI 11.3+ / NX-OS 7.0(3)I4(2)+）、N9K-C93108TC-EX は 48×100M/1/10GBASE-T＋6×40/100G QSFP28（2.16 Tbps・>1.6 Bpps・典型 290W / 最大 499W・ACI 12.0+）、N9K-C93180LC-EX は最大 32×40/50G QSFP+ または 18×100G QSFP28（3.6 Tbps・>2.6 Bpps・典型 220W / 最大 500W・ACI 12.2(1n)+）を提供する。4コアCPUの物理発注SKUおよび LS1800 EX のダイ/ステッピング詳細はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref939\">[939]</a><div class=\"related\">搭載ASIC：<a href=\"#entry-0732\">LS1800 EX</a> / 後継：<a href=\"#entry-2630\">N9300-FX</a></div>",
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true

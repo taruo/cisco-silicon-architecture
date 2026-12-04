@@ -109,6 +109,18 @@
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
+    },
+    {
+      "id": "entry-2632",
+      "evidence": "official",
+      "name": "Cisco Catalyst 3560-CX and 2960-CX Series Compact Switches（WS-C3560CX-* / WS-C2960CX-*）",
+      "classification": "ファンレス・コンパクト アクセススイッチ（mGig / 10G SFP+ / PoEパススルー対応）",
+      "deployment": "WS-C3560CX-8TC-S / 12TC-S / 8PC-S / 12PC-S / 12PD-S / 8PT-S / 8XPD-S / WS-C2960CX-8TC-L / 8PC-L",
+      "description": "公式データシート（ref940, 2024-10-17更新, Tables 1-7）に基づく、ファンレス静音・小型フォームファクタ（デスク・壁面・DINレール・ラック設置対応）のギガビット/マルチギガビットコンパクトスイッチ全9モデル。全モデル共通で **512 MB DRAM・128 MB Flash**、9198バイトジャンボフレーム、8出力キュー/ポート（SRR/WTD）、ポート単位最大256ポリサー、NetFlow Lite、Energy-Efficient Ethernet（802.3az）を搭載する。Catalyst 2960-CX（2960CX-8TC-L / 8PC-L：LAN Base・最大255 VLAN）は 8×1G＋2×1G Cu＋2×1G SFP（転送 12 Gbps / スイッチング 24 Gbps・17.9 Mpps、8PC-L は PoE+ 124W）。Catalyst 3560-CX（7モデル：IP Base / RTU で IP Services・最大1023 VLAN・ハードウェア IEEE 802.1AE MACsec 対応）は、1Gアップリンク4機種（8TC-S/12TC-S/8PC-S/12PC-S：転送 16 Gbps / スイッチング 32 Gbps・17.9〜23.8 Mpps・PoE+ 240W）、10G SFP+アップリンクの 3560CX-12PD-S（12×1G PoE+ 240W＋2×1G Cu＋2×10G SFP+・転送 34 Gbps / スイッチング 68 Gbps・50.6 Mpps）、mGig搭載の 3560CX-8XPD-S（6×1G＋2×100M/1/2.5/5/10G mGig＋2×10G SFP+・PoE+ 240W・転送 46 Gbps / スイッチング 92 Gbps・68.4 Mpps）、および電源内蔵なしの PoE パススルー機 3560CX-8PT-S（2×1G Cisco UPOE 入力＋補助電源入力で最大 146W PoE給電・14.9 Mpps）で構成される。スイッチングASICおよびホストCPU（PowerPC SoC等）の物理型番はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref940\">[940]</a><div class=\"related\">関連：<a href=\"#entry-2623\">Catalyst 2960-X/XR</a> / <a href=\"#entry-2625\">Catalyst 2960-L</a></div>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }
