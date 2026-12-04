@@ -1231,6 +1231,36 @@
       "label": "Catalyst 9115AX",
       "kind": "product_family",
       "scope": "Cisco Catalyst 9115AX Series（C9115AXI / C9115AXE）"
+    },
+    {
+      "id": "88-lc1-series",
+      "label": "Cisco 8800 P100 LC",
+      "kind": "product_family",
+      "scope": "Cisco 8800 Series P100-based Line Cards（88-LC1-36EH / 12TH24FH-E / 52Y8H-EM）"
+    },
+    {
+      "id": "c8500-series",
+      "label": "Catalyst 8500",
+      "kind": "product_family",
+      "scope": "Cisco Catalyst 8500 Edge Platforms（C8500-20X6C / 12X4QC / 12X）"
+    },
+    {
+      "id": "marvell-cpu",
+      "label": "Marvell CPU (IIoT)",
+      "kind": "cpu",
+      "scope": "Cisco IIoTルータ搭載Marvell製CPU（A0→B0リビジョン移行対象、物理型番未記載）"
+    },
+    {
+      "id": "ls12800h2",
+      "label": "LS12800H2",
+      "kind": "asic_family",
+      "scope": "Cloud Scale LS12800 H2 12.8T ASIC（256×50GE SerDes・80MBオンダイバッファ）"
+    },
+    {
+      "id": "n9348c8d-h2",
+      "label": "N9K-C9348C8D-H2",
+      "kind": "product_family",
+      "scope": "Cisco Nexus N9K-C9348C8D-H2（48×100G SFP-DD + 8×400G QSFP-DD）"
     }
   ],
   "relations": [
@@ -3760,6 +3790,87 @@
         "ref894"
       ],
       "note": "560-LSS ST v1.7 p.19: Broadcom BCM49408 ARMv8 CPU"
+    },
+    {
+      "id": "relation-0154",
+      "subject": "88-lc1-series",
+      "predicate": "uses",
+      "object": "p100",
+      "role": "パケット転送プロセッサ",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2617",
+        "entry-2552"
+      ],
+      "source_ids": [
+        "ref898"
+      ],
+      "note": "Cisco 8800 P100 Line Card DS: 88-LC1-36EH / 12TH24FH-E / 52Y8H-EM にSilicon One P100搭載（物理ダイ数は非記載）。"
+    },
+    {
+      "id": "relation-0155",
+      "subject": "c8500-series",
+      "predicate": "uses",
+      "object": "qfp-family",
+      "role": "データプレーンASIC（第3世代QFP）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref899"
+      ],
+      "note": "Catalyst 8500 DS Table 1: C8500-20X6C / 12X4QC / 12X に第3世代QFP ASIC搭載。"
+    },
+    {
+      "id": "relation-0156",
+      "subject": "ir1101-series",
+      "predicate": "uses",
+      "object": "marvell-cpu",
+      "role": "ホストCPU / SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2599"
+      ],
+      "source_ids": [
+        "ref897"
+      ],
+      "note": "Release Note for Marvell B0 CPU (Table 1): IR1101 Series (VID V08, A0→B0移行)。"
+    },
+    {
+      "id": "relation-0157",
+      "subject": "ir8140h-series",
+      "predicate": "uses",
+      "object": "marvell-cpu",
+      "role": "ホストCPU / SoC（IRMH-SUP-SP）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2601"
+      ],
+      "source_ids": [
+        "ref897"
+      ],
+      "note": "Release Note for Marvell B0 CPU (Table 1): IRMH-SUP-SP (VID V03, A0→B0移行)。"
+    },
+    {
+      "id": "relation-0158",
+      "subject": "n9348c8d-h2",
+      "predicate": "uses",
+      "object": "ls12800h2",
+      "role": "スイッチングASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2567"
+      ],
+      "source_ids": [
+        "ref896"
+      ],
+      "note": "Cisco Blogs (2026-11-04): N9348C8D-H2 は Cloud Scale LS12800 H2 12.8T ASIC 搭載。"
     }
   ]
 }
