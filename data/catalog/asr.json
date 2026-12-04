@@ -500,7 +500,7 @@
       "name": "CN2430",
       "classification": "Cavium NITROX II（図記載）",
       "deployment": "ESP40",
-      "description": "構成図に記載。FIPSのCN2460と異なるため、実装リビジョン・図の正確性は未確定。",
+      "description": "コミュニティ講習資料（ref219）の構成図に記載。一方、NIST FIPS #2090（ref221 pp.21, 23）では ESP2.5/ESP5=CN2420、ESP10=CN2435、ESP20=CN2450、ESP40=CN2460、ESP100=Octeon II CN6870 と明記されており、CN2430 の実装リビジョンおよび構成図の正確性は未確定（pending維持）。",
       "citations": "部分確認・未確定 <a class=\"ref\" href=\"#ref219\">[219]</a> <a class=\"ref\" href=\"#ref221\">[221]</a>",
       "index_category": "silicon",
       "index_group": "enterprise",
