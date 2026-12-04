@@ -1195,6 +1195,24 @@
       "label": "Marvell 88EC808",
       "kind": "phy",
       "scope": "Marvell 88EC808 MACsec PHY（C8550-G2 / C8570-G2）"
+    },
+    {
+      "id": "c8600-g2-series",
+      "label": "Cisco 8600 Series Secure Routers (G2)",
+      "kind": "product_family",
+      "scope": "C8650-G2（IOS XE 26.1.2+）"
+    },
+    {
+      "id": "c9105ax-series",
+      "label": "Cisco Catalyst 9105AX Series",
+      "kind": "product_family",
+      "scope": "C9105AXI / C9105AXW"
+    },
+    {
+      "id": "bcm47622",
+      "label": "Broadcom BCM47622",
+      "kind": "cpu",
+      "scope": "Broadcom BCM47622 ARMv7 SoC（C9105AX）"
     }
   ],
   "relations": [
@@ -3656,6 +3674,38 @@
         "ref882"
       ],
       "note": "VID11661 p.18: C8550-G2 / C8570-G2"
+    },
+    {
+      "id": "relation-0150",
+      "subject": "c8600-g2-series",
+      "predicate": "uses",
+      "object": "qfp-family",
+      "role": "パケット転送・暗号ASIC",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2521"
+      ],
+      "source_ids": [
+        "ref888"
+      ],
+      "note": "Four dedicated QuantumFlow Processor ASICs (3rd-gen QFP)"
+    },
+    {
+      "id": "relation-0151",
+      "subject": "c9105ax-series",
+      "predicate": "uses",
+      "object": "bcm47622",
+      "role": "CPU / SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2614"
+      ],
+      "source_ids": [
+        "ref877"
+      ],
+      "note": "560-LSS ST v1.7 p.19: Broadcom BCM47622 ARMv7 CPU"
     }
   ]
 }

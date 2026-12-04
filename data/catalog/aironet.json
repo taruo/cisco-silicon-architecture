@@ -373,6 +373,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2614",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9105AX Series Access Points（C9105AXI / C9105AXW）",
+      "classification": "Wi-Fi 6 エントリ/壁面プレートアクセスポイント（Broadcom BCM47622）",
+      "deployment": "C9105AXI-x / C9105AXW-x / C9105AXIT-x / C9105AXWT-x / C9105AXI-EWC-x",
+      "description": "公式データシート（ref892, 2022-11-03更新）および Common Criteria 17.6 Security Target（ref877 pp.19, 96）に基づく Wi-Fi 6（802.11ax）2×2:2 アクセスポイント。CPU/SoC は Broadcom BCM47622 ARMv7（ref877 p.19）、無線は Broadcom Radio（同 p.96）を採用し、2.4 GHz（2×2）＋5 GHz（2×2）で最大 1.488 Gbps PHY（80 MHz @ 5 GHz + 20 MHz @ 2.4 GHz）および内蔵 BLE 5 無線を備える。C9105AXI（天井・壁面内蔵アンテナ型）は 1×1G RJ-45・802.3af PoE、C9105AXW（壁面プレート型）は 1×2.5G mGig アップリンク＋3×1G ダウンリンク（802.3at PoE+/UPOE給電時 LAN1 10.5W PSE または USB 2.0 有効、802.3af時はLAN1 PSE無効）＋パススルーポートを搭載。環境温度40°C超過時は2.4 GHzが1×1へ縮退（C9105AXWではUSB/LAN1 PSEも無効化）。組み込みWLC（EWC）対応、IOS XE 17.3.1+ / AireOS 8.10MR3+。システムDRAM/Flash容量はデータシート・CC STともに非記載のため留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref892\">[892]</a> <a class=\"ref\" href=\"#ref877\">[877]</a><div class=\"related\">関連：<a href=\"#entry-2608\">Catalyst 9120AX</a></div>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
