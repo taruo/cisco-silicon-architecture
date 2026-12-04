@@ -337,6 +337,18 @@
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
+    },
+    {
+      "id": "entry-2626",
+      "evidence": "official",
+      "name": "Cisco Industrial Ethernet 3010 Series Switches（IE-3010-24TC / IE-3010-16S-8PC）",
+      "classification": "1RUファンレス産業用ラックマウントイーサネットスイッチ（IOS LAN Base / IP Services）",
+      "deployment": "IE-3010-24TC / IE-3010-16S-8PC（PWR-RGD-AC-DC / PWR-RGD-LOW-DC）",
+      "description": "公式データシート（ref923, 2016-08-26更新, Doc ID 1472250951207571）に基づく、工場・変電所・交通（NEMA TS-2）・鉄道向けの1RUファンレス対流冷却産業用スイッチ。IE-3010-24TC（24×10/100BASE-TX＋2×デュアルパーパスGbEアップリンク）および IE-3010-16S-8PC（16×FE SFP＋8×10/100 PoE＋2×デュアルパーパスGbEアップリンク）の2機種を展開。ハードウェア仕様として **8 Gbps スイッチングファブリック**（ワイヤスピード転送・64B時 **6.5 Mpps**）、**256 MB DDR2 SDRAM**、着脱式 **1 GB SD Flash（128 MB 有効）**、冗長デュアル電源（AC / Low DC 24-60V / High DC 100-250V）を搭載し、LAN Base 時 2,000 MAC / 255 VLAN、IP Services 時 3,000 MAC / 1,000 VLAN / 3,000 ユニキャスト経路に対応。スイッチングASICおよびメインCPUの物理ベンダー・型番はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref923\">[923]</a><div class=\"related\">関連：<a href=\"#entry-2624\">IE 3000</a> / <a href=\"#entry-2622\">IE 2000</a></div>",
+      "index_category": "board",
+      "index_group": "campus",
+      "caveat": true
     }
   ]
 }
