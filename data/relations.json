@@ -1213,6 +1213,24 @@
       "label": "Broadcom BCM47622",
       "kind": "cpu",
       "scope": "Broadcom BCM47622 ARMv7 SoC（C9105AX）"
+    },
+    {
+      "id": "n9300-gx-series",
+      "label": "Nexus 9300-GX",
+      "kind": "product_family",
+      "scope": "Cisco N9300-GX Series Switches（C9316D-GX / C93600CD-GX / C9364C-GX）"
+    },
+    {
+      "id": "ls6400gx",
+      "label": "LS6400GX",
+      "kind": "asic_family",
+      "scope": "Cloud Scale LS6400GX 6.4T ASIC（4 slices of 4×400G, 80MB）"
+    },
+    {
+      "id": "c9115ax-series",
+      "label": "Catalyst 9115AX",
+      "kind": "product_family",
+      "scope": "Cisco Catalyst 9115AX Series（C9115AXI / C9115AXE）"
     }
   ],
   "relations": [
@@ -3706,6 +3724,42 @@
         "ref877"
       ],
       "note": "560-LSS ST v1.7 p.19: Broadcom BCM47622 ARMv7 CPU"
+    },
+    {
+      "id": "relation-0152",
+      "subject": "n9300-gx-series",
+      "predicate": "uses",
+      "object": "ls6400gx",
+      "role": "スイッチングASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2615",
+        "entry-0737"
+      ],
+      "source_ids": [
+        "ref800",
+        "ref893"
+      ],
+      "note": "BRKDCN-3939 pp.14, 30, 39および公式データシートに基づくN9300-GX ToRのLS6400GX採用（物理ダイ数はモデル別に留保）。"
+    },
+    {
+      "id": "relation-0153",
+      "subject": "c9115ax-series",
+      "predicate": "uses",
+      "object": "bcm49408",
+      "role": "CPU / SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2616",
+        "entry-0453"
+      ],
+      "source_ids": [
+        "ref877",
+        "ref894"
+      ],
+      "note": "560-LSS ST v1.7 p.19: Broadcom BCM49408 ARMv8 CPU"
     }
   ]
 }

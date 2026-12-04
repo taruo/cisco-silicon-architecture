@@ -385,6 +385,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2616",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9115 / 9117 Series Access Points（C9115AXI / C9115AXE / C9117AXI）",
+      "classification": "Wi-Fi 6 エンタープライズアクセスポイント（BCM49408 / 8×8:8世代）",
+      "deployment": "C9115AXI-x / C9115AXE-x / C9115AXI-EWC-x / C9117AXI-x / C9117AXI-EWC-x",
+      "description": "公式データシート（ref894: 2023-11-29更新、ref895: 2023-03-28更新）および Common Criteria 17.6 Security Target（ref877 pp.19, 96）に基づくWi-Fi 6（802.11ax）アクセスポイント。両系列とも2048 MB DRAM / 1024 MB Flash、BLE 5.0、Trust Anchor、USB 2.0、組み込みWLC（EWC）を搭載する。C9115AXI/AXEはBroadcom BCM49408 ARMv8 CPU（ref877 p.19）＋Broadcom Radio Chipset（同p.96, CAVP C1273）を採用し、2.4 GHz（4×4）＋5 GHz（4×4）最大5.38 Gbps PHY、2.5G mGigを備える（802.3af給電時または周囲温度40°C超では2×2＋1Gへ縮退しUSB無効）。C9117AXIは5 GHz 8×8:8 MU-MIMO（最大5 Gbps PHY）＋2.4 GHz 4×4:4、5G mGigを備え、802.3bt UPOE+（28.9W）で全機能動作、802.3at（25.4W）ではUSB無効（USB有効時は5 GHzが4×4へ縮退）、802.3af（13.5W）では2×2＋2.5Gへ縮退する。C9117AXIのCPU/SoC・無線PHY物理型番は公式データシート・CC 17.6 ST非記載のため留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref894\">[894]</a> <a class=\"ref\" href=\"#ref895\">[895]</a> <a class=\"ref\" href=\"#ref877\">[877]</a><div class=\"related\">関連：<a href=\"#entry-0453\">BCM49408</a> / <a href=\"#entry-2608\">Catalyst 9120AX</a></div>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
