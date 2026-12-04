@@ -56,8 +56,8 @@
       "name": "Ivy Bridge-EP",
       "classification": "Xeon系列候補",
       "deployment": "RSP880",
-      "description": "8コア1.9 GHz級。正確なSKU未特定",
-      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref76\">[76]</a>",
+      "description": "8コア 1.9 GHz級。RSP880 公式データシート（ref176）で A9K-RSP880-TR/SE のCPU仕様が「8 cores, 1.9 GHz」（16/32 GB ECC DRAM、2×32GB SSD）、RSP880-LT が「4 cores, 2.4 GHz」（16/32 GB ECC DRAM、2×128GB SSD）であることを直接確認。ただし同データシートに Ivy Bridge-EP アーキテクチャ名および個別 Xeon E5 物理SKUは記載されていないため、CPU物理型番の特定は引き続き留保。",
+      "citations": "部分確認・未確認 <a class=\"ref\" href=\"#ref76\">[76]</a> / RSP880公式データシート <a class=\"ref\" href=\"#ref176\">[176]</a>",
       "index_category": "other",
       "index_group": "carrier",
       "caveat": true

@@ -56,8 +56,8 @@
       "name": "PowerPC 465",
       "classification": "CPUコア表記",
       "deployment": "3560-X / 3560-CX / 2960-CX / 2960-X/XR",
-      "description": "2016年STのTable 5ではデュアルコア465と記載。物理CPU部品番号は未特定。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref155\">[155]</a>",
+      "description": "2016年STのTable 5ではデュアルコア465と記載。物理CPU部品番号は未特定。 なお Catalyst 2960-X / 2960-XR 公式データシート（ref916 Table 12）では **APM86392 600 MHz dual core**（AppliedMicro PowerPC 465 デュアルコア）が明記されている。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref155\">[155]</a> / 2960-X DS <a class=\"ref\" href=\"#ref916\">[916]</a>",
       "index_category": "function",
       "index_group": "campus",
       "caveat": true

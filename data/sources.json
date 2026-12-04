@@ -2808,11 +2808,11 @@
     "document_type": "datasheet",
     "publication_date": null,
     "archive_url": null,
-    "verified_at": "2026-12-03",
+    "verified_at": "2026-12-04",
     "access_status": "accessible",
     "reference_label": "Cisco ASR 9000 Route Switch Processor 880 Data Sheet",
     "evidence_scope": "A9K-RSP880-SE (32GB ECC DRAM等)・ファブリック容量",
-    "locator": "Product Specifications / Memory",
+    "locator": "Product Specifications (Processor: RSP880 8 cores 1.9 GHz / RSP880-LT 4 cores 2.4 GHz; 16/32 GB ECC DRAM)",
     "updated_at": "2025-07-17"
   },
   {
@@ -14638,5 +14638,37 @@
     "evidence_scope": "IR8340 の 8 GB DRAM、内蔵オンボード 8 GB eMMC フラッシュ、SDカード/100GB mSATA/USB 2.0 ストレージ仕様。",
     "locator": "製品の特長・ハードウェア仕様",
     "updated_at": null
+  },
+  {
+    "id": "ref916",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-x-series-switches/datasheet_c78-728232.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Catalyst 2960-X and 2960-XR Series Switches Data Sheet</a> — APM86392 600 MHz dual core・FlexStack-Plus/Extended・108/50 Gbps転送",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/catalyst-2960-x-series-switches/datasheet_c78-728232.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "datasheet",
+    "publication_date": "2021-11-05",
+    "archive_url": null,
+    "verified_at": "2026-12-04",
+    "access_status": "accessible",
+    "reference_label": "Cisco Catalyst 2960-X and 2960-XR Series Switches Data Sheet",
+    "evidence_scope": "2960-X / 2960-XR の CPU (APM86392 600 MHz dual core)、DRAM/Flash、転送/スイッチング帯域、Mpps、FlexStack-Plus/Extended、Flexible NetFlow仕様。",
+    "locator": "Table 6-9, Table 12-14",
+    "updated_at": "2021-11-05"
+  },
+  {
+    "id": "ref917",
+    "html": "<a href=\"https://www.cisco.com/c/en/us/products/collateral/switches/industrial-ethernet-3000-series-switches/data_sheet_c78-440930.html\" rel=\"noopener noreferrer\" target=\"_blank\">Cisco Industrial Ethernet 3000 Layer 2/Layer 3 Series Switches Data Sheet</a> — IE-3000-4TC/8TC・16 Gbps・6.5 Mpps・128MB DRAM/64MB CF",
+    "url": "https://www.cisco.com/c/en/us/products/collateral/switches/industrial-ethernet-3000-series-switches/data_sheet_c78-440930.html",
+    "alias_of": null,
+    "publisher": "Cisco",
+    "document_type": "datasheet",
+    "publication_date": "2019-03-13",
+    "archive_url": null,
+    "verified_at": "2026-12-04",
+    "access_status": "accessible",
+    "reference_label": "Cisco Industrial Ethernet 3000 Layer 2/Layer 3 Series Switches Data Sheet",
+    "evidence_scope": "IE-3000-4TC / 8TC / IEM-3000-* 拡張モジュールの 16 Gbps ファブリック、6.5 Mpps、128 MB DRAM、着脱式 64 MB Compact Flash、MAC/経路上限、IEEE 1588v2・REP 仕様。",
+    "locator": "Document ID f946afa6-4318-4ee5-a3ff-89c1f1089d56, Product Specifications",
+    "updated_at": "2019-03-13"
   }
 ]
