@@ -116,8 +116,8 @@
       "name": "Cisco Catalyst IR1800 Rugged Series Routers（IR1821 / IR1831 / IR1833 / IR1835）",
       "classification": "車載・産業用モジュラールータ（IOS XE）",
       "deployment": "IR1821-K9 / IR1831-K9 / IR1833-K9 / IR1835-K9",
-      "description": "公式データシート（ref858, 2026-10-12更新）および公式ハードウェア設置ガイド（ref859 p.2 Table 1, p.12）に基づく車載・産業用IOS XEモジュラールータ4機種。IR1821/IR1831/IR1833はCPU周波数600 MHz・4 GB DDRメモリ・4 GB Flashストレージ、上位のIR1835のみCPU周波数1200 MHz（1.2 GHz）・8 GB DDRメモリ・8 GB Flashストレージを搭載する。全モデル共通でコンボ10/100/1000 Mbps WAN（RJ-45/SFP）＋4×10/100/1000 Mbps RJ-45 LAN、1×Wi-Fi 6プラグインスロット（WP-WIFI6）、20 IPsecトンネル、Cisco Trust Anchorに対応。PIMスロット（1821=1基 / 1831・1833・1835=2基、5G Sub-6GHz P-5GS6-R16SA等）、PoE/SSDスロット（1833/1835）、GPS FRU（1835のみ）で差異化。SoC物理型番・5×1GEスイッチングASIC・暗号エンジン物理実装は非記載のため留保。",
-      "citations": "公式データシート・設置ガイド <a class=\"ref\" href=\"#ref858\">[858]</a> <a class=\"ref\" href=\"#ref859\">[859]</a>",
+      "description": "公式データシート（ref858, 2026-10-12更新）、公式ハードウェア設置ガイド（ref859 p.2 Table 1, p.12）、およびCommon Criteria Validation Report（VID11332, ref871 p.11）に基づく車載・産業用IOS XEモジュラールータ4機種。Common Criteria VR（ref871 p.11）によりIR1821-K9 / IR1831-K9 / IR1833-K9 / IR1835-K9の全4機種がMarvell Armada（Cortex-A72）プロセッサ搭載と確認。IR1821/IR1831/IR1833はCPU周波数600 MHz・4 GB DDRメモリ・4 GB Flashストレージ、上位のIR1835のみCPU周波数1200 MHz（1.2 GHz）・8 GB DDRメモリ・8 GB Flashストレージを搭載する。全モデル共通でコンボ10/100/1000 Mbps WAN（RJ-45/SFP）＋4×10/100/1000 Mbps RJ-45 LAN、1×Wi-Fi 6プラグインスロット（WP-WIFI6）、20 IPsecトンネル、Cisco Trust Anchorに対応。PIMスロット（1821=1基 / 1831・1833・1835=2基、5G Sub-6GHz P-5GS6-R16SA等）、PoE/SSDスロット（1833/1835）、GPS FRU（1835のみ）で差異化。Armadaの個別物理発注型番（600 MHz vs 1200 MHzが同一ダイのクロック/メモリ差か別SoCか）・5×1GEスイッチングASIC・暗号エンジン物理実装は非記載のため留保。",
+      "citations": "公式データシート・設置ガイド・CC VR <a class=\"ref\" href=\"#ref858\">[858]</a> <a class=\"ref\" href=\"#ref859\">[859]</a> <a class=\"ref\" href=\"#ref871\">[871]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
@@ -140,8 +140,8 @@
       "name": "Cisco Catalyst IR8340 Rugged Series Router（IR8340-K9）",
       "classification": "変電所・産業用統合ルータ/スイッチ（UADP + QFP / IOS XE）",
       "deployment": "IR8340-K9",
-      "description": "公式データシート（ref862, 2026-10-12更新）および公式ハードウェア設置ガイド（ref863, 2025-03-05更新）に基づくIEC 61850-3 / IEEE 1613準拠の変電所・産業用統合ルーティング＆スイッチングプラットフォーム。データシートにCisco Unified Access Data Plane（UADP）ASICおよびCisco Quantum Flow Processor（QFP）搭載とデータプレーン・制御プレーン・サービスプレーン別のマルチコアプロファイル設定対応を明記。ハードウェア暗号化アクセラレーション（IPsec＋SSL、最大2 Gbps IPsec、1,000 IKEv2トンネル、Tier 0=25M / Tier 1=200M・400M HSEC / Tier 2=500M・2G HSEC）を備える。内蔵14×1GE（WAN 2×コンボ＋LAN 12×1GE [4×RJ-45 UPOE/PoE+最大120W＋4×コンボ＋4×SFP]）、WAN/LAN MACsec 802.1AE、REP/HSR/PRP保護、4スロット（2×NIM＋2×PIM：5G Sub-6/LTE・RS232/T1E1）、IRM-TIMING-MOD（PTP IEEE 1588 v2/8275.1/8265.1・GNSS・IRIG-B・SyncE・Stratum 3E OCXO・PRTC-A <=100ns）、FRU mSATA 100 GB SSD（IRM-SSD-100G、非ホットスワップ）＋SDカードスロットを搭載。IOS XE 17.7.1+（Timing Moduleは17.8.1+）。UADP/QFP具体世代・ホストCPU型番・DRAM容量は非記載のため留保。",
-      "citations": "公式データシート・設置ガイド <a class=\"ref\" href=\"#ref862\">[862]</a> <a class=\"ref\" href=\"#ref863\">[863]</a>",
+      "description": "公式データシート（ref862, 2026-10-12更新）、公式ハードウェア設置ガイド（ref863, 2025-03-05更新）、およびIOS XE 17.9 Common Criteria Security Target / Validation Report（VID11332, ref870 p.18 / ref871 p.11）に基づくIEC 61850-3 / IEEE 1613準拠の変電所・産業用統合ルーティング＆スイッチングプラットフォーム。Common Criteria ST/VRによりIR8340-K9のホストCPUがIntel Atom C3708（Goldmont）であることを確定。データシートにCisco Unified Access Data Plane（UADP）ASICおよびCisco Quantum Flow Processor（QFP）搭載とデータプレーン・制御プレーン・サービスプレーン別のマルチコアプロファイル設定対応を明記。ハードウェア暗号化アクセラレーション（IPsec＋SSL、最大2 Gbps IPsec、1,000 IKEv2トンネル、Tier 0=25M / Tier 1=200M・400M HSEC / Tier 2=500M・2G HSEC）を備える。内蔵14×1GE（WAN 2×コンボ＋LAN 12×1GE [4×RJ-45 UPOE/PoE+最大120W＋4×コンボ＋4×SFP]）、WAN/LAN MACsec 802.1AE、REP/HSR/PRP保護、4スロット（2×NIM＋2×PIM）、タイミングモジュール（IRM-TIMING-MOD: GPS/1588v2 PTP/IRIG-B）、ストレージ（IRM-SSD-100G 100GB mSATA＋SD）を搭載。UADPおよびQFPの具体世代コード・DRAM/Flash容量の一次資料突合は留保。",
+      "citations": "公式データシート・設置ガイド・CC ST/VR <a class=\"ref\" href=\"#ref862\">[862]</a> <a class=\"ref\" href=\"#ref863\">[863]</a> <a class=\"ref\" href=\"#ref870\">[870]</a> <a class=\"ref\" href=\"#ref871\">[871]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true

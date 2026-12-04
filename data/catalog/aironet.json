@@ -325,6 +325,30 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2605",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9136I Access Point（C9136I）",
+      "classification": "Wi-Fi 6E エンタープライズアクセスポイント",
+      "deployment": "C9136I-x（内蔵アンテナ・屋内用）",
+      "description": "公式データシート（ref874, 2026-09-01更新）およびCommon Criteria 17.12 Security Target（ref875 p.20 / ref85 pp.19-21）に基づくWi-Fi 6EフラッグシップAP。CPU/SoCはQualcomm IPQ8078 ARMv8、メモリは2048 MB DRAM / 1024 MB Flashを搭載する。無線構成は6無線（2.4 GHz 4×4 + 5 GHz 8×8 [Quad-radioモード時はDual 4×4] + 6 GHz 4×4 + 専用スキャン無線 + BLE 5/IoT無線）で、アップリンクはDual 5G Multigigabit Ethernet（2×100M/1000M/2.5G/5G RJ-45、給電冗長対応）、USB 2.0（9W）、環境センサー（TVOC/温度/湿度）、Cisco Trust Anchorを備える。給電別に802.3bt UPOE（47.3W）時は4×4+8×8+4×4・Dual 5G・USB 9W全開、802.3at PoE+（24.4W）時は2×2+4×4+2×2・1×2.5G・USB無効へ自動縮退する。無線PHYチップ・TVOC環境センサー物理チップ型番はデータシート非記載のため留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref874\">[874]</a> <a class=\"ref\" href=\"#ref875\">[875]</a> <a class=\"ref\" href=\"#ref85\">[85]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
+    },
+    {
+      "id": "entry-2606",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9130AX Series Access Points（C9130AXI / C9130AXE）",
+      "classification": "Wi-Fi 6 エンタープライズアクセスポイント",
+      "deployment": "C9130AXI-x / C9130AXE-x / C9130AXE-STA-x",
+      "description": "公式データシート（ref876, 2023-11-29更新）およびCommon Criteria 17.6 / 17.12 Security Target（ref877 p.18 / ref875 p.20 / ref85）に基づくWi-Fi 6（802.11ax）AP。CPU/SoCはQualcomm IPQ8078 ARMv8、メモリは2048 MB DRAM / 1024 MB Flashを搭載する（C9120のBroadcom BCM49408と異なる設計系列）。無線構成はDual-radioモード（5 GHz 8×8 + 2.4 GHz 4×4）とTri-radioモード（5 GHz Dual 4×4 + 2.4 GHz 4×4）の切替に対応し、専用SDR型Cisco RF ASIC（スペクトラム解析・CleanAir・WIPS・DFS検出）および内蔵BLE 5/IoT無線を搭載。1×5G Multigigabit Ethernet（100/1000/2500/5000 RJ-45）、USB 2.0（4.5W）、Cisco Trust Anchorを備え、C9130AXEはスマートアンテナコネクタを搭載する。802.3bt UPOE（30.5W）で4×4+8×8+USB 4.5W動作、802.3at PoE+（25.5W）ではUSB無効または5 GHz 4×4縮退となる。無線PHYチップおよびCisco RF ASIC物理型番は非記載のため留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref876\">[876]</a> <a class=\"ref\" href=\"#ref877\">[877]</a> <a class=\"ref\" href=\"#ref875\">[875]</a> <a class=\"ref\" href=\"#ref85\">[85]</a>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
