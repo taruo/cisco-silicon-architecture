@@ -1165,6 +1165,36 @@
       "label": "Catalyst 9124AX",
       "kind": "product_family",
       "scope": "Wi-Fi 6 屋外アクセスポイント（C9124AXI / C9124AXD / C9124AXE）"
+    },
+    {
+      "id": "c8200-g2-series",
+      "label": "Cisco 8200 G2",
+      "kind": "product_family",
+      "scope": "Cisco 8200 Series Secure Routers（C8211-G2〜C8255-G2-UCSXE）"
+    },
+    {
+      "id": "c8500-g2-series",
+      "label": "Cisco 8500 G2",
+      "kind": "product_family",
+      "scope": "Cisco 8500 Series Secure Routers（C8550-G2 / C8570-G2）"
+    },
+    {
+      "id": "mv-cn10208-c160",
+      "label": "MV-CN10208-C160",
+      "kind": "part_number",
+      "scope": "Marvell Octeon 10 SoC（C8231-E-G2 / C8235-E-G2）"
+    },
+    {
+      "id": "xeon-d-1736nt",
+      "label": "Xeon D-1736NT",
+      "kind": "cpu",
+      "scope": "Intel Xeon D-1736NT Ice Lake プロセッサ（C8550-G2 / C8570-G2）"
+    },
+    {
+      "id": "marvell-88ec808",
+      "label": "Marvell 88EC808",
+      "kind": "phy",
+      "scope": "Marvell 88EC808 MACsec PHY（C8550-G2 / C8570-G2）"
     }
   ],
   "relations": [
@@ -3546,6 +3576,86 @@
         "ref882"
       ],
       "note": "CC 17.18 ST（ref882 p.17）でC8455-G2/C8475-G2のMarvell 88x7121M搭載を確認"
+    },
+    {
+      "id": "relation-0145",
+      "subject": "c8200-g2-series",
+      "predicate": "uses",
+      "object": "mv-cn10208-c160",
+      "role": "SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2611"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "VID11661 pp.15-16: C8231-E-G2 / C8235-E-G2"
+    },
+    {
+      "id": "relation-0146",
+      "subject": "c8200-g2-series",
+      "predicate": "uses",
+      "object": "marvell-88x7121m",
+      "role": "MACsec PHY",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2611"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "VID11661 p.16: C8231-E-G2 / C8235-E-G2"
+    },
+    {
+      "id": "relation-0147",
+      "subject": "c8500-g2-series",
+      "predicate": "uses",
+      "object": "qfp-family",
+      "role": "転送ASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2612"
+      ],
+      "source_ids": [
+        "ref887"
+      ],
+      "note": "公式データシート: 第3世代 Quantum Flow Processor (QFP) ASIC"
+    },
+    {
+      "id": "relation-0148",
+      "subject": "c8500-g2-series",
+      "predicate": "uses",
+      "object": "xeon-d-1736nt",
+      "role": "制御CPU",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2612"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "VID11661 p.18: C8550-G2 / C8570-G2"
+    },
+    {
+      "id": "relation-0149",
+      "subject": "c8500-g2-series",
+      "predicate": "uses",
+      "object": "marvell-88ec808",
+      "role": "MACsec PHY",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2612"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "VID11661 p.18: C8550-G2 / C8570-G2"
     }
   ]
 }

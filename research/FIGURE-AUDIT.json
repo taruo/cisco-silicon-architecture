@@ -3,7 +3,7 @@
   "figure_count": 143,
   "flags": {
     "line_semantics_not_explicit_in_caption_candidate": 3,
-    "no_access_confirmed_reference_in_metadata": 2,
+    "no_access_confirmed_reference_in_metadata": 1,
     "quantitative_labels_review_required": 66
   },
   "review_status": {
@@ -700,7 +700,7 @@
         "ref347": "accessible",
         "ref157": "accessible",
         "ref160": "accessible",
-        "ref168": "not_checked"
+        "ref168": "restricted"
       },
       "viewbox": "0 0 760 180",
       "labels": [
@@ -2666,7 +2666,7 @@
         "ref326"
       ],
       "reference_status_from_metadata": {
-        "ref323": "not_checked",
+        "ref323": "accessible",
         "ref324": "accessible",
         "ref194": "accessible",
         "ref326": "accessible"
@@ -4928,7 +4928,7 @@
       "reference_status_from_metadata": {
         "ref66": "accessible",
         "ref67": "unavailable",
-        "ref68": "not_checked"
+        "ref68": "restricted"
       },
       "viewbox": "0 0 760 426",
       "labels": [
@@ -6307,8 +6307,8 @@
         "ref119"
       ],
       "reference_status_from_metadata": {
-        "ref118": "not_checked",
-        "ref119": "not_checked"
+        "ref118": "accessible",
+        "ref119": "restricted"
       },
       "viewbox": "0 0 760 256",
       "labels": [
@@ -6320,9 +6320,7 @@
       ],
       "quantitative_label_candidates": [],
       "line_element_count": 4,
-      "mechanical_flags": [
-        "no_access_confirmed_reference_in_metadata"
-      ],
+      "mechanical_flags": [],
       "sha256": "76577d5775f4ff7a4713b3e96de4299c3540c034f70ebfd45b30e833760f7ea8",
       "review_status": "edited_against_repository",
       "review_note": "制御分担とユーザデータの転送モデルを区別。",
@@ -6350,8 +6348,8 @@
       "reference_status_from_metadata": {
         "ref109": "accessible",
         "ref110": "accessible",
-        "ref118": "not_checked",
-        "ref119": "not_checked"
+        "ref118": "accessible",
+        "ref119": "restricted"
       },
       "viewbox": "0 0 760 171",
       "labels": [
