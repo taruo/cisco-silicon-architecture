@@ -104,8 +104,8 @@
       "name": "Cisco Catalyst IR1101 Rugged Series Router（IR1101-K9 / IR1101-A-K9）",
       "classification": "コンパクト・モジュール式産業用IoTルータ（IOS XE）",
       "deployment": "IR1101-K9 / IR1101-A-K9（拡張モジュール・LTE/5Gプラガブルモジュール対応）",
-      "description": "公式データシート（ref856, 2026-10-12更新）および公式ハードウェア設置ガイド（ref857 pp.15-16）に基づくコンパクト・モジュール式産業用IoTルータ。4 GB DRAM（基板半田付け固定）および4 GBオンボードFlashメモリ（Cisco IOS XEイメージ用＋ROMMON用ブートフラッシュ）を搭載し、拡張モジュール上にオプションmSATA SSD（アプリケーションデータ記録用）を増設可能。SFP/GEポートに加えプラガブルLTE/5Gモジュール（P-5GS6-GL等）に対応し、Cisco Trust Anchor技術によるハードウェア/ソフトウェア真正性検証およびハードウェア暗号アクセラレーション（PKI・IPsec・DMVPN・GETVPN）を備える。CPU物理ベンダー/型番・オンボードスイッチング/PHY型番は非記載のため留保。",
-      "citations": "公式データシート・設置ガイド <a class=\"ref\" href=\"#ref856\">[856]</a> <a class=\"ref\" href=\"#ref857\">[857]</a>",
+      "description": "公式データシート（ref856, 2026-10-12更新）、公式ハードウェア設置ガイド（ref857 pp.15-16）、および「Release Note for Marvell B0 CPU」（ref897, 2023-07-07更新）に基づくコンパクト・モジュール式産業用IoTルータ。ref897によりMarvell製CPU搭載が確定しており、2022年12月よりCPUリビジョンA0からB0への移行（VID V08、IOS XE 17.1.x以降対応）が実施されている。4 GB DRAM（基板半田付け固定）および4 GBオンボードFlashメモリ（Cisco IOS XEイメージ用＋ROMMON用ブートフラッシュ）を搭載し、拡張モジュール上にオプションmSATA SSD（アプリケーションデータ記録用）を増設可能。SFP/GEポートに加えプラガブルLTE/5Gモジュール（P-5GS6-GL等）に対応し、Cisco Trust Anchor技術によるハードウェア/ソフトウェア真正性検証およびハードウェア暗号アクセラレーション（PKI・IPsec・DMVPN・GETVPN）を備える。Marvell CPUの具体物理型番・コア数およびオンボードスイッチング/PHY型番は非記載のため留保。",
+      "citations": "公式データシート・設置ガイド・RN <a class=\"ref\" href=\"#ref856\">[856]</a> <a class=\"ref\" href=\"#ref857\">[857]</a> <a class=\"ref\" href=\"#ref897\">[897]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
@@ -128,8 +128,8 @@
       "name": "Cisco Catalyst IR8140H Heavy Duty Series Router（IR8140H-K9 / IR8140H-P-K9）",
       "classification": "屋外IP67・モジュール式産業用ルータ（IOS XE）",
       "deployment": "IR8140H-K9 / IR8140H-P-K9 / IRMH-SUP-SP",
-      "description": "公式データシート（ref861, 2026-10-12更新）および IOS XE 17.9.6 リリースノート（ref880, 2024-09-19更新）に基づく、屋外変電所・スマートシティ向けIP67防水防塵・ポール/壁掛型モジュール式5G/マルチアクセス産業用ルータ。交換・アップグレード可能なCPU/Supervisorモジュール（IRMH-SUP-SP：1×10/100/1000BASE-T Copper [IR8140H-P-K9のみPoE対応] ＋ 1×10/100/1000 SFP、Edge Compute用100 GB mSATA SSDオプション）を搭載し、リリースノート（ref880）で CPU 1.2 GHz・8 GB RAM・8 GB Flash Storage が明記されている。60W AC電源（IRMH-PWR60W-AC）、スマート充電BBU（最大3×4Ah=12Ah）、UIMスロット（LTE Cat7 / 5G Sub-6 / 5G RedCap / Wi-SUN WPAN）で構成される。Trust Anchor Module（ACT2チップセット）、IEEE 802.1AR、ハードウェア暗号化アクセラレーション（IPsec：FlexVPN/DMVPN/GETVPN）、GPS/GNSSを内蔵。IOS XE 17.5.1+統合イメージ（Autonomous/SD-WAN）対応、スループットライセンスはDefault T0=30 Mbps / Performance T1=200 Mbps / Boost T2=Uncapped。CPUの物理ベンダー/型番およびコア数は公式データシート・リリースノート双方に非記載のため留保。",
-      "citations": "公式データシート・RN <a class=\"ref\" href=\"#ref861\">[861]</a> <a class=\"ref\" href=\"#ref880\">[880]</a>",
+      "description": "公式データシート（ref861, 2026-10-12更新）、IOS XE 17.9.6 リリースノート（ref880, 2024-09-19更新）、および「Release Note for Marvell B0 CPU」（ref897, 2023-07-07更新）に基づく、屋外IP67防水防塵・ポール/壁掛型モジュール式5G/マルチアクセス産業用ルータ。交換・アップグレード可能なCPU/Supervisorモジュール（IRMH-SUP-SP：1×10/100/1000BASE-T Copper [IR8140H-P-K9のみPoE対応] ＋ 1×10/100/1000 SFP、Edge Compute用100 GB mSATA SSDオプション）を搭載し、ref880で CPU 1.2 GHz・8 GB RAM・8 GB Flash Storage が明記され、ref897でMarvell製CPU搭載（2022年12月よりA0→B0リビジョン移行、VID V03、IOS XE 17.6.1a以降対応）が確定している。60W AC電源（IRMH-PWR60W-AC）、スマート充電BBU（最大3×4Ah=12Ah）、UIMスロット（LTE Cat7 / 5G Sub-6 / 5G RedCap / Wi-SUN WPAN）で構成される。Trust Anchor Module（ACT2チップセット）、IEEE 802.1AR、ハードウェア暗号化アクセラレーション（IPsec：FlexVPN/DMVPN/GETVPN）、GPS/GNSSを内蔵。IOS XE 17.5.1+統合イメージ（Autonomous/SD-WAN）対応、スループットライセンスはDefault T0=30 Mbps / Performance T1=200 Mbps / Boost T2=Uncapped。Marvell CPUの物理型番およびコア数は公式資料に非記載のため留保。",
+      "citations": "公式データシート・RN <a class=\"ref\" href=\"#ref861\">[861]</a> <a class=\"ref\" href=\"#ref880\">[880]</a> <a class=\"ref\" href=\"#ref897\">[897]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
@@ -142,6 +142,18 @@
       "deployment": "IR8340-K9",
       "description": "公式データシート（ref862, 2026-10-12更新）、公式ハードウェア設置ガイド（ref863, 2025-03-05更新）、およびIOS XE 17.9 Common Criteria Security Target / Validation Report（VID11332, ref870 p.18 / ref871 p.11）に基づくIEC 61850-3 / IEEE 1613準拠の変電所・産業用統合ルーティング＆スイッチングプラットフォーム。Common Criteria ST/VRによりIR8340-K9のホストCPUがIntel Atom C3708（Goldmont）であることを確定。データシートにCisco Unified Access Data Plane（UADP）ASICおよびCisco Quantum Flow Processor（QFP）搭載とデータプレーン・制御プレーン・サービスプレーン別のマルチコアプロファイル設定対応を明記。ハードウェア暗号化アクセラレーション（IPsec＋SSL、最大2 Gbps IPsec、1,000 IKEv2トンネル、Tier 0=25M / Tier 1=200M・400M HSEC / Tier 2=500M・2G HSEC）を備える。内蔵14×1GE（WAN 2×コンボ＋LAN 12×1GE [4×RJ-45 UPOE/PoE+最大120W＋4×コンボ＋4×SFP]）、WAN/LAN MACsec 802.1AE、REP/HSR/PRP保護、4スロット（2×NIM＋2×PIM）、タイミングモジュール（IRM-TIMING-MOD: GPS/1588v2 PTP/IRIG-B）、ストレージ（IRM-SSD-100G 100GB mSATA＋SD）を搭載。UADPおよびQFPの具体世代コード・DRAM/Flash容量の一次資料突合は留保。",
       "citations": "公式データシート・設置ガイド・CC ST/VR <a class=\"ref\" href=\"#ref862\">[862]</a> <a class=\"ref\" href=\"#ref863\">[863]</a> <a class=\"ref\" href=\"#ref870\">[870]</a> <a class=\"ref\" href=\"#ref871\">[871]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2618",
+      "evidence": "official",
+      "name": "Cisco Catalyst 8500 Series Edge Platforms（C8500-20X6C / C8500-12X4QC / C8500-12X / C8500L-8S4X）",
+      "classification": "第3世代QFP ASIC / x86マルチコア WAN集約エッジルータ（IOS XE）",
+      "deployment": "C8500-20X6C / C8500-12X4QC / C8500-12X / C8500L-8S4X",
+      "description": "公式データシート（ref899, 2024-08更新）に基づく、クラウドエッジ・WAN集約向け1RU/3RUプラットフォーム群。Catalyst 8500（C8500-20X6C / C8500-12X4QC / C8500-12X）は第3世代 Cisco Quantum Flow Processor（QFP）ASIC（インラインIPsec/MACsecハードウェア暗号化、第2世代QFP比最大5倍IPsec）とマルチコアIntel x86制御CPUを搭載する。C8500-20X6C（3RU、20×1/10GE＋6×40/100GE・全800Gbps同時有効、標準64GB DRAM・標準480GB SSD）はIPv4最大500 Gbps / IPsec 400 Gbps / SD-WAN IPsec 350 Gbps（1400B）。C8500-12X4QC（1RU、12×1/10GE＋3×40GE＋2×40/100GE・最大240GE同時有効、標準16GB[最大64GB] DRAM、32GB eUSB/最大480GB SSD）はIPv4 197G / IPsec 135G / SD-WAN IPsec 96G。C8500-12X（1RU、12×1/10GE）はIPv4 118G / IPsec 84G / SD-WAN IPsec 51G。一方、C8500L-8S4X（1RU、4×1/10GE＋8×1GE、標準16GB[最大64GB] DRAM、M.2 NVMe SSD最大2TB）はQFPではなくx86ベース・ダイナミックコア配分アーキテクチャ（ASR1001-X/1002-X比最大2.5倍IPsec、IPv4 39G / IPsec 19G / SD-WAN IPsec 19G）を採用する。第3世代QFPの物理ダイ型番・ダイ個数、およびIntel x86 CPUの個別発注SKUはデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref899\">[899]</a><div class=\"related\">関連：<a href=\"#entry-2612\">Cisco 8500 G2</a> / <a href=\"#entry-2521\">Cisco 8650 G2</a></div>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true

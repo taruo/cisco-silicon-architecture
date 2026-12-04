@@ -397,6 +397,18 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
+    },
+    {
+      "id": "entry-2617",
+      "evidence": "official",
+      "name": "Cisco 8800 Series Silicon One P100 Line Cards（88-LC1-36EH / 88-LC1-12TH24FH-E / 88-LC1-52Y8H-EM）",
+      "classification": "Silicon One P100搭載 8800モジュラ型ラインカード（IOS XR）",
+      "deployment": "88-LC1-36EH / 88-LC1-12TH24FH-E / 88-LC1-52Y8H-EM（8800-RP2・8808-FC1必須）",
+      "description": "公式データシート（ref898, 2024-08-30更新）に基づく、第3世代 Cisco Silicon One P100 プロセッサ（7nm、最大19.2 Tbps、112GbE SerDes、ディープバッファ）を搭載したCisco 8800分散シャーシ向けラインカード3機種。全機種とも 6-core x86 CPU・64 GB DRAM・256 GB SSD・Class C PTP・400GbE DCO対応を備え、新世代ルートプロセッサ 8800-RP2 および第3世代ファブリックカード 8808-FC1 が必須。88-LC1-36EH（36×QSFP-DD800、総帯域28.8 Tbps、ブレイクアウト時72×400G/288×100G、IOS XR 24.2.1+）はQ200ラインカードとの同一シャーシ混在（Q200モード）に対応する。88-LC1-12TH24FH-E（12×QSFP28-DD＋24×QSFP56-DD、総帯域12 Tbps、IOS XR 24.3.1+）および 88-LC1-52Y8H-EM（52×SFP28＋8×QSFP28＋4×QSFP56-DD、総帯域3.7 Tbps、全ポートMACsec対応、IOS XR 24.3.1+）はQ200ラインカードと混在不可。各ラインカード上のP100物理ダイ実装数・HBM容量・6-core x86 CPU物理SKUはデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref898\">[898]</a><div class=\"related\">関連：<a href=\"#entry-2552\">Cisco Silicon One P100</a></div>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }

@@ -536,8 +536,8 @@
       "name": "Cisco N9300-H2 Series（N9K-C9332D-H2R / N9348C8D-H2）",
       "classification": "Nexus 9300 深バッファ400G/100G固定型スイッチ",
       "deployment": "Cisco Nexus 9300-H2（NX-OS 10.4(1) / ACI 6.1(3)）",
-      "description": "2026-11-03更新の公式データシート（ref803）で確認したNexus 9000固定型初の深バッファ対応スイッチ群。N9K-C9332D-H2R（1RU・32×400G QSFP-DD＋2×10G SFP+・25.6 Tbps・4.98 bpps）はCloud Scale「LS12800H2R」ASIC、80MBオンダイバッファ＋8GB off-die HBM、全ポートMACsec、6コアCPU、32GB（最大64GB）DRAM、128GB SSD、2000W PSU（代表1015W / 最大1900W）を搭載。N9348C8D-H2（1RU・48×100G SFP-DD＋8×400G QSFP-DD・25.6 Tbps・4.98 bpps）は8コアCPU、32GB（最大64GB）DRAM、128GB SSD、1100W PSUを搭載。両機種とも最大2M共有転送テーブル、56,000共有ACL、Class C PTP対応。N9348C8D-H2の搭載ASIC具体コードおよびCPU物理SKUは非明記のため留保。 さらにBRKDCN-3939（ref800 pp.13, 29, 40-41）でN9K-C9332D-H2RがLS12800H2R（4 slices / 2 slice pairs、40MB/slice pair計80MBオンダイ＋8GB HBM、port 33-34 10G）搭載である一方、同資料にN9K-C9348C8D-H2の記載がない境界を確認済み。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref803\">[803]</a> <a class=\"ref\" href=\"#ref800\">[800]</a>",
+      "description": "2026-11-03更新の公式データシート（ref803）で確認したNexus 9000固定型初の深バッファ対応スイッチ群。N9K-C9332D-H2R（1RU・32×400G QSFP-DD＋2×10G SFP+・25.6 Tbps・4.98 bpps）はCloud Scale「LS12800H2R」ASIC、80MBオンダイバッファ＋8GB off-die HBM、全ポートMACsec、6コアCPU、32GB（最大64GB）DRAM、128GB SSD、2000W PSU（代表1015W / 最大1900W）を搭載。N9348C8D-H2（1RU・48×100G SFP-DD＋8×400G QSFP-DD・32GB[最大64GB] DRAM・128GB SSD・8コアCPU・1100W PSU）については、2026-11-04公開のCisco公式ブログ（ref896）でCloud Scale「LS12800 H2」12.8T ASIC（256×50GE SerDes、80 MB共有オンダイパケットバッファ、最大2Mルート）搭載が確定した。なお、ブログ（ref896）は実ポート合計片方向相当の「最大8 Tbps転送・14,000共有ingress/egress classification TCAM」と記載する一方、データシート（ref803）は「25.6 Tbps・4.98 bpps・56,000共有ACL」と表記しており、数値定義差およびN9348C8D-H2におけるoff-die HBM有無・8コアCPU物理SKUは留保（両機種ともClass C PTP対応）。さらにBRKDCN-3939（ref800 pp.13, 29, 40-41）でN9K-C9332D-H2RがLS12800H2R（4 slices / 2 slice pairs、40MB/slice pair計80MBオンダイ＋8GB HBM、port 33-34 10G）搭載である一方、同資料にN9K-C9348C8D-H2の記載がない境界を確認済み。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref803\">[803]</a> <a class=\"ref\" href=\"#ref800\">[800]</a> <a class=\"ref\" href=\"#ref896\">[896]</a>",
       "index_category": "board",
       "index_group": "datacenter",
       "caveat": true
