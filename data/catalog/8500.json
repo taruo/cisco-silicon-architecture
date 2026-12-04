@@ -200,8 +200,32 @@
       "name": "Cisco Catalyst 8200 Series Edge Platforms（C8200-1N-4T / C8200L-1N-4T）",
       "classification": "x86 SoC + Dynamic Core Allocation 1RU エッジプラットフォーム",
       "deployment": "C8200-1N-4T / C8200L-1N-4T（IOS XE / SD-WAN）",
-      "description": "公式データシート（ref884, 2026-10-06更新）および Common Criteria 17.15 Security Target（ref883 pp.13-20）に基づく小・中規模ブランチ向け 1RU エッジルータ。単一 x86 SoC アーキテクチャと内蔵 SSL/暗号ハードウェアアクセラレーションを採用し、C8200-1N-4T は 8コア CPU（ref883 p.14/16 で Intel Xeon D-1563N Broadwell と記載）、標準 8 GB DRAM（最大 32 GB）・標準 16 GB M.2（最大 600 GB NVMe）、SD-WAN IPsec 1 Gbps・IPv4 3.8 Gbps・2,500 トンネル、Dynamic core allocation（Service plane heavy 時最大 3 コアを KVM/Docker コンテナへ割当可）を備える。C8200L-1N-4T は 4コア CPU（ref883 p.14/16 では Intel Xeon D-1573N Broadwell と記載）、標準 4 GB DRAM（最大 32 GB）・M.2 標準非搭載（オプション最大 600 GB NVMe）、SD-WAN IPsec 500 Mbps・IPv4 3.8 Gbps・1,500 トンネル、コンテナ非対応（Service plane heavy 時 ThousandEyes 用に 1 コア割当）。両機種とも 8 GB オンボード固定 Flash、4×1GE WAN（2×RJ45＋2×SFP）、1×NIM＋1×PIM スロット、Trustworthy Solutions 2.0 を搭載し、C-NIM-2T の MACsec 暗号エンジンは Broadcom BCM54194（AES 4550）。C8200L-1N-4T（4コア表記）に対する Xeon D-1573N 記載のSKU/コア有効化境界および内部PCIe構成は留保。",
+      "description": "公式データシート（ref884, 2026-10-06更新）および Common Criteria 17.15 Security Target（ref883 pp.13-20）に基づく小・中規模ブランチ向け 1RU エッジルータ。単一 x86 SoC アーキテクチャと内蔵 SSL/暗号ハードウェアアクセラレーションを採用し、C8200-1N-4T は 8コア CPU（ref883 p.14/16 で Intel Xeon D-1563N Broadwell と記載）、標準 8 GB DRAM（最大 32 GB）・標準 16 GB M.2（最大 600 GB NVMe）、SD-WAN IPsec 1 Gbps・IPv4 3.8 Gbps・2,500 トンネル、Dynamic core allocation（Service plane heavy 時最大 3 コアを KVM/Docker コンテナへ割当可）を備える。C8200L-1N-4T は 4コア CPU（ref883 p.14/16 では Intel Xeon D-1573N Broadwell と記載）、標準 4 GB DRAM（最大 32 GB）・M.2 標準非搭載（オプション最大 600 GB NVMe）、SD-WAN IPsec 500 Mbps・IPv4 3.8 Gbps・1,500 トンネル、コンテナ非対応（Service plane heavy 時 ThousandEyes 用に 1 コア割当）。両機種とも 8 GB オンボード固定 Flash、4×1GE WAN（2×RJ45＋2×SFP）、1×NIM＋1×PIM スロット、Trustworthy Solutions 2.0 を搭載し、C-NIM-2T の MACsec 暗号エンジンは Broadcom BCM54194（AES 4550）。C8200L-1N-4T（4コア表記）に対する Xeon D-1573N 記載のSKU/コア有効化境界および内部PCIe構成は留保。 （C8200 G2 / C8500 G2 世代は独立記録 entry-2611 / entry-2612 を参照。）",
       "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref884\">[884]</a> <a class=\"ref\" href=\"#ref883\">[883]</a><div class=\"related\">関連：<a href=\"#entry-0224\">Xeon D-1563N</a></div>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2611",
+      "evidence": "official",
+      "name": "Cisco 8200 Series Secure Routers（C8211-G2〜C8255-G2-UCSXE）",
+      "classification": "統合SoC 1RU/デスクトップ セキュアルータ（G2世代）",
+      "deployment": "C8211-G2 / C8221-G2 / C8221L-G2 / C8225-G2 / C8231-G2 / C8231-E-G2 / C8235-G2 / C8235-E-G2 / C8255-G2-UCSXE",
+      "description": "公式データシート（ref886, 2026-10-14更新）および Common Criteria 17.18 Security Target（ref882 pp.15-16）に基づく中規模ブランチ向け第2世代セキュアルータ群（全9モデル）。単一SoCアーキテクチャを採用し、NIAP/CC VID11661（ref882 pp.15-16）は C8231-E-G2 / C8235-E-G2 のプロセッサを Marvell Octeon 10 - MV-CN10208-C160、MACsec PHY を Marvell 88x7121M と明記する。データシート Table 9 によれば、C8235-E-G2 / C8231-E-G2（1RU・1×NIM＋1×PIM＋E1.S・2×10GE SFP+＋2×2.5GE mGig UPOE+・16GB/8GB DRAM・16GB〜600GBストレージ・IOS XE 17.18.1+）、C8235-G2 / C8231-G2（ファンレスDesktop・16GB/8GB DRAM・16GBストレージ・IOS XE 17.18.1+）、C8225-G2 / C8221-G2 / C8221L-G2（16GB/8GB DRAM・16GBストレージ・IOS XE 26.1.2+）、C8211-G2（8GB DRAM・16GBストレージ・IOS XE 26.2.1+）、C8255-G2-UCSXE（UCS XE9305シャーシ用ノード・16GB DRAM・16GB〜600GB・IOS XE 26.2.1+）で構成される。性能は C8235-E-G2/8235/8225/8255 が転送 19 Gbps・IPsec 5 Gbps・SD-WAN 4 Gbps・Threat protection 2.4 Gbps、C8231-E-G2/8231/8221/8221L が転送 19 Gbps・IPsec 5 Gbps・SD-WAN 4 Gbps・Threat protection 1 Gbps、C8211-G2 が転送 5.6 Gbps・IPsec 3 Gbps・SD-WAN 2 Gbps・Threat protection 1 Gbps、全機種 1.5M 経路・1.5M NAT・4K VRF・最大 2,500/1,500 IPsec トンネル（IOS XE 26.2.1+）。なお ref882 p.16 は C8231-E-G2/C8235-E-G2 に固定LAN 4×GE / 4×2.5GE を記載しており、2026-10更新データシート Table 9（1×NIM構成）との版差・非EモデルのSoC個別型番および MV-CN10208-C160 コア数・プロセスは留保。",
+      "citations": "公式データシート・NIAP CC ST <a class=\"ref\" href=\"#ref886\">[886]</a> <a class=\"ref\" href=\"#ref882\">[882]</a><div class=\"related\">関連：<a href=\"#entry-2561\">Cisco 8300 G2</a> / <a href=\"#entry-2609\">Catalyst 8200</a></div>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2612",
+      "evidence": "official",
+      "name": "Cisco 8500 Series Secure Routers（C8550-G2 / C8570-G2）",
+      "classification": "第3世代 QFP ASIC + Intel Xeon D-1736NT 1RU セキュアルータ",
+      "deployment": "C8550-G2 / C8570-G2（IOS XE 17.15.4+）",
+      "description": "公式データシート（ref887, 2025-10-06更新）および Common Criteria 17.18 Security Target（ref882 p.18）に基づくデータセンター/コロケーションWAN集約向け 1RU 固定型セキュアルータ。データシートは第3世代 Quantum Flow Processor (QFP) ASIC 搭載（Table 5 では中央 SoC アーキテクチャ統合も言及）を明記し、NIAP/CC VID11661（ref882 p.18）は両機種のプロセッサを Intel Xeon D-1736NT (Ice Lake)、MACsec を Marvell 88EC808 と記載する。共通で標準 32 GB（最大 64 GB）DRAM、480 GB SSD、750W AC / 950W DC 電源、PQC 対応、8M IPv4/IPv6 経路、10,000 IPsec トンネル、4K ACL / 380K ACE、16M NAT セッション、8K VRF、IOS XE 17.15.4+ を備える。C8550-G2 は 12×1/10GE SFP+（転送 115 Gbps・IPsec 48 Gbps・SD-WAN 19 Gbps）、C8570-G2 は 12×1/10GE SFP+＋2×40GE QSFP+＋2×40/100GE QSFP28（同時有効最大 240GE・転送 190 Gbps・IPsec 63 Gbps・SD-WAN 21 Gbps）。第3世代 QFP の物理チップ型番・ダイ規模、Xeon D-1736NT との制御/データプレーン役割分担、および Marvell 88EC808 のポート割当境界は留保。",
+      "citations": "公式データシート・NIAP CC ST <a class=\"ref\" href=\"#ref887\">[887]</a> <a class=\"ref\" href=\"#ref882\">[882]</a><div class=\"related\">関連：<a href=\"#entry-2563\">Cisco 8400 G2</a> / <a href=\"#entry-0185\">QFP</a></div>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
