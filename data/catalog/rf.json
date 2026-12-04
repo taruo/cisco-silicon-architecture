@@ -253,6 +253,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2634",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9166 and 9164I Series Access Points（CW9166I / CW9166D1 / CW9164I）",
+      "classification": "Wi-Fi 6E Tri-band アクセスポイント（Qualcomm IPQ8076 ARMv8 搭載）",
+      "deployment": "CW9166I-x / CW9166D1-x / CW9164I-x（Catalyst / Meraki クラウド管理切替対応）",
+      "description": "公式データシート（ref943, 2026-09-01更新, Tables 1-2）および IOS XE 17.12 Common Criteria Security Target（ref875 VID11456 Amended, p.19）に基づく Wi-Fi 6E Tri-band エンタープライズアクセスポイント。CW9166I（内蔵無指向性アンテナ）および CW9166D1（内蔵指向性アンテナ）は 2.4GHz 4×4:4・5GHz 4×4:4・6GHz/5GHz XOR 4×4:4（最大 7.78 Gbps PHY、12空間ストリーム）＋IoT 無線＋バンドステアリング無線の計5無線構成で、2048 MB DRAM・1024 MB Flash、1× 100M/1G/2.5G/5G mGig RJ-45、USB 2.0（4.5W）、BLE 5.1、CleanAir Pro、および内蔵環境センサー（TVOC・温度・湿度）を搭載する。給電は 802.3bt UPOE（30.5W：全4×4＋5G＋USB有効）、802.3at PoE+（25.5W：全4×4＋5G有効・USB無効）、802.3af PoE（14.0W：ステージング専用・全無線オフ・1G）に対応。同 CC ST（ref875 p.19）により、CW9166I-x / CW9166D1-x および CW9164I-x（2.4GHz 2×2 + 5GHz 4×4 + 6GHz 4×4 + IoT + スキャン無線）がいずれも **Qualcomm IPQ8076 ARMv8** CPU を搭載することが確定している（全リビジョン・無線フロントエンドPHY個別型番は留保）。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref943\">[943]</a> <a class=\"ref\" href=\"#ref875\">[875]</a><div class=\"related\">搭載SoC・機能：<a href=\"#entry-0455\">IPQ8076</a> / <a href=\"#entry-0458\">CleanAir Pro</a> / <a href=\"#entry-2591\">CW9162I</a></div>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
