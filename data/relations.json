@@ -1099,6 +1099,72 @@
       "label": "Cisco RF ASIC",
       "kind": "asic_family",
       "scope": "Catalyst 9120AX/9130AX SDR補助無線ASIC（CleanAir・WIPS・DFS）"
+    },
+    {
+      "id": "c8200-series",
+      "label": "Catalyst 8200",
+      "kind": "product_family",
+      "scope": "エッジプラットフォーム（C8200-1N-4T / C8200L-1N-4T）"
+    },
+    {
+      "id": "xeon-d-1563n",
+      "label": "Intel Xeon D-1563N",
+      "kind": "cpu",
+      "scope": "Broadwell 8コア SoC（C8200-1N-4T / C8300-1N1S-6T / C8500-12X）"
+    },
+    {
+      "id": "xeon-d-1573n",
+      "label": "Intel Xeon D-1573N",
+      "kind": "cpu",
+      "scope": "Broadwell SoC（C8200L-1N-4T / C8300-1N1S-4T2X）"
+    },
+    {
+      "id": "bcm54194",
+      "label": "Broadcom BCM54194",
+      "kind": "phy",
+      "scope": "MACsec PHY（C-NIM-2T / C-NIM-1X / C8500L-8S4X）"
+    },
+    {
+      "id": "c8300-g2-series",
+      "label": "Cisco 8300 G2 Secure Routers",
+      "kind": "product_family",
+      "scope": "第2世代セキュアルータ（C8355-G2 / C8375-E-G2）"
+    },
+    {
+      "id": "c8400-g2-series",
+      "label": "Cisco 8400 G2 Secure Routers",
+      "kind": "product_family",
+      "scope": "第2世代セキュアルータ（C8455-G2 / C8475-G2）"
+    },
+    {
+      "id": "mv-cn10612-c190",
+      "label": "Marvell Octeon 10 MV-CN10612-C190",
+      "kind": "cpu",
+      "scope": "12コア ARM SoC（C8355-G2）"
+    },
+    {
+      "id": "mv-cn10616-c250",
+      "label": "Marvell Octeon 10 MV-CN10616-C250",
+      "kind": "cpu",
+      "scope": "16コア ARM SoC（C8375-E-G2 / C8455-G2）"
+    },
+    {
+      "id": "mv-cn10624-c250",
+      "label": "Marvell Octeon 10 MV-CN10624-C250",
+      "kind": "cpu",
+      "scope": "24コア ARM SoC（C8475-G2）"
+    },
+    {
+      "id": "marvell-88x7121m",
+      "label": "Marvell 88x7121M",
+      "kind": "phy",
+      "scope": "MACsec PHY（Cisco 8200/8300/8400 G2・C-NIM）"
+    },
+    {
+      "id": "c9124ax-series",
+      "label": "Catalyst 9124AX",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6 屋外アクセスポイント（C9124AXI / C9124AXD / C9124AXE）"
     }
   ],
   "relations": [
@@ -3302,6 +3368,184 @@
         "ref877"
       ],
       "note": "公式データシート（ref876）およびCC 17.6 ST（ref877 p.18）でC9130AXのCisco RF ASIC（SDR）搭載を確認"
+    },
+    {
+      "id": "relation-0134",
+      "subject": "c8200-series",
+      "predicate": "uses",
+      "object": "xeon-d-1563n",
+      "role": "C8200-1N-4T ホストCPU（8コア）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2609"
+      ],
+      "source_ids": [
+        "ref883",
+        "ref884"
+      ],
+      "note": "CC 17.15 ST（ref883 pp.14, 16）でC8200-1N-4TのIntel Xeon D-1563N搭載を確認"
+    },
+    {
+      "id": "relation-0135",
+      "subject": "c8200-series",
+      "predicate": "uses",
+      "object": "xeon-d-1573n",
+      "role": "C8200L-1N-4T ホストCPU（DS上4コア表記）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2609"
+      ],
+      "source_ids": [
+        "ref883",
+        "ref884"
+      ],
+      "note": "CC 17.15 ST（ref883 pp.14, 16）でC8200L-1N-4TのIntel Xeon D-1573N記載を確認"
+    },
+    {
+      "id": "relation-0136",
+      "subject": "c8300-g2-series",
+      "predicate": "uses",
+      "object": "mv-cn10612-c190",
+      "role": "C8355-G2 中央SoC（12コア）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2561"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "CC 17.18 ST（ref882 pp.16, 20）でC8355-G2のMV-CN10612-C190搭載を確認"
+    },
+    {
+      "id": "relation-0137",
+      "subject": "c8300-g2-series",
+      "predicate": "uses",
+      "object": "mv-cn10616-c250",
+      "role": "C8375-E-G2 中央SoC（16コア）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2561"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "CC 17.18 ST（ref882 pp.16, 20）でC8375-E-G2のMV-CN10616-C250搭載を確認"
+    },
+    {
+      "id": "relation-0138",
+      "subject": "c8400-g2-series",
+      "predicate": "uses",
+      "object": "mv-cn10616-c250",
+      "role": "C8455-G2 中央SoC（16コア）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2563"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "CC 17.18 ST（ref882 pp.17, 20）でC8455-G2のMV-CN10616-C250搭載を確認"
+    },
+    {
+      "id": "relation-0139",
+      "subject": "c8400-g2-series",
+      "predicate": "uses",
+      "object": "mv-cn10624-c250",
+      "role": "C8475-G2 中央SoC（24コア）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2563"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "CC 17.18 ST（ref882 pp.17, 20）でC8475-G2のMV-CN10624-C250搭載を確認"
+    },
+    {
+      "id": "relation-0140",
+      "subject": "c8300-g2-series",
+      "predicate": "uses",
+      "object": "marvell-88x7121m",
+      "role": "MACsec PHY",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2561"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "CC 17.18 ST（ref882 pp.16-17）でC8300 G2およびC-NIMのMarvell 88x7121M搭載を確認"
+    },
+    {
+      "id": "relation-0141",
+      "subject": "c9124ax-series",
+      "predicate": "uses",
+      "object": "ipq8078",
+      "role": "ホストCPU / ARMv8 SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2610"
+      ],
+      "source_ids": [
+        "ref875"
+      ],
+      "note": "CC 17.12 ST（ref875 p.21）でC9124AXのQualcomm IPQ8078 ARMv8搭載を確認"
+    },
+    {
+      "id": "relation-0142",
+      "subject": "c9124ax-series",
+      "predicate": "uses",
+      "object": "cisco-rf-asic",
+      "role": "SDR補助無線（CleanAir・wIPS・DFS）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2610"
+      ],
+      "source_ids": [
+        "ref885"
+      ],
+      "note": "公式データシート（ref885）でC9124AXのCisco RF ASIC搭載を確認"
+    },
+    {
+      "id": "relation-0143",
+      "subject": "c8200-series",
+      "predicate": "uses",
+      "object": "bcm54194",
+      "role": "C-NIM-2T MACsec PHY（オプション）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2609"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "CC 17.15 ST（ref883 pp.14, 18）でC8200(L)搭載C-NIM-2TのBroadcom BCM54194（AES 4550）を確認"
+    },
+    {
+      "id": "relation-0144",
+      "subject": "c8400-g2-series",
+      "predicate": "uses",
+      "object": "marvell-88x7121m",
+      "role": "MACsec PHY",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2563"
+      ],
+      "source_ids": [
+        "ref882"
+      ],
+      "note": "CC 17.18 ST（ref882 p.17）でC8455-G2/C8475-G2のMarvell 88x7121M搭載を確認"
     }
   ]
 }

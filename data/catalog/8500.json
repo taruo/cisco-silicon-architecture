@@ -164,8 +164,8 @@
       "name": "Cisco 8300 Series Secure Routers（C8355-G2 / C8355-G2-MX / C8375-E-G2）",
       "classification": "SNP/SoC統合 大規模ブランチ向け第2世代セキュアルータ",
       "deployment": "Cisco 8300 Series Secure Routers（IOS XE 17.18.1a+ / Meraki MX）",
-      "description": "中央SoC統合設計（PQC readiness・AI/MLハードウェアアクセラレーション内蔵）を採用する1RU筐体群。C8375-E-G2（モジュラー：1×SM＋1×NIM＋1×PIM、2×10G SFP+＋4×2.5G mGig 2×UPoE+、DRAM 16GB/最大32GB、代表電力55W）とC8355-G2 / -MX（固定型：4×10G SFP+＋4×5G mGig UPoE+＋2×1G＋1×PIM、DRAM 16GB固定、代表電力45W）。両機種ともForwarding 38Gbps（512B）・IPsec 20Gbps（512B）・2M IPv4/IPv6経路・最大4,000 IPsecトンネル（IOS XE 26.2.1+）、SD-WAN 12Gbps（C8375-E-G2）/ 8.7Gbps（C8355-G2）、Threat Protection 7Gbps / 3.9Gbps（EMIX）。C-SM-16P4M2X（UADP ASIC搭載22ポートスイッチモジュール）に対応。データシートはSoC物理ベンダー/型番・CPUコア数を非明記。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref790\">[790]</a>",
+      "description": "中央SoC統合設計（PQC readiness・AI/MLハードウェアアクセラレーション内蔵）を採用する1RU筐体群。C8375-E-G2（モジュラー：1×SM＋1×NIM＋1×PIM、2×10G SFP+＋4×2.5G mGig 2×UPoE+、DRAM 16GB/最大32GB、代表電力55W）とC8355-G2 / -MX（固定型：4×10G SFP+＋4×5G mGig UPoE+＋2×1G＋1×PIM、DRAM 16GB固定、代表電力45W）。Common Criteria 17.18 Security Target（ref882 pp.15-20）により、C8355-G2 は Marvell Octeon 10 - MV-CN10612-C190（12コア）、C8375-E-G2 は Marvell Octeon 10 - MV-CN10616-C250（16コア）、MACsec PHY（C-NIM-4X/8T/8M/WAN-2X/WAN-4S 含む）は Marvell 88x7121M 搭載であることを確認。両機種ともForwarding 38Gbps（512B）・IPsec 20Gbps（512B）・2M IPv4/IPv6経路・最大4,000 IPsecトンネル（IOS XE 26.2.1+）、SD-WAN 12Gbps（C8375-E-G2）/ 8.7Gbps（C8355-G2）、Threat Protection 7Gbps / 3.9Gbps（EMIX）。C-SM-16P4M2X（UADP ASIC搭載22ポートスイッチモジュール）に対応。C8355-G2-MX個別明記有無およびC-SM内部帯域は未確認のため留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref790\">[790]</a> <a class=\"ref\" href=\"#ref882\">[882]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
@@ -188,8 +188,20 @@
       "name": "Cisco 8400 Series Secure Routers（C8455-G2 / C8455-G2-MX / C8475-G2）",
       "classification": "SNP/SoC統合 キャンパスエッジ向け第2世代セキュアルータ",
       "deployment": "Cisco 8400 Series Secure Routers（IOS XE 17.15.3+ / Meraki MX 19.2+）",
-      "description": "中央System-on-Chip（Secure Networking Processor）統合設計（PQC readiness・AI/MLハードウェアアクセラレーション内蔵）を採用する1RUキャンパスエッジ向け固定型筐体群。C8455-G2 / C8455-G2-MX（8×1G SFP＋2×1/10G SFP+＋2×10/25G SFP28、Forwarding 67 Gbps・IPsec 31 Gbps・SD-WAN 15.5 Gbps・Security 9.5 Gbps EMIX）およびC8475-G2（8×1G SFP＋8×1/10G SFP+＋4×10/25G SFP28、Forwarding 91 Gbps・IPsec 45 Gbps・SD-WAN 21.7 Gbps・Security 10.9 Gbps EMIX）。両機種ともDRAM 32GB標準（64GBはIOS XE 17.18.3+対応）、M.2ストレージ64GB標準（600GB/2TB選択可）、IPv4/IPv6経路最大5.8M、IPsecトンネル最大6K（IOS XE 26.2.1+；以前は3.5K）。データシートはSoC物理ベンダー/型番・CPUコア数・製造プロセスを非明記。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref794\">[794]</a>",
+      "description": "中央System-on-Chip（Secure Networking Processor）統合設計（PQC readiness・AI/MLハードウェアアクセラレーション内蔵）を採用する1RUキャンパスエッジ向け固定型筐体群。Common Criteria 17.18 Security Target（ref882 pp.17-20）により、C8455-G2 は Marvell Octeon 10 - MV-CN10616-C250（16コア）、C8475-G2 は Marvell Octeon 10 - MV-CN10624-C250（24コア）、MACsec PHY は Marvell 88x7121M 搭載であることを確認。C8455-G2 / C8455-G2-MX（8×1G SFP＋2×1/10G SFP+＋2×10/25G SFP28、Forwarding 67 Gbps・IPsec 31 Gbps・SD-WAN 15.5 Gbps・Security 9.5 Gbps EMIX）およびC8475-G2（8×1G SFP＋8×1/10G SFP+＋4×10/25G SFP28、Forwarding 91 Gbps・IPsec 45 Gbps・SD-WAN 21.7 Gbps・Security 10.9 Gbps EMIX）。両機種ともDRAM 32GB標準（64GBはIOS XE 17.18.3+対応）、M.2ストレージ64GB標準（600GB/2TB選択可）、IPv4/IPv6経路最大5.8M、IPsecトンネル最大6K（IOS XE 26.2.1+；以前は3.5K）。C8455-G2-MX個別明記有無およびSoC製造プロセス・ライセンス境界は非記載のため留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref794\">[794]</a> <a class=\"ref\" href=\"#ref882\">[882]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2609",
+      "evidence": "official",
+      "name": "Cisco Catalyst 8200 Series Edge Platforms（C8200-1N-4T / C8200L-1N-4T）",
+      "classification": "x86 SoC + Dynamic Core Allocation 1RU エッジプラットフォーム",
+      "deployment": "C8200-1N-4T / C8200L-1N-4T（IOS XE / SD-WAN）",
+      "description": "公式データシート（ref884, 2026-10-06更新）および Common Criteria 17.15 Security Target（ref883 pp.13-20）に基づく小・中規模ブランチ向け 1RU エッジルータ。単一 x86 SoC アーキテクチャと内蔵 SSL/暗号ハードウェアアクセラレーションを採用し、C8200-1N-4T は 8コア CPU（ref883 p.14/16 で Intel Xeon D-1563N Broadwell と記載）、標準 8 GB DRAM（最大 32 GB）・標準 16 GB M.2（最大 600 GB NVMe）、SD-WAN IPsec 1 Gbps・IPv4 3.8 Gbps・2,500 トンネル、Dynamic core allocation（Service plane heavy 時最大 3 コアを KVM/Docker コンテナへ割当可）を備える。C8200L-1N-4T は 4コア CPU（ref883 p.14/16 では Intel Xeon D-1573N Broadwell と記載）、標準 4 GB DRAM（最大 32 GB）・M.2 標準非搭載（オプション最大 600 GB NVMe）、SD-WAN IPsec 500 Mbps・IPv4 3.8 Gbps・1,500 トンネル、コンテナ非対応（Service plane heavy 時 ThousandEyes 用に 1 コア割当）。両機種とも 8 GB オンボード固定 Flash、4×1GE WAN（2×RJ45＋2×SFP）、1×NIM＋1×PIM スロット、Trustworthy Solutions 2.0 を搭載し、C-NIM-2T の MACsec 暗号エンジンは Broadcom BCM54194（AES 4550）。C8200L-1N-4T（4コア表記）に対する Xeon D-1573N 記載のSKU/コア有効化境界および内部PCIe構成は留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref884\">[884]</a> <a class=\"ref\" href=\"#ref883\">[883]</a><div class=\"related\">関連：<a href=\"#entry-0224\">Xeon D-1563N</a></div>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true

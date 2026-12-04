@@ -6089,7 +6089,7 @@
       ],
       "reference_status_from_metadata": {
         "ref730": "accessible",
-        "ref114": "not_checked"
+        "ref114": "restricted"
       },
       "viewbox": "0 0 760 171",
       "labels": [
@@ -6214,8 +6214,8 @@
         "ref113"
       ],
       "reference_status_from_metadata": {
-        "ref111": "not_checked",
-        "ref112": "not_checked",
+        "ref111": "restricted",
+        "ref112": "restricted",
         "ref113": "accessible"
       },
       "viewbox": "0 0 760 341",
