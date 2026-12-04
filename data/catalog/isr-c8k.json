@@ -128,8 +128,8 @@
       "name": "Cisco Catalyst IR8140H Heavy Duty Series Router（IR8140H-K9 / IR8140H-P-K9）",
       "classification": "屋外IP67・モジュール式産業用ルータ（IOS XE）",
       "deployment": "IR8140H-K9 / IR8140H-P-K9 / IRMH-SUP-SP",
-      "description": "公式データシート（ref861, 2026-10-12更新）に基づく、屋外変電所・スマートシティ向けIP67防水防塵・ポール/壁掛型モジュール式5G/マルチアクセス産業用ルータ。交換・アップグレード可能なCPU/Supervisorモジュール（IRMH-SUP-SP：1×10/100/1000BASE-T Copper [IR8140H-P-K9のみPoE対応] ＋ 1×10/100/1000 SFP、Edge Compute用100 GB SSDオプション）、60W AC電源（IRMH-PWR60W-AC）、スマート充電BBU（最大3×4Ah=12Ah）、UIMスロット（LTE Cat7 / 5G Sub-6 / 5G RedCap / Wi-SUN WPAN）で構成される。マルチコアプロセッサ、Trust Anchor Module（ACT2チップセット）、IEEE 802.1AR、ハードウェア暗号化アクセラレーション（IPsec：FlexVPN/DMVPN/GETVPN）、GPS/GNSSを内蔵。IOS XE 17.5.1+統合イメージ（Autonomous/SD-WAN）対応、スループットライセンスはDefault T0=30 Mbps / Performance T1=200 Mbps / Boost T2=Uncapped。CPU物理型番・コア数、および公式HIG未取得に伴うDRAM/Flash容量は留保。",
-      "citations": "公式データシート <a class=\"ref\" href=\"#ref861\">[861]</a>",
+      "description": "公式データシート（ref861, 2026-10-12更新）および IOS XE 17.9.6 リリースノート（ref880, 2024-09-19更新）に基づく、屋外変電所・スマートシティ向けIP67防水防塵・ポール/壁掛型モジュール式5G/マルチアクセス産業用ルータ。交換・アップグレード可能なCPU/Supervisorモジュール（IRMH-SUP-SP：1×10/100/1000BASE-T Copper [IR8140H-P-K9のみPoE対応] ＋ 1×10/100/1000 SFP、Edge Compute用100 GB mSATA SSDオプション）を搭載し、リリースノート（ref880）で CPU 1.2 GHz・8 GB RAM・8 GB Flash Storage が明記されている。60W AC電源（IRMH-PWR60W-AC）、スマート充電BBU（最大3×4Ah=12Ah）、UIMスロット（LTE Cat7 / 5G Sub-6 / 5G RedCap / Wi-SUN WPAN）で構成される。Trust Anchor Module（ACT2チップセット）、IEEE 802.1AR、ハードウェア暗号化アクセラレーション（IPsec：FlexVPN/DMVPN/GETVPN）、GPS/GNSSを内蔵。IOS XE 17.5.1+統合イメージ（Autonomous/SD-WAN）対応、スループットライセンスはDefault T0=30 Mbps / Performance T1=200 Mbps / Boost T2=Uncapped。CPUの物理ベンダー/型番およびコア数は公式データシート・リリースノート双方に非記載のため留保。",
+      "citations": "公式データシート・RN <a class=\"ref\" href=\"#ref861\">[861]</a> <a class=\"ref\" href=\"#ref880\">[880]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true

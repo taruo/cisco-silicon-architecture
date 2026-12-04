@@ -1069,6 +1069,36 @@
       "label": "Catalyst 9130AX",
       "kind": "product_family",
       "scope": "Wi-Fi 6 8x8:8 アクセスポイント（C9130AXI / C9130AXE）"
+    },
+    {
+      "id": "cisco-8608",
+      "label": "Cisco 8608",
+      "kind": "product_family",
+      "scope": "7RU集中型12.8Tモジュラールータ（8608-SC0-128 / 8608-RP）"
+    },
+    {
+      "id": "intel-6c-2500mhz",
+      "label": "Intel 6-core 2.5 GHz",
+      "kind": "cpu",
+      "scope": "Cisco 8608-RP 制御プレーンCPU"
+    },
+    {
+      "id": "c9120ax-series",
+      "label": "Catalyst 9120AX",
+      "kind": "product_family",
+      "scope": "Wi-Fi 6 4x4:4 アクセスポイント（C9120AXI / C9120AXE / C9120AXP）"
+    },
+    {
+      "id": "bcm49408",
+      "label": "Broadcom BCM49408 ARMv8",
+      "kind": "cpu",
+      "scope": "Catalyst 9120AX ホストCPU / ARMv8 SoC"
+    },
+    {
+      "id": "cisco-rf-asic",
+      "label": "Cisco RF ASIC",
+      "kind": "asic_family",
+      "scope": "Catalyst 9120AX/9130AX SDR補助無線ASIC（CleanAir・WIPS・DFS）"
     }
   ],
   "relations": [
@@ -3191,6 +3221,87 @@
         "ref85"
       ],
       "note": "Common Criteria 17.6/17.12 ST（ref877 p.18 / ref875 p.20 / ref85）でC9130AXI/C9130AXEのQualcomm IPQ8078 ARMv8搭載を確認"
+    },
+    {
+      "id": "relation-0129",
+      "subject": "cisco-8608",
+      "predicate": "uses",
+      "object": "q200",
+      "role": "Switch Card 8608-SC0-128 転送ASIC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2607"
+      ],
+      "source_ids": [
+        "ref878"
+      ],
+      "note": "公式データシート（ref878）で8608-SC0-128が12.8T Q200 NPU（7nm, 108MB SRAM/8GB HBM）を1基搭載（シャーシ最大2 SC冗長）と明記"
+    },
+    {
+      "id": "relation-0130",
+      "subject": "cisco-8608",
+      "predicate": "uses",
+      "object": "intel-6c-2500mhz",
+      "role": "Route Processor 8608-RP 制御CPU",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2607"
+      ],
+      "source_ids": [
+        "ref878"
+      ],
+      "note": "公式データシート（ref878）で8608-RPがIntel 6-core 2.5 GHz CPU・64GB DRAM・256GB SSDを搭載と明記"
+    },
+    {
+      "id": "relation-0131",
+      "subject": "c9120ax-series",
+      "predicate": "uses",
+      "object": "bcm49408",
+      "role": "ホストCPU / ARMv8 SoC",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2608"
+      ],
+      "source_ids": [
+        "ref877"
+      ],
+      "note": "Common Criteria 17.6 ST（ref877 p.18）でC9120AXI/C9120AXE/C9120AXPのBroadcom BCM49408 ARMv8搭載を確認"
+    },
+    {
+      "id": "relation-0132",
+      "subject": "c9120ax-series",
+      "predicate": "uses",
+      "object": "cisco-rf-asic",
+      "role": "SDR補助無線（CleanAir・WIPS・DFS）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2608"
+      ],
+      "source_ids": [
+        "ref879"
+      ],
+      "note": "公式データシート（ref879）でC9120AXのCisco RF ASIC（SDR）搭載を確認"
+    },
+    {
+      "id": "relation-0133",
+      "subject": "c9130ax-series",
+      "predicate": "uses",
+      "object": "cisco-rf-asic",
+      "role": "SDR補助無線（CleanAir・WIPS・DFS）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2606"
+      ],
+      "source_ids": [
+        "ref876",
+        "ref877"
+      ],
+      "note": "公式データシート（ref876）およびCC 17.6 ST（ref877 p.18）でC9130AXのCisco RF ASIC（SDR）搭載を確認"
     }
   ]
 }

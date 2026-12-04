@@ -349,6 +349,18 @@
       "index_category": "board",
       "index_group": "wireless",
       "caveat": true
+    },
+    {
+      "id": "entry-2608",
+      "evidence": "official",
+      "name": "Cisco Catalyst 9120AX Series Access Points（C9120AXI / C9120AXE / C9120AXP）",
+      "classification": "Wi-Fi 6 エンタープライズアクセスポイント（Broadcom BCM49408）",
+      "deployment": "C9120AXI-x / C9120AXE-x / C9120AXP-x / C9120AXI-EWC-x",
+      "description": "公式データシート（ref879, 2023-11-29更新）および Common Criteria 17.6 Security Target（ref877 p.18）に基づく Wi-Fi 6（802.11ax）アクセスポイント。CPU/SoCは Broadcom BCM49408 ARMv8（C9130AX/C9136IのQualcomm IPQ8078とは別系列）、システムメモリは 2048 MB DRAM / 1024 MB Flash を搭載する。4ラジオ構成（デュアルバンド 2.4 GHz＋4×4 5 GHz、専用 5 GHz 4×4、2.4 GHz IoT BLE/Zigbee/Thread/802.15.4、および専用SDR型 Cisco RF ASIC 補助無線によるスペクトラム解析・CleanAir・WIPS・DFS検出）により最大 5.38 Gbps PHY を実現。1×2.5 Gbps Multigigabit Ethernet（100/1000/2500 RJ-45）、USB 2.0、組み込みWLC（EWC）モデルを展開する。無線PHYチップおよび Cisco RF ASIC 物理型番は非記載のため留保。",
+      "citations": "公式データシート・CC ST <a class=\"ref\" href=\"#ref879\">[879]</a> <a class=\"ref\" href=\"#ref877\">[877]</a><div class=\"related\">関連：<a href=\"#entry-2606\">Catalyst 9130AX</a></div>",
+      "index_category": "board",
+      "index_group": "wireless",
+      "caveat": true
     }
   ]
 }
