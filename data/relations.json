@@ -1261,6 +1261,54 @@
       "label": "N9K-C9348C8D-H2",
       "kind": "product_family",
       "scope": "Cisco Nexus N9K-C9348C8D-H2（48×100G SFP-DD + 8×400G QSFP-DD）"
+    },
+    {
+      "id": "88-lc1-36eh",
+      "label": "88-LC1-36EH",
+      "kind": "product_family",
+      "scope": "Cisco 8800 36×QSFP-DD800 ラインカード（28.8 Tbps）"
+    },
+    {
+      "id": "cisco-8201-8202",
+      "label": "Cisco 8201 / 8202",
+      "kind": "product_family",
+      "scope": "Cisco 8201-24H8FH / 8201-32FH(-O) / 8202-32FH-M 固定型ルータ"
+    },
+    {
+      "id": "cisco-8223",
+      "label": "Cisco 8223",
+      "kind": "product_family",
+      "scope": "Cisco 8223-64E-M(-MO) / 8223-64EF-M(-MO) 51.2 Tbps 3RU 固定型ルータ"
+    },
+    {
+      "id": "c8500-12x-12x4qc",
+      "label": "C8500-12X / 12X4QC",
+      "kind": "product_family",
+      "scope": "Cisco Catalyst C8500-12X / C8500-12X4QC 1RUルータ"
+    },
+    {
+      "id": "c8500l-8s4x",
+      "label": "C8500L-8S4X",
+      "kind": "product_family",
+      "scope": "Cisco Catalyst C8500L-8S4X 1RUルータ（x86ベース）"
+    },
+    {
+      "id": "c8300-series",
+      "label": "Catalyst 8300",
+      "kind": "product_family",
+      "scope": "Cisco Catalyst 8300 Edge Platforms（C8300-1N1S / 2N2S）"
+    },
+    {
+      "id": "xeon-d-2148nt",
+      "label": "Intel Xeon D-2148NT",
+      "kind": "cpu",
+      "scope": "Intel Xeon D-2148NT (Skylake)"
+    },
+    {
+      "id": "xeon-d-2168nt",
+      "label": "Intel Xeon D-2168NT",
+      "kind": "cpu",
+      "scope": "Intel Xeon D-2168NT (Skylake)"
     }
   ],
   "relations": [
@@ -3871,6 +3919,134 @@
         "ref896"
       ],
       "note": "Cisco Blogs (2026-11-04): N9348C8D-H2 は Cloud Scale LS12800 H2 12.8T ASIC 搭載。"
+    },
+    {
+      "id": "relation-0159",
+      "subject": "88-lc1-36eh",
+      "predicate": "uses",
+      "object": "p100",
+      "role": "パケット転送プロセッサ",
+      "quantity": 4,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2617"
+      ],
+      "source_ids": [
+        "ref901"
+      ],
+      "note": "Cisco Live BRKSPG-3003 p.65: 88-LC1-36EH は 4基の Silicon One P100 を搭載（1基あたり9×QSFP-DD800）。"
+    },
+    {
+      "id": "relation-0160",
+      "subject": "cisco-8201-8202",
+      "predicate": "uses",
+      "object": "q200",
+      "role": "パケット転送プロセッサ",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2619"
+      ],
+      "source_ids": [
+        "ref901"
+      ],
+      "note": "Cisco Live BRKSPG-3003 pp.13-19: 8201-32FH / 8201-24H8FH / 8202-32FH-M は単一ダイ Silicon One Q200 を搭載。"
+    },
+    {
+      "id": "relation-0161",
+      "subject": "cisco-8223",
+      "predicate": "uses",
+      "object": "p200",
+      "role": "パケット転送プロセッサ",
+      "quantity": null,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2619"
+      ],
+      "source_ids": [
+        "ref906"
+      ],
+      "note": "Cisco Blogs (2025-10): Cisco 8223 は Silicon One P200 を搭載（51.2 Tbps 固定型ルータ）。"
+    },
+    {
+      "id": "relation-0162",
+      "subject": "c8500-12x-12x4qc",
+      "predicate": "uses",
+      "object": "xeon-d-1563n",
+      "role": "制御プレーンCPU",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "NIAP CC VID11642 pp.15-17: C8500-12X / C8500-12X4QC の制御CPUは Intel Xeon D-1563N (Broadwell)。"
+    },
+    {
+      "id": "relation-0163",
+      "subject": "c8500l-8s4x",
+      "predicate": "uses",
+      "object": "xeon-d-2168nt",
+      "role": "メインCPU / データプレーン",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2618"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "NIAP CC VID11642 p.17: C8500L-8S4X は Intel Xeon D-2168NT (Skylake) を搭載。"
+    },
+    {
+      "id": "relation-0164",
+      "subject": "c8300-series",
+      "predicate": "uses",
+      "object": "xeon-d-1563n",
+      "role": "メインCPU（C8300-1N1S-6T）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2620"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "NIAP CC VID11642 pp.14-16: C8300-1N1S-6T は Intel Xeon D-1563N (Broadwell) を搭載（1N1S-4T2X は D-1573N）。"
+    },
+    {
+      "id": "relation-0165",
+      "subject": "c8300-series",
+      "predicate": "uses",
+      "object": "xeon-d-2148nt",
+      "role": "メインCPU（C8300-2N2S-6T）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2620"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "NIAP CC VID11642 pp.15-16: C8300-2N2S-6T は Intel Xeon D-2148NT (Skylake) を搭載。"
+    },
+    {
+      "id": "relation-0166",
+      "subject": "c8300-series",
+      "predicate": "uses",
+      "object": "xeon-d-2168nt",
+      "role": "メインCPU（C8300-2N2S-4T2X）",
+      "quantity": 1,
+      "certainty": "documented",
+      "entry_ids": [
+        "entry-2620"
+      ],
+      "source_ids": [
+        "ref883"
+      ],
+      "note": "NIAP CC VID11642 pp.15-16: C8300-2N2S-4T2X は Intel Xeon D-2168NT (Skylake) を搭載。"
     }
   ]
 }

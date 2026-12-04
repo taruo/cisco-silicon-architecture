@@ -152,8 +152,20 @@
       "name": "Cisco Catalyst 8500 Series Edge Platforms（C8500-20X6C / C8500-12X4QC / C8500-12X / C8500L-8S4X）",
       "classification": "第3世代QFP ASIC / x86マルチコア WAN集約エッジルータ（IOS XE）",
       "deployment": "C8500-20X6C / C8500-12X4QC / C8500-12X / C8500L-8S4X",
-      "description": "公式データシート（ref899, 2024-08更新）に基づく、クラウドエッジ・WAN集約向け1RU/3RUプラットフォーム群。Catalyst 8500（C8500-20X6C / C8500-12X4QC / C8500-12X）は第3世代 Cisco Quantum Flow Processor（QFP）ASIC（インラインIPsec/MACsecハードウェア暗号化、第2世代QFP比最大5倍IPsec）とマルチコアIntel x86制御CPUを搭載する。C8500-20X6C（3RU、20×1/10GE＋6×40/100GE・全800Gbps同時有効、標準64GB DRAM・標準480GB SSD）はIPv4最大500 Gbps / IPsec 400 Gbps / SD-WAN IPsec 350 Gbps（1400B）。C8500-12X4QC（1RU、12×1/10GE＋3×40GE＋2×40/100GE・最大240GE同時有効、標準16GB[最大64GB] DRAM、32GB eUSB/最大480GB SSD）はIPv4 197G / IPsec 135G / SD-WAN IPsec 96G。C8500-12X（1RU、12×1/10GE）はIPv4 118G / IPsec 84G / SD-WAN IPsec 51G。一方、C8500L-8S4X（1RU、4×1/10GE＋8×1GE、標準16GB[最大64GB] DRAM、M.2 NVMe SSD最大2TB）はQFPではなくx86ベース・ダイナミックコア配分アーキテクチャ（ASR1001-X/1002-X比最大2.5倍IPsec、IPv4 39G / IPsec 19G / SD-WAN IPsec 19G）を採用する。第3世代QFPの物理ダイ型番・ダイ個数、およびIntel x86 CPUの個別発注SKUはデータシート非記載のため留保。",
-      "citations": "公式データシート <a class=\"ref\" href=\"#ref899\">[899]</a><div class=\"related\">関連：<a href=\"#entry-2612\">Cisco 8500 G2</a> / <a href=\"#entry-2521\">Cisco 8650 G2</a></div>",
+      "description": "公式データシート（ref899, 2024-08更新）・NIAP Common Criteria VID11642（ref883 pp.8-19）・公式HW設置ガイド（ref903, 2024-07-02更新）に基づく、クラウドエッジ・WAN集約向け1RU/3RUプラットフォーム群。Catalyst 8500（C8500-20X6C / C8500-12X4QC / C8500-12X）は第3世代 Cisco Quantum Flow Processor（QFP）ASIC（インラインIPsec/MACsecハードウェア暗号化、第2世代QFP比最大5倍IPsec）を搭載し、VID11642（ref883 pp.15-17）により C8500-12X4QC（1RU、80 MB TCAM、12×1/10GE＋3×40GE＋2×40/100GE・最大240GE同時有効、標準16GB[最大64GB] DRAM、32GB boot flash、480GB SSD、PWR-CH1-750WACR/950WDCR、IPv4 197G/IPsec 135G/SD-WAN IPsec 96G）および C8500-12X（1RU、10 MB TCAM、12×1/10GE、標準16GB[最大64GB] DRAM、32GB boot flash、480GB SSD、IPv4 118G/IPsec 84G/SD-WAN IPsec 51G）の制御CPUが **Intel Xeon D-1563N (Broadwell)** であることを確定。C8500-20X6C（3RU、320 MB TCAM、20×1/10GE＋6×40/100GE・全800Gbps同時有効、64GB DRAM[4×16GB固定]、32GB boot flash、480GB SSD、PWR-CH1-1100WAC/950WDC、IPv4最大500G/IPsec 400G/SD-WAN IPsec 350G）はVID11642非記載。一方、C8500L-8S4X（1RU、4×1/10GE＋8×1GE、標準16GB[最大64GB] DRAM、M.2 NVMe SSD最大2TB）はQFPではなく **Intel Xeon D-2168NT (Skylake)**（ref883 p.17）＋ダイナミックコア配分アーキテクチャおよび MACsec PHY（Microsemi Intellisec VSC8490-17）を採用（IPv4 39G/IPsec 19G/SD-WAN IPsec 17.5G）。C8500-20X6C のIntel x86 CPU物理SKU、および第3世代QFP ASICの物理ダイ型番・ダイ実装数は一次資料非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref899\">[899]</a> / NIAP CC VID11642 <a class=\"ref\" href=\"#ref883\">[883]</a> / 公式HW設置ガイド <a class=\"ref\" href=\"#ref903\">[903]</a>",
+      "index_category": "board",
+      "index_group": "enterprise",
+      "caveat": true
+    },
+    {
+      "id": "entry-2620",
+      "evidence": "official",
+      "name": "Cisco Catalyst 8300 Series Edge Platforms（C8300-1N1S-6T / C8300-1N1S-4T2X / C8300-2N2S-6T / C8300-2N2S-4T2X）",
+      "classification": "x86マルチコア・ダイナミックコア配分 WANエッジルータ（IOS XE）",
+      "deployment": "C8300-1N1S-6T / C8300-1N1S-4T2X / C8300-2N2S-6T / C8300-2N2S-4T2X",
+      "description": "公式データシート（ref257, 2026-10-06更新）・NIAP Common Criteria VID11642（ref883 pp.8-19）・公式HW設置ガイド（ref904）に基づく、ブランチ向け1RU/2RUエッジルータ4モデル。QFPではなくIntel x86マルチコアCPU（8コアまたは12コア）のダイナミックコア配分アーキテクチャを採用し、標準8 GB DRAM（最大32 GB）、16 GB M.2 USB SSD（最大32 GB M.2 USBまたは600 GB / 2 TB M.2 NVMe SED）、1×PIMスロットを備える。1RUモデル（PWR-CC1-250W/400W/500W等）は、C8300-1N1S-6T（1 SM・1 NIM・6×1GE、SD-WAN IPsec 1400B最大2 Gbps）が **Intel Xeon D-1563N (Broadwell)**、C8300-1N1S-4T2X（1 SM・1 NIM・2×10GE＋4×1GE、SD-WAN IPsec最大17 Gbps）が **Intel Xeon D-1573N (Broadwell)** を搭載。2RUモデルは、C8300-2N2S-6T（2 SM・2 NIM・6×1GE、SD-WAN IPsec最大2 Gbps）が **Intel Xeon D-2148NT (Skylake)**、C8300-2N2S-4T2X（2 SM・2 NIM・2×10GE＋4×1GE、SD-WAN IPsec最大18.8 Gbps）が **Intel Xeon D-2168NT (Skylake)** を搭載。MACsec対応モジュール（C-NIM-2T / NIM-C-NIM-1X等）は外付けMACsec PHY（Microsemi VSC8490-17等）を使用し、SMスロットでは UADP 2.0 Mini 準拠の C-SM-16P4M2X 等も収容可能。SM/NIM間の内部PCIe接続帯域および各モデルのQAT利用境界は一次資料非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref257\">[257]</a> / NIAP CC VID11642 <a class=\"ref\" href=\"#ref883\">[883]</a> / 公式HW設置ガイド <a class=\"ref\" href=\"#ref904\">[904]</a>",
       "index_category": "board",
       "index_group": "enterprise",
       "caveat": true
