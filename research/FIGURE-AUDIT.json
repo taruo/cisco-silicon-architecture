@@ -138,7 +138,7 @@
       "reference_status_from_metadata": {
         "ref334": "accessible",
         "ref335": "accessible",
-        "ref337": "not_checked"
+        "ref337": "accessible"
       },
       "viewbox": "0 0 760 260",
       "labels": [
@@ -3619,7 +3619,7 @@
       ],
       "reference_status_from_metadata": {
         "ref242": "accessible",
-        "ref247": "not_checked"
+        "ref247": "accessible"
       },
       "viewbox": "0 0 760 295",
       "labels": [
@@ -3831,7 +3831,7 @@
       ],
       "reference_status_from_metadata": {
         "ref219": "accessible",
-        "ref220": "not_checked"
+        "ref220": "accessible"
       },
       "viewbox": "0 0 760 318",
       "labels": [
@@ -3878,7 +3878,7 @@
       "reference_status_from_metadata": {
         "ref21": "accessible",
         "ref229": "accessible",
-        "ref230": "not_checked"
+        "ref230": "restricted"
       },
       "viewbox": "0 0 760 280",
       "labels": [
@@ -3977,7 +3977,7 @@
         "ref723": "accessible",
         "ref724": "accessible",
         "ref22": "accessible",
-        "ref220": "not_checked"
+        "ref220": "accessible"
       },
       "viewbox": "0 0 760 184",
       "labels": [

@@ -308,8 +308,8 @@
       "name": "Cisco Industrial Ethernet 4000 Series Switches（IE-4000-* 全12モデル）",
       "classification": "産業用DINレール固定型 L2/L3スイッチ",
       "deployment": "IE-4000-4TC4G-E / 8T4G-E / 8S4G-E / 4T4P4G-E / 16T4G-E / 4S8P4G-E / 8GT4G-E / 8GS4G-E / 4GC4GP4G-E / 16GT4G-E / 8GT8GP4G-E / 4GS8GP4G-E",
-      "description": "2024-01-12更新の公式データシート（ref891）に基づくDINレール設置・ファンレス産業用スイッチ全12モデル（Cisco IOS）。全モデル共通で 4×GE コンボアップリンク、1 GB DRAM、128 MB オンボード Flash＋着脱式 1 GB SD カードを装備。ダウンリンクは 4〜16×FE/GE（銅線・SFP・PoE/PoE+ 最大125W/240W）構成を展開し、全ポート・全パケット長でラインレート転送、出力キュー4本、Unicast MAC 16,000、IGMPマルチキャストグループ 1,000 に対応。産業プロトコル（CIP Ethernet/IP, PROFINET v2, IEEE 1588v2 PTP, IEEE 802.1AS, NTP-to-PTP変換）、高可用性（REP, MRP, PRP, HSR, HSR-PRP Dual RedBox, HSR-HSR Quadbox）、セキュリティ（IEEE 802.1AE MACsec PSK MKA, Cisco TrustSec, ACT2, Secure Boot, FIPS 140-2, Full Flexible NetFlow）を備える。搭載スイッチングASIC・CPU物理SKUはデータシート非記載のため留保。",
-      "citations": "公式データシート <a class=\"ref\" href=\"#ref891\">[891]</a>",
+      "description": "2024-01-12更新の公式データシート（ref891）および公式HW設置ガイド（ref905, 2017-06-16, 78p）に基づくDINレール設置・ファンレス産業用スイッチ全12モデル（Cisco IOS）。全12モデルとも型番説明に **w/FPGA** が明記され（ref905 p.7）、4×GE コンボアップリンク、1 GB DRAM、128 MB オンボード Flash＋着脱式 1 GB SD カード、重量 2.88 kg、DC 9.6〜60 VDC 入力（外付電源 PWR-IE50W-AC / PWR-IE65W-PC-* / PWR-IE170W-PC-*）、氷点下起動時内部ヒーター（最大12分）を備える。消費電力（9.6V測定・PoE別）はモデル別に 35W（4T4P4G/8T4G/8GT4G/16T4G）・40W（4GC4GP4G/4TC4G/4S8P4G/4GS8GP4G/16GT4G）・42W（8S4G/8GS4G）に区分される（ref905 pp.58-59 表4）。ダウンリンクは 4〜16×FE/GE（銅線・SFP・PoE/PoE+ 最大125W/240W）構成を展開し、全ポート・全パケット長でラインレート転送、出力キュー4本、Unicast MAC 16,000、IGMPマルチキャストグループ 1,000 に対応。産業プロトコル（CIP Ethernet/IP, PROFINET v2, IEEE 1588v2 PTP, IEEE 802.1AS, NTP-to-PTP変換）、高可用性（REP, MRP, PRP, HSR, HSR-PRP Dual RedBox, HSR-HSR Quadbox）、セキュリティ（IEEE 802.1AE MACsec PSK MKA, Cisco TrustSec, ACT2, Secure Boot, FIPS 140-2, Full Flexible NetFlow）を備える。搭載スイッチングASIC・CPU物理SKU・FPGA型番は一次資料非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref891\">[891]</a> / 公式HW設置ガイド <a class=\"ref\" href=\"#ref905\">[905]</a>",
       "index_category": "board",
       "index_group": "campus",
       "caveat": true
