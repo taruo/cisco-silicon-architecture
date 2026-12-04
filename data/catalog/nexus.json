@@ -260,8 +260,8 @@
       "name": "LS6400 GX",
       "classification": "Cloud Scale ASIC",
       "deployment": "C9316D-GX、C93600CD-GX、C9364C-GX、X9716D-GX、9504/9508-FM-G",
-      "description": "6.4T、2 dies、4 slices、14nm、80MB。",
-      "citations": "公式・一次資料 <a href=\"#ref278\">[278]</a> <a href=\"#ref279\">[279]</a>",
+      "description": "6.4T、2 dies、4 slices（4×400G、1.6T/slice）、14nm、20MB/slice（計80MB共有エグレスバッファ）。BRKDCN-3939（ref800 pp.14, 30, 45-46）ではN9K-X9716D-GXモジュラーラインカードに2基のLS6400GX（計8×400G MACsec対応/ASIC）を搭載し、9300-GX ToRにも採用される構成を解説。",
+      "citations": "公式・一次資料 <a href=\"#ref278\">[278]</a> <a href=\"#ref279\">[279]</a> <a class=\"ref\" href=\"#ref800\">[800]</a>",
       "index_category": "silicon",
       "index_group": "datacenter",
       "caveat": false
@@ -536,7 +536,7 @@
       "name": "Cisco N9300-H2 Series（N9K-C9332D-H2R / N9348C8D-H2）",
       "classification": "Nexus 9300 深バッファ400G/100G固定型スイッチ",
       "deployment": "Cisco Nexus 9300-H2（NX-OS 10.4(1) / ACI 6.1(3)）",
-      "description": "2026-11-03更新の公式データシート（ref803）で確認したNexus 9000固定型初の深バッファ対応スイッチ群。N9K-C9332D-H2R（1RU・32×400G QSFP-DD＋2×10G SFP+・25.6 Tbps・4.98 bpps）はCloud Scale「LS12800H2R」ASIC、80MBオンダイバッファ＋8GB off-die HBM、全ポートMACsec、6コアCPU、32GB（最大64GB）DRAM、128GB SSD、2000W PSU（代表1015W / 最大1900W）を搭載。N9348C8D-H2（1RU・48×100G SFP-DD＋8×400G QSFP-DD・25.6 Tbps・4.98 bpps）は8コアCPU、32GB（最大64GB）DRAM、128GB SSD、1100W PSUを搭載。両機種とも最大2M共有転送テーブル、56,000共有ACL、Class C PTP対応。N9348C8D-H2の搭載ASIC具体コードおよびCPU物理SKUは非明記のため留保。",
+      "description": "2026-11-03更新の公式データシート（ref803）で確認したNexus 9000固定型初の深バッファ対応スイッチ群。N9K-C9332D-H2R（1RU・32×400G QSFP-DD＋2×10G SFP+・25.6 Tbps・4.98 bpps）はCloud Scale「LS12800H2R」ASIC、80MBオンダイバッファ＋8GB off-die HBM、全ポートMACsec、6コアCPU、32GB（最大64GB）DRAM、128GB SSD、2000W PSU（代表1015W / 最大1900W）を搭載。N9348C8D-H2（1RU・48×100G SFP-DD＋8×400G QSFP-DD・25.6 Tbps・4.98 bpps）は8コアCPU、32GB（最大64GB）DRAM、128GB SSD、1100W PSUを搭載。両機種とも最大2M共有転送テーブル、56,000共有ACL、Class C PTP対応。N9348C8D-H2の搭載ASIC具体コードおよびCPU物理SKUは非明記のため留保。 さらにBRKDCN-3939（ref800 pp.13, 29, 40-41）でN9K-C9332D-H2RがLS12800H2R（4 slices / 2 slice pairs、40MB/slice pair計80MBオンダイ＋8GB HBM、port 33-34 10G）搭載である一方、同資料にN9K-C9348C8D-H2の記載がない境界を確認済み。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref803\">[803]</a> <a class=\"ref\" href=\"#ref800\">[800]</a>",
       "index_category": "board",
       "index_group": "datacenter",
@@ -551,6 +551,18 @@
       "description": "Cisco Live 2026 BRKDCN-3939（ref800 pp.13, 18, 27, 29, 39-41）で解説されたCloud Scale H系ASIC。LS12800H2Rは12.8T単一チップ（2 slice pairs of 8×400G = 3.2T×4 slices）、40MB/slice pair（計80MB）オンダイ共有バッファに加え8GB off-die HBM深バッファ、14K共有Classification TCAM ACEs/slice、全ポートMACsecを備えN9K-C9332D-H2Rに搭載。LS6400H1は6.4T単一チップ（2 slices of 8×400G = 3.2T×2 slices）、40MB/slice pair共有バッファ、14K共有ACEs/sliceを備えNexus 9300-H1 ToRに搭載。物理パッケージ型番・製造プロセスは非公開。H1採用実機としてN9K-C9364C-H1（entry-2504、ref808）およびN9K-C93400LD-H1（entry-2505、ref814）を確認済み。",
       "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref800\">[800]</a> <a class=\"ref\" href=\"#ref803\">[803]</a> <a class=\"ref\" href=\"#ref808\">[808]</a> <a class=\"ref\" href=\"#ref814\">[814]</a>",
       "index_category": "silicon",
+      "index_group": "datacenter",
+      "caveat": true
+    },
+    {
+      "id": "entry-2615",
+      "evidence": "official",
+      "name": "Cisco N9300-GX Series Switches（N9K-C9316D-GX / N9K-C93600CD-GX / N9K-C9364C-GX）",
+      "classification": "Nexus 9300 400G/100G Cloud Scale 固定型スイッチ",
+      "deployment": "Cisco Nexus 9300-GX（NX-OS 9.3.3+ / ACI 14.2(2e/3)+ / Nexus Hyperfabric）",
+      "description": "2026-10-09更新の公式データシート（ref893）およびBRKDCN-3939（ref800 pp.14, 30, 39）に基づくCloud Scale LS6400GX搭載の400G対応固定型スイッチ群。N9K-C9316D-GX（1RU・16×400G QSFP-DD・12.8 Tbps・4.3 bpps・1100W PSU×2、代表420W/最大1010W）、N9K-C93600CD-GX（1RU・28×100G QSFP28＋8×400G QSFP-DD・12 Tbps・4.0 bpps・1100W PSU×2、代表586W/最大1071W）、N9K-C9364C-GX（2RU・64×100G QSFP28・12.8 Tbps・4.3 bpps・2000W PSU×2、代表811W/最大1622W）の3機種を展開。全機種とも4コアCPU・32GBシステムメモリ（C9364C-GXは最大32GB表記）・128GB SSD・80MBシステムバッファを備え、単一チップによるACI Spine/Leaf両対応、896K IPv4 LPM/Host、512K MAC、20K ingress / 8K egress ACL（5K/2K per slice）をサポート。4コアCPUの物理発注SKUおよびC9364C-GX/C9316D-GX/C93600CD-GX間のLS6400GX物理ダイ数（2基等）の一次資料明記境界は留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref893\">[893]</a> <a class=\"ref\" href=\"#ref800\">[800]</a><div class=\"related\">関連ASIC：<a href=\"#entry-0737\">LS6400 GX</a></div>",
+      "index_category": "board",
       "index_group": "datacenter",
       "caveat": true
     }

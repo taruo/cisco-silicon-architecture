@@ -346,7 +346,7 @@
         "ref56"
       ],
       "reference_status_from_metadata": {
-        "ref27": "not_checked",
+        "ref27": "restricted",
         "ref28": "accessible",
         "ref56": "accessible"
       },
@@ -5701,7 +5701,7 @@
       ],
       "reference_status_from_metadata": {
         "ref76": "accessible",
-        "ref78": "not_checked"
+        "ref78": "restricted"
       },
       "viewbox": "0 0 760 341",
       "labels": [
@@ -5748,7 +5748,7 @@
         "ref725": "accessible",
         "ref648": "accessible",
         "ref15": "accessible",
-        "ref36": "not_checked",
+        "ref36": "restricted",
         "ref37": "accessible"
       },
       "viewbox": "0 0 760 365",
