@@ -236,8 +236,8 @@
       "name": "Cisco Firepower 4100 Series（FPR-4112 / 4115 / 4125 / 4145）",
       "classification": "Intel Xeon Scalable＋Marvell Cavium Nitrox 暗号エンジン搭載 1RU NGFW",
       "deployment": "FPR-4112 / FPR-4115 / FPR-4125 / FPR-4145（FTD / ASA）",
-      "description": "公式データシート（ref868, 2023-09-12更新）および FTD 7.4 Common Criteria ST（ref82 Table 4/5）に基づく1RUエンタープライズ/DC向けNGFW・ASAアプライアンス。オンボード 8×10G SFP+＋2×NM拡張スロット（1/10/40/100G、FTW対応）を備え、ストレージは4112/4115が400 GB SSD、4125/4145が800 GB SSD。Supervisor制御プレーンに Intel Core i3-3115C を搭載し、Data Plane CPU＋暗号アクセラレータは 4112=Xeon Silver 4116＋CN3550、4115=Xeon Silver 4116＋CN5560、4125=Xeon Gold 6130＋CN5560、4145=Xeon Gold 6152＋CN5560。FTD FW+AVC+IPS（1024B）19/33/45/53 Gbps、IPsec VPN 8.5/12.5/19/24 Gbps、TLS復号 4.5/6.5/8.5/10 Gbps、ASA UDP 40/80/80/80 Gbps（FPR-4125のみNEBS準拠）。DRAM容量（機種別差）および内部PCIe配線詳細はデータシート非記載のため留保。",
-      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref868\">[868]</a> <a class=\"ref\" href=\"#ref82\">[82]</a><div class=\"related\">関連部品：<a href=\"#entry-0162\">CN3550</a> / <a href=\"#entry-0163\">CN5560</a></div>",
+      "description": "公式データシート（ref868, 2023-09-12更新）、FTD 7.4 Common Criteria ST（ref82 Table 4/5）および公式HW設置ガイド（ref881, 2026-08-12更新）に基づく1RUエンタープライズ/DC向けNGFW・ASAアプライアンス。オンボード 8×10G SFP+＋2×NM拡張スロット（1/10/40/100G、FTW対応）を備える。公式HW設置ガイド（ref881）によりシステムメモリ（DRAM）は工場搭載（非FRU）で 4112=96 GB / 4115=192 GB / 4125=192 GB / 4145=384 GB、ストレージは2×SSDスロット（Slot 1に400 GB SSD標準搭載、データシート上は4112/4115=400 GB・4125/4145=800 GB）、5+1冗長ファン構成。Supervisor制御プレーンに Intel Core i3-3115C を搭載し、Data Plane CPU＋暗号アクセラレータは 4112=Xeon Silver 4116＋CN3550、4115=Xeon Silver 4116＋CN5560、4125=Xeon Gold 6130＋CN5560、4145=Xeon Gold 6152＋CN5560。FTD FW+AVC+IPS（1024B）19/33/45/53 Gbps、IPsec VPN 8.5/12.5/19/24 Gbps、TLS復号 4.5/6.5/8.5/10 Gbps、ASA UDP 40/80/80/80 Gbps（FPR-4125のみNEBS準拠）。内部PCIe配線詳細は非記載のため留保。",
+      "citations": "公式・一次資料 <a class=\"ref\" href=\"#ref868\">[868]</a> <a class=\"ref\" href=\"#ref82\">[82]</a> <a class=\"ref\" href=\"#ref881\">[881]</a><div class=\"related\">関連部品：<a href=\"#entry-0162\">CN3550</a> / <a href=\"#entry-0163\">CN5560</a></div>",
       "index_category": "board",
       "index_group": "security",
       "caveat": true

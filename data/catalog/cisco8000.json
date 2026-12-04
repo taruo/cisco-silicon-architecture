@@ -385,6 +385,18 @@
       "index_category": "board",
       "index_group": "carrier",
       "caveat": true
+    },
+    {
+      "id": "entry-2607",
+      "evidence": "official",
+      "name": "Cisco 8608 Router（Cisco 8600 Series）",
+      "classification": "Silicon One Q200搭載 7RU集中型モジュラールータ（IOS XR）",
+      "deployment": "Cisco 8608 / 8608-SC0-128 / 8608-RP / 86-MPA-*",
+      "description": "公式データシート（ref878, 2026-06-22更新）に基づく、7RU（奥行580 mm）・最大12.8 Tbpsの集中型アーキテクチャルータ（IOS XR）。背面ファントレイ内のSwitch Card 8608-SC0-128（最大2基、ハードウェア冗長）に Cisco Silicon One Q200 NPU（7nm、12.8T、108 MB SRAM / 8 GB on-chip HBM、off-chipメモリ不要）を搭載する。前面 Route Processor 8608-RP（最大2基、Active-Standby）に Intel 6-core 2.5 GHz CPU・64 GB DRAM・256 GB SSD・GPS/GNSS・IEEE 1588 PTP SFP/SFP+・SyncE を搭載。前面に最大8×MPA（86-MPA-14H2FH-M / 86-MPA-24Z-M / 86-MPA-4FH-M、各最大1.6 Tbps、10G/25G/50G/100G/400Gネイティブ＋1G SFP）を収容し、PSU3.2KW-ACPI（2+2 / 3+1冗長）で給電する。Intel 6-core CPUの個別SKU型番およびMPA内部のPHY/リタイマ構成はデータシート非記載のため留保。",
+      "citations": "公式データシート <a class=\"ref\" href=\"#ref878\">[878]</a><div class=\"related\">関連：<a href=\"#entry-1062\">Silicon One Q200</a> / <a href=\"#entry-2552\">Cisco 8200</a></div>",
+      "index_category": "board",
+      "index_group": "carrier",
+      "caveat": true
     }
   ]
 }
